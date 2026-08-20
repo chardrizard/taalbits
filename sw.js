@@ -1,4 +1,4 @@
-const CACHE_NAME = "taalbits-v8";
+const CACHE_NAME = "taalbits-v9";
 const APP_SHELL = [
   ".",
   "index.html",

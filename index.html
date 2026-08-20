@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Taalbits — Korte oefeningen voor lastig Nederlands</title>
 <meta name="description" content="Oefen werkwoorden, preposities en vaste combinaties met korte Nederlandse quizzen op B1+ niveau.">
-<meta name="theme-color" content="#0F1117">
+<meta name="theme-color" content="#0A0B0A">
 <meta name="color-scheme" content="dark">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Taalbits">
@@ -25,228 +25,268 @@
 <!-- PWA Manifest -->
 <link rel="manifest" href="site.webmanifest">
 
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#0F1117;--surface:#181A20;--surface-2:#1E2028;--surface-3:#252830;--ink:#E8E9ED;--ink-2:#A0A3AD;--ink-3:#6B6F7B;--ink-4:#3E414B;--border:rgba(255,255,255,0.06);--border-2:rgba(255,255,255,0.10);--correct:#2D6A4F;--correct-bg:rgba(45,106,79,0.12);--correct-border:rgba(45,106,79,0.4);--wrong:#C44536;--wrong-bg:rgba(196,69,54,0.12);--wrong-border:rgba(196,69,54,0.4);--radius:12px;--radius-lg:16px;--font:'DM Sans',system-ui,sans-serif;--mono:'DM Mono',monospace;--hint-color:rgba(180,190,210,0.85);--hint-bg:rgba(180,190,210,0.06);--hint-border:rgba(180,190,210,0.12);--hint-bg-hover:rgba(180,190,210,0.10);--hint-border-hover:rgba(180,190,210,0.18);--focus-ring:rgba(120,160,255,0.6);--shadow-border:0 0 0 1px rgba(255,255,255,0.08);--shadow-border-hover:0 0 0 1px rgba(255,255,255,0.13);--shadow-elevated:0 0 0 1px rgba(255,255,255,0.10),0 18px 48px rgba(0,0,0,0.38);--ease-out:cubic-bezier(0.2,0,0,1);--safe-top:env(safe-area-inset-top, 0px);--safe-bottom-raw:env(safe-area-inset-bottom, 0px);--safe-bottom-max:34px;--safe-bottom:min(var(--safe-bottom-raw),var(--safe-bottom-max));--quiz-footer-height:82px;--app-height:100svh}
-html{font-size:16px;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
-html{height:100%;height:-webkit-fill-available;overflow:hidden}
-body{font-family:var(--font);background:var(--bg);color:var(--ink);height:100vh;height:var(--app-height);min-height:var(--app-height);overflow:hidden}
+:root{
+  --bg:#0A0B0A;--surface:#111312;--surface-2:#141614;--surface-3:#17191A;
+  --ink:#EDEFEA;--ink-2:#8D9488;--ink-3:#787F73;--ink-4:#5D6358;
+  --border:rgba(237,239,234,0.08);--border-2:rgba(237,239,234,0.14);
+  --accent:#C6F24E;--accent-ink:#0A0B0A;--accent-soft:rgba(198,242,78,0.13);--accent-line:rgba(198,242,78,0.42);
+  --correct:#C6F24E;--correct-bg:rgba(198,242,78,0.14);--correct-border:rgba(198,242,78,0.50);
+  --wrong:#FF7A6B;--wrong-bg:rgba(255,122,107,0.11);--wrong-border:rgba(255,122,107,0.45);
+  --fill-tint:#D4A373;
+  --radius:16px;--radius-lg:20px;--radius-pill:999px;
+  --font:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;
+  --mono:'Space Mono',ui-monospace,monospace;
+  --opt-h:72px;--deck-btn-h:54px;--gap:9px;
+  --ease-out:cubic-bezier(0.2,0.9,0.2,1);--ease-spring:cubic-bezier(0.2,1.4,0.4,1);
+  --safe-top:env(safe-area-inset-top, 0px);
+  --safe-bottom-raw:env(safe-area-inset-bottom, 0px);--safe-bottom-max:34px;
+  --safe-bottom:min(var(--safe-bottom-raw),var(--safe-bottom-max));
+  --app-height:100svh;
+}
 @supports(height:100dvh){:root{--app-height:100dvh}}
+@media(max-height:700px){:root{--opt-h:62px;--deck-btn-h:50px}}
+html{font-size:16px;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;height:100%;height:-webkit-fill-available;overflow:hidden}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);height:100vh;height:var(--app-height);min-height:var(--app-height);overflow:hidden}
 button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input{font-family:inherit}
 *:focus{outline:none}
-*:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px;border-radius:var(--radius)}
-.option-btn:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px;box-shadow:0 0 0 4px rgba(120,160,255,0.15)}
-.theme-card:focus-visible,.theme-card-compact:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px;box-shadow:0 0 0 4px rgba(120,160,255,0.15)}
-.skip-link{position:absolute;top:-40px;left:0;background:var(--ink);color:var(--bg);padding:8px 16px;z-index:100;font-size:15px;font-weight:600;border-radius:0 0 var(--radius) 0;transition-property:top;transition-duration:0.2s;transition-timing-function:var(--ease-out)}
+*:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:var(--radius)}
+.skip-link{position:absolute;top:-48px;left:0;background:var(--accent);color:var(--accent-ink);padding:9px 16px;z-index:100;font-size:15px;font-weight:700;border-radius:0 0 var(--radius) 0;transition:top .2s var(--ease-out)}
 .skip-link:focus{top:0}
-.app{max-width:680px;margin:0 auto;height:var(--app-height);min-height:0;max-height:var(--app-height);display:flex;flex-direction:column;padding:var(--safe-top) 0 0;transition-property:max-width;transition-duration:0.2s;transition-timing-function:var(--ease-out)}
-.app>main{display:flex;flex-direction:column;flex:1;min-height:0}
-.app>main>#app{display:flex;flex-direction:column;flex:1;min-height:0}
-.loading{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:var(--ink-3);font-size:16px}
-.loading-spinner{width:32px;height:32px;border:3px solid var(--surface-3);border-top-color:var(--ink-2);border-radius:50%;animation:spin 0.8s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.loading-error{color:var(--wrong);text-align:center;padding:40px 20px;line-height:1.6;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:16px}
-.loading-error button{color:var(--ink);text-decoration:underline;margin-top:12px;font-size:16px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.app{max-width:520px;margin:0 auto;height:var(--app-height);min-height:0;max-height:var(--app-height);display:flex;flex-direction:column;padding:var(--safe-top) 0 0}
+.app>main,.app>main>#app{display:flex;flex-direction:column;flex:1;min-height:0}
+.scroll{overflow-y:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.scroll::-webkit-scrollbar{width:0;height:0}
+
+/* ── MOTION ── */
+@keyframes tickIn{from{opacity:0;transform:scaleY(.2)}to{opacity:1;transform:none}}
+@keyframes rowIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes noteRise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes hintIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes sheetUp{from{transform:translateY(102%)}to{transform:translateY(0)}}
+@keyframes scrimIn{from{opacity:0}to{opacity:1}}
+@keyframes comboPop{0%{transform:scale(1)}40%{transform:scale(1.28)}100%{transform:scale(1)}}
+@keyframes nudge{0%,100%{transform:translateX(0)}25%{transform:translateX(-3px)}55%{transform:translateX(2px)}80%{transform:translateX(-1px)}}
+@keyframes flashOut{from{opacity:.5}to{opacity:0}}
+@keyframes pulseRing{0%{transform:scale(1);opacity:.55}70%{transform:scale(1.5);opacity:0}100%{opacity:0}}
+@keyframes barGrow{from{transform:scaleY(.15)}to{transform:scaleY(1)}}
+@keyframes loadSweep{0%{background-color:var(--border)}40%{background-color:var(--accent)}80%,100%{background-color:var(--border)}}
+@keyframes scoreIn{from{opacity:0;transform:translateY(16px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.press{transition:transform .16s var(--ease-spring),background-color .2s,border-color .2s,color .2s,opacity .25s}
+.press:active{transform:scale(.96)}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+}
+
+/* ── LOADING / ERROR / OFFLINE ── */
+.loading{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:0 24px}
+.loading .tickbar{width:100%;max-width:260px}
+.loading .tick{animation:loadSweep 1.5s cubic-bezier(.4,0,.6,1) infinite}
+.loading-label{font-size:15px;color:var(--ink-2)}
+.loading-sub{font-family:var(--mono);font-size:11.5px;color:var(--ink-4)}
+.state-panel{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 24px;text-align:center;gap:14px}
+.state-icon{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+.state-icon.err{background:var(--wrong-bg);border:1px solid var(--wrong-border);color:var(--wrong)}
+.state-icon.off{background:rgba(212,163,115,0.12);border:1px solid rgba(212,163,115,0.32);color:var(--fill-tint)}
+.state-title{font-size:16.5px;font-weight:600;letter-spacing:-0.3px}
+.state-sub{font-family:var(--mono);font-size:11.5px;color:var(--ink-4);line-height:1.6}
+.state-actions{display:flex;gap:var(--gap);margin-top:6px}
+.offline-bar{flex-shrink:0;display:flex;align-items:center;gap:9px;margin:0 20px 8px;padding:9px 14px;border-radius:var(--radius);background:rgba(212,163,115,0.10);border:1px solid rgba(212,163,115,0.28);color:var(--fill-tint);font-size:13px;font-weight:600;animation:rowIn .3s var(--ease-out) both}
+.offline-bar[hidden]{display:none}
+
+/* ── BUTTONS ── */
+.btn{min-height:var(--deck-btn-h);border-radius:var(--radius);font-size:16.5px;font-weight:700;letter-spacing:-0.3px;display:flex;align-items:center;justify-content:center;gap:9px;padding:0 18px}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{background:transparent;border:1px solid var(--border-2);color:var(--ink-2);font-weight:600}
+.btn-ghost.danger:hover{color:var(--wrong);border-color:var(--wrong-border)}
+.btn-off{background:var(--surface-2);color:var(--ink-4);pointer-events:none}
+.btn-wide{width:100%}
+.icon-btn{width:40px;height:40px;border-radius:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--ink-2);border:1px solid transparent}
+.icon-btn:hover{color:var(--ink)}
 
 /* ── HOME ── */
-.home{padding:24px 20px calc(24px + var(--safe-bottom));flex:1;display:flex;flex-direction:column;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
-.home-header{padding:32px 0 24px}
-.home-label{font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-3);margin-bottom:8px}
-.home-title{font-size:34px;font-weight:700;letter-spacing:-0.5px;line-height:1.12;color:var(--ink);text-wrap:balance}
-.home-subtitle{font-size:17px;color:var(--ink-2);margin-top:10px;line-height:1.47;text-wrap:pretty}
-/* Category sections */
-.theme-categories{display:flex;flex-direction:column;gap:0}
-.category-section{margin-top:4px}
-.category-header{font-size:11px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--ink-3);font-family:var(--mono);padding:20px 0 10px}
-/* 2-col compact grid for homogeneous verb themes */
-.theme-grid-2col{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.theme-card-compact{background:var(--surface);border:1px solid transparent;border-radius:var(--radius-lg);padding:14px 12px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;position:relative;overflow:hidden;cursor:pointer;box-shadow:var(--shadow-border);transition-property:transform,background-color,box-shadow;transition-duration:0.15s;transition-timing-function:var(--ease-out);text-align:left;width:100%;min-height:96px}
-.theme-card-compact:hover{background:var(--surface-2);box-shadow:var(--shadow-border-hover)}
-.theme-card-compact:active{transform:scale(0.96)}
-.theme-emoji-sm{font-size:20px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:8px;flex-shrink:0}
-.theme-name-sm{font-size:14px;font-weight:600;letter-spacing:-0.2px;color:var(--ink);text-wrap:balance}
-/* Full-width cards for special/fill themes */
-.theme-grid{display:flex;flex-direction:column;gap:8px}
-.theme-card{background:var(--surface);border:1px solid transparent;border-radius:var(--radius-lg);padding:18px 20px;display:flex;align-items:center;gap:16px;box-shadow:var(--shadow-border);transition-property:transform,background-color,box-shadow;transition-duration:0.15s;transition-timing-function:var(--ease-out);position:relative;overflow:hidden;width:100%;min-height:88px}
-.theme-card:hover{background:var(--surface-2);box-shadow:var(--shadow-border-hover)}
-.theme-card:active{transform:scale(0.96)}
-.theme-emoji{font-size:28px;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:10px;flex-shrink:0}
-.theme-info{flex:1;min-width:0;text-align:left}
-.theme-name{font-size:17px;font-weight:600;letter-spacing:-0.2px;text-wrap:balance}
-.theme-desc{font-size:13px;color:var(--ink-3);margin-top:3px;font-family:var(--mono);letter-spacing:-0.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.theme-badge{font-size:11px;font-weight:600;padding:2px 7px;border-radius:4px;color:var(--ink-2);background:var(--surface-3);margin-top:4px;display:inline-block;letter-spacing:0.3px;font-family:var(--mono)}
-.theme-arrow{color:var(--ink-3);font-size:18px;flex-shrink:0}
-.theme-accent{position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:0 3px 3px 0}
-/* Mix section gets extra breathing room */
-.mix-section{margin-top:28px}
+.home{flex:1;min-height:0;display:flex;flex-direction:column}
+.home-top{flex-shrink:0;padding:22px 20px 0;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:var(--mono);font-size:12px;letter-spacing:2.6px;text-transform:uppercase;color:var(--ink-3)}
+.streak{display:flex;align-items:center;gap:7px;border:1px solid var(--accent-line);border-radius:var(--radius-pill);padding:6px 12px}
+.streak-dot{position:relative;width:7px;height:7px;flex-shrink:0}
+.streak-dot i,.streak-dot b{position:absolute;inset:0;border-radius:50%;background:var(--accent);display:block}
+.streak-dot i{animation:pulseRing 2.6s var(--ease-out) infinite}
+.streak-n{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.streak-label{font-size:12px;color:var(--ink-2)}
+.home-head{flex-shrink:0;padding:24px 20px 0}
+.home-title{font-size:38px;font-weight:700;line-height:1.04;letter-spacing:-1.6px;text-wrap:balance}
+.home-sub{font-size:14.5px;line-height:1.55;color:var(--ink-2);margin-top:11px;max-width:264px;text-wrap:pretty}
+.round-wrap{flex-shrink:0;padding:20px 20px 0}
+.round-btn{width:100%;min-height:72px;border-radius:var(--radius-lg);background:var(--accent);color:var(--accent-ink);display:flex;align-items:center;justify-content:space-between;padding:0 22px;text-align:left;box-shadow:0 12px 34px rgba(198,242,78,0.16)}
+.round-btn .t{display:block;font-size:18px;font-weight:700;letter-spacing:-0.4px}
+.round-btn .s{display:block;font-family:var(--mono);font-size:11.5px;opacity:.62;margin-top:3px}
+.home-body{flex:1;min-height:0;padding:26px 20px 0;display:flex;flex-direction:column;gap:12px}
+.set-header{display:flex;align-items:center;gap:10px}
+.set-header span{font-family:var(--mono);font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-3);white-space:nowrap}
+.set-header i{flex:1;height:1px;background:var(--border);display:block}
+.set-fill{min-height:76px;border:1px solid rgba(212,163,115,0.28);border-radius:18px;background:#131110;padding:14px 16px;display:flex;align-items:center;gap:14px;text-align:left;width:100%}
+.set-fill .n{display:block;font-size:19px;font-weight:600;letter-spacing:-0.5px}
+.set-fill .m{display:block;font-family:var(--mono);font-size:11px;color:var(--ink-3);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.set-badge{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--fill-tint);border:1px solid rgba(212,163,115,0.4);border-radius:var(--radius-pill);padding:4px 9px;flex-shrink:0}
+.set-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-bottom:10px}
+.set-tile{min-height:92px;border:1px solid rgba(237,239,234,0.09);border-radius:18px;background:var(--surface);padding:14px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;text-align:left}
+.set-tile:hover{background:var(--surface-3);border-color:var(--accent-line)}
+.set-tile-top{display:flex;align-items:center;justify-content:space-between;width:100%}
+.set-dot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
+.set-tile .glyph{color:var(--ink-4);transition:transform .3s var(--ease-spring),color .2s}
+.set-tile:hover .glyph{transform:translate(2px,-2px);color:var(--accent)}
+.set-tile .n{display:block;font-size:19px;font-weight:600;letter-spacing:-0.5px}
+.set-tile .m{display:block;font-family:var(--mono);font-size:11px;color:var(--ink-3);margin-top:3px}
+.home-foot{flex-shrink:0;padding:12px 20px calc(24px + var(--safe-bottom))}
+.foot-card{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:12px 16px;width:100%;text-align:left}
+.week{display:flex;align-items:flex-end;gap:3px;height:26px;flex-shrink:0}
+.week i{width:4px;border-radius:2px;display:block;transform-origin:bottom;animation:barGrow .6s var(--ease-out) both}
+.foot-card .t{font-size:13.5px;font-weight:600}
+.foot-card .s{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin-top:2px}
 
-/* ── COUNT SELECT ── */
-.count-select{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 20px calc(24px + var(--safe-bottom));text-align:center;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
-.count-title{font-size:28px;font-weight:700;margin-bottom:6px;color:var(--ink);letter-spacing:-0.3px;text-wrap:balance}
-.count-theme-label{font-size:15px;font-weight:600;margin-bottom:6px;display:inline-flex;align-items:center;gap:6px}
-.count-desc{font-size:17px;color:var(--ink-2);margin-bottom:32px;text-wrap:pretty}
-.count-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:360px}
-.count-grid .btn-result.primary{grid-column:span 2}
-.count-btn{background:var(--surface);border:1px solid transparent;padding:20px;border-radius:var(--radius-lg);font-size:22px;font-weight:600;font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--ink);box-shadow:var(--shadow-border);transition-property:transform,background-color,box-shadow;transition-duration:0.15s;transition-timing-function:var(--ease-out);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;min-height:88px}
-.count-btn span{font-size:13px;font-weight:400;color:var(--ink-3);font-family:var(--font)}
-.count-btn:hover{background:var(--surface-2);box-shadow:var(--shadow-border-hover)}
-.count-btn:active{transform:scale(0.96)}
+/* ── COUNT SHEET ── */
+.sheet-host{position:fixed;inset:0;z-index:60;max-width:520px;margin:0 auto;display:flex;flex-direction:column;justify-content:flex-end}
+.sheet-scrim{position:absolute;inset:0;background:rgba(10,11,10,0.72);animation:scrimIn .32s ease both}
+.sheet{position:relative;background:var(--surface-2);border-top:1px solid var(--border-2);border-radius:26px 26px 0 0;padding:10px 20px calc(26px + var(--safe-bottom));box-shadow:0 -22px 50px rgba(0,0,0,0.62);animation:sheetUp .4s var(--ease-out) both}
+.sheet-grip{width:38px;height:4px;border-radius:3px;background:var(--border-2);margin:0 auto 18px}
+.sheet-head{display:flex;align-items:center;gap:10px}
+.sheet-head .n{font-size:21px;font-weight:700;letter-spacing:-0.6px}
+.sheet-head .c{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-left:auto}
+.sheet-sub{font-size:14.5px;line-height:1.55;color:var(--ink-2);margin-top:8px;text-wrap:pretty}
+.count-list{display:flex;flex-direction:column;gap:var(--gap);margin-top:18px}
+.count-row{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:64px;padding:0 18px;border-radius:var(--radius);background:var(--surface);border:1px solid rgba(237,239,234,0.09);text-align:left}
+.count-row .t{font-size:18px;font-weight:700;letter-spacing:-0.4px;display:block}
+.count-row .s{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);display:block;margin-top:3px}
+.count-row.on{background:var(--accent-soft);border-color:var(--accent-line)}
+.count-check{width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:flex;align-items:center;justify-content:center;flex-shrink:0;opacity:0;transform:scale(.5);transition:opacity .18s ease,transform .28s var(--ease-spring)}
+.count-row.on .count-check{opacity:1;transform:none}
 
 /* ── QUIZ ── */
-.quiz{position:fixed;inset:0;z-index:50;max-width:680px;margin:0 auto;display:flex;flex-direction:column;min-height:0;overflow:hidden;background:var(--bg)}
-.quiz-top{padding:calc(16px + var(--safe-top)) 20px 0;flex-shrink:0}
-.quiz-nav{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.quiz-back{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--surface);border:1px solid transparent;box-shadow:var(--shadow-border);font-size:17px;transition-property:transform,background-color,box-shadow;transition-duration:0.15s;transition-timing-function:var(--ease-out)}
-.quiz-back:hover{background:var(--surface-2);box-shadow:var(--shadow-border-hover)}
-.quiz-back:active{transform:scale(0.96)}
-.quiz-theme{font-size:15px;font-weight:600;flex:1}
-.quiz-counter{font-family:var(--mono);font-size:14px;color:var(--ink-2);font-variant-numeric:tabular-nums}
-.progress-wrap{display:flex;align-items:center;gap:10px;margin-bottom:4px}
-.progress-bar{flex:1;height:4px;background:var(--surface-3);border-radius:2px;overflow:hidden}
-.progress-fill{height:100%;border-radius:2px;transition-property:width;transition-duration:0.4s;transition-timing-function:cubic-bezier(0.4,0,0.2,1)}
-.score-pills{display:flex;gap:8px}
-.score-pill{display:flex;align-items:center;gap:4px;font-size:13px;font-weight:600;font-family:var(--mono);font-variant-numeric:tabular-nums;padding:3px 8px;border-radius:6px;min-width:42px;justify-content:center}
-.score-pill.correct{background:var(--correct-bg);color:#52B788}
-.score-pill.wrong{background:var(--wrong-bg);color:#E8776C}
-.score-pill .dot{width:6px;height:6px;border-radius:50%}
-.score-pill.correct .dot{background:#52B788}
-.score-pill.wrong .dot{background:#E8776C}
-.quiz-body{flex:1;padding:20px;display:flex;flex-direction:column;overflow-y:auto;-webkit-overflow-scrolling:touch;min-height:0;scroll-padding-bottom:20px}
-.question-num{font-size:13px;font-weight:600;color:var(--ink-3);font-family:var(--mono);margin-bottom:12px}
-.question-text{font-size:22px;font-weight:500;line-height:1.45;letter-spacing:-0.2px;margin-bottom:28px;min-height:60px;text-wrap:pretty}
-.options{display:flex;flex-direction:column;gap:8px}
-.option-btn{width:100%;text-align:left;padding:15px 16px;border-radius:var(--radius);background:var(--surface);border:1.5px solid var(--border);font-size:17px;font-weight:400;line-height:1.4;display:flex;align-items:flex-start;gap:12px;transition-property:transform,background-color,border-color;transition-duration:0.15s;transition-timing-function:var(--ease-out);position:relative;min-height:58px}
-.option-btn:not(.answered):hover{background:var(--surface-2);border-color:var(--border-2)}
-.option-btn:not(.answered):active{transform:scale(0.96)}
-.option-key{width:26px;height:26px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;font-family:var(--mono);flex-shrink:0;background:var(--surface-3);color:var(--ink-2)}
-.option-text{padding-top:2px;text-wrap:pretty}
-.option-btn.answered{pointer-events:none}
-.option-btn.is-correct{background:var(--correct-bg);border-color:var(--correct-border)}
-.option-btn.is-correct .option-key{background:var(--correct);color:#fff}
-.option-btn.is-wrong{background:var(--wrong-bg);border-color:var(--wrong-border)}
-.option-btn.is-wrong .option-key{background:var(--wrong);color:#fff}
-.option-btn.is-actual-correct{background:var(--correct-bg);border-color:var(--correct-border)}
-.option-btn.is-actual-correct .option-key{background:var(--correct);color:#fff}
-
-/* ── FILL-IN INPUT ── */
-.fill-input-wrap{display:flex;gap:0;align-items:center;background:var(--surface);border:1px solid var(--border-2);border-radius:var(--radius);padding:4px 4px 4px 16px;transition-property:background-color,border-color;transition-duration:0.15s;transition-timing-function:var(--ease-out)}
-.fill-input-wrap:focus-within{border-color:rgba(120,160,255,0.45);background:var(--surface-2)}
-.fill-input-wrap.is-correct{border-color:var(--correct-border);background:var(--correct-bg)}
-.fill-input-wrap.is-wrong{border-color:var(--wrong-border);background:var(--wrong-bg)}
-.fill-input{flex:1;padding:10px 0;border:none;background:transparent;font-size:17px;font-weight:500;color:var(--ink);letter-spacing:0.2px;caret-color:var(--ink);min-width:0;width:100%}
-.fill-input::placeholder{color:var(--ink-4);font-weight:400;font-size:16px;letter-spacing:0}
-.fill-input:focus{outline:none}
-.fill-input:disabled{opacity:0.6;cursor:not-allowed}
-.fill-input-wrap.is-correct .fill-input{color:#52B788}
-.fill-input-wrap.is-wrong .fill-input{color:#E8776C}
-.fill-submit{width:40px;height:40px;border-radius:8px;background:var(--ink);color:var(--bg);font-size:17px;display:flex;align-items:center;justify-content:center;transition-property:transform,opacity,background-color,color;transition-duration:0.15s;transition-timing-function:var(--ease-out);flex-shrink:0;padding:0;line-height:1}
-.fill-submit:hover{opacity:0.85}
-.fill-submit:active{transform:scale(0.96)}
-.fill-submit:disabled{background:var(--surface-3);color:var(--ink-4);pointer-events:none}
-.fill-correct-answer{margin-top:12px;font-size:15px;font-family:var(--mono);color:#52B788;font-weight:600;animation:feedbackIn 0.25s var(--ease-out);font-variant-numeric:tabular-nums}
-.fill-your-answer{color:#E8776C;font-family:var(--mono);font-weight:500}
-
-/* ── FEEDBACK ── */
-.feedback{margin-top:16px;padding:14px 16px;border-radius:var(--radius);font-size:15px;line-height:1.6;animation:feedbackIn 0.25s var(--ease-out)}
-@keyframes feedbackIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-.feedback.correct{background:var(--correct-bg);border:1px solid var(--correct-border)}
-.feedback.wrong{background:var(--wrong-bg);border:1px solid var(--wrong-border)}
-.feedback-label{font-weight:600;margin-bottom:4px;display:flex;align-items:center;gap:6px;font-size:16px}
-.feedback.correct .feedback-label{color:#52B788}
-.feedback.wrong .feedback-label{color:#E8776C}
-.feedback-text{color:var(--ink-2);text-wrap:pretty}
-
-/* ── HINT (full-width footer popover) ── */
-.hint-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:15px 18px;border-radius:var(--radius);background:var(--hint-bg);border:1px solid var(--hint-border);font-size:15px;font-weight:500;color:var(--ink-3);transition-property:transform,background-color,border-color,color;transition-duration:0.18s;transition-timing-function:var(--ease-out);line-height:1;flex-shrink:0;white-space:nowrap;min-height:48px}
-.hint-btn:hover{background:var(--hint-bg-hover);border-color:var(--hint-border-hover);color:var(--hint-color)}
-.hint-btn.open{background:var(--hint-bg-hover);border-color:var(--hint-border-hover);color:var(--hint-color)}
-.hint-btn .hint-icon{font-size:15px;line-height:1;display:flex;align-items:center}
-.hint-btn .hint-chevron{font-size:9px;margin-left:2px;opacity:0.5;transition-property:transform;transition-duration:0.2s;transition-timing-function:var(--ease-out);display:inline-block}
-.hint-btn.open .hint-chevron{transform:rotate(180deg)}
-.hint-popover{position:relative;margin:0 20px 4px;padding:14px 16px;border-radius:var(--radius);background:var(--surface-3);border:1px solid transparent;font-size:15px;color:var(--ink-2);line-height:1.6;box-shadow:var(--shadow-elevated);animation:hintPopIn 0.2s var(--ease-out);z-index:10;text-wrap:pretty;flex-shrink:0}
-@keyframes hintPopIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
-.hint-popover .hint-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
-.hint-popover .hint-label{font-size:12px;font-weight:600;color:var(--ink-3);font-family:var(--mono);letter-spacing:0.3px;display:flex;align-items:center;gap:5px}
-.hint-close{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:400;color:var(--ink-3);background:transparent;border:0;box-shadow:none;cursor:pointer;transition-property:transform,color;transition-duration:0.15s;transition-timing-function:var(--ease-out);flex-shrink:0;line-height:1}
-.hint-close:hover{color:var(--ink)}
-.hint-close:active{transform:scale(0.96)}
-
-/* ── QUIZ FOOTER ── */
-.quiz-footer{padding:8px 20px calc(10px + var(--safe-bottom));flex-shrink:0;display:flex;flex-direction:column;gap:10px;background:var(--bg);z-index:20}
-.quiz-footer-row{display:flex;gap:8px;align-items:center}
-.btn-next{width:100%;padding:15px;border-radius:var(--radius);font-size:17px;font-weight:600;text-align:center;transition-property:transform,opacity,background-color,color;transition-duration:0.15s;transition-timing-function:var(--ease-out);letter-spacing:-0.2px;flex:1;min-height:48px}
-.btn-next.primary{background:var(--ink);color:var(--bg)}
-.btn-next.primary:hover{opacity:0.9}
-.btn-next.primary:active{transform:scale(0.96)}
-.btn-next.disabled{background:var(--surface-3);color:var(--ink-3);pointer-events:none}
+.quiz{position:fixed;inset:0;z-index:50;max-width:520px;margin:0 auto;display:flex;flex-direction:column;min-height:0;overflow:hidden;background:var(--bg)}
+.quiz-flash{position:absolute;inset:0;pointer-events:none;z-index:3;animation:flashOut .6s ease-out both}
+.quiz-top{flex-shrink:0;padding:calc(16px + var(--safe-top)) 20px 0;position:relative;z-index:4;display:flex;align-items:center;gap:12px}
+.tickbar{flex:1;display:flex;gap:3px;min-width:0}
+.tick{flex:1;height:4px;border-radius:2px;background:rgba(237,239,234,0.13);transition:background-color .3s ease;animation:tickIn .34s var(--ease-spring) both}
+.tick.ok{background:var(--accent)}
+.tick.no{background:var(--wrong)}
+.tick.now{background:rgba(237,239,234,0.35)}
+.progline{flex:1;height:4px;border-radius:2px;background:rgba(237,239,234,0.13);overflow:hidden}
+.progline i{display:block;height:100%;background:var(--accent);border-radius:2px;transition:width .4s var(--ease-out)}
+.combo{display:flex;align-items:baseline;gap:3px;flex-shrink:0;animation:comboPop .42s var(--ease-spring) both}
+.combo b{font-family:var(--mono);font-size:19px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.combo.cold b{color:var(--ink-3)}
+.combo i{font-family:var(--mono);font-size:11px;color:var(--ink-3);font-style:normal}
+.quiz-body{flex:1;min-height:0;padding:32px 20px 26px;position:relative;z-index:4}
+.q-head{display:flex;align-items:center;gap:10px}
+.q-label{font-family:var(--mono);font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:var(--ink-3)}
+.hint-icon{width:34px;height:34px;border-radius:11px;display:flex;align-items:center;justify-content:center;margin-left:auto;background:transparent;border:1px solid var(--border-2);color:var(--ink-2);flex-shrink:0}
+.hint-icon.on{background:var(--accent-soft);border-color:var(--accent-line);color:var(--accent)}
+.hint-icon[disabled]{opacity:.28;pointer-events:none}
+.q-text{font-size:26px;font-weight:500;line-height:1.38;letter-spacing:-0.5px;margin-top:16px;text-wrap:pretty}
+.slot{font-weight:700;color:var(--ink-4);border-bottom:2px solid var(--border-2);padding-bottom:1px;transition:color .25s,border-color .25s}
+.slot.ok{color:var(--accent);border-bottom-color:var(--accent)}
+.slot.no{color:var(--wrong);border-bottom-color:var(--wrong)}
+.hint-panel{margin-top:18px;border-left:2px solid var(--accent-line);padding:2px 0 2px 14px;animation:hintIn .26s var(--ease-out) both}
+.hint-panel p{font-size:14.5px;line-height:1.58;color:var(--ink-2);text-wrap:pretty}
+.fb{margin-top:22px;animation:noteRise .3s var(--ease-out) both}
+.fb-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.fb-badge{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;padding:4px 9px;border-radius:7px;color:var(--accent-ink);background:var(--accent)}
+.fb-badge.no{background:var(--wrong)}
+.fb-title{font-size:15px;font-weight:600;letter-spacing:-0.3px}
+.fb-text{font-size:14.5px;line-height:1.58;color:#A7AEA2;margin-top:10px;text-wrap:pretty}
+.fb-rule{height:1px;background:var(--border);margin:16px 0}
+.fb-cap{font-family:var(--mono);font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink-4)}
+.fb-alt{font-size:14px;line-height:1.55;color:var(--ink-2);margin-top:7px;text-wrap:pretty}
+.quiz-deck{flex-shrink:0;border-top:1px solid var(--border);background:var(--bg);padding:14px 14px calc(20px + var(--safe-bottom));position:relative;z-index:4}
+.quiz-deck::before,.res-deck::before,.rev-deck::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:28px;background:linear-gradient(to top,var(--bg),rgba(10,11,10,0));pointer-events:none}
+.opt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.opt{min-height:var(--opt-h);border-radius:18px;border:1px solid rgba(237,239,234,0.10);background:var(--surface);color:var(--ink);font-size:17.5px;font-weight:600;letter-spacing:-0.4px;padding:0 10px;text-align:center;overflow-wrap:anywhere}
+.opt:not(.done):hover{border-color:var(--accent-line)}
+.opt.done{pointer-events:none}
+.opt.is-correct{background:var(--correct-bg);border-color:var(--correct-border);color:var(--accent)}
+.opt.is-wrong{background:var(--wrong-bg);border-color:var(--wrong-border);color:var(--wrong);animation:nudge .26s cubic-bezier(.36,.07,.19,.97) both}
+.opt.is-dim{opacity:.32}
+.deck-next{margin-top:var(--gap)}
+.fill-field{display:flex;align-items:center;gap:12px;min-height:66px;padding:0 16px;border-radius:18px;background:var(--surface);border:1px solid rgba(237,239,234,0.10);transition:border-color .22s ease,background-color .22s ease}
+.fill-field:focus-within{border-color:var(--accent-line);background:#14170F;box-shadow:0 0 0 3px var(--accent-soft)}
+.fill-input:focus,.fill-input:focus-visible{outline:none}
+.fill-field.ok{border-color:var(--correct-border)}
+.fill-field.no{border-color:var(--wrong-border);animation:nudge .26s cubic-bezier(.36,.07,.19,.97) both}
+.fill-input{flex:1;min-width:0;border:0;background:transparent;font-size:22px;font-weight:700;letter-spacing:-0.4px;padding:0;color:var(--ink);caret-color:var(--accent)}
+.fill-input::placeholder{color:var(--ink-4);font-weight:400}
+.fill-input:disabled{opacity:1}
+.fill-field.ok .fill-input{color:var(--accent)}
+.fill-field.no .fill-input{color:var(--wrong)}
+.fill-verdict{font-family:var(--mono);font-size:13px;font-weight:700;flex-shrink:0;color:var(--accent)}
+.fill-verdict.no{color:var(--wrong)}
 
 /* ── RESULTS ── */
-.results{padding:24px 20px calc(24px + var(--safe-bottom));flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
-.results-emoji{font-size:64px;margin-bottom:20px;animation:pop 0.4s cubic-bezier(0.34,1.56,0.64,1)}
-@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
-.results-score{font-size:56px;font-weight:700;letter-spacing:-2px;font-family:var(--mono);font-variant-numeric:tabular-nums}
-.results-label{font-size:17px;color:var(--ink-2);margin-top:4px}
-.results-msg{font-size:17px;color:var(--ink-2);margin-top:16px;line-height:1.5;max-width:300px;text-wrap:pretty}
-.results-stats{display:flex;gap:24px;margin-top:32px}
-.stat{text-align:center}
-.stat-val{font-size:28px;font-weight:700;font-family:var(--mono);font-variant-numeric:tabular-nums}
-.stat-val.g{color:#52B788}.stat-val.r{color:#E8776C}
-.stat-label{font-size:13px;color:var(--ink-3);margin-top:4px}
-.results-actions{display:flex;flex-direction:column;gap:10px;width:100%;max-width:300px;margin-top:36px}
-.btn-result{padding:15px;border-radius:var(--radius);font-size:17px;font-weight:600;text-align:center;transition-property:transform,opacity,background-color,color,box-shadow;transition-duration:0.15s;transition-timing-function:var(--ease-out);letter-spacing:-0.2px;min-height:48px}
-.btn-result.primary{background:var(--ink);color:var(--bg)}
-.btn-result.secondary{background:var(--surface);color:var(--ink);border:1px solid transparent;box-shadow:var(--shadow-border)}
-.btn-result:hover{opacity:0.9}
-.btn-result:active{transform:scale(0.96)}
-.btn-result.link{background:none;border:none;color:var(--ink-3);font-size:15px;font-weight:500}
-.btn-result.link:hover{color:var(--ink-2)}
+.res{flex:1;min-height:0;display:flex;flex-direction:column}
+.res-top{flex-shrink:0;padding:calc(16px + var(--safe-top)) 20px 0;display:flex;align-items:center;gap:12px}
+.res-body{flex:1;min-height:0;padding:30px 20px 26px}
+.res-score{display:flex;align-items:baseline;gap:10px;animation:scoreIn .46s var(--ease-out) both}
+.res-score b{font-size:82px;font-weight:700;line-height:.86;letter-spacing:-4px;color:var(--accent);font-variant-numeric:tabular-nums}
+.res-score i{font-family:var(--mono);font-size:20px;color:var(--ink-4);font-style:normal;font-variant-numeric:tabular-nums}
+.res-msg{font-size:16px;line-height:1.5;color:var(--ink-2);margin-top:14px;max-width:280px;text-wrap:pretty}
+.res-bar{display:flex;gap:4px;margin-top:24px;height:30px;align-items:stretch}
+.res-bar i{flex:1;border-radius:4px;display:block;animation:tickIn .34s var(--ease-spring) both}
+.stat-row{display:flex;gap:var(--gap);margin-top:22px}
+.stat{flex:1;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:13px 14px}
+.stat b{font-family:var(--mono);font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;display:block}
+.stat span{font-family:var(--mono);font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--ink-3);margin-top:4px;display:block}
+.res-deck{position:relative;flex-shrink:0;border-top:1px solid var(--border);padding:14px 14px calc(20px + var(--safe-bottom));display:flex;flex-direction:column;gap:var(--gap)}
+.res-deck .row{display:flex;gap:var(--gap)}
+.res-deck .row .btn{flex:1;min-height:50px;font-size:15px}
 
-/* ── REVIEW ── */
-.review{padding:20px 20px calc(20px + var(--safe-bottom));flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
-.review-header{display:flex;align-items:center;gap:12px;margin-bottom:20px}
-.review-title{font-size:20px;font-weight:600}
-.review-card{background:var(--surface);border:1px solid transparent;border-radius:var(--radius-lg);padding:16px;margin-bottom:10px;box-shadow:var(--shadow-border)}
-.review-q{font-size:16px;line-height:1.5;margin-bottom:8px;text-wrap:pretty}
-.review-answer{font-size:15px;color:var(--ink-2);line-height:1.5;text-wrap:pretty}
-.review-answer strong{color:#52B788;font-weight:600}
-.review-answer .wrong-text{color:#E8776C}
-.history-tag{display:inline-block;font-size:11px;font-weight:600;font-family:var(--mono);letter-spacing:0.3px;padding:2px 7px;border-radius:4px;background:var(--surface-3);color:var(--ink-2);margin-bottom:8px}
-.history-empty{color:var(--ink-3);text-align:center;padding:48px 20px;font-size:15px;line-height:1.6}
-.history-actions{display:flex;gap:8px;padding:16px 0;flex-wrap:wrap}
-.history-link{display:block;width:100%;text-align:center;padding:14px;margin-top:20px;color:var(--ink-2);font-size:14px;background:var(--surface);border:1px solid transparent;border-radius:var(--radius);box-shadow:var(--shadow-border);text-decoration:none;transition-property:transform,background-color,box-shadow,color;transition-duration:0.15s;transition-timing-function:var(--ease-out);min-height:48px}
-.history-link:hover{background:var(--surface-2);box-shadow:var(--shadow-border-hover);color:var(--ink)}
-.history-link:active{transform:scale(0.96)}
-.history-link .count{color:var(--ink-3);font-family:var(--mono);font-size:13px}
+/* ── REVIEW / HISTORY ── */
+.rev{flex:1;min-height:0;display:flex;flex-direction:column}
+.rev-top{flex-shrink:0;padding:calc(16px + var(--safe-top)) 20px 16px;display:flex;align-items:center;gap:14px}
+.rev-title{font-size:19px;font-weight:700;letter-spacing:-0.5px}
+.rev-sub{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin-top:2px}
+.chips{flex-shrink:0;display:flex;gap:7px;padding:0 20px 14px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{height:0}
+.chip{flex-shrink:0;min-height:34px;padding:0 13px;border-radius:var(--radius-pill);font-family:var(--mono);font-size:11.5px;letter-spacing:1px;white-space:nowrap;background:transparent;border:1px solid var(--border-2);color:var(--ink-2)}
+.chip.on{background:var(--accent-soft);border-color:var(--accent-line);color:var(--accent)}
+.rev-body{flex:1;min-height:0;padding:0 20px 26px;display:flex;flex-direction:column;gap:10px}
+.rcard{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:15px 16px;text-align:left;width:100%;animation:rowIn .34s var(--ease-out) both}
+.rcard:hover{border-color:var(--border-2)}
+.rcard-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.a-mine{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--wrong);text-decoration:line-through;text-decoration-color:rgba(255,122,107,0.45)}
+.a-right{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--accent)}
+.rcard-arrow{color:var(--ink-4);flex-shrink:0}
+.rcard-tag{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:3px 8px;border-radius:6px;border:1px solid currentColor;margin-left:auto}
+.rcard-repeat{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--wrong);background:var(--wrong-bg);border-radius:6px;padding:3px 7px;margin-left:auto}
+.rcard-q{font-size:15.5px;line-height:1.5;color:#D3D8CE;margin-top:10px;text-wrap:pretty}
+.rcard-fill{color:var(--accent);font-weight:700}
+.rcard-when{font-family:var(--mono);font-size:11px;color:var(--ink-4)}
+.rcard-foot{display:flex;align-items:center;gap:8px;margin-top:10px}
+.rcard-foot .rcard-tag{margin-left:0}
+.rcard-body{animation:hintIn .26s var(--ease-out) both}
+.rcard-body .rule{height:1px;background:var(--border);margin:13px 0}
+.rcard-body p{font-size:14.5px;line-height:1.58;color:#A7AEA2;text-wrap:pretty}
+.variants{display:flex;align-items:center;gap:8px;margin-top:12px;flex-wrap:wrap}
+.variants span{font-family:var(--mono);font-size:10.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--ink-4)}
+.variants b{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:var(--radius-pill);padding:3px 10px}
+.rev-deck{position:relative;flex-shrink:0;border-top:1px solid var(--border);padding:14px 14px calc(20px + var(--safe-bottom));display:flex;gap:var(--gap)}
+.rev-deck .btn-primary{flex:1}
+.empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 30px;text-align:center}
+.empty-mark{display:flex;gap:4px;animation:floatY 3.4s ease-in-out infinite}
+.empty-mark i{width:26px;height:5px;border-radius:3px;display:block}
+.empty-title{font-size:15.5px;font-weight:600;letter-spacing:-0.3px;margin-top:18px}
+.empty-sub{font-size:14px;line-height:1.55;color:var(--ink-2);margin-top:6px;text-wrap:pretty}
 
-/* ── KEYBOARD HINTS ── */
-.kbd-hints{display:none;gap:6px;flex-wrap:wrap;margin-top:16px;justify-content:center}
-.quiz-footer .kbd-hints{margin-top:0}
+/* ── KEYBOARD HINTS (pointer devices only) ── */
+.kbd-hints{display:none;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
 .kbd-hint{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--ink-3);font-family:var(--mono)}
-.kbd{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:20px;padding:0 5px;border-radius:4px;background:var(--surface-3);border:1px solid var(--ink-4);font-size:11px;font-weight:600;color:var(--ink-2);font-family:var(--mono);line-height:1}
-.hint-kbd{display:none}
-@media(hover:hover) and (pointer:fine){
-  .kbd-hints{display:flex}
-  .hint-kbd{display:inline-flex}
-}
-@media(pointer:coarse){
-  .kbd-hints{display:none !important}
-  .hint-kbd{display:none !important}
-  .option-btn{padding:10px 14px;gap:10px;font-size:16px}
-  .option-key{width:24px;height:24px;font-size:12px;border-radius:5px}
-  .options{gap:6px}
-  .question-text{font-size:20px;margin-bottom:20px;min-height:auto}
-  .question-num{margin-bottom:8px}
-  .hint-popover{margin:0 20px 4px;padding:12px 14px;font-size:14px;line-height:1.55}
-  .hint-close{width:32px;height:32px}
-  .quiz-footer{padding-top:8px;gap:8px}
-}
-@media(max-width:700px){
-  .kbd-hints{display:none !important}
-  .hint-kbd{display:none !important}
-}
-
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.kbd{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:20px;padding:0 5px;border-radius:4px;background:var(--surface-3);border:1px solid var(--ink-4);font-size:11px;font-weight:700;color:var(--ink-2);line-height:1}
+@media(hover:hover) and (pointer:fine){.kbd-hints{display:flex}}
+@media(pointer:coarse),(max-width:700px){.kbd-hints{display:none !important}}
 </style>
 </head>
 <body>
@@ -285,326 +325,656 @@ if(window.visualViewport)window.visualViewport.addEventListener("resize",setAppH
 
 const KEYS=["A","B","C","D"];
 const KEY_MAP={a:0,b:1,c:2,d:3,"1":0,"2":1,"3":2,"4":3};
+const TICK_MAX=20;
 let THEMES=[];
-const MIX_THEME = {id: "mix", label: "Alles door elkaar", description: "Test je kennis van alle thema's", emoji: "🎲", color: "#E09F3E"};
 let questionCache={};
 let shuffledQuestions=[];
-let state={screen:"loading",theme:null,qIdx:0,score:0,wrong:0,answered:null,selectedIdx:null,showHint:false,wrongAnswers:[],showReview:false,pendingTheme:null,fillInput:""};
 let pendingFocus=null;
+let isOffline=(typeof navigator!=="undefined"&&navigator.onLine===false);
 
-// ── Wrong-answer history (localStorage) ──
+function blankState(extra){
+  return Object.assign({
+    screen:"loading",theme:null,label:"",qIdx:0,score:0,wrong:0,combo:0,bestCombo:0,
+    results:[],answered:null,selectedIdx:null,showHint:false,wrongAnswers:[],
+    showReview:false,pendingTheme:null,fillInput:"",countSel:0,openCard:0,histFilter:0,scoreShown:null
+  },extra||{});
+}
+let state=blankState();
+
+// ── ICONS ──
+function svg(path,size,stroke){return '<svg width="'+(size||18)+'" height="'+(size||18)+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+(stroke||2.2)+'" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+path+'</svg>'}
+const ICO={
+  close:function(s){return svg('<path d="M18 6 6 18"></path><path d="m6 6 12 12"></path>',s)},
+  back:function(s){return svg('<path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path>',s)},
+  next:function(s){return svg('<path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>',s,2.4)},
+  bulb:function(s){return svg('<path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M12 2a7 7 0 0 0-4 12.7V18h8v-3.3A7 7 0 0 0 12 2Z"></path>',s,2)},
+  check:function(s){return svg('<path d="M20 6 9 17l-5-5"></path>',s,3.2)},
+  chevron:function(s){return svg('<path d="m9 18 6-6-6-6"></path>',s)},
+  external:function(s){return svg('<path d="M7 17 17 7"></path><path d="M8 7h9v9"></path>',s,2.4)},
+  wifiOff:function(s){return svg('<path d="M12 20h.01"></path><path d="M8.5 16.4a5 5 0 0 1 7 0"></path><path d="m2 2 20 20"></path><path d="M5 12.9a10 10 0 0 1 4.2-2.5"></path><path d="M19 12.9a10 10 0 0 0-4-2.4"></path>',s,2)},
+  alert:function(s){return svg('<path d="M12 9v4"></path><path d="M12 17h.01"></path><circle cx="12" cy="12" r="9"></circle>',s,2)}
+};
+
+// ── WRONG-ANSWER HISTORY ──
 const HISTORY_KEY="taalbits.wrongHistory.v1";
 const HISTORY_MAX=200;
-function loadWrongHistory(){try{var raw=localStorage.getItem(HISTORY_KEY);return raw?JSON.parse(raw):[]}catch(e){return []}}
+function loadWrongHistory(){try{var raw=localStorage.getItem(HISTORY_KEY);return raw?JSON.parse(raw):[]}catch(e){return[]}}
 function saveWrongToHistory(entry){try{var hist=loadWrongHistory();hist.unshift(entry);if(hist.length>HISTORY_MAX)hist=hist.slice(0,HISTORY_MAX);localStorage.setItem(HISTORY_KEY,JSON.stringify(hist))}catch(e){console.warn("history save failed",e)}}
-function clearWrongHistory(){try{localStorage.removeItem(HISTORY_KEY)}catch(e){}render();announce("Geschiedenis gewist.")}
-function getQuestionThemeId(q){return (q&&q._themeId)?q._themeId:state.theme}
-function recordWrongAnswer(q,selected,correct){saveWrongToHistory({themeId:getQuestionThemeId(q),sentence:q.sentence,correct:correct,selected:selected,explanation:q.explanation||"",ts:Date.now()})}
-
-function announce(text){const el=document.getElementById("sr-announce");if(el){el.textContent="";requestAnimationFrame(()=>{el.textContent=text})}}
-
-function getQuizType(themeId){
-  if(themeId==="mix")return "mc";
-  var t=THEMES.find(function(x){return x.id===themeId});
-  return (t&&t.type)?t.type:"mc";
+function clearWrongHistory(){try{localStorage.removeItem(HISTORY_KEY)}catch(e){}state.histFilter=0;render();announce("Geschiedenis gewist.")}
+function recordWrongAnswer(q,selected,correct){
+  saveWrongToHistory({themeId:questionThemeId(q),sentence:q.sentence,correct:correct,selected:selected,
+    explanation:q.explanation||"",acceptedAnswers:q.acceptedAnswers||null,ts:Date.now()});
 }
 
-function getCurrentQuizType(){
-  // For mix mode, check the individual question
-  if(state.theme==="mix"){
-    // Mix only includes MC themes for now
-    return "mc";
-  }
-  return getQuizType(state.theme);
+// ── PRACTICE LOG (streak + week bars) ──
+const PRACTICE_KEY="taalbits.practiceLog.v1";
+function dayKey(d){var z=new Date(d.getTime()-d.getTimezoneOffset()*60000);return z.toISOString().slice(0,10)}
+function loadPractice(){try{var raw=localStorage.getItem(PRACTICE_KEY);var a=raw?JSON.parse(raw):[];return Array.isArray(a)?a:[]}catch(e){return[]}}
+function markPracticedToday(){
+  try{
+    var today=dayKey(new Date()),log=loadPractice();
+    if(log.indexOf(today)===-1){log.push(today);if(log.length>400)log=log.slice(-400);localStorage.setItem(PRACTICE_KEY,JSON.stringify(log))}
+  }catch(e){console.warn("practice log failed",e)}
+}
+function shiftDay(n){var d=new Date();d.setDate(d.getDate()+n);return dayKey(d)}
+function currentStreak(){
+  var log=loadPractice();if(log.length===0)return 0;
+  var set={};log.forEach(function(d){set[d]=1});
+  var offset=set[shiftDay(0)]?0:(set[shiftDay(-1)]?-1:null);
+  if(offset===null)return 0;
+  var n=0;while(set[shiftDay(offset-n)])n++;
+  return n;
+}
+function weekDays(){
+  var log=loadPractice(),set={};log.forEach(function(d){set[d]=1});
+  var out=[];for(var i=6;i>=0;i--)out.push(!!set[shiftDay(-i)]);
+  return out;
 }
 
-async function loadThemes(){try{const res=await fetch("data/themes.json");if(!res.ok)throw new Error("HTTP "+res.status);THEMES=await res.json();console.log("Loaded "+THEMES.length+" themes");state.screen="home";render()}catch(err){console.error("Failed to load themes:",err);document.getElementById("app").innerHTML='<div class="loading-error"><p>Kon de thema\'s niet laden.</p><p style="font-size:14px;color:var(--ink-3)">'+esc(err.message)+'</p><button onclick="loadThemes()">Opnieuw proberen</button></div>'}}
-async function loadThemeQuestions(themeId){if(questionCache[themeId])return questionCache[themeId];const res=await fetch("data/"+encodeURIComponent(themeId)+".json");if(!res.ok)throw new Error("HTTP "+res.status);const questions=await res.json();questionCache[themeId]=questions;return questions}
-function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
-function shuffleQuestionOptions(q){if(!q.options||!Number.isInteger(q.correct))return q;const shuffled=shuffle(q.options.map(function(option,oldIndex){return{option,oldIndex}}));const wrongExplanations={};shuffled.forEach(function(item,newIndex){if(item.oldIndex!==q.correct&&q.wrongExplanations&&q.wrongExplanations[String(item.oldIndex)]){wrongExplanations[String(newIndex)]=q.wrongExplanations[String(item.oldIndex)]}});return Object.assign({},q,{options:shuffled.map(function(item){return item.option}),correct:shuffled.findIndex(function(item){return item.oldIndex===q.correct}),wrongExplanations:wrongExplanations})}
+function announce(text){var el=document.getElementById("sr-announce");if(el){el.textContent="";requestAnimationFrame(function(){el.textContent=text})}}
 
-// ── Count selection for individual themes ──
-function openThemeCountSelect(themeId) {
-  state.screen = "count-select";
-  state.pendingTheme = themeId;
-  pendingFocus = "count-10";
-  render();
-  var t = THEMES.find(function(x){return x.id===themeId});
-  announce("Kies het aantal vragen voor " + (t ? t.label : themeId) + ".");
-}
+// ── QUESTION TYPE (resolved per question, so mix can serve fill-ins) ──
+function questionThemeId(q){return (q&&q._themeId)?q._themeId:state.theme}
+function questionType(q){return (q&&q._type)?q._type:"mc"}
+function currentQuestion(){return shuffledQuestions[state.qIdx]}
+function getCurrentQuizType(){return questionType(currentQuestion())}
+function themeById(id){return THEMES.find(function(t){return t.id===id})}
+function themeLabel(id){var t=themeById(id);return t?t.label:(id||"")}
+function themeColor(id){var t=themeById(id);return t?t.color:"#8D9488"}
 
-async function startThemeQuiz(themeId, count) {
-  state={screen:"loading",theme:themeId,qIdx:0,score:0,wrong:0,answered:null,selectedIdx:null,showHint:false,wrongAnswers:[],showReview:false,pendingTheme:null,fillInput:""};
-  render();
-  try {
-    const questions = await loadThemeQuestions(themeId);
-    shuffledQuestions = shuffle(questions);
-    if (count !== 'all') {
-      shuffledQuestions = shuffledQuestions.slice(0, count);
-    }
-    if (getQuizType(themeId) === "mc") {
-      shuffledQuestions = shuffledQuestions.map(shuffleQuestionOptions);
-    }
-    state.screen = "quiz";
-    pendingFocus = getQuizType(themeId)==="fill" ? "fill-input" : "option-0";
-    render();
-    announce("Quiz gestart. Vraag 1 van " + shuffledQuestions.length + ".");
-  } catch(err) {
-    console.error("Failed to load questions:", themeId, err);
-    document.getElementById("app").innerHTML='<div class="loading-error"><p>Kon de vragen niet laden.</p><button onclick="openThemeCountSelect(\''+esc(themeId)+'\')">Opnieuw proberen</button></div>';
+async function loadThemes(){
+  try{
+    var res=await fetch("data/themes.json");
+    if(!res.ok)throw new Error("HTTP "+res.status);
+    THEMES=await res.json();
+    state.screen="home";pendingFocus="round-btn";render();
+  }catch(err){
+    console.error("Failed to load themes:",err);
+    document.getElementById("app").innerHTML=errorPanel("De thema's laden niet","themes.json · "+esc(err.message),"loadThemes()");
   }
 }
-
-async function startQuiz(id) {
-  openThemeCountSelect(id);
+async function loadThemeQuestions(themeId){
+  if(questionCache[themeId])return questionCache[themeId];
+  var res=await fetch("data/"+encodeURIComponent(themeId)+".json");
+  if(!res.ok)throw new Error("HTTP "+res.status);
+  var raw=await res.json();
+  var t=themeById(themeId),type=(t&&t.type)?t.type:"mc";
+  var questions=raw.map(function(q){return Object.assign({_themeId:themeId,_type:type},q)});
+  questionCache[themeId]=questions;
+  return questions;
 }
-
-function openCountSelect() {
-  state.screen = "count-select";
-  state.pendingTheme = "mix";
-  pendingFocus = "count-10";
-  render();
-  announce("Kies het aantal vragen: 10, 20 of 50.");
-}
-
-async function startMixQuiz(count) {
-  state={screen:"loading",theme:"mix",qIdx:0,score:0,wrong:0,answered:null,selectedIdx:null,showHint:false,wrongAnswers:[],showReview:false,pendingTheme:null,fillInput:""};
-  render();
-  try {
-    // Only include MC themes in mix mode
-    const mcThemes = THEMES.filter(function(t){return (t.type||"mc")==="mc"});
-    const promises = mcThemes.map(t => loadThemeQuestions(t.id));
-    const results = await Promise.all(promises);
-    let allQuestions = results.flatMap(function(qs,i){return qs.map(function(q){return Object.assign({_themeId:mcThemes[i].id},q)})});
-    shuffledQuestions = shuffle(allQuestions);
-    if(count !== 'all') {
-      shuffledQuestions = shuffledQuestions.slice(0, count);
+function shuffle(a){var b=a.slice();for(var i=b.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=b[i];b[i]=b[j];b[j]=t}return b}
+function shuffleQuestionOptions(q){
+  if(questionType(q)!=="mc"||!q.options||!Number.isInteger(q.correct))return q;
+  var shuffled=shuffle(q.options.map(function(option,oldIndex){return{option:option,oldIndex:oldIndex}}));
+  var wrongExplanations={};
+  shuffled.forEach(function(item,newIndex){
+    if(item.oldIndex!==q.correct&&q.wrongExplanations&&q.wrongExplanations[String(item.oldIndex)]){
+      wrongExplanations[String(newIndex)]=q.wrongExplanations[String(item.oldIndex)];
     }
-    shuffledQuestions = shuffledQuestions.map(shuffleQuestionOptions);
-    state.screen = "quiz";
-    pendingFocus = "option-0";
-    render();
-    announce("Mix quiz gestart met " + shuffledQuestions.length + " vragen.");
-  } catch (err) {
-    console.error("Failed to start mix quiz:", err);
-    document.getElementById("app").innerHTML='<div class="loading-error"><p>Kon de mix quiz niet laden.</p><button onclick="loadThemes()">Terug naar home</button></div>';
+  });
+  return Object.assign({},q,{
+    options:shuffled.map(function(i){return i.option}),
+    correct:shuffled.findIndex(function(i){return i.oldIndex===q.correct}),
+    wrongExplanations:wrongExplanations
+  });
+}
+
+// ── STARTING ROUNDS ──
+function openThemeCountSelect(themeId){
+  state.screen="count-select";state.pendingTheme=themeId;state.countSel=0;
+  pendingFocus="count-0";render();
+  announce("Kies het aantal zinnen voor "+themeLabel(themeId)+".");
+}
+function startQuiz(id){openThemeCountSelect(id)}
+function openCountSelect(){state.screen="count-select";state.pendingTheme="mix";state.countSel=0;pendingFocus="count-0";render();announce("Kies het aantal zinnen.")}
+function setCount(i){
+  state.countSel=i;
+  var rows=document.querySelectorAll(".count-row");
+  if(rows.length===0){render();return}
+  Array.prototype.forEach.call(rows,function(row,idx){
+    var on=idx===i;
+    row.classList.toggle("on",on);
+    row.setAttribute("aria-pressed",on?"true":"false");
+  });
+}
+function confirmCount(){
+  var opts=countOptions(state.pendingTheme),choice=opts[state.countSel];
+  if(state.pendingTheme==="mix")startMixQuiz(choice.n);else startThemeQuiz(state.pendingTheme,choice.n);
+}
+function countOptions(themeId){
+  if(themeId==="mix")return [{n:10,t:"10 zinnen",s:"ongeveer 2 minuten"},{n:20,t:"20 zinnen",s:"ongeveer 4 minuten"},{n:50,t:"50 zinnen",s:"tot je stopt"}];
+  var total=questionCache[themeId]?questionCache[themeId].length:null;
+  return [{n:10,t:"10 zinnen",s:"ongeveer 2 minuten"},{n:20,t:"20 zinnen",s:"ongeveer 4 minuten"},{n:"all",t:total?("Alle "+total):"Alles",s:"tot je stopt"}];
+}
+function beginRound(theme,label,questions){
+  shuffledQuestions=questions.map(shuffleQuestionOptions);
+  state=blankState({screen:"quiz",theme:theme,label:label});
+  markPracticedToday();
+  pendingFocus=getCurrentQuizType()==="fill"?"fill-input":"opt-0";
+  render();
+  announce("Ronde gestart. Vraag 1 van "+shuffledQuestions.length+".");
+}
+async function startThemeQuiz(themeId,count){
+  state.screen="loading";render();
+  try{
+    var questions=await loadThemeQuestions(themeId);
+    var picked=shuffle(questions);
+    if(count!=="all")picked=picked.slice(0,count);
+    beginRound(themeId,themeLabel(themeId),picked);
+  }catch(err){
+    console.error("Failed to load questions:",themeId,err);
+    document.getElementById("app").innerHTML=errorPanel("De zinnen laden niet",esc(themeId)+".json · "+esc(err.message),"openThemeCountSelect('"+esc(themeId)+"')");
+  }
+}
+async function startMixQuiz(count){
+  state.screen="loading";render();
+  try{
+    var results=await Promise.all(THEMES.map(function(t){return loadThemeQuestions(t.id)}));
+    var all=[];results.forEach(function(qs){all=all.concat(qs)});
+    var picked=shuffle(all);
+    if(count!=="all")picked=picked.slice(0,count);
+    beginRound("mix","Door elkaar",picked);
+  }catch(err){
+    console.error("Failed to start mix quiz:",err);
+    document.getElementById("app").innerHTML=errorPanel("De ronde laadt niet",esc(err.message),"goHome()");
+  }
+}
+function startQuickRound(){startMixQuiz(10)}
+
+// ── REPLAY ──
+function replayRoundQuestions(){
+  var qs=state.wrongAnswers.map(function(w){return w.qRef}).filter(Boolean);
+  if(qs.length===0)return;
+  beginRound(state.theme,state.label,shuffle(qs));
+}
+async function replayFromHistory(){
+  var entries=visibleHistory();
+  if(entries.length===0)return;
+  state.screen="loading";render();
+  try{
+    var ids=[];entries.forEach(function(e){if(e.themeId&&ids.indexOf(e.themeId)===-1)ids.push(e.themeId)});
+    var loaded=await Promise.all(ids.map(function(id){return loadThemeQuestions(id)}));
+    var bySentence={};
+    loaded.forEach(function(qs){qs.forEach(function(q){bySentence[q.sentence]=q})});
+    var picked=[];
+    entries.forEach(function(e){var q=bySentence[e.sentence];if(q&&picked.indexOf(q)===-1)picked.push(q)});
+    if(picked.length===0){state.screen="history";render();announce("Deze zinnen bestaan niet meer.");return}
+    beginRound("mix","Je fouten",shuffle(picked));
+  }catch(err){
+    console.error("Replay failed:",err);
+    state.screen="history";render();announce("Kon de ronde niet starten.");
   }
 }
 
-function goHome(){state={screen:"home",theme:null,qIdx:0,score:0,wrong:0,answered:null,selectedIdx:null,showHint:false,wrongAnswers:[],showReview:false,pendingTheme:null,fillInput:""};pendingFocus="theme-0";render();}
+function goHome(){state=blankState({screen:"home"});pendingFocus="round-btn";render()}
 
-function selectAnswer(idx){if(state.answered!==null)return;const q=shuffledQuestions[state.qIdx],isC=idx===q.correct;state.showHint=false;state.answered=isC?"correct":"wrong";state.selectedIdx=idx;if(isC){state.score++;announce("Goed! "+q.explanation)}else{state.wrong++;state.wrongAnswers.push({q:q.sentence,selected:q.options[idx],correct:q.options[q.correct],explanation:q.explanation});recordWrongAnswer(q,q.options[idx],q.options[q.correct]);announce("Fout. "+q.options[q.correct])}pendingFocus="btn-next";render()}
-
+// ── ANSWERING ──
+function registerResult(ok){
+  state.results.push(ok?1:0);
+  if(ok){state.score++;state.combo++;if(state.combo>state.bestCombo)state.bestCombo=state.combo}
+  else{state.wrong++;state.combo=0}
+}
+function selectAnswer(idx){
+  if(state.answered!==null)return;
+  var q=currentQuestion(),ok=idx===q.correct;
+  state.showHint=false;state.answered=ok?"correct":"wrong";state.selectedIdx=idx;
+  registerResult(ok);
+  if(ok){announce("Goed. "+q.explanation)}
+  else{
+    state.wrongAnswers.push({sentence:q.sentence,selected:q.options[idx],correct:q.options[q.correct],
+      explanation:q.explanation,themeId:questionThemeId(q),acceptedAnswers:null,qRef:q});
+    recordWrongAnswer(q,q.options[idx],q.options[q.correct]);
+    announce("Fout. Het juiste antwoord is "+q.options[q.correct]+".");
+  }
+  pendingFocus="btn-next";render();
+}
 function submitFillAnswer(){
   if(state.answered!==null)return;
-  var q=shuffledQuestions[state.qIdx];
-  var input=(state.fillInput||"").trim().toLowerCase();
+  var q=currentQuestion(),input=(state.fillInput||"").trim().toLowerCase();
   if(!input)return;
-  var isCorrect=q.acceptedAnswers.some(function(a){return a.toLowerCase()===input});
-  state.showHint=false;
-  state.answered=isCorrect?"correct":"wrong";
-  state.selectedIdx=input;
-  if(isCorrect){
-    state.score++;
-    announce("Goed! "+q.explanation);
-  }else{
-    state.wrong++;
-    state.wrongAnswers.push({q:q.sentence,selected:input,correct:q.answer,explanation:q.explanation});
+  var ok=q.acceptedAnswers.some(function(a){return a.toLowerCase()===input});
+  state.showHint=false;state.answered=ok?"correct":"wrong";state.selectedIdx=input;
+  registerResult(ok);
+  if(ok){announce("Goed. "+q.explanation)}
+  else{
+    state.wrongAnswers.push({sentence:q.sentence,selected:input,correct:q.answer,
+      explanation:q.explanation,themeId:questionThemeId(q),acceptedAnswers:q.acceptedAnswers||null,qRef:q});
     recordWrongAnswer(q,input,q.answer);
-    announce("Fout. Het juiste antwoord is: "+q.answer);
+    announce("Fout. Het juiste antwoord is "+q.answer+".");
   }
-  pendingFocus="btn-next";
-  render();
+  pendingFocus="btn-next";render();
+}
+function nextQuestion(){
+  if(state.qIdx>=shuffledQuestions.length-1){
+    state.screen="results";state.scoreShown=0;pendingFocus="btn-retry";render();
+    startScoreCount();
+    announce("Ronde afgelopen. "+state.score+" van "+shuffledQuestions.length+" goed.");
+    return;
+  }
+  state.qIdx++;state.answered=null;state.selectedIdx=null;state.showHint=false;state.fillInput="";
+  pendingFocus=getCurrentQuizType()==="fill"?"fill-input":"opt-0";
+  render();announce("Vraag "+(state.qIdx+1));
+}
+function toggleHint(){state.showHint=!state.showHint;pendingFocus="hint-btn";render();if(state.showHint)announce("Hint: "+currentQuestion().hint)}
+function toggleReview(){state.showReview=!state.showReview;state.openCard=0;pendingFocus=state.showReview?"review-back":"btn-review";render()}
+function openHistory(){state.screen="history";state.openCard=-1;state.histFilter=0;pendingFocus="history-back";render();announce("Bewaarde fouten.")}
+function toggleCard(i){state.openCard=state.openCard===i?-1:i;render()}
+function setHistFilter(i){state.histFilter=i;state.openCard=-1;render()}
+function retryRound(){if(state.theme==="mix")openCountSelect();else openThemeCountSelect(state.theme)}
+
+let scoreTimer=null;
+function startScoreCount(){
+  if(scoreTimer)clearInterval(scoreTimer);
+  var target=state.score,n=0;
+  if(target===0){state.scoreShown=0;return}
+  scoreTimer=setInterval(function(){
+    n++;state.scoreShown=n;
+    if(state.screen!=="results"||n>=target){clearInterval(scoreTimer);scoreTimer=null;state.scoreShown=target}
+    if(state.screen==="results"&&!state.showReview)paintScore();
+  },Math.max(40,Math.min(90,600/target)));
+}
+function paintScore(){var el=document.getElementById("score-n");if(el)el.textContent=state.scoreShown}
+
+// ── OFFLINE ──
+function setOffline(v){if(isOffline===v)return;isOffline=v;if(state.screen!=="quiz")render();else{var b=document.getElementById("offline-bar");if(b)b.hidden=!v}}
+window.addEventListener("online",function(){setOffline(false)});
+window.addEventListener("offline",function(){setOffline(true)});
+
+// ── SHARED FRAGMENTS ──
+function errorPanel(title,sub,retry){
+  return '<div class="state-panel"><div class="state-icon err">'+ICO.alert(19)+'</div><div class="state-title">'+title+'</div><div class="state-sub">'+sub+'</div>'
+    +'<div class="state-actions"><button class="btn btn-primary press" onclick="'+retry+'">Opnieuw</button><button class="btn btn-ghost press" onclick="goHome()">Naar start</button></div></div>';
+}
+function offlineBar(){
+  return '<div class="offline-bar" id="offline-bar"'+(isOffline?'':' hidden')+'>'+ICO.wifiOff(16)+'<span>Geen verbinding. Opgeslagen sets werken gewoon.</span></div>';
+}
+function tickBar(total,marks,nowIdx){
+  if(total>TICK_MAX){
+    var pct=(nowIdx/total*100).toFixed(1);
+    return '<div class="progline" role="progressbar" aria-valuenow="'+pct+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+pct+'%"></i></div>';
+  }
+  var out='';
+  for(var i=0;i<total;i++){
+    var cls="tick";
+    if(i<marks.length)cls+=marks[i]?" ok":" no";
+    else if(i===nowIdx)cls+=" now";
+    out+='<div class="'+cls+'" style="animation-delay:'+(i*30)+'ms"></div>';
+  }
+  return '<div class="tickbar" role="progressbar" aria-valuenow="'+nowIdx+'" aria-valuemin="0" aria-valuemax="'+total+'">'+out+'</div>';
+}
+function comboChip(){
+  var cold=state.combo===0;
+  return '<div class="combo'+(cold?" cold":"")+'" aria-label="Combo '+state.combo+'"><b>'+state.combo+'</b><i>&times;</i></div>';
+}
+function reviewCard(entry,i,opts){
+  opts=opts||{};
+  var open=state.openCard===i;
+  var accepted=entry.acceptedAnswers&&entry.acceptedAnswers.length>1?entry.acceptedAnswers:null;
+  var head='<div class="rcard-head"><span class="a-mine">'+esc(entry.selected)+'</span><span class="rcard-arrow">'+ICO.next(13)+'</span><span class="a-right">'+esc(entry.correct)+'</span>';
+  if(opts.repeat)head+='<span class="rcard-repeat">'+opts.repeat+'&times; fout</span>';
+  else if(opts.tag)head+='<span class="rcard-tag" style="color:'+esc(themeColor(entry.themeId))+'">'+esc(opts.tag)+'</span>';
+  head+='</div>';
+  var body="";
+  if(open){
+    body='<div class="rcard-body"><div class="rule"></div><p>'+esc(entry.explanation||"")+'</p>';
+    if(accepted){
+      body+='<div class="variants"><span>ook goed</span>'+accepted.map(function(a){return '<b>'+esc(a)+'</b>'}).join("")+'</div>';
+    }
+    body+='</div>';
+  }
+  var foot="";
+  if(opts.when)foot='<div class="rcard-foot"><span class="rcard-tag" style="color:'+esc(themeColor(entry.themeId))+'">'+esc(themeLabel(entry.themeId))+'</span><span class="rcard-when">'+opts.when+'</span></div>';
+  return '<button class="rcard press" onclick="toggleCard('+i+')" aria-expanded="'+(open?"true":"false")+'">'+head
+    +'<div class="rcard-q">'+filledSentence(entry)+'</div>'+foot+body+'</button>';
+}
+function filledSentence(entry){
+  var text=esc(entry.sentence),word='<b class="rcard-fill">'+esc(entry.correct)+'</b>';
+  if(/_{2,}/.test(text))return text.replace(/_{2,}/,word);
+  return text+' '+word;
+}
+function relativeDay(ts){
+  if(!ts)return "";
+  var days=Math.floor((Date.now()-ts)/86400000);
+  if(days<=0)return "vandaag";
+  if(days===1)return "gisteren";
+  if(days<7)return days+" dagen geleden";
+  if(days<14)return "vorige week";
+  return Math.floor(days/7)+" weken geleden";
 }
 
-function nextQuestion(){if(state.qIdx>=shuffledQuestions.length-1){state.screen="results";pendingFocus="btn-retry";render();announce("Quiz afgelopen. Score: "+Math.round(state.score/shuffledQuestions.length*100)+"%");return}state.qIdx++;state.answered=null;state.selectedIdx=null;state.showHint=false;state.fillInput="";var type=getCurrentQuizType();pendingFocus=type==="fill"?"fill-input":"option-0";render();announce("Vraag "+(state.qIdx+1))}
-function toggleHint(){state.showHint=!state.showHint;pendingFocus="hint-btn";render();if(state.showHint)announce("Hint: "+shuffledQuestions[state.qIdx].hint)}
-function toggleReview(){state.showReview=!state.showReview;pendingFocus=state.showReview?"review-back":"btn-review";render()}
-function getThemeQuestionCount(themeId){if(questionCache[themeId])return questionCache[themeId].length;return "~40"}
+// ── RENDER ──
+function render(){
+  var app=document.getElementById("app");
+  switch(state.screen){
+    case"loading":app.innerHTML=renderLoading();break;
+    case"home":app.innerHTML=renderHome();break;
+    case"count-select":app.innerHTML=renderHome()+renderCountSheet();break;
+    case"quiz":app.innerHTML=renderQuiz();break;
+    case"history":app.innerHTML=renderHistory();break;
+    case"results":app.innerHTML=state.showReview?renderReview():renderResults();break;
+  }
+  if(state.screen==="results"&&!state.showReview)paintScore();
+  if(pendingFocus){
+    var want=pendingFocus;pendingFocus=null;
+    requestAnimationFrame(function(){
+      var el=document.getElementById(want);
+      if(el){el.focus();if(want==="fill-input"&&state.fillInput)el.value=state.fillInput}
+    });
+  }
+}
 
-function openHistory(){state.screen="history";pendingFocus="history-back";render();announce("Foute antwoorden geschiedenis.")}
-function render(){const app=document.getElementById("app");switch(state.screen){case"loading":app.innerHTML='<div class="loading"><div class="loading-spinner"></div><div>Vragen laden...</div></div>';break;case"home":app.innerHTML=renderHome();break;case"count-select":app.innerHTML=renderCountSelect();break;case"quiz":app.innerHTML=renderQuiz();break;case"history":app.innerHTML=renderHistory();break;case"results":app.innerHTML=state.showReview?renderReview():renderResults();break;}if(pendingFocus){requestAnimationFrame(()=>{const el=document.getElementById(pendingFocus);if(el){el.focus();// Restore fill input value after render
-if(pendingFocus==="fill-input"&&state.fillInput){el.value=state.fillInput}}pendingFocus=null})}}
+function renderLoading(){
+  var ticks='';for(var i=0;i<10;i++)ticks+='<div class="tick" style="animation-delay:'+(i*95)+'ms"></div>';
+  return '<div class="loading"><div class="tickbar">'+ticks+'</div><div class="loading-label">Zinnen ophalen…</div></div>';
+}
 
 function renderHome(){
-  var mcThemes=THEMES.filter(function(t){return (t.type||"mc")==="mc"});
-  var fillThemes=THEMES.filter(function(t){return t.type==="fill"});
+  var mc=THEMES.filter(function(t){return (t.type||"mc")==="mc"});
+  var fill=THEMES.filter(function(t){return t.type==="fill"});
+  var streak=currentStreak();
+  var streakChip=streak>0
+    ? '<div class="streak"><span class="streak-dot"><i></i><b></b></span><span class="streak-n">'+streak+'</span><span class="streak-label">'+(streak===1?"dag":"dagen")+'</span></div>'
+    : '';
 
-  // Samengestelde werkwoorden — 2-column compact grid
-  var verbCards=mcThemes.map(function(t,idx){
-    return '<button class="theme-card-compact" id="theme-'+idx+'" onclick="openThemeCountSelect(\''+esc(t.id)+'\')" aria-label="'+esc(t.label)+'"><div class="theme-accent" style="background:'+esc(t.color)+'"></div><div class="theme-emoji-sm" style="background:'+esc(t.color)+'15">'+esc(t.emoji)+'</div><div class="theme-name-sm">'+esc(t.label)+'</div></button>';
+  var fillCards=fill.map(function(t,i){
+    return '<button class="set-fill press" id="fill-'+i+'" onclick="openThemeCountSelect(\''+esc(t.id)+'\')">'
+      +'<span style="flex:1;min-width:0"><span class="n">'+esc(t.label)+'</span><span class="m">'+esc(t.description)+'</span></span>'
+      +'<span class="set-badge">typen</span></button>';
   }).join("");
-  var werkwoordenSection='<div class="category-section"><div class="category-header">Samengestelde werkwoorden</div><div class="theme-grid-2col">'+verbCards+'</div></div>';
 
-  // Fill-in themes — full-width cards under their own header
-  var fillSection="";
-  if(fillThemes.length>0){
-    var fillCards=fillThemes.map(function(t){
-      return '<button class="theme-card" onclick="openThemeCountSelect(\''+esc(t.id)+'\')" aria-label="'+esc(t.label)+'"><div class="theme-accent" style="background:'+esc(t.color)+'"></div><div class="theme-emoji" style="background:'+esc(t.color)+'15">'+esc(t.emoji)+'</div><div class="theme-info"><div class="theme-name">'+esc(t.label)+'</div><div class="theme-desc">'+esc(t.description)+'</div><div class="theme-badge">INVULLEN</div></div><div class="theme-arrow">›</div></button>';
-    }).join("");
-    fillSection='<div class="category-section"><div class="category-header">Preposities</div><div class="theme-grid">'+fillCards+'</div></div>';
-  }
+  var tiles=mc.map(function(t,i){
+    return '<button class="set-tile press" id="set-'+i+'" onclick="openThemeCountSelect(\''+esc(t.id)+'\')">'
+      +'<span class="set-tile-top"><span class="set-dot" style="background:'+esc(t.color)+'"></span><span class="glyph">'+ICO.external(14)+'</span></span>'
+      +'<span><span class="n">'+esc(t.label)+'</span><span class="m">'+esc(t.description.split(" · ").length)+' werkwoorden</span></span></button>';
+  }).join("");
 
-  // Mix — own section with extra top spacing
-  var mixSection='<div class="mix-section"><div class="category-header">Gemengd</div><button class="theme-card" id="theme-mix" onclick="openCountSelect()" aria-label="Alles door elkaar"><div class="theme-accent" style="background:'+MIX_THEME.color+'"></div><div class="theme-emoji" style="background:'+MIX_THEME.color+'15">'+MIX_THEME.emoji+'</div><div class="theme-info"><div class="theme-name">'+MIX_THEME.label+'</div><div class="theme-desc">'+MIX_THEME.description+'</div></div><div class="theme-arrow">›</div></button></div>';
-
+  var days=weekDays();
+  var bars=days.map(function(on,i){
+    var h=on?[14,22,9,26,18,24,20][i]:6;
+    return '<i style="height:'+h+'px;background:'+(on?"var(--accent)":"var(--border-2)")+';animation-delay:'+(i*55)+'ms"></i>';
+  }).join("");
+  var doneDays=days.filter(Boolean).length;
   var histCount=loadWrongHistory().length;
-  var historyLink=histCount>0?'<button class="history-link" onclick="openHistory()" aria-label="Foute antwoorden geschiedenis">Foute antwoorden geschiedenis <span class="count">('+histCount+')</span></button>':'';
-  return '<div class="home"><div class="home-header"><div class="home-label">Taalbits</div><div class="home-title">Korte oefeningen voor lastig Nederlands.</div><div class="home-subtitle">Oefen werkwoorden, preposities en vaste combinaties op B1+ niveau.</div></div><nav class="theme-categories" aria-label="Themakeuze">'+werkwoordenSection+fillSection+mixSection+'</nav>'+historyLink+'<div class="kbd-hints"><span class="kbd-hint"><span class="kbd">Tab</span> navigeren</span><span class="kbd-hint"><span class="kbd">Enter</span> selecteren</span></div></div>';
+  var foot=histCount>0
+    ? '<button class="foot-card press" onclick="openHistory()"><span class="week">'+bars+'</span><span style="flex:1"><span class="t" style="display:block">'+histCount+' '+(histCount===1?'fout':'fouten')+' bewaard</span><span class="s" style="display:block">'+doneDays+' van 7 dagen geoefend</span></span>'+ICO.chevron(16)+'</button>'
+    : '<div class="foot-card"><span class="week">'+bars+'</span><span style="flex:1"><span class="t" style="display:block">Nog geen fouten bewaard</span><span class="s" style="display:block">'+doneDays+' van 7 dagen geoefend</span></span></div>';
+
+  return '<div class="home">'
+    +'<div class="home-top"><div class="brand">taalbits</div>'+streakChip+'</div>'
+    +offlineBar()
+    +'<div class="home-head"><h1 class="home-title">Vandaag<br>tien zinnen.</h1><p class="home-sub">Twee minuten, door elkaar. Tempo houden is belangrijker dan alles goed hebben.</p></div>'
+    +'<div class="round-wrap"><button class="round-btn press" id="round-btn" onclick="startQuickRound()"><span><span class="t">Start de ronde</span><span class="s">10 zinnen · alles door elkaar</span></span>'+ICO.next(21)+'</button></div>'
+    +'<nav class="home-body scroll" aria-label="Sets">'
+      +'<div class="set-header"><span>of oefen één set</span><i></i></div>'
+      +fillCards
+      +'<div class="set-grid">'+tiles+'</div>'
+    +'</nav>'
+    +'<div class="home-foot">'+foot+'</div>'
+    +'<div class="kbd-hints"><span class="kbd-hint"><span class="kbd">Tab</span> navigeren</span><span class="kbd-hint"><span class="kbd">Enter</span> kiezen</span></div>'
+    +'</div>';
 }
 
-function renderCountSelect() {
-  var isMix = (state.pendingTheme === "mix");
-  var t = isMix ? MIX_THEME : THEMES.find(function(x){return x.id===state.pendingTheme});
-  var themeLabel = t ? (t.emoji + " " + t.label) : "";
-  var totalCount = isMix ? "alles" : getThemeQuestionCount(state.pendingTheme);
-  var safeThemeId = esc(state.pendingTheme);
-  var isFill = !isMix && t && t.type === "fill";
-  var desc = isFill ? "Vul het juiste voorzetsel in bij elke zin." : (isMix ? "Kies een aantal vragen uit alle thema's." : "Kies hoeveel vragen je wilt oefenen.");
-
-  var buttons = '';
-  buttons += '<button class="count-btn" id="count-10" onclick="'+(isMix?"startMixQuiz(10)":"startThemeQuiz('"+safeThemeId+"',10)")+'">10<span>vragen</span></button>';
-  buttons += '<button class="count-btn" onclick="'+(isMix?"startMixQuiz(20)":"startThemeQuiz('"+safeThemeId+"',20)")+'">20<span>vragen</span></button>';
-
-  if (isMix) {
-    buttons += '<button class="count-btn" onclick="startMixQuiz(50)" style="grid-column:span 2">50<span>vragen</span></button>';
-  } else {
-    buttons += '<button class="count-btn" onclick="startThemeQuiz(\''+safeThemeId+'\',\'all\')" style="grid-column:span 2">Alles<span>alle vragen</span></button>';
-  }
-
-  return '<div class="count-select"><div class="count-theme-label" style="color:'+esc(t.color)+'">'+esc(themeLabel)+'</div><div class="count-title">Hoeveel vragen?</div><div class="count-desc">'+desc+'</div><div class="count-grid">'+buttons+'</div><button class="quiz-back" onclick="goHome()" style="margin-top:32px;width:auto;padding:0 20px;height:44px;gap:8px;font-size:15px">← Terug</button></div>';
+function renderCountSheet(){
+  var isMix=state.pendingTheme==="mix";
+  var t=isMix?null:themeById(state.pendingTheme);
+  var name=isMix?"Door elkaar":(t?t.label:state.pendingTheme);
+  var color=isMix?"var(--accent)":(t?t.color:"var(--ink-2)");
+  var total=questionCache[state.pendingTheme]?questionCache[state.pendingTheme].length:null;
+  var sub=(t&&t.type==="fill")?"Typ het juiste voorzetsel bij elke zin.":"Hoe lang wil je bezig zijn?";
+  var rows=countOptions(state.pendingTheme).map(function(o,i){
+    var on=state.countSel===i;
+    return '<button class="count-row press'+(on?" on":"")+'" id="count-'+i+'" onclick="setCount('+i+')" aria-pressed="'+(on?"true":"false")+'">'
+      +'<span><span class="t">'+esc(o.t)+'</span><span class="s">'+esc(o.s)+'</span></span>'
+      +'<span class="count-check">'+ICO.check(13)+'</span></button>';
+  }).join("");
+  return '<div class="sheet-host" role="dialog" aria-modal="true" aria-label="Aantal zinnen">'
+    +'<div class="sheet-scrim" onclick="goHome()"></div>'
+    +'<div class="sheet"><div class="sheet-grip"></div>'
+      +'<div class="sheet-head"><span class="set-dot" style="background:'+esc(color)+'"></span><span class="n">'+esc(name)+'</span>'
+      +(total?'<span class="c">'+total+' zinnen</span>':'')+'</div>'
+      +'<p class="sheet-sub">'+sub+'</p>'
+      +'<div class="count-list">'+rows+'</div>'
+      +'<button class="btn btn-primary btn-wide press" style="margin-top:16px" onclick="confirmCount()">Start</button>'
+    +'</div></div>';
 }
 
 function renderQuiz(){
-  var quizType=getCurrentQuizType();
-  var t = (state.theme === "mix") ? MIX_THEME : THEMES.find(function(x){return x.id===state.theme});
-  var q=shuffledQuestions[state.qIdx],total=shuffledQuestions.length,pct=((state.qIdx+(state.answered?1:0))/total*100).toFixed(1);
+  var q=currentQuestion(),type=questionType(q),total=shuffledQuestions.length;
+  var answered=state.answered!==null,ok=state.answered==="correct";
+  var themeName=state.theme==="mix"?themeLabel(questionThemeId(q)):state.label;
 
-  // Build question area based on type
-  var questionArea="";
-  if(quizType==="fill"){
-    questionArea=renderFillQuestion(q,t);
-  }else{
-    questionArea=renderMCQuestion(q,t);
-  }
+  var slotCls="slot"+(answered?(ok?" ok":" no"):"");
+  var given=answered?(type==="fill"?String(state.selectedIdx):q.options[state.selectedIdx]):"______";
+  var sentence=type==="fill"
+    ? esc(q.sentence).replace(/_{2,}|___/,'<span class="'+slotCls+'">'+esc(given)+'</span>')
+    : esc(q.sentence).replace(/_{2,}/,'<span class="'+slotCls+'">'+esc(given)+'</span>');
+  if(sentence.indexOf('class="slot')===-1)sentence=esc(q.sentence)+' <span class="'+slotCls+'">'+esc(given)+'</span>';
 
-  // Feedback
+  var hintPanel=(!answered&&state.showHint)?'<div class="hint-panel" id="hint-box" role="region" aria-label="Hint"><p>'+esc(q.hint)+'</p></div>':'';
+
   var fb="";
-  if(state.answered){
-    var isC=state.answered==="correct";
-    var label=isC?"✓ Goed!":"✗ Niet helemaal";
-    var text="";
-    if(quizType==="fill"){
-      text=esc(q.explanation);
-      if(!isC){
-        text='<span class="fill-your-answer">Jouw antwoord: '+esc(String(state.selectedIdx))+'</span><br><br>'+text;
-      }
-    }else{
-      text=isC?esc(q.explanation):(esc(q.wrongExplanations[state.selectedIdx]||"")+"<br><br>"+esc(q.explanation));
+  if(answered){
+    var alt="";
+    if(type==="fill"&&q.acceptedAnswers&&q.acceptedAnswers.length>1){
+      alt='<div class="fb-rule"></div><div class="fb-cap">ook goed</div><div class="fb-alt">'+esc(q.acceptedAnswers.join(" / "))+'</div>';
+    }else if(!ok&&type==="mc"&&q.wrongExplanations&&q.wrongExplanations[state.selectedIdx]){
+      alt='<div class="fb-rule"></div><div class="fb-cap">verwar niet met</div><div class="fb-alt">'+esc(q.wrongExplanations[state.selectedIdx])+'</div>';
     }
-    fb='<div class="feedback '+state.answered+'" role="alert"><div class="feedback-label">'+label+'</div><div class="feedback-text">'+text+'</div></div>';
+    var title=ok?(state.combo>1?"combo naar "+state.combo:"goed gezien"):("het is "+(type==="fill"?q.answer:q.options[q.correct]));
+    fb='<div class="fb" role="alert"><div class="fb-head"><span class="fb-badge'+(ok?"":" no")+'">'+(ok?"goed":"mis")+'</span><span class="fb-title">'+esc(title)+'</span></div>'
+      +'<div class="fb-text">'+esc(q.explanation)+'</div>'+alt+'</div>';
   }
 
-  // Correct answer display for fill-in after wrong
-  var correctDisplay="";
-  if(quizType==="fill"&&state.answered==="wrong"){
-    var allAnswers=q.acceptedAnswers.join(" / ");
-    correctDisplay='<div class="fill-correct-answer">Juiste antwoord: '+esc(allAnswers)+'</div>';
-  }
+  var deck=type==="fill"?fillDeck(q,answered,ok):mcDeck(q,answered);
 
-  // Keyboard hints
-  var kbdBar="";
-  if(quizType==="fill"){
-    kbdBar='<div class="kbd-hints"><span class="kbd-hint"><span class="kbd">Enter</span> controleer / volgende</span><span class="kbd-hint"><span class="kbd">H</span> hint</span><span class="kbd-hint"><span class="kbd">Esc</span> terug</span></div>';
-  }else{
-    kbdBar='<div class="kbd-hints"><span class="kbd-hint"><span class="kbd">A</span><span class="kbd">B</span><span class="kbd">C</span><span class="kbd">D</span> kies</span><span class="kbd-hint"><span class="kbd">H</span> hint</span><span class="kbd-hint"><span class="kbd">Enter</span> volgende</span><span class="kbd-hint"><span class="kbd">Esc</span> terug</span></div>';
-  }
+  var flash=answered?'<div class="quiz-flash" style="background:radial-gradient(80% 45% at 50% 100%, '+(ok?"rgba(198,242,78,0.30)":"rgba(255,122,107,0.13)")+', rgba(0,0,0,0) 72%)"></div>':'';
+  var marks=state.results.slice(0,state.qIdx+(answered?1:0));
 
-  // Hint popover sits just above the footer while the footer controls stay stable.
-  var hintPopover="";
-  var hintButton='<button class="hint-btn'+(state.showHint?" open":"")+'" id="hint-btn" onclick="toggleHint()" aria-expanded="'+(state.showHint?"true":"false")+'" aria-controls="hint-box"'+(state.answered?' disabled':'')+' style="'+(state.answered?'opacity:0.4;pointer-events:none':'')+'"><span class="hint-icon">💡</span><span>Hint</span><span class="hint-chevron">▾</span></button>';
-  if(!state.answered&&state.showHint){hintPopover='<div class="hint-popover" id="hint-box" role="region" aria-label="Hint"><div class="hint-header"><div class="hint-label"><span>💡</span> Hint</div><button class="hint-close" onclick="toggleHint()" aria-label="Hint sluiten" id="hint-close-btn">&times;</button></div>'+esc(q.hint)+'</div>'}
-
-  // Footer
-  var footerRow='<div class="quiz-footer-row">'+hintButton+'<button class="btn-next '+(state.answered?"primary":"disabled")+'" id="btn-next" onclick="nextQuestion()"'+(state.answered?'':' tabindex="-1" aria-disabled="true"')+'>'+(state.qIdx>=total-1&&state.answered?"Resultaten bekijken":"Volgende →")+'</button></div>';
-
-  return '<div class="quiz"><div class="quiz-top"><div class="quiz-nav"><button class="quiz-back" onclick="goHome()" aria-label="Terug naar thema\'s (Escape)">←</button><div class="quiz-theme" style="color:'+esc(t.color)+'">'+esc(t.emoji)+" "+esc(t.label)+'</div><div class="quiz-counter" aria-label="Voortgang">'+(state.qIdx+1)+" / "+total+'</div></div><div class="progress-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="'+pct+'" aria-valuemin="0" aria-valuemax="100"><div class="progress-fill" style="width:'+pct+"%;background:"+esc(t.color)+'"></div></div><div class="score-pills" aria-label="Score"><div class="score-pill correct" aria-label="'+state.score+' goed"><span class="dot"></span>'+state.score+'</div><div class="score-pill wrong" aria-label="'+state.wrong+' fout"><span class="dot"></span>'+state.wrong+'</div></div></div></div><div class="quiz-body"><div class="question-num">'+esc(t.label)+" · Vraag "+(state.qIdx+1)+'</div><div class="question-text" id="question-text">'+esc(q.sentence)+'</div>'+questionArea+correctDisplay+fb+'</div>'+hintPopover+'<div class="quiz-footer">'+kbdBar+footerRow+"</div></div>";
+  return '<div class="quiz">'+flash
+    +'<div class="quiz-top"><button class="icon-btn press" onclick="goHome()" aria-label="Stoppen (Escape)">'+ICO.close(18)+'</button>'
+      +tickBar(total,marks,state.qIdx)+comboChip()+'</div>'
+    +'<div class="quiz-body scroll">'
+      +'<div class="q-head"><div class="q-label">'+esc(themeName)+' · vraag '+(state.qIdx+1)+'</div>'
+      +'<button class="hint-icon press'+(state.showHint?" on":"")+'" id="hint-btn" onclick="toggleHint()" aria-label="Hint" aria-expanded="'+(state.showHint?"true":"false")+'" aria-controls="hint-box"'+(answered?" disabled":"")+'>'+ICO.bulb(15)+'</button></div>'
+      +'<p class="q-text" id="question-text">'+sentence+'</p>'
+      +hintPanel+fb
+    +'</div>'
+    +'<div class="quiz-deck">'+deck+'</div></div>';
 }
 
-function renderFillQuestion(q,t){
-  var wrapCls="fill-input-wrap";
-  var inputDisabled="";
-  var btnDisabled="";
-  if(state.answered){
-    wrapCls+=" "+(state.answered==="correct"?"is-correct":"is-wrong");
-    inputDisabled=' disabled';
-    btnDisabled=' disabled';
-  }
-  var inputVal=state.answered?esc(String(state.selectedIdx)):'';
-  return '<div class="'+wrapCls+'"><input type="text" class="fill-input" id="fill-input" placeholder="voorzetsel..." autocomplete="off" autocapitalize="none" spellcheck="false" value="'+inputVal+'"'+inputDisabled+' oninput="state.fillInput=this.value"><button class="fill-submit" id="fill-submit" onclick="submitFillAnswer()"'+btnDisabled+' aria-label="Controleer">→</button></div>';
+function mcDeck(q,answered){
+  var opts=q.options.map(function(opt,i){
+    var cls="opt press";
+    var label=KEYS[i]+": "+opt;
+    if(answered){
+      cls+=" done";
+      if(i===q.correct){cls+=" is-correct";label+=" (juist)"}
+      else if(i===state.selectedIdx){cls+=" is-wrong";label+=" (jouw antwoord)"}
+      else cls+=" is-dim";
+    }
+    return '<button class="'+cls+'" id="opt-'+i+'" onclick="selectAnswer('+i+')" aria-label="'+esc(label)+'"'+(answered?' tabindex="-1"':'')+'>'+esc(opt)+'</button>';
+  }).join("");
+  return '<div class="opt-grid" role="group" aria-labelledby="question-text">'+opts+'</div>'+nextButton(answered);
+}
+function fillDeck(q,answered,ok){
+  var cls="fill-field"+(answered?(ok?" ok":" no"):"");
+  var verdict=(answered&&!ok)?'<span class="fill-verdict no">&rarr; '+esc(q.answer)+'</span>':'';
+  return '<div class="'+cls+'">'
+    +'<input type="text" class="fill-input" id="fill-input" placeholder="voorzetsel…" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Voorzetsel" value="'+(answered?esc(String(state.selectedIdx)):'')+'"'+(answered?" disabled":"")+' oninput="state.fillInput=this.value;syncFillButton()">'
+    +verdict+'</div>'+nextButton(answered,true);
+}
+function nextButton(answered,isFill){
+  var ready=answered||(isFill&&(state.fillInput||"").trim().length>0);
+  var label=answered?(state.qIdx>=shuffledQuestions.length-1?"Bekijk resultaat":"Volgende"):(isFill?"Controleer":"Kies een antwoord");
+  var action=answered?"nextQuestion()":(isFill?"submitFillAnswer()":"");
+  return '<button class="btn btn-wide deck-next press '+(ready?"btn-primary":"btn-off")+'" id="btn-next"'
+    +(action?' onclick="'+action+'"':'')+(ready?'':' tabindex="-1" aria-disabled="true"')+'>'+label+'</button>';
+}
+function syncFillButton(){
+  var btn=document.getElementById("btn-next");if(!btn||state.answered!==null)return;
+  var ready=(state.fillInput||"").trim().length>0;
+  btn.classList.toggle("btn-primary",ready);
+  btn.classList.toggle("btn-off",!ready);
+  btn.textContent=ready?"Controleer":"Kies een antwoord";
+  if(ready){btn.setAttribute("onclick","submitFillAnswer()");btn.removeAttribute("tabindex");btn.removeAttribute("aria-disabled")}
 }
 
-function renderMCQuestion(q,t){
-  return '<div class="options" role="group" aria-labelledby="question-text">'+q.options.map(function(opt,i){var cls="option-btn";var ariaLabel=KEYS[i]+": "+esc(opt);if(state.answered){cls+=" answered";if(i===q.correct){cls+=" is-correct is-actual-correct";ariaLabel+=" (juist antwoord)"}else if(i===state.selectedIdx&&state.answered==="wrong"){cls+=" is-wrong";ariaLabel+=" (jouw foute antwoord)"}}return '<button class="'+cls+'" id="option-'+i+'" onclick="selectAnswer('+i+')" aria-label="'+ariaLabel+'"'+(state.answered?' tabindex="-1"':'')+'><span class="option-key">'+KEYS[i]+'</span><span class="option-text">'+esc(opt)+"</span></button>"}).join("")+"</div>";
+function renderResults(){
+  var total=shuffledQuestions.length;
+  var bars=state.results.map(function(r,i){
+    return '<i style="background:'+(r?"var(--accent)":"var(--wrong)")+';animation-delay:'+(i*36)+'ms"></i>';
+  }).join("");
+  var msg=state.wrong===0
+    ? "Alles goed. Neem een langere ronde als dit te makkelijk werd."
+    : state.wrong+(state.wrong===1?" gemist. Hij staat hieronder.":" gemist. Ze staan hieronder.");
+  var misses=state.wrongAnswers.map(function(w,i){return reviewCard(w,i,{tag:themeLabel(w.themeId)})}).join("");
+  var missBlock=state.wrongAnswers.length>0
+    ? '<div class="set-header" style="margin-top:26px"><span>nog een keer bekijken</span><i></i></div><div class="rev-body" style="padding:13px 0 0">'+misses+'</div>'
+    : '';
+  var replay=state.wrongAnswers.length>0?'<button class="btn btn-ghost press" onclick="replayRoundQuestions()">Oefen de '+state.wrongAnswers.length+' '+(state.wrongAnswers.length===1?'fout':'fouten')+'</button>':'';
+  return '<div class="res">'
+    +'<div class="res-top"><button class="icon-btn press" onclick="goHome()" aria-label="Naar start">'+ICO.close(18)+'</button>'
+      +'<div class="q-label" style="flex:1">ronde af · '+esc(state.label)+'</div></div>'
+    +'<div class="res-body scroll">'
+      +'<div class="res-score"><b id="score-n">'+(state.scoreShown==null?state.score:state.scoreShown)+'</b><i>/'+total+'</i></div>'
+      +'<p class="res-msg">'+esc(msg)+'</p>'
+      +'<div class="res-bar">'+bars+'</div>'
+      +'<div class="stat-row"><div class="stat"><b>'+state.bestCombo+'&times;</b><span>beste combo</span></div>'
+        +'<div class="stat"><b>'+Math.round(state.score/total*100)+'%</b><span>goed</span></div></div>'
+      +missBlock
+    +'</div>'
+    +'<div class="res-deck"><button class="btn btn-primary btn-wide press" id="btn-retry" onclick="retryRound()">Nog een ronde</button>'
+      +'<div class="row">'+replay+'<button class="btn btn-ghost press" onclick="goHome()">Naar start</button></div></div></div>';
 }
 
-function renderResults(){var total=shuffledQuestions.length,pct=Math.round(state.score/total*100),emoji="🎉",msg="Uitstekend! Je beheerst deze werkwoorden goed.";if(pct<50){emoji="📚";msg="Blijf oefenen! Herhaling is de sleutel tot succes."}else if(pct<70){emoji="💪";msg="Goed bezig! Nog een paar rondes en je hebt het onder de knie."}else if(pct<90){emoji="🌟";msg="Heel goed! Je bent er bijna."}var t = (state.theme === "mix") ? MIX_THEME : THEMES.find(function(x){return x.id===state.theme});var retryAction = (state.theme === "mix") ? "openCountSelect()" : "openThemeCountSelect('"+esc(state.theme)+"')";return '<div class="results"><div class="results-emoji">'+emoji+'</div><div class="results-score" style="color:'+esc(t.color)+'">'+pct+'%</div><div class="results-label">'+state.score+" van "+total+' goed</div><div class="results-msg">'+msg+'</div><div class="results-stats"><div class="stat"><div class="stat-val g">'+state.score+'</div><div class="stat-label">Goed</div></div><div class="stat"><div class="stat-val r">'+state.wrong+'</div><div class="stat-label">Fout</div></div><div class="stat"><div class="stat-val" style="color:'+esc(t.color)+'">'+total+'</div><div class="stat-label">Totaal</div></div></div><div class="results-actions"><button class="btn-result primary" id="btn-retry" onclick="'+retryAction+'">Opnieuw proberen</button>'+(state.wrong>0?'<button class="btn-result secondary" id="btn-review" onclick="toggleReview()">Foute antwoorden bekijken ('+state.wrong+")</button>":"")+'<button class="btn-result link" onclick="goHome()">← Terug naar thema\'s</button></div><div class="kbd-hints"><span class="kbd-hint"><span class="kbd">Enter</span> opnieuw</span><span class="kbd-hint"><span class="kbd">Esc</span> terug</span></div></div>'}
+function renderReview(){
+  var cards=state.wrongAnswers.map(function(w,i){return reviewCard(w,i,{tag:themeLabel(w.themeId)})}).join("");
+  return '<div class="rev">'
+    +'<div class="rev-top"><button class="icon-btn press" id="review-back" onclick="toggleReview()" aria-label="Terug (Escape)">'+ICO.back(18)+'</button>'
+      +'<div><div class="rev-title">Deze ronde</div><div class="rev-sub">'+state.wrongAnswers.length+' van de '+shuffledQuestions.length+' fout</div></div></div>'
+    +'<div class="rev-body scroll">'+cards+'</div>'
+    +'<div class="rev-deck"><button class="btn btn-primary press" onclick="replayRoundQuestions()">Oefen deze '+state.wrongAnswers.length+' opnieuw</button>'
+      +'<button class="btn btn-ghost press" onclick="toggleReview()">Klaar</button></div></div>';
+}
 
+function historyFilters(){
+  var hist=loadWrongHistory(),counts={};
+  hist.forEach(function(h){counts[h.themeId]=(counts[h.themeId]||0)+1});
+  var list=[{id:null,label:"alles",n:hist.length}];
+  Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]}).forEach(function(id){
+    list.push({id:id,label:themeLabel(id),n:counts[id]});
+  });
+  return list;
+}
+function visibleHistory(){
+  var hist=loadWrongHistory(),filters=historyFilters();
+  var sel=filters[Math.min(state.histFilter,filters.length-1)];
+  return (sel&&sel.id)?hist.filter(function(h){return h.themeId===sel.id}):hist;
+}
 function renderHistory(){
   var hist=loadWrongHistory();
+  var head='<div class="rev-top"><button class="icon-btn press" id="history-back" onclick="goHome()" aria-label="Terug (Escape)">'+ICO.back(18)+'</button>'
+    +'<div><div class="rev-title">Blijft hangen</div><div class="rev-sub">'+(hist.length>0?hist.length+' '+(hist.length===1?'fout':'fouten')+' op dit toestel':'niets bewaard')+'</div></div></div>';
   if(hist.length===0){
-    return '<div class="review"><div class="review-header"><button class="quiz-back" id="history-back" onclick="goHome()" aria-label="Terug (Escape)">←</button><div class="review-title">Foute antwoorden</div></div><div class="history-empty">Nog geen foute antwoorden opgeslagen.<br>Maak een quiz en je fouten verschijnen hier.</div></div>';
+    return '<div class="rev">'+head
+      +'<div class="empty"><div class="empty-mark"><i style="background:rgba(198,242,78,0.55)"></i><i style="background:rgba(198,242,78,0.35)"></i><i style="background:var(--border-2)"></i></div>'
+      +'<div class="empty-title">Nog niets fout gedaan</div><p class="empty-sub">Zodra je een zin mist, blijft hij hier staan tot je hem beheerst.</p>'
+      +'<button class="btn btn-ghost press" style="margin-top:18px" onclick="goHome()">Start een ronde</button></div></div>';
   }
-  var cards=hist.map(function(w,i){
-    var t=THEMES.find(function(x){return x.id===w.themeId});
-    var tagLabel=t?(t.emoji+" "+t.label):(w.themeId||"");
-    var tagStyle=t?(' style="color:'+esc(t.color)+'"'):'';
-    return '<div class="review-card"><div class="history-tag"'+tagStyle+'>'+esc(tagLabel)+'</div><div class="review-q">'+esc(w.sentence)+'</div><div class="review-answer"><span class="wrong-text">Jouw antwoord: '+esc(w.selected)+'</span><br><strong>Correct: '+esc(w.correct)+'</strong>'+(w.explanation?'<br>'+esc(w.explanation):'')+'</div></div>';
+  var filters=historyFilters();
+  var chips=filters.map(function(f,i){
+    return '<button class="chip press'+(state.histFilter===i?" on":"")+'" onclick="setHistFilter('+i+')" aria-pressed="'+(state.histFilter===i?"true":"false")+'">'+esc(f.label)+' '+f.n+'</button>';
   }).join("");
-  return '<div class="review"><div class="review-header"><button class="quiz-back" id="history-back" onclick="goHome()" aria-label="Terug (Escape)">←</button><div class="review-title">Foute antwoorden ('+hist.length+')</div></div>'+cards+'<div class="history-actions"><button class="btn-result secondary" onclick="clearWrongHistory()" style="width:100%">Geschiedenis wissen</button></div></div>';
+  var counts={};hist.forEach(function(h){counts[h.sentence]=(counts[h.sentence]||0)+1});
+  var seen={};
+  var cards=visibleHistory().filter(function(h){if(seen[h.sentence])return false;seen[h.sentence]=1;return true})
+    .map(function(h,i){
+      var n=counts[h.sentence];
+      return reviewCard(h,i,{repeat:n>1?n:null,when:relativeDay(h.ts)});
+    }).join("");
+  var n=visibleHistory().length;
+  return '<div class="rev">'+head+'<div class="chips">'+chips+'</div>'+offlineBar()
+    +'<div class="rev-body scroll">'+cards+'</div>'
+    +'<div class="rev-deck"><button class="btn btn-primary press" onclick="replayFromHistory()">Oefen deze '+n+'</button>'
+      +'<button class="btn btn-ghost danger press" onclick="clearWrongHistory()">Wissen</button></div></div>';
 }
-function renderReview(){var retryAction = (state.theme === "mix") ? "openCountSelect()" : "openThemeCountSelect('"+esc(state.theme)+"')";return '<div class="review"><div class="review-header"><button class="quiz-back" id="review-back" onclick="toggleReview()" aria-label="Terug naar resultaten (Escape)">←</button><div class="review-title">Foute antwoorden ('+state.wrongAnswers.length+')</div></div>'+state.wrongAnswers.map(function(w,i){return '<div class="review-card"><div class="review-q">'+(i+1)+". "+esc(w.q)+'</div><div class="review-answer"><span class="wrong-text">Jouw antwoord: '+esc(w.selected)+"</span><br><strong>Correct: "+esc(w.correct)+"</strong><br>"+esc(w.explanation)+"</div></div>"}).join("")+'<div style="padding:16px 0"><button class="btn-result primary" onclick="'+retryAction+'" style="width:100%">Opnieuw proberen</button></div></div>'}
 
+// ── KEYBOARD ──
 document.addEventListener("keydown",function(e){
   if(e.target.tagName==="TEXTAREA")return;
   var key=e.key.toLowerCase();
 
-  // Special handling for fill-in input
   if(e.target.id==="fill-input"){
-    if(key==="enter"){
-      e.preventDefault();
-      if(state.answered===null){
-        submitFillAnswer();
-      }else{
-        nextQuestion();
-      }
-      return;
-    }
-    if(key==="escape"){
-      e.preventDefault();
-      if(state.showHint){toggleHint()}else{goHome()}
-      return;
-    }
-    if(key==="h"&&e.ctrlKey&&state.answered===null){
-      e.preventDefault();
-      toggleHint();
-      return;
-    }
-    return; // Let other keys type normally
+    if(key==="enter"){e.preventDefault();if(state.answered===null)submitFillAnswer();else nextQuestion();return}
+    if(key==="escape"){e.preventDefault();if(state.showHint)toggleHint();else goHome();return}
+    if(key==="h"&&e.ctrlKey&&state.answered===null){e.preventDefault();toggleHint();return}
+    return;
   }
 
   if(state.screen==="quiz"){
-    var quizType=getCurrentQuizType();
-    if(quizType==="mc"&&key in KEY_MAP&&state.answered===null){e.preventDefault();selectAnswer(KEY_MAP[key]);return}
-    if((key==="enter"||key===" ")&&state.answered!==null){var active=document.activeElement;if(!active||active===document.body||active.classList.contains("btn-next")){e.preventDefault();nextQuestion();return}}
+    var type=getCurrentQuizType();
+    if(type==="mc"&&key in KEY_MAP&&state.answered===null){e.preventDefault();selectAnswer(KEY_MAP[key]);return}
+    if((key==="enter"||key===" ")&&state.answered!==null){
+      var active=document.activeElement;
+      if(!active||active===document.body||active.id==="btn-next"){e.preventDefault();nextQuestion();return}
+    }
     if(key==="h"&&state.answered===null){e.preventDefault();toggleHint();return}
-    if(key==="escape"){e.preventDefault();if(state.showHint){toggleHint()}else{goHome()}return}
-    if(quizType==="mc"&&(key==="arrowdown"||key==="arrowup")&&state.answered===null){e.preventDefault();var opts=document.querySelectorAll(".option-btn:not(.answered)");if(opts.length===0)return;var currentIdx=-1;opts.forEach(function(o,i){if(o===document.activeElement)currentIdx=i});if(key==="arrowdown"){currentIdx=(currentIdx+1)%opts.length}else{currentIdx=(currentIdx-1+opts.length)%opts.length}opts[currentIdx].focus();return}
+    if(key==="escape"){e.preventDefault();if(state.showHint)toggleHint();else goHome();return}
+    if(type==="mc"&&state.answered===null&&(key==="arrowdown"||key==="arrowup"||key==="arrowleft"||key==="arrowright")){
+      e.preventDefault();
+      var opts=document.querySelectorAll(".opt:not(.done)");
+      if(opts.length===0)return;
+      var cur=-1;opts.forEach(function(o,i){if(o===document.activeElement)cur=i});
+      var step=(key==="arrowright")?1:(key==="arrowleft")?-1:(key==="arrowdown")?2:-2;
+      var nextIdx=cur<0?0:(cur+step+opts.length*2)%opts.length;
+      opts[nextIdx].focus();
+      return;
+    }
   }
-  if(state.screen==="home"){if(key==="arrowdown"||key==="arrowup"){e.preventDefault();var cards=document.querySelectorAll(".theme-card-compact,.theme-card");if(cards.length===0)return;var ci=-1;cards.forEach(function(c,i){if(c===document.activeElement)ci=i});if(key==="arrowdown"){ci=(ci+1)%cards.length}else{ci=(ci-1+cards.length)%cards.length}cards[ci].focus();return}}
-  if(state.screen==="count-select"){if(key==="escape"){e.preventDefault();goHome();return}}
-  if(state.screen==="history"){if(key==="escape"){e.preventDefault();goHome();return}}
-  if(state.screen==="results"){if(key==="enter"){var af=document.activeElement;if(!af||af===document.body){e.preventDefault();if(state.theme === "mix") openCountSelect();else openThemeCountSelect(state.theme);return}}if(key==="escape"){e.preventDefault();if(state.showReview){toggleReview()}else{goHome()}return}}
+  if(state.screen==="home"&&(key==="arrowdown"||key==="arrowup")){
+    e.preventDefault();
+    var cards=document.querySelectorAll(".set-fill,.set-tile,.round-btn");
+    if(cards.length===0)return;
+    var ci=-1;cards.forEach(function(c,i){if(c===document.activeElement)ci=i});
+    ci=key==="arrowdown"?(ci+1)%cards.length:(ci-1+cards.length)%cards.length;
+    cards[ci].focus();return;
+  }
+  if(state.screen==="count-select"){
+    if(key==="escape"){e.preventDefault();goHome();return}
+    if(key==="arrowdown"||key==="arrowup"){
+      e.preventDefault();
+      var n=countOptions(state.pendingTheme).length;
+      setCount(key==="arrowdown"?(state.countSel+1)%n:(state.countSel-1+n)%n);
+      return;
+    }
+    if(key==="enter"){e.preventDefault();confirmCount();return}
+  }
+  if(state.screen==="history"&&key==="escape"){e.preventDefault();goHome();return}
+  if(state.screen==="results"){
+    if(key==="enter"){var af=document.activeElement;if(!af||af===document.body){e.preventDefault();retryRound();return}}
+    if(key==="escape"){e.preventDefault();if(state.showReview)toggleReview();else goHome();return}
+  }
 });
 
 if("serviceWorker" in navigator){
