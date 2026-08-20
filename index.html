@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
 <title>Taalbits — Korte oefeningen voor lastig Nederlands</title>
 <meta name="description" content="Oefen werkwoorden, preposities en vaste combinaties met korte Nederlandse quizzen op B1+ niveau.">
 <meta name="theme-color" content="#0A0B0A">
@@ -48,6 +48,8 @@
 }
 @supports(height:100dvh){:root{--app-height:100dvh}}
 @media(max-height:700px){:root{--opt-h:62px;--deck-btn-h:50px}}
+:root.kb-open{--safe-bottom:0px}
+.kb-open .quiz-deck{padding-bottom:12px}
 html{font-size:16px;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;height:100%;height:-webkit-fill-available;overflow:hidden}
 body{font-family:var(--font);background:var(--bg);color:var(--ink);height:100vh;height:var(--app-height);min-height:var(--app-height);overflow:hidden}
 button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
@@ -151,7 +153,7 @@ input{font-family:inherit}
 .foot-card .s{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin-top:2px}
 
 /* ── COUNT SHEET ── */
-.sheet-host{position:fixed;inset:0;z-index:60;max-width:520px;margin:0 auto;display:flex;flex-direction:column;justify-content:flex-end}
+.sheet-host{position:fixed;top:var(--vv-top,0px);left:0;right:0;height:var(--app-height);z-index:60;max-width:520px;margin:0 auto;display:flex;flex-direction:column;justify-content:flex-end}
 .sheet-scrim{position:absolute;inset:0;background:rgba(10,11,10,0.72);animation:scrimIn .32s ease both}
 .sheet{position:relative;background:var(--surface-2);border-top:1px solid var(--border-2);border-radius:26px 26px 0 0;padding:10px 20px calc(26px + var(--safe-bottom));box-shadow:0 -22px 50px rgba(0,0,0,0.62);animation:sheetUp .4s var(--ease-out) both}
 .sheet-grip{width:38px;height:4px;border-radius:3px;background:var(--border-2);margin:0 auto 18px}
@@ -168,7 +170,7 @@ input{font-family:inherit}
 .count-row.on .count-check{opacity:1;transform:none}
 
 /* ── QUIZ ── */
-.quiz{position:fixed;inset:0;z-index:50;max-width:520px;margin:0 auto;display:flex;flex-direction:column;min-height:0;overflow:hidden;background:var(--bg)}
+.quiz{position:fixed;top:var(--vv-top,0px);left:0;right:0;height:var(--app-height);z-index:50;max-width:520px;margin:0 auto;display:flex;flex-direction:column;min-height:0;overflow:hidden;background:var(--bg)}
 .quiz-flash{position:absolute;inset:0;pointer-events:none;z-index:3;animation:flashOut .6s ease-out both}
 .quiz-top{flex-shrink:0;padding:calc(16px + var(--safe-top)) 20px 0;position:relative;z-index:4;display:flex;align-items:center;gap:12px}
 .tickbar{flex:1;display:flex;gap:3px;min-width:0}
@@ -314,14 +316,33 @@ function esc(str){
   return d.innerHTML;
 }
 
+// The layout viewport does not shrink for the on-screen keyboard on iOS, so fixed
+// containers must follow the VISUAL viewport instead. Outside that case we leave
+// --app-height alone and let the CSS dvh/svh fallback own it: forcing it from JS is
+// what left dead space at the bottom of the installed PWA.
+var KB_MIN=150;
 function setAppHeight(){
-  var height=window.visualViewport?window.visualViewport.height:window.innerHeight;
-  if(height>0)document.documentElement.style.setProperty("--app-height",height+"px");
+  var doc=document.documentElement,vv=window.visualViewport;
+  if(!vv){doc.style.setProperty("--app-height",window.innerHeight+"px");return}
+  var covered=window.innerHeight-vv.height;
+  if(covered>KB_MIN){
+    doc.style.setProperty("--app-height",vv.height+"px");
+    doc.style.setProperty("--vv-top",(vv.offsetTop||0)+"px");
+    doc.classList.add("kb-open");
+  }else{
+    doc.style.removeProperty("--app-height");
+    doc.style.setProperty("--vv-top","0px");
+    doc.classList.remove("kb-open");
+  }
 }
 setAppHeight();
 window.addEventListener("resize",setAppHeight,{passive:true});
 window.addEventListener("orientationchange",function(){setAppHeight();setTimeout(setAppHeight,250)});
-if(window.visualViewport)window.visualViewport.addEventListener("resize",setAppHeight,{passive:true});
+window.addEventListener("pageshow",setAppHeight,{passive:true});
+if(window.visualViewport){
+  window.visualViewport.addEventListener("resize",setAppHeight,{passive:true});
+  window.visualViewport.addEventListener("scroll",setAppHeight,{passive:true});
+}
 
 const KEYS=["A","B","C","D"];
 const KEY_MAP={a:0,b:1,c:2,d:3,"1":0,"2":1,"3":2,"4":3};

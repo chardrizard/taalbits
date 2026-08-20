@@ -31,3 +31,12 @@ Entry format:
 - **Why:** `preposities.json` stores only `sentence`, `answer`, `acceptedAnswers`, `explanation` and `hint`. The verb that governs the preposition is not a field, and it is not reliably adjacent to the gap.
 - **Rule going forward:** Don't design UI that displays a value the data model doesn't carry. Either add the field to the schema in `QUESTION_FRAMEWORK.md` first, or drop the element.
 - **Promoted to memory:** No
+
+## 2026-08-20 — Forcing --app-height from JS broke the installed PWA
+- **What failed:** Two device-only bugs after the C3 rebuild. In the installed iOS PWA a band of dead space sat below the content; with the keyboard open on a fill-in question, the sentence was pushed off the top of the screen and only the input and button were visible.
+- **Why:** One cause. `setAppHeight()` pinned `--app-height` to `visualViewport.height` on every resize, overriding the CSS `100dvh` fallback with a value iOS reports before the standalone chrome settles — hence the gap. Separately, `.quiz` used `position:fixed;inset:0`, which pins to the *layout* viewport; that viewport does not shrink for the keyboard on iOS, so Safari scrolled the focused input into view and carried the question off-screen.
+- **Rule going forward:** Let CSS `dvh`/`svh` own the height in the normal case and only override from JS while the keyboard is actually open (`window.innerHeight - visualViewport.height > 150`). Fixed containers must follow the visual viewport (`top: var(--vv-top)` from `visualViewport.offsetTop`, `height: var(--app-height)`), never `inset: 0`. Zero out `--safe-bottom` while the keyboard is open, since it already covers the home indicator.
+- **Promoted to memory:** No
+
+> Neither bug is reproducible in a desktop browser at a phone-sized viewport. Test viewport
+> and keyboard behaviour on a real installed PWA before calling this kind of work done.
