@@ -1,5 +1,10 @@
 # Taalbits — Technical Documentation
 
+> **Stale in places.** The UI was rebuilt in direction C3 on 2026-08-20 (see `SPEC.md`). The
+> architecture, data model and authoring guide below still hold. Line references into
+> `index.html`, the "Key Sequences" diagrams, and any description of the old visual design
+> predate that rebuild and have not been regenerated.
+
 ## Overview
 
 Taalbits is a mobile-first Dutch practice web app for B1+ / B2 learners. It runs entirely client-side: a single static HTML page plus JSON question banks served from `data/`. Each session is a short quiz over one verb theme (Dutch separable/compound verbs like *opnemen*, *aannemen*) or a fill-in preposition theme (*wachten op*, *denken aan*). A service worker caches the app shell and question files so the app works offline after first load, and a web manifest makes it installable as a PWA. There is no build step, no framework, and no backend.
@@ -11,8 +16,8 @@ Taalbits is a mobile-first Dutch practice web app for B1+ / B2 learners. It runs
 | Markup / UI | Vanilla HTML5 | — | [index.html](index.html) |
 | Styling | Inline CSS (CSS custom properties, dark theme) | — | [index.html:30](index.html:30) |
 | Logic | Vanilla JavaScript (ES2017+: `async/await`, template strings, optional spread) | — | [index.html:257](index.html:257) |
-| Fonts | DM Sans + DM Mono (Google Fonts) | — | [index.html:28](index.html:28) |
-| Offline / PWA | Service Worker API + Web App Manifest | Cache name `taalbits-v5` | [sw.js:1](sw.js:1), [site.webmanifest](site.webmanifest) |
+| Fonts | Space Grotesk + Space Mono (Google Fonts) | — | [index.html:28](index.html:28) |
+| Offline / PWA | Service Worker API + Web App Manifest | Cache name `taalbits-v9` | [sw.js:1](sw.js:1), [site.webmanifest](site.webmanifest) |
 | Data | Static JSON files | — | [data/](data) |
 | Hosting | GitHub Pages (static) | — | README + branch convention |
 | Build tools | None | — | No `package.json`, no lockfile |
@@ -337,9 +342,11 @@ To invalidate clients' caches after shipping changes, bump `CACHE_NAME` in [sw.j
 ## Known Limitations / TODOs
 
 - No `TODO` / `FIXME` / `XXX` / `HACK` comments found in `index.html`, `sw.js`, or the JSON data.
-- No persistence: score, wrong-answer review, and progress live only in the current page session. Reloading mid-quiz loses state ([index.html:272](index.html:272)).
-- Mix mode is MC-only by design; fill-in (`preposities`) is excluded ([index.html:286](index.html:286), [index.html:346](index.html:346)).
-- Mix size options are fixed at 10 / 20 / 50 — no "all" option ([index.html:436](index.html:436)); per-theme sizes are 10 / 20 / All ([index.html:432](index.html:432)).
+- Mid-quiz state is not persisted: reloading during a round loses it. Wrong answers (`taalbits.wrongHistory.v1`) and the practice log (`taalbits.practiceLog.v1`) do persist in localStorage.
+- Mix mode covers every theme, fill-in included: question type is resolved per question via `_type`.
+- Mix sizes are 10 / 20 / 50; per-theme sizes are 10 / 20 / All.
+- A mixed round fetches every theme JSON up front (17 files). Fine on a warm cache, slower on a cold one.
+- The progress tick bar falls back to a continuous bar above 20 questions, since one segment per question stops being readable.
 - Fill-in matching is `trim().toLowerCase()` against `acceptedAnswers` — no diacritic folding or fuzzy match ([index.html:372](index.html:372)).
 - Stray `gitignore` file at repo root (one line, no leading dot) alongside the real `.gitignore` — looks unintentional.
 - App-shell precache list in [sw.js:2](sw.js:2) is duplicated state: when adding a new theme JSON you must update both [data/themes.json](data/themes.json) and `APP_SHELL` in `sw.js`, then bump `CACHE_NAME`. Easy to forget — recent commits (`cache leggen questions`, `bump sw cache to v4`) reflect this maintenance cost.

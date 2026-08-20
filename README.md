@@ -20,7 +20,7 @@ The goal is not grammar theory. The goal is fast, contextual practice with clear
 
 ## Content
 
-Taalbits currently includes **900+ exercises** across verb themes and preposition practice.
+Taalbits currently includes **1350+ exercises** across verb themes and preposition practice.
 
 | Theme | Practice |
 |-------|----------|
@@ -33,19 +33,22 @@ Taalbits currently includes **900+ exercises** across verb themes and prepositio
 | 🧩 **-krijgen** | aankrijgen · doorkrijgen · uitkrijgen · afkrijgen |
 | 🛠️ **-werken** | bewerken · meewerken · samenwerken · verwerken |
 | 🎭 **-doen** | aandoen · uitdoen · meedoen · voordoen |
+| 🍂 **-vallen** | opvallen · tegenvallen · meevallen · afvallen |
+| 🚶 **-gaan** | uitgaan · doorgaan · overgaan · ondergaan |
+| 🤝 **-houden** | aanhouden · ophouden · bijhouden · volhouden |
+| 🔧 **-maken** | klaarmaken · schoonmaken · uitmaken · meemaken |
 | 🔗 **Preposities** | wachten op · denken aan · zorgen voor · houden van |
 
 New themes are added by dropping a JSON file into `data/` and registering it in `data/themes.json`.
 
 ## Features
 
-- Mobile-first dark UI for quick study sessions
-- Theme-based practice for specific Dutch patterns
-- Mix mode for random multiple-choice practice across themes
-- Multiple-choice and fill-in question types
-- Optional hints
-- Instant feedback for correct and wrong answers
-- Wrong-answer review at the end of a session
+- Mobile-first dark UI built for one-handed use: answers sit in the thumb zone
+- A 10-question mixed round as the default, or practice a single set
+- Mixed rounds serve both multiple-choice and fill-in questions
+- Optional hints, and an explanation for every answer that says why the wrong option is wrong
+- Combo counter and a day streak
+- Wrong answers are kept on the device, filterable by set, and replayable as a round
 - Shuffled questions and answer options
 - Keyboard navigation on desktop
 - Offline support after the first load
@@ -135,6 +138,7 @@ Opening the app directly through `file://` will not work because the app fetches
 ## Tech stack
 
 - Vanilla HTML, CSS, and JavaScript
+- Space Grotesk + Space Mono (Google Fonts)
 - External JSON files for all quiz content
 - No framework
 - No build tools
