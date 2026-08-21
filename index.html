@@ -122,8 +122,8 @@ input{font-family:inherit}
 .streak-n{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
 .streak-label{font-size:12px;color:var(--ink-2)}
 .home-head{flex-shrink:0;padding:24px 20px 0}
-.home-title{font-size:38px;font-weight:700;line-height:1.04;letter-spacing:-1.6px;text-wrap:balance}
-.home-sub{font-size:14.5px;line-height:1.55;color:var(--ink-2);margin-top:11px;max-width:264px;text-wrap:pretty}
+.home-title{font-size:38px;font-weight:700;line-height:1.04;letter-spacing:-1.6px;text-wrap:pretty}
+.home-sub{font-size:14.5px;line-height:1.55;color:var(--ink-2);margin-top:11px;text-wrap:pretty}
 .round-wrap{flex-shrink:0;padding:20px 20px 0}
 .round-btn{width:100%;min-height:72px;border-radius:var(--radius-lg);background:var(--accent);color:var(--accent-ink);display:flex;align-items:center;justify-content:space-between;padding:0 22px;text-align:left;box-shadow:0 12px 34px rgba(198,242,78,0.16)}
 .round-btn .t{display:block;font-size:18px;font-weight:700;letter-spacing:-0.4px}
@@ -744,7 +744,7 @@ function renderHome(){
   return '<div class="home">'
     +'<div class="home-top"><div class="brand">taalbits</div>'+streakChip+'</div>'
     +offlineBar()
-    +'<div class="home-head"><h1 class="home-title">Vandaag<br>tien zinnen.</h1><p class="home-sub">Twee minuten, door elkaar. Tempo houden is belangrijker dan alles goed hebben.</p></div>'
+    +'<div class="home-head"><h1 class="home-title">Vandaag tien zinnen.</h1><p class="home-sub">Twee minuten, door elkaar. Tempo houden is belangrijker dan alles goed hebben.</p></div>'
     +'<div class="round-wrap"><button class="round-btn press" id="round-btn" onclick="startQuickRound()"><span><span class="t">Start de ronde</span><span class="s">10 zinnen · alles door elkaar</span></span>'+ICO.next(21)+'</button></div>'
     +'<nav class="home-body scroll" aria-label="Sets">'
       +'<div class="set-header"><span>of oefen één set</span><i></i></div>'
