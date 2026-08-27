@@ -40,3 +40,9 @@ Entry format:
 
 > Neither bug is reproducible in a desktop browser at a phone-sized viewport. Test viewport
 > and keyboard behaviour on a real installed PWA before calling this kind of work done.
+
+## 2026-08-27 — Keyboard hid the question on the fill-in screen
+- **What failed:** On a phone, focusing the preposition field pushed the sentence out of view entirely. The `visualViewport` handling in `setAppHeight()` was already correct, so the layout looked right in Chrome emulation at a squeezed viewport height.
+- **Why:** Two causes. (1) `interactive-widget=resizes-content` is Chromium-only; iOS Safari instead scrolls the *document* to reveal the focused input, which carries the `position:fixed` `.quiz` off the top of the visual viewport, and nothing ever reset `window.scrollY`. (2) Even when positioning was right, `.quiz-body` kept its full 32px padding and 26px `.q-text` size, so on a ~330px visual viewport the sentence had no room.
+- **Rule going forward:** Any fixed full-height screen with a text input needs both halves: pin the document (`window.scrollTo(0,0)` while `kb-open`) *and* a `.kb-open` compression pass that gives back padding and type size. Testing by shrinking the viewport in a desktop browser only exercises the Chromium path and will not reproduce the iOS failure.
+- **Promoted to memory:** No

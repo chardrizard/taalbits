@@ -49,7 +49,16 @@
 @supports(height:100dvh){:root{--app-height:100dvh}}
 @media(max-height:700px){:root{--opt-h:62px;--deck-btn-h:50px}}
 :root.kb-open{--safe-bottom:0px}
+/* Keyboard open: the visible band above the keyboard is ~330px on a small phone,
+   so everything that is not the sentence or the field gives up its space. */
 .kb-open .quiz-deck{padding-bottom:12px}
+.kb-open .quiz-top{padding-top:10px}
+.kb-open .quiz-body{padding:14px 20px 12px}
+.kb-open .q-label{display:none}
+.kb-open .hint-icon{width:30px;height:30px;border-radius:9px}
+.kb-open .q-text{font-size:21px;line-height:1.34;margin-top:0}
+.kb-open .hint-panel{margin-top:12px}
+.kb-open .fill-field{min-height:56px}
 html{font-size:16px;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;height:100%;height:-webkit-fill-available;overflow:hidden}
 body{font-family:var(--font);background:var(--bg);color:var(--ink);height:100vh;height:var(--app-height);min-height:var(--app-height);overflow:hidden}
 button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
@@ -329,6 +338,9 @@ function setAppHeight(){
     doc.style.setProperty("--app-height",vv.height+"px");
     doc.style.setProperty("--vv-top",(vv.offsetTop||0)+"px");
     doc.classList.add("kb-open");
+    // iOS scrolls the DOCUMENT to reveal the focused field, which carries the
+    // fixed .quiz off the top of the visual viewport. Pin it back.
+    if(window.pageYOffset)window.scrollTo(0,0);
   }else{
     doc.style.removeProperty("--app-height");
     doc.style.setProperty("--vv-top","0px");
@@ -339,6 +351,9 @@ setAppHeight();
 window.addEventListener("resize",setAppHeight,{passive:true});
 window.addEventListener("orientationchange",function(){setAppHeight();setTimeout(setAppHeight,250)});
 window.addEventListener("pageshow",setAppHeight,{passive:true});
+document.addEventListener("focusin",function(e){
+  if(e.target&&e.target.id==="fill-input"){setAppHeight();setTimeout(setAppHeight,300)}
+},true);
 if(window.visualViewport){
   window.visualViewport.addEventListener("resize",setAppHeight,{passive:true});
   window.visualViewport.addEventListener("scroll",setAppHeight,{passive:true});
@@ -488,6 +503,53 @@ function countOptions(themeId){
   var total=questionCache[themeId]?questionCache[themeId].length:null;
   return [{n:10,t:"10 zinnen",s:"ongeveer 2 minuten"},{n:20,t:"20 zinnen",s:"ongeveer 4 minuten"},{n:"all",t:total?("Alle "+total):"Alles",s:"tot je stopt"}];
 }
+// Fixed combinations stick through repeated retrieval of the same chunk, not
+// through breadth, so items on a core chunk are drawn more often than the tail.
+var CORE_WEIGHT=3;
+function pickForRound(pool,count){
+  if(count==="all")return shuffle(pool);
+  var bag=[];
+  pool.forEach(function(q){
+    for(var i=0;i<(q.core?CORE_WEIGHT:1);i++)bag.push(q);
+  });
+  bag=shuffle(bag);
+  var picked=[];
+  for(var i=0;i<bag.length&&picked.length<count;i++){
+    if(picked.indexOf(bag[i])===-1)picked.push(bag[i]);
+  }
+  return picked;
+}
+function chunkHead(q){return q.chunk?q.chunk.split(" ").slice(0,-1).join(" "):""}
+// Grouping alone almost never draws both halves of a pair out of a 376-item pool,
+// so pull a partner in on purpose: swap one plain item for a rival chunk that
+// shares the verb but takes a different preposition.
+function seedContrasts(pool,picked,maxPairs){
+  var have={};picked.forEach(function(q){have[q.chunk]=true});
+  var pairs=0;
+  for(var i=0;i<picked.length&&pairs<maxPairs;i++){
+    var head=chunkHead(picked[i]);if(!head)continue;
+    var rivals=pool.filter(function(q){return chunkHead(q)===head&&q.chunk!==picked[i].chunk&&!have[q.chunk]});
+    if(!rivals.length)continue;
+    var rival=rivals[Math.floor(Math.random()*rivals.length)];
+    // overwrite from the back, never one of the items already paired up
+    var slot=picked.length-1-pairs;
+    if(slot<=i)break;
+    have[picked[slot].chunk]=false;picked[slot]=rival;have[rival.chunk]=true;pairs++;
+  }
+  return picked;
+}
+// Telling 'denken aan' from 'denken over' is a discrimination problem, and that
+// needs the pair side by side rather than three weeks apart.
+function orderByContrast(list){
+  var byHead={},groups=[];
+  list.forEach(function(q){
+    var head=chunkHead(q);
+    if(!head){groups.push([q]);return}
+    if(!byHead[head]){byHead[head]=[];groups.push(byHead[head])}
+    byHead[head].push(q);
+  });
+  return shuffle(groups).reduce(function(acc,g){return acc.concat(g)},[]);
+}
 function beginRound(theme,label,questions){
   shuffledQuestions=questions.map(shuffleQuestionOptions);
   state=blankState({screen:"quiz",theme:theme,label:label});
@@ -500,8 +562,7 @@ async function startThemeQuiz(themeId,count){
   state.screen="loading";render();
   try{
     var questions=await loadThemeQuestions(themeId);
-    var picked=shuffle(questions);
-    if(count!=="all")picked=picked.slice(0,count);
+    var picked=orderByContrast(seedContrasts(questions,pickForRound(questions,count),2));
     beginRound(themeId,themeLabel(themeId),picked);
   }catch(err){
     console.error("Failed to load questions:",themeId,err);
@@ -513,8 +574,7 @@ async function startMixQuiz(count){
   try{
     var results=await Promise.all(THEMES.map(function(t){return loadThemeQuestions(t.id)}));
     var all=[];results.forEach(function(qs){all=all.concat(qs)});
-    var picked=shuffle(all);
-    if(count!=="all")picked=picked.slice(0,count);
+    var picked=orderByContrast(seedContrasts(all,pickForRound(all,count),2));
     beginRound("mix","Door elkaar",picked);
   }catch(err){
     console.error("Failed to start mix quiz:",err);
@@ -572,7 +632,7 @@ function selectAnswer(idx){
 }
 function submitFillAnswer(){
   if(state.answered!==null)return;
-  var q=currentQuestion(),input=(state.fillInput||"").trim().toLowerCase();
+  var q=currentQuestion(),input=(state.fillInput||"").trim().toLowerCase().replace(/\s+/g," ");
   if(!input)return;
   var ok=q.acceptedAnswers.some(function(a){return a.toLowerCase()===input});
   state.showHint=false;state.answered=ok?"correct":"wrong";state.selectedIdx=input;
@@ -797,7 +857,11 @@ function renderQuiz(){
   var fb="";
   if(answered){
     var alt="";
-    if(type==="fill"&&q.acceptedAnswers&&q.acceptedAnswers.length>1){
+    // A typed near-miss is the most teachable moment in a fill-in item, so a
+    // targeted note for that specific wrong preposition outranks the "ook goed" list.
+    if(type==="fill"&&!ok&&q.commonErrors&&q.commonErrors[state.selectedIdx]){
+      alt='<div class="fb-rule"></div><div class="fb-cap">verwar niet met</div><div class="fb-alt">'+esc(q.commonErrors[state.selectedIdx])+'</div>';
+    }else if(type==="fill"&&q.acceptedAnswers&&q.acceptedAnswers.length>1){
       alt='<div class="fb-rule"></div><div class="fb-cap">ook goed</div><div class="fb-alt">'+esc(q.acceptedAnswers.join(" / "))+'</div>';
     }else if(!ok&&type==="mc"&&q.wrongExplanations&&q.wrongExplanations[state.selectedIdx]){
       alt='<div class="fb-rule"></div><div class="fb-cap">verwar niet met</div><div class="fb-alt">'+esc(q.wrongExplanations[state.selectedIdx])+'</div>';
@@ -841,8 +905,11 @@ function mcDeck(q,answered){
 function fillDeck(q,answered,ok){
   var cls="fill-field"+(answered?(ok?" ok":" no"):"");
   var verdict=(answered&&!ok)?'<span class="fill-verdict no">&rarr; '+esc(q.answer)+'</span>':'';
+  // `ask` names what the blank wants, so one theme can blank the preposition,
+  // the verb, or the whole chunk without a second theme.
+  var ask=q.ask||"voorzetsel";
   return '<div class="'+cls+'">'
-    +'<input type="text" class="fill-input" id="fill-input" placeholder="voorzetsel…" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Voorzetsel" value="'+(answered?esc(String(state.selectedIdx)):'')+'"'+(answered?" disabled":"")+' oninput="state.fillInput=this.value;syncFillButton()">'
+    +'<input type="text" class="fill-input" id="fill-input" placeholder="'+esc(ask)+'…" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="'+esc(ask)+'" value="'+(answered?esc(String(state.selectedIdx)):'')+'"'+(answered?" disabled":"")+' oninput="state.fillInput=this.value;syncFillButton()">'
     +verdict+'</div>'+nextButton(answered,true);
 }
 function nextButton(answered,isFill){
