@@ -320,24 +320,37 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na de reparatie kreeg ik mijn telefoon dezelfde dag nog ______.",
+    "sentence": "Ik had mijn telefoon bij de reparateur achtergelaten. Na de reparatie kreeg ik mijn eigen toestel meteen ___.",
     "options": [
       "terug",
-      "mee",
-      "binnen",
-      "open"
+      "op",
+      "door",
+      "rond"
     ],
     "correct": 0,
-    "explanation": "'Terugkrijgen' = iets weer krijgen dat je eerder kwijt was of had afgegeven. De telefoon was bij de reparateur en komt terug.",
+    "explanation": "Iets terugkrijgen betekent dat je weer in het bezit komt van iets wat je eerder had afgegeven.",
     "wrongExplanations": {
-      "1": "'Meekrijgen' = iets mee mogen nemen of iets begrijpen. Hier krijg je je eigen telefoon weer.",
-      "2": "'Binnenkrijgen' = iets ontvangen of naar binnen krijgen. De nadruk ligt hier op terug naar jou.",
-      "3": "'Openkrijgen' = iets open kunnen maken. De telefoon wordt niet geopend."
+      "1": "Iets opkrijgen kan betekenen dat je al je eten opeet. Het gaat hier om je eigen telefoon.",
+      "2": "Je kunt een telefoonnummer doorkrijgen. Hier ontvang je het toestel zelf.",
+      "3": "Je kunt de betaling rondkrijgen als je die weet te regelen. Hier krijg je een voorwerp weer in handen."
     },
-    "hint": "Je had de telefoon afgegeven en krijgt hem weer.",
-    "tense": "infinitive",
-    "wordOrder": "inversion",
-    "register": "neutraal"
+    "hint": "Van wie was het toestel voordat de reparatie begon?",
+    "tense": "imperfectum",
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "Na de reparatie kreeg ik mijn telefoon dezelfde dag nog ______."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "split",
+      "fixed": "kreeg",
+      "examples": {
+        "op": "Ik krijg mijn soep niet *op*.",
+        "door": "Ik kreeg het nummer via een collega *door*.",
+        "rond": "We krijgen de betaling vandaag nog *rond*."
+      }
+    }
   },
   {
     "sentence": "Als je het huis netjes achterlaat, krijg je de borg ______.",
@@ -357,7 +370,17 @@
     "hint": "Je hebt dit geld eerder betaald en ontvangt het weer.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "split",
+      "fixed": "krijg",
+      "examples": {
+        "rond": "We krijgen de financiering net *rond*.",
+        "los": "Ik krijg die knoop niet *los*.",
+        "op": "Ik krijg mijn soep niet *op*."
+      }
+    }
   },
   {
     "sentence": "Na zijn leugen duurde het lang voordat hij haar vertrouwen ______.",
@@ -380,64 +403,103 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Door de fout in de factuur krijg je vijftig euro ______.",
+    "sentence": "Je hebt € 50 te veel betaald. De winkel stort het verschil vandaag op je rekening. Je krijgt dus € 50 ___.",
     "options": [
       "terug",
-      "binnen",
-      "dicht",
-      "los"
-    ],
-    "correct": 0,
-    "explanation": "'Terugkrijgen' = geld terug ontvangen. Je hebt te veel betaald en krijgt een bedrag terug.",
-    "wrongExplanations": {
-      "1": "'Binnenkrijgen' = ontvangen, maar hier gaat het specifiek om geld dat naar jou teruggaat.",
-      "2": "'Dichtkrijgen' = iets kunnen sluiten. Geld sluit je niet.",
-      "3": "'Loskrijgen' = iets losmaken of informatie verkrijgen. Hier gaat het om terugbetaling."
-    },
-    "hint": "Je krijgt geld weer omdat er te veel betaald is.",
-    "tense": "infinitive",
-    "wordOrder": "inversion",
-    "register": "neutraal"
-  },
-  {
-    "sentence": "Wanneer krijgen we de uitslag van het examen ______?",
-    "options": [
-      "terug",
-      "open",
       "op",
-      "los"
-    ],
-    "correct": 0,
-    "explanation": "'Terugkrijgen' = feedback of resultaten ontvangen na beoordeling. Een toets of uitslag krijg je terug.",
-    "wrongExplanations": {
-      "1": "'Openkrijgen' = iets open kunnen maken. Een uitslag krijg je niet open.",
-      "2": "'Opkrijgen' = iets helemaal eten, drinken of gebruiken. Dat past niet bij een examen.",
-      "3": "'Loskrijgen' = iets losmaken of informatie uit iemand krijgen. De vaste combinatie is de uitslag terugkrijgen."
-    },
-    "hint": "Na beoordeling ontvang je je resultaat.",
-    "tense": "infinitive",
-    "wordOrder": "bijzin",
-    "register": "neutraal"
-  },
-  {
-    "sentence": "Bij de conferentie kreeg iedereen een notitieboekje ______.",
-    "options": [
-      "mee",
-      "terug",
-      "open",
+      "door",
       "dicht"
     ],
     "correct": 0,
-    "explanation": "'Meekrijgen' = iets krijgen om mee te nemen. De deelnemers krijgen een notitieboekje mee naar huis.",
+    "explanation": "Geld terugkrijgen betekent dat je een bedrag dat je al hebt betaald weer ontvangt. Je had te veel betaald.",
     "wrongExplanations": {
-      "1": "'Terugkrijgen' = iets weer ontvangen. Ze hadden het notitieboekje niet eerder.",
-      "2": "'Openkrijgen' = iets open kunnen maken. Het boekje wordt niet geopend.",
-      "3": "'Dichtkrijgen' = iets kunnen sluiten. Dat past niet bij krijgen als cadeau."
+      "1": "Geld opkrijgen betekent dat je het helemaal uitgeeft. De winkel betaalt jou juist een bedrag.",
+      "2": "Je kunt een bedrag doorkrijgen als iemand je vertelt hoeveel iets kost. Hier wordt het geld echt gestort.",
+      "3": "Je kunt een portemonnee dichtkrijgen. Hier gaat het om een betaling op je rekening."
     },
-    "hint": "Je krijgt iets dat je mag meenemen.",
-    "tense": "infinitive",
-    "wordOrder": "inversion",
-    "register": "neutraal"
+    "hint": "Van wie was het geld voordat de winkel het ontving?",
+    "tense": "present",
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "Door de fout in de factuur krijg je vijftig euro ______."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "split",
+      "fixed": "krijgt",
+      "examples": {
+        "op": "Hij krijgt zijn zakgeld altijd snel *op*.",
+        "door": "De klant kreeg de prijs per mail *door*.",
+        "dicht": "Ik krijg mijn portemonnee niet *dicht*."
+      }
+    }
+  },
+  {
+    "sentence": "We hebben onze toetsen gisteren bij de docent ingeleverd. Wanneer krijgen we de nagekeken toetsen ___?",
+    "options": [
+      "terug",
+      "op",
+      "door",
+      "rond"
+    ],
+    "correct": 0,
+    "explanation": "Je krijgt een toets terug als de docent je het werk dat je eerder hebt ingeleverd weer geeft.",
+    "wrongExplanations": {
+      "1": "Je krijgt een taak op als je die nog moet doen. Deze toetsen zijn al gemaakt en nagekeken.",
+      "2": "Je kunt een cijfer doorkrijgen als iemand het je vertelt. Hier gaat het om de ingeleverde toetsen zelf.",
+      "3": "Je kunt een planning rondkrijgen. De leerlingen vragen wanneer ze hun werk weer in handen hebben."
+    },
+    "hint": "De toetsen waren eerst van de leerlingen en liggen nu bij de docent.",
+    "tense": "present",
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "Wanneer krijgen we de uitslag van het examen ______?"
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "split",
+      "fixed": "krijgen",
+      "examples": {
+        "op": "We kregen een extra opdracht *op*.",
+        "door": "We kregen onze cijfers telefonisch *door*.",
+        "rond": "We krijgen de planning vandaag *rond*."
+      }
+    }
+  },
+  {
+    "sentence": "Bij het vertrek kreeg iedere deelnemer een nieuw notitieboekje ___ als cadeau voor thuis.",
+    "options": [
+      "mee",
+      "terug",
+      "af",
+      "door"
+    ],
+    "correct": 0,
+    "explanation": "Iets meekrijgen betekent hier dat je het krijgt om het mee naar huis te nemen. Het boekje is een cadeau.",
+    "wrongExplanations": {
+      "1": "Je krijgt iets terug als je het eerder al had. Het boekje is een nieuw cadeau.",
+      "2": "Iets afkrijgen betekent dat je het afmaakt. De deelnemers hoeven het boekje niet zelf te maken.",
+      "3": "Je kunt een bericht doorkrijgen. Hier ontvangt iedereen een voorwerp voor thuis."
+    },
+    "hint": "De deelnemers vertrekken met iets wat ze bij aankomst nog niet hadden.",
+    "tense": "imperfectum",
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "Bij de conferentie kreeg iedereen een notitieboekje ______."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "split",
+      "fixed": "kreeg",
+      "examples": {
+        "terug": "Na de reparatie kreeg ik mijn telefoon *terug*.",
+        "af": "Ik krijg mijn verslag vandaag nog *af*.",
+        "door": "Ik kreeg de uitslag per telefoon *door*."
+      }
+    }
   },
   {
     "sentence": "Heb jij tijdens de uitleg ______ wat de docent bedoelde?",
@@ -457,7 +519,16 @@
     "hint": "Het gaat om of je de boodschap hebt opgevangen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "teruggekregen": "Ik heb mijn fiets na de reparatie *teruggekregen*.",
+        "opgekregen": "Ik heb mijn soep niet *opgekregen*.",
+        "dichtgekregen": "Ik heb de koffer eindelijk *dichtgekregen*."
+      }
+    }
   },
   {
     "sentence": "Van huis uit heeft ze veel respect voor ouderen ______.",
@@ -477,27 +548,49 @@
     "hint": "Denk aan iets dat je in je opvoeding leert.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "binnengekregen": "Ik heb je bericht net *binnengekregen*.",
+        "losgekregen": "Ik heb de schroef met een tang *losgekregen*.",
+        "opengekregen": "Ik heb het raam eindelijk *opengekregen*."
+      }
+    }
   },
   {
-    "sentence": "De assistent kreeg duidelijke instructies ______ voor de vergadering.",
+    "sentence": "De manager bedacht drie vragen voor de vergadering. Zijn assistent kreeg die vragen ___ om ze namens hem te stellen.",
     "options": [
       "mee",
       "terug",
-      "op",
-      "dicht"
+      "dicht",
+      "rond"
     ],
     "correct": 0,
-    "explanation": "'Meekrijgen' = instructies of informatie ontvangen om mee te nemen in je taak. De assistent krijgt uitleg mee.",
+    "explanation": "Iemand vragen meegeven betekent dat die persoon de vragen ergens anders moet stellen. De assistent krijgt ze mee van haar manager.",
     "wrongExplanations": {
-      "1": "'Terugkrijgen' = iets weer ontvangen. De instructies waren niet eerder van hem.",
-      "2": "'Opkrijgen' = iets helemaal opmaken. Instructies krijg je niet op.",
-      "3": "'Dichtkrijgen' = iets sluiten. Dat past niet bij instructies."
+      "1": "Vragen terugkrijgen suggereert dat de assistent ze eerder zelf had ingeleverd. De manager bedenkt ze hier.",
+      "2": "Je kunt een deur dichtkrijgen. Een vraag kun je niet op die manier sluiten.",
+      "3": "Je kunt een planning rondkrijgen als je alles geregeld hebt. Hier krijgt iemand een opdracht."
     },
-    "hint": "Je krijgt informatie mee om je taak goed te doen.",
-    "tense": "infinitive",
+    "hint": "De assistent moet de vragen van haar manager aan de groep voorleggen.",
+    "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De assistent kreeg duidelijke instructies ______ voor de vergadering."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "split",
+      "fixed": "kreeg",
+      "examples": {
+        "terug": "De docent kreeg de vragen van de leerling *terug*.",
+        "dicht": "Ik krijg de deur niet *dicht*.",
+        "rond": "We krijgen de planning vandaag *rond*."
+      }
+    }
   },
   {
     "sentence": "Ik kreeg maar de helft van het gesprek ______ door de slechte verbinding.",
@@ -517,7 +610,17 @@
     "hint": "De vraag is hoeveel je hebt kunnen horen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "split",
+      "fixed": "kreeg",
+      "examples": {
+        "terug": "Na de reparatie kreeg ik mijn telefoon *terug*.",
+        "open": "Ik kreeg het raam niet *open*.",
+        "rond": "We krijgen de planning vandaag *rond*."
+      }
+    }
   },
   {
     "sentence": "We hebben gisteren eindelijk de bevestiging van de gemeente ______.",
@@ -1020,24 +1123,37 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De nieuwe medewerker kreeg zijn laptop pas na een week ______.",
+    "sentence": "De laptop bleef eerst op kantoor. Pas na een week kreeg de nieuwe medewerker hem ___ naar huis.",
     "options": [
       "mee",
       "op",
-      "dicht",
-      "rond"
+      "rond",
+      "af"
     ],
     "correct": 0,
-    "explanation": "'Meekrijgen' = iets krijgen om mee te nemen of te gebruiken. De medewerker krijgt de laptop mee voor zijn werk.",
+    "explanation": "Een laptop meekrijgen betekent dat je hem mag meenemen wanneer je vertrekt. De medewerker mag er nu thuis mee werken.",
     "wrongExplanations": {
-      "1": "'Opkrijgen' = iets opmaken. Een laptop krijg je niet op.",
-      "2": "'Dichtkrijgen' = iets sluiten. De laptop krijgen is hier belangrijk, niet dichtdoen.",
-      "3": "'Rondkrijgen' = iets geregeld krijgen. De laptop zelf krijg je mee."
+      "1": "Iets opkrijgen kan betekenen dat je het helemaal opeet. Hier gaat het om een apparaat dat naar huis gaat.",
+      "2": "Je kunt de financiering van een laptop rondkrijgen. De laptop zelf wordt hier naar huis gebracht.",
+      "3": "Iets afkrijgen betekent dat je er klaar mee bent. Hier gaat het om toestemming om de laptop te vervoeren."
     },
-    "hint": "Hij ontvangt iets dat hij voor zijn werk mag gebruiken.",
-    "tense": "infinitive",
+    "hint": "Let op de bestemming van de laptop als de medewerker vertrekt.",
+    "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De nieuwe medewerker kreeg zijn laptop pas na een week ______."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "split",
+      "fixed": "kreeg",
+      "examples": {
+        "op": "Ik krijg mijn soep niet *op*.",
+        "rond": "We krijgen de financiering net *rond*.",
+        "af": "Ik krijg mijn verslag vandaag nog *af*."
+      }
+    }
   },
   {
     "sentence": "Door de drukte kreeg ik de nieuwsbrief pas laat ______.",
@@ -1160,24 +1276,37 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na drie herinneringen kregen we eindelijk antwoord ______ van de leverancier.",
+    "sentence": "We hadden onze camera aan de buren uitgeleend. Na drie herinneringen kregen we hem eindelijk ___.",
     "options": [
       "terug",
-      "open",
       "op",
-      "dicht"
+      "door",
+      "rond"
     ],
     "correct": 0,
-    "explanation": "'Antwoord terugkrijgen' = een reactie ontvangen nadat je iets hebt gevraagd. De leverancier reageerde pas na herinneringen.",
+    "explanation": "Iets wat je uitleent, krijg je terug als de ander het weer aan je geeft. De camera is nu weer bij ons.",
     "wrongExplanations": {
-      "1": "'Openkrijgen' = iets open maken. Een antwoord krijg je niet open.",
-      "2": "'Opkrijgen' = iets opmaken. Dat past niet bij een antwoord.",
-      "3": "'Dichtkrijgen' = iets sluiten. Je wilt juist een reactie."
+      "1": "Je kunt een opdracht opkrijgen. De camera is een uitgeleend voorwerp.",
+      "2": "Je kunt een bericht doorkrijgen. Hier gaat het om het apparaat zelf.",
+      "3": "Je kunt de financiering van een camera rondkrijgen. Hier gaat het om iets wat al van ons was."
     },
-    "hint": "Je hebt iets gevraagd en ontvangt later een reactie.",
-    "tense": "infinitive",
+    "hint": "De camera was van ons. De buren mochten hem tijdelijk gebruiken.",
+    "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na drie herinneringen kregen we eindelijk antwoord ______ van de leverancier."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "split",
+      "fixed": "kregen",
+      "examples": {
+        "op": "We kregen een extra opdracht *op*.",
+        "door": "Ik kreeg de uitslag per telefoon *door*.",
+        "rond": "We krijgen de financiering net *rond*."
+      }
+    }
   },
   {
     "sentence": "De stichting kreeg genoeg vrijwilligers ______ voor het festival.",
@@ -1240,24 +1369,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na de reparatie heeft ze haar fiets eindelijk ___.",
+    "sentence": "Mijn fiets stond een week bij de fietsenmaker. Na de reparatie heb ik mijn eigen fiets ___ en ben ik ermee naar huis gefietst.",
     "options": [
       "teruggekregen",
       "afgekregen",
       "doorgekregen",
-      "uitgekregen"
+      "opgekregen"
     ],
     "correct": 0,
-    "explanation": "'Terugkrijgen' = iets terug ontvangen nadat je het had afgegeven. Ze had de fiets naar de reparateur gebracht en nu teruggekregen.",
+    "explanation": "Je fiets terugkrijgen betekent dat je je eigen fiets weer in handen hebt. De reparatie is klaar.",
     "wrongExplanations": {
-      "1": "'Afkrijgen' = iets afronden. Ze rondt niets af — ze ontvangt haar fiets.",
-      "2": "'Doorkrijgen' = begrijpen. Fietsen begrijp je niet.",
-      "3": "'Uitkrijgen' = iets helemaal uitlezen of uitdoen. Dat past niet bij een fiets ophalen."
+      "1": "Iets afkrijgen betekent dat je het werk zelf hebt voltooid. De fietsenmaker deed de reparatie.",
+      "2": "Je kunt een bericht van de fietsenmaker doorkrijgen. Hier gaat het om de fiets zelf.",
+      "3": "Je kunt huiswerk opkrijgen. De fiets is iets wat je eerder hebt afgegeven."
     },
-    "hint": "De reparateur was klaar en ze kon haar fiets terugkrijgen.",
+    "hint": "De fiets was al van jou voordat hij naar de fietsenmaker ging.",
     "tense": "perfectum",
-    "wordOrder": "inversion",
-    "register": "neutraal"
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "Na de reparatie heeft ze haar fiets eindelijk ___."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "participle",
+      "examples": {
+        "afgekregen": "Ik heb mijn verslag net op tijd *afgekregen*.",
+        "doorgekregen": "Ik heb een bericht van de fietsenmaker *doorgekregen*.",
+        "opgekregen": "We hebben een extra opdracht *opgekregen*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft het dikke boek al in twee dagen ___.",
@@ -1280,24 +1421,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze vroeg of iedereen de boodschap had ___.",
+    "sentence": "Door het lawaai hoorde ik de omroepster bijna niet. Ik heb maar een paar woorden van haar bericht ___.",
     "options": [
       "meegekregen",
-      "doorgekregen",
       "afgekregen",
+      "opgekregen",
       "teruggekregen"
     ],
     "correct": 0,
-    "explanation": "'Meegekregen' = iets hebben ontvangen of begrepen. Ze vroeg of de boodschap bij iedereen was aangekomen.",
+    "explanation": "Iets meekrijgen betekent hier dat je het hoort en begrijpt. Door het lawaai hoorde ik maar een deel.",
     "wrongExplanations": {
-      "1": "'Doorkrijgen' = iets echt snappen. Meegekregen is het idiomatische woord voor een bericht ontvangen of begrijpen.",
-      "2": "'Afkrijgen' = iets afronden. Een boodschap rondt men niet af.",
-      "3": "'Terugkrijgen' = iets terug ontvangen. Dat past niet bij een boodschap begrijpen."
+      "1": "Je krijgt een taak af als je die voltooit. De luisteraar hoeft geen tekst af te maken.",
+      "2": "Je kunt woorden als huiswerk opkrijgen. Hier luister je naar een omroepbericht.",
+      "3": "Woorden terugkrijgen zou betekenen dat je ze eerder kwijt was. Hier hoor je voor het eerst een bericht."
     },
-    "hint": "Ze wilde weten of de boodschap bij iedereen was aangekomen.",
+    "hint": "Welk werkwoord past bij iets dat je tijdens het luisteren opvangt?",
     "tense": "perfectum",
-    "wordOrder": "bijzin",
-    "register": "neutraal"
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze vroeg of iedereen de boodschap had ___."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "afgekregen": "Ik heb mijn verslag net op tijd *afgekregen*.",
+        "opgekregen": "We hebben tien woorden als huiswerk *opgekregen*.",
+        "teruggekregen": "Ik heb mijn fiets na de reparatie *teruggekregen*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft de vergaderlink nooit ___ — haar e-mailadres was verkeerd ingevoerd.",
@@ -1360,44 +1513,68 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Hij heeft zijn borg na afloop van de huurperiode volledig ___.",
+    "sentence": "Hij had bij het begin van de huur € 900 borg betaald. Na de eindcontrole heeft hij de volledige borg van de verhuurder ___. Het geld staat weer op zijn rekening.",
     "options": [
       "teruggekregen",
-      "meegekregen",
+      "opgekregen",
       "doorgekregen",
-      "binnengekregen"
+      "rondgekregen"
     ],
     "correct": 0,
-    "explanation": "'Terugkrijgen' = iets dat je eerder hebt gegeven, terugontvangen. Hij heeft zijn borg terugontvangen.",
+    "explanation": "Borg terugkrijgen betekent dat de verhuurder het geld dat je eerder hebt betaald weer aan je geeft.",
     "wrongExplanations": {
-      "1": "'Meekrijgen' = iets meenemen of mee ontvangen. Borg wordt teruggekregen, niet meegekregen.",
-      "2": "'Doorkrijgen' = iets doorgestuurd ontvangen. Borg wordt teruggekregen, niet doorgekregen.",
-      "3": "'Binnenkrijgen' = iets naar binnen krijgen. Borg wordt teruggekregen, niet binnengekregen."
+      "1": "Een bedrag opkrijgen betekent dat je alles uitgeeft. De verhuurder betaalt hier juist geld aan de huurder.",
+      "2": "Een bedrag doorkrijgen betekent dat iemand je vertelt om hoeveel geld het gaat. Hier betaalt de verhuurder de borg uit.",
+      "3": "Een bedrag rondkrijgen kan betekenen dat je het geld bij elkaar krijgt. De huurder had deze borg al betaald."
     },
-    "hint": "Hij heeft zijn borg na de huur terugontvangen.",
+    "hint": "Hij betaalde de borg zelf toen hij de woning ging huren.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij heeft zijn borg na afloop van de huurperiode volledig ___."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "participle",
+      "examples": {
+        "opgekregen": "Hij heeft zijn vakantiegeld in één week *opgekregen*.",
+        "doorgekregen": "Ik heb het bedrag telefonisch *doorgekregen*.",
+        "rondgekregen": "We hebben de financiering *rondgekregen*."
+      }
+    }
   },
   {
-    "sentence": "Ze heeft na het consult een recept van de huisarts ___.",
+    "sentence": "De huisarts schreef een nieuw recept voor me uit. Ik heb het in een envelop ___.",
     "options": [
       "meegekregen",
       "teruggekregen",
-      "doorgekregen",
-      "binnengekregen"
+      "afgekregen",
+      "opgekregen"
     ],
     "correct": 0,
-    "explanation": "'Meekrijgen' = iets ontvangen om mee te nemen. Ze heeft het recept ontvangen om mee te nemen naar de apotheek.",
+    "explanation": "Je krijgt iets mee als iemand het je bij vertrek geeft. Het recept gaat met jou naar de apotheek.",
     "wrongExplanations": {
-      "1": "'Terugkrijgen' = iets eerder gegeven terug ontvangen. Het recept is meegekregen, niet teruggekregen.",
-      "2": "'Doorkrijgen' = iets doorgestuurd ontvangen. Het recept is meegekregen, niet doorgekregen.",
-      "3": "'Binnenkrijgen' = iets naar binnen krijgen. Het recept is meegekregen, niet binnengekregen."
+      "1": "Je krijgt terug wat je eerder hebt afgegeven. De huisarts geeft je hier een nieuw recept.",
+      "2": "Je krijgt iets af als je het afmaakt. De huisarts heeft het recept al geschreven.",
+      "3": "Je kunt een opdracht opkrijgen. Hier gaat het om een papieren document dat je in handen krijgt."
     },
-    "hint": "Ze heeft het recept van de dokter gekregen om mee te nemen naar de apotheek.",
+    "hint": "De huisarts blijft in de praktijk. Jij vertrekt met de envelop.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft na het consult een recept van de huisarts ___."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "teruggekregen": "Ik heb mijn paspoort bij de balie *teruggekregen*.",
+        "afgekregen": "Ik heb mijn verslag net op tijd *afgekregen*.",
+        "opgekregen": "We hebben een extra opdracht *opgekregen*."
+      }
+    }
   },
   {
     "sentence": "Na urenlang vergaderen heeft de coalitie eindelijk een akkoord ___.",
@@ -1540,24 +1717,36 @@
     "register": "formeel"
   },
   {
-    "sentence": "De kinderen vertelden dat ze van school geen informatie over de uitstap ___ hadden.",
+    "sentence": "De school had voor elk kind een lunchpakket gemaakt. Alle kinderen hebben bij vertrek zo’n pakket ___ voor de busreis.",
     "options": [
       "meegekregen",
       "teruggekregen",
       "doorgekregen",
-      "binnengekregen"
+      "afgekregen"
     ],
     "correct": 0,
-    "explanation": "'Meekrijgen' = iets ontvangen om mee te nemen of mee te krijgen. De kinderen hadden geen informatie meegekregen.",
+    "explanation": "De kinderen krijgen een lunchpakket mee zodat ze onderweg kunnen eten. De school geeft het aan hen als ze vertrekken.",
     "wrongExplanations": {
-      "1": "'Terugkrijgen' = iets eerder gegeven terug ontvangen. Ze hadden niets meegekregen, niet teruggekregen.",
-      "2": "'Doorkrijgen' = iets doorgestuurd ontvangen. Ze hadden niets meegekregen, niet doorgekregen.",
-      "3": "'Binnenkrijgen' = iets naar binnen krijgen. Ze hadden niets meegekregen, niet binnengekregen."
+      "1": "De kinderen hadden de pakketten niet zelf ingeleverd. De school deelt ze voor het eerst uit.",
+      "2": "Je kunt de vertrektijd doorkrijgen. Een lunchpakket is een voorwerp en geen bericht.",
+      "3": "Een pakket afkrijgen zou betekenen dat de kinderen het zelf hebben klaargemaakt. De school deed dat."
     },
-    "hint": "De kinderen hadden van school geen informatie ontvangen over de uitstap.",
-    "tense": "imperfectum",
-    "wordOrder": "bijzin",
-    "register": "neutraal"
+    "hint": "Wie heeft de lunch gemaakt en wie neemt die de bus in?",
+    "tense": "perfectum",
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "De kinderen vertelden dat ze van school geen informatie over de uitstap ___ hadden."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "teruggekregen": "Ik heb mijn fiets na de reparatie *teruggekregen*.",
+        "doorgekregen": "Ik heb de vertrektijd per mail *doorgekregen*.",
+        "afgekregen": "De kinderen hebben hun werkstuk *afgekregen*."
+      }
+    }
   },
   {
     "sentence": "Na maanden onderhandelen had het bestuur het nieuwe financieringsplan eindelijk ___.",
@@ -1580,23 +1769,36 @@
     "register": "formeel"
   },
   {
-    "sentence": "Ze klaagde bij de manager en kreeg haar geld meteen ___.",
+    "sentence": "Ze bracht de kapotte waterkoker naar de winkel. De manager maakte de aankoop ongedaan en ze kreeg haar geld ___.",
     "options": [
       "terug",
-      "mee",
+      "op",
       "door",
       "open"
     ],
     "correct": 0,
-    "explanation": "'Terugkrijgen' = iets dat je eerder had terug ontvangen. Ze heeft haar geld terugontvangen.",
+    "explanation": "Je geld terugkrijgen betekent dat de winkel je het aankoopbedrag weer geeft. De koop is ongedaan gemaakt.",
     "wrongExplanations": {
-      "1": "'Meekrijgen' = iets meenemen of ontvangen. Ze heeft haar geld teruggekregen, niet meegekregen.",
-      "2": "'Doorkrijgen' = iets doorgestuurd ontvangen. Ze heeft haar geld teruggekregen, niet doorgekregen.",
-      "3": "'Openkrijgen' = iets open weten te krijgen. Geld wordt teruggekregen, niet opengekregen."
+      "1": "Geld opkrijgen betekent dat je alles uitgeeft. Hier ontvangt de klant geld.",
+      "2": "Je kunt een prijs doorkrijgen als iemand die noemt. Hier betaalt de winkel het bedrag aan de klant.",
+      "3": "Je kunt een verpakking openkrijgen. De zin gaat over het geld dat de winkel betaalt."
     },
-    "hint": "Na haar klacht gaf de manager haar geld meteen terug.",
+    "hint": "Ze leverde het product in en de winkel maakte de betaling ongedaan.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze klaagde bij de manager en kreeg haar geld meteen ___."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "split",
+      "fixed": "kreeg",
+      "examples": {
+        "op": "Hij krijgt zijn zakgeld altijd snel *op*.",
+        "door": "De klant kreeg de prijs per mail *door*.",
+        "open": "Ze kreeg de verpakking niet *open*."
+      }
+    }
   }
 ]

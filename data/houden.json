@@ -440,24 +440,27 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze doet haar best om het werk en privé strikt ___.",
+    "sentence": "Ze doet haar best om werk en privé strikt ___.",
     "options": [
-      "buiten te houden",
+      "gescheiden te houden",
       "vast te houden",
       "bij te houden",
       "aan te houden"
     ],
     "correct": 0,
-    "explanation": "'Buitenhouden' = niet binnenlaten. Ze probeert werk en privé gescheiden te houden.",
+    "explanation": "Werk en privé gescheiden houden betekent dat je ze niet door elkaar laat lopen.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Ze houdt werk buiten het privéleven, ze houdt het niet vast.",
-      "2": "'Bijhouden' = bijhouden (tempo, administratie). Ze houdt werk buiten privé, ze houdt het niet bij.",
-      "3": "'Aanhouden' = doorgaan. Ze houdt werk buiten privé, ze houdt het niet aan."
+      "1": "Vasthouden betekent dat je iets niet loslaat. Het zegt niets over de grens tussen werk en privé.",
+      "2": "Bijhouden betekent bijvoorbeeld dat je iets regelmatig noteert. Ze wil geen lijst maken.",
+      "3": "Je kunt een vast ritme aanhouden. Hier gaat het om de grens tussen twee delen van haar leven."
     },
-    "hint": "Ze probeert werk en privéleven gescheiden te houden.",
+    "hint": "Ze wil na werktijd alle aandacht voor haar privéleven hebben.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze doet haar best om het werk en privé strikt ___."
+    ]
   },
   {
     "sentence": "Hij lijkt informatie over de deal ___ — we weten niets.",
@@ -1000,64 +1003,70 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Zelfs toen iedereen van mening veranderde, ___ zij haar standpunt ___.",
+    "sentence": "Zelfs toen iedereen van mening veranderde, ___ zij ___ aan haar standpunt.",
     "options": [
-      "vast",
-      "bij",
-      "achter",
-      "tegen"
+      "hield … vast",
+      "hield … bij",
+      "hield … tegen",
+      "hield … over"
     ],
     "correct": 0,
-    "explanation": "'Vasthouden' (hield vast) = trouw blijven aan. Zij bleef bij haar standpunt ondanks de druk.",
+    "explanation": "Vasthouden aan een standpunt betekent dat je bij je mening blijft. In de verleden tijd zeg je: ze hield vast aan haar standpunt.",
     "wrongExplanations": {
-      "1": "'Bijhouden' = bijhouden. Ze hield vast aan haar standpunt, ze hield het niet bij.",
-      "2": "'Achterhouden' = verborgen houden. Ze hield haar standpunt vast, ze hield het niet achter.",
-      "3": "'Tegenhouden' = stoppen. Ze hield haar standpunt vast, ze hield niets tegen."
+      "1": "Bijhouden betekent bijvoorbeeld dat je veranderingen noteert. Het gaat hier om trouw blijven aan je mening.",
+      "2": "Tegenhouden betekent dat je iets stopt. Zij probeert niemand te stoppen.",
+      "3": "Iets overhouden aan een gebeurtenis betekent dat je er iets aan ontleent. Zij blijft bij haar eerdere mening."
     },
-    "hint": "Zij bleef bij haar standpunt ook toen iedereen van mening veranderde.",
+    "hint": "De anderen veranderden van mening. Zij bleef bij haar besluit.",
     "tense": "imperfectum",
-    "wordOrder": "bijzin",
-    "register": "neutraal"
+    "wordOrder": "inversion",
+    "register": "neutraal",
+    "previousSentences": [
+      "Zelfs toen iedereen van mening veranderde, ___ zij haar standpunt ___."
+    ]
   },
   {
     "sentence": "De gemeente wil het oude gebouw goed ___ zodat het er over tien jaar nog staat.",
     "options": [
       "onderhouden",
-      "onderhouden",
-      "bijhouden",
+      "vasthouden",
+      "tegenhouden",
       "ophouden"
     ],
     "correct": 0,
-    "explanation": "'Onderhouden' (onderhóuden, onscheidbaar, accent op -houden) = in goede staat houden via regelmatig werk. Onscheidbaar: geen splitsing.",
+    "explanation": "Een gebouw onderhouden betekent dat je het in goede staat houdt, bijvoorbeeld door het dak te repareren.",
     "wrongExplanations": {
-      "1": "Identieke spelling, maar de scheidbare variant (ónderhouden = iemand financieel ondersteunen) past hier niet — het gaat om een gebouw in goede staat houden.",
-      "2": "'Bijhouden' = up-to-date houden of gelijke tred houden. Past niet bij onderhoud van een gebouw.",
-      "3": "'Ophouden' = stoppen. Past niet."
+      "1": "Vasthouden betekent iets niet loslaten. Een gebouw heeft hier reparaties nodig.",
+      "2": "Tegenhouden betekent zorgen dat iets niet verdergaat. Hier wil de gemeente het gebouw in goede staat houden.",
+      "3": "Ophouden betekent onder meer stoppen. Het gaat juist om werk dat de gemeente blijft doen."
     },
-    "hint": "Een gebouw in goede staat houden door regelmatig werk — welke vorm?",
+    "hint": "De gemeente wil schade voorkomen door regelmatig reparaties uit te voeren.",
     "tense": "infinitive",
     "wordOrder": "standard",
     "register": "neutraal"
   },
   {
-    "sentence": "Hij ___ zijn hele familie financieel ___ nadat zijn vader overleed.",
+    "sentence": "Nadat zijn vader overleed, ___ hij zijn hele familie financieel.",
     "options": [
-      "hield … onder",
-      "onderhield … —",
-      "hield … bij",
-      "hield … op"
+      "onderhield",
+      "behield",
+      "onthield",
+      "hield"
     ],
     "correct": 0,
-    "explanation": "'Onderhouden' als scheidbaar (ónder­houden, accent op ónder-) = financieel verzorgen. 'Hield onder' → scheidbaar, gesplitst.",
+    "explanation": "Je familie onderhouden betekent dat je de kosten van het dagelijks leven betaalt. Je schrijft het werkwoord als één woord: hij onderhield zijn familie.",
     "wrongExplanations": {
-      "1": "'Onderhield' is de onscheidbare imperfectumsvorm (onderhóuden = in staat houden). Hier gaat het om financiële verzorging van mensen.",
-      "2": "'Bijhouden' = bijbenen. Past niet.",
-      "3": "'Ophouden' = stoppen. Past niet."
+      "1": "Behouden betekent dat je iets niet verliest. Het gaat om het betalen van de kosten.",
+      "2": "Iets onthouden betekent dat je het niet vergeet. De zin gaat over geld verdienen voor anderen.",
+      "3": "Je kunt van je gezin houden. Dan gebruik je van en gaat het over liefde, niet over geld."
     },
-    "hint": "Hij zorgde financieel voor zijn hele familie — scheidbaar of onscheidbaar?",
+    "hint": "Hij betaalde de huur en de boodschappen voor zijn familie. Welk werkwoord past daarbij?",
     "tense": "imperfectum",
-    "wordOrder": "standard",
-    "register": "neutraal"
+    "wordOrder": "inversion",
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij ___ zijn hele familie financieel ___ nadat zijn vader overleed."
+    ]
   },
   {
     "sentence": "Hou ___ even! Ik moet je iets vertellen.",

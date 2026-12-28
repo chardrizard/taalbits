@@ -17,27 +17,48 @@
     "hint": "Je zoekt overal en heel grondig naar iets dat kwijt is.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "bezocht": "We hebben gisteren het museum *bezocht*.",
+        "opgezocht": "Ik heb het adres online *opgezocht*.",
+        "verzocht": "We hebben de buren *verzocht* om te helpen."
+      }
+    }
   },
   {
-    "sentence": "De politie heeft het hele bos ______.",
+    "sentence": "De politie heeft het hele bos ___ naar het vermiste kind. De agenten keken achter elke boom.",
     "options": [
       "afgezocht",
-      "onderzocht",
-      "bezocht",
-      "uitgezocht"
+      "opgezocht",
+      "uitgezocht",
+      "verzocht"
     ],
     "correct": 0,
-    "explanation": "'Afzoeken' = een gebied systematisch doorzoeken. Een bos afzoeken betekent dat je overal zoekt naar iemand of iets.",
+    "explanation": "Een gebied afzoeken betekent dat je op alle plekken in dat gebied kijkt. De agenten zoeken overal naar het kind.",
     "wrongExplanations": {
-      "1": "'Onderzoeken' = iets analyseren of medisch/wetenschappelijk bekijken. Hier gaat het vooral om zoeken in een gebied.",
-      "2": "'Bezoeken' = naar een plek gaan voor een bezoek. De politie bezoekt het bos niet als toerist.",
-      "3": "'Uitzoeken' = iets uitvinden of regelen. Hier zoeken ze fysiek in het bos."
+      "1": "Een bos opzoeken kan betekenen dat je erheen gaat. Hier zoeken de agenten in het bos naar iemand.",
+      "2": "Een bos uitzoeken betekent dat je een bos kiest. De agenten weten al waar ze moeten zoeken.",
+      "3": "Iemand iets verzoeken betekent dat je iemand iets vraagt. Het bos is een zoekgebied."
     },
-    "hint": "Het bos is het gebied waar overal gezocht wordt.",
+    "hint": "Het bos is de plek waar de agenten zoeken. Het kind is wat ze willen vinden.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De politie heeft het hele bos ______."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "opgezocht": "We hebben de rust van het bos *opgezocht*.",
+        "uitgezocht": "We hebben een bos *uitgezocht* voor onze wandeling.",
+        "verzocht": "We hebben de buren *verzocht* om te helpen."
+      }
+    }
   },
   {
     "sentence": "We hebben de hele kamer ______ naar mijn sleutels.",
@@ -57,27 +78,48 @@
     "hint": "Je zoekt in elke hoek van de kamer.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "opgezocht": "Ik heb het adres online *opgezocht*.",
+        "verzocht": "We hebben de buren *verzocht* om te helpen.",
+        "bezocht": "We hebben gisteren het museum *bezocht*."
+      }
+    }
   },
   {
-    "sentence": "Na uren zoeken hadden ze de buurt helemaal ______.",
+    "sentence": "We hebben de hele buurt ___ naar onze hond, van de speeltuin tot de laatste steeg.",
     "options": [
       "afgezocht",
-      "doorgezocht",
-      "onderzocht",
-      "uitgezocht"
+      "uitgezocht",
+      "opgezocht",
+      "verzocht"
     ],
     "correct": 0,
-    "explanation": "'Afzoeken' = een gebied helemaal nalopen om iets te vinden. De buurt is hier het gebied waar ze overal hebben gezocht.",
+    "explanation": "Een buurt afzoeken betekent dat je overal in de buurt zoekt. De speeltuin en de steeg laten zien hoe grondig dat gebeurde.",
     "wrongExplanations": {
-      "1": "'Doorzoeken' = grondig zoeken in iets, zoals een huis, tas of bagage. Bij een hele buurt past 'afzoeken' natuurlijker.",
-      "2": "'Onderzoeken' = analyseren of medisch/wetenschappelijk bestuderen. Hier gaat het om zoeken in een gebied.",
-      "3": "'Uitzoeken' = iets uitvinden of een keuze maken. Hier zoeken ze fysiek."
+      "1": "Een buurt uitzoeken betekent dat je een buurt kiest, bijvoorbeeld om te wonen. Hier zoek je een hond.",
+      "2": "Je kunt een buurt opzoeken op een kaart. Hier loop je er rond om je hond te vinden.",
+      "3": "Je kunt buurtbewoners verzoeken om te helpen. Hier staat de buurt zelf als zoekgebied in de zin."
     },
-    "hint": "Denk aan een heel gebied systematisch doorzoeken.",
-    "tense": "imperfectum",
-    "wordOrder": "inversion",
-    "register": "neutraal"
+    "hint": "De hond is zoek. De buurt is het gebied waar je kijkt.",
+    "tense": "perfectum",
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "Na uren zoeken hadden ze de buurt helemaal ______."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "uitgezocht": "We hebben een rustige buurt *uitgezocht* om in te wonen.",
+        "opgezocht": "Ik heb de buurt op de kaart *opgezocht*.",
+        "verzocht": "We hebben de buren *verzocht* om te helpen."
+      }
+    }
   },
   {
     "sentence": "Welke steden in Europa heb je al ______?",
@@ -697,7 +739,16 @@
     "hint": "Je gaat veel plekken langs omdat je iets zoekt.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "bezocht": "We hebben gisteren het museum *bezocht*.",
+        "opgezocht": "Ik heb het adres online *opgezocht*.",
+        "onderzocht": "De politie heeft de oorzaak van de brand *onderzocht*."
+      }
+    }
   },
   {
     "sentence": "De manager heeft ons ______ om morgen thuis te werken.",
@@ -857,7 +908,16 @@
     "hint": "Een heel gebied wordt systematisch gecontroleerd.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "bezocht": "We hebben gisteren het museum *bezocht*.",
+        "opgezocht": "Ik heb het adres online *opgezocht*.",
+        "verzocht": "We hebben de buren *verzocht* om te helpen."
+      }
+    }
   },
   {
     "sentence": "We moeten nog ______ wie de sleutel heeft meegenomen.",
@@ -1060,24 +1120,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze heeft alle kamers ______, maar haar paspoort lag in haar jas.",
+    "sentence": "Ze heeft alle kamers van het hotel ___ naar haar paspoort. Uiteindelijk vond ze het in haar jaszak.",
     "options": [
       "afgezocht",
-      "bezocht",
+      "opgezocht",
       "verzocht",
-      "onderzocht"
+      "uitgezocht"
     ],
     "correct": 0,
-    "explanation": "'Afzoeken' = overal in een plek zoeken naar iets. Ze zoekt in alle kamers naar haar paspoort.",
+    "explanation": "Kamers afzoeken betekent dat je in alle hoeken kijkt om iets te vinden. Ze was haar paspoort kwijt.",
     "wrongExplanations": {
-      "1": "'Bezoeken' = ergens langsgaan. Ze bezoekt de kamers niet als gast.",
-      "2": "'Verzoeken' = beleefd vragen. Kamers worden niet verzocht.",
-      "3": "'Onderzoeken' = analyseren. Ze zoekt vooral naar een verloren voorwerp."
+      "1": "Je kunt een kamernummer opzoeken in een lijst. Hier kijkt ze in de kamers zelf.",
+      "2": "Je kunt iemand verzoeken om iets te doen. Aan kamers kun je geen verzoek richten.",
+      "3": "Kamers uitzoeken betekent dat je kiest welke kamers je wilt. Ze wil haar paspoort vinden."
     },
-    "hint": "Ze zoekt overal naar iets dat kwijt is.",
+    "hint": "De kamers zijn de plekken waar ze zoekt. Het paspoort is het voorwerp dat ze mist.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft alle kamers ______, maar haar paspoort lag in haar jas."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "opgezocht": "Ik heb het kamernummer in de lijst *opgezocht*.",
+        "verzocht": "We hebben de buren *verzocht* om te helpen.",
+        "uitgezocht": "We hebben de mooiste kamers *uitgezocht*."
+      }
+    }
   },
   {
     "sentence": "Voor mijn scriptie heb ik veel artikelen over taalverwerving ______.",
@@ -1177,7 +1249,16 @@
     "hint": "Ze zoeken in elk deel van de tuin.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "bezocht": "We hebben gisteren het museum *bezocht*.",
+        "opgezocht": "Ik heb het adres online *opgezocht*.",
+        "uitgezocht": "Ze heeft een mooie jurk *uitgezocht*."
+      }
+    }
   },
   {
     "sentence": "Ik moet nog ______ welke documenten ik voor de aanvraag nodig heb.",
@@ -1201,7 +1282,12 @@
   },
   {
     "sentence": "De wetenschappers hebben het effect jarenlang ___.",
-    "options": ["onderzocht", "opgezocht", "doorzocht", "bezocht"],
+    "options": [
+      "onderzocht",
+      "opgezocht",
+      "doorzocht",
+      "bezocht"
+    ],
     "correct": 0,
     "explanation": "'Onderzoeken' = wetenschappelijk bestuderen. De wetenschappers hebben het effect jarenlang bestudeerd.",
     "wrongExplanations": {
@@ -1216,7 +1302,12 @@
   },
   {
     "sentence": "Ze meldde dat ze al had ___ welke trein het snelst was.",
-    "options": ["uitgezocht", "onderzocht", "doorzocht", "opgezocht"],
+    "options": [
+      "uitgezocht",
+      "onderzocht",
+      "doorzocht",
+      "opgezocht"
+    ],
     "correct": 0,
     "explanation": "'Uitzoeken' = iets uitpluizen of zelf nagaan. Ze had al zelf nagegaan welke trein de beste optie was.",
     "wrongExplanations": {
@@ -1231,7 +1322,12 @@
   },
   {
     "sentence": "Vorig jaar heeft ze drie musea in Parijs ___.",
-    "options": ["bezocht", "onderzocht", "doorzocht", "opgezocht"],
+    "options": [
+      "bezocht",
+      "onderzocht",
+      "doorzocht",
+      "opgezocht"
+    ],
     "correct": 0,
     "explanation": "'Bezoeken' = ergens naartoe gaan. Ze is naar drie musea in Parijs geweest.",
     "wrongExplanations": {
@@ -1246,7 +1342,12 @@
   },
   {
     "sentence": "De politie heeft de woning grondig ___.",
-    "options": ["doorzocht", "onderzocht", "bezocht", "opgezocht"],
+    "options": [
+      "doorzocht",
+      "onderzocht",
+      "bezocht",
+      "opgezocht"
+    ],
     "correct": 0,
     "explanation": "'Doorzoeken' = een plek volledig en grondig doorzoeken. De politie heeft de woning volledig doorzocht.",
     "wrongExplanations": {
@@ -1261,7 +1362,12 @@
   },
   {
     "sentence": "Ze heeft het telefoonnummer in het telefoonboek ___.",
-    "options": ["opgezocht", "doorzocht", "onderzocht", "bezocht"],
+    "options": [
+      "opgezocht",
+      "doorzocht",
+      "onderzocht",
+      "bezocht"
+    ],
     "correct": 0,
     "explanation": "'Opzoeken' = iets in een bron of register nakijken. Ze heeft het nummer gevonden in het telefoonboek.",
     "wrongExplanations": {

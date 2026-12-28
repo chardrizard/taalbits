@@ -557,7 +557,16 @@
     "hint": "Een instructeur laat de juiste manier zien.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "participle",
+      "examples": {
+        "meegedaan": "We hebben aan de wedstrijd *meegedaan*.",
+        "overgedaan": "Ik heb de oefening *overgedaan*.",
+        "afgedaan": "Hij heeft zijn horloge *afgedaan*."
+      }
+    }
   },
   {
     "sentence": "Kun je nog één keer ______ hoe ik deze knop gebruik?",
@@ -580,24 +589,37 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De docent deed de uitspraak langzaam ______.",
+    "sentence": "De docent deed de nieuwe klank eerst langzaam ___. Daarna probeerden de leerlingen hem precies zo uit te spreken.",
     "options": [
       "voor",
-      "over",
       "mee",
-      "uit"
+      "af",
+      "aan"
     ],
     "correct": 0,
-    "explanation": "'Voordoen' = iets als voorbeeld laten horen of zien. De docent zegt de uitspraak langzaam voor.",
+    "explanation": "Een klank voordoen betekent dat je laat horen hoe die klinkt. De leerlingen volgen het voorbeeld van de docent.",
     "wrongExplanations": {
-      "1": "'Overdoen' = opnieuw doen. De docent geeft hier een voorbeeld.",
-      "2": "'Meedoen' = deelnemen. Dat past niet bij uitspraak uitleggen.",
-      "3": "'Uitdoen' = kleding uittrekken of iets uitzetten. Dat past niet bij spreken."
+      "1": "Meedoen betekent dat je samen met de anderen deelneemt. De docent begint hier alleen.",
+      "2": "Iets afdoen kan betekenen dat je iets verwijdert. Hier laat de docent een klank horen.",
+      "3": "Je kunt een apparaat aandoen om het aan te zetten. Hier geeft de docent zelf het voorbeeld."
     },
-    "hint": "De docent geeft een voorbeeld dat je kunt nadoen.",
-    "tense": "infinitive",
+    "hint": "Wie geeft het voorbeeld en wie probeert het daarna zelf?",
+    "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De docent deed de uitspraak langzaam ______."
+    ],
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "split",
+      "fixed": "deed",
+      "examples": {
+        "mee": "De hele klas doet *mee*.",
+        "af": "Ik doe mijn horloge *af*.",
+        "aan": "Ik doe de lamp *aan*."
+      }
+    }
   },
   {
     "sentence": "Ik heb in het ziekenhuis veel tijd ______ met wachten.",
@@ -677,7 +699,27 @@
     "hint": "Hij doet alsof hij een andere persoon is.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "split",
+      "fixed": "deed",
+      "anchors": [
+        {
+          "text": "zich",
+          "at": 9
+        },
+        {
+          "text": "als",
+          "at": 21
+        }
+      ],
+      "examples": {
+        "mee": "De hele klas doet *mee*.",
+        "over": "Ik doe de oefening *over*.",
+        "af": "Ik doe mijn horloge *af*."
+      }
+    }
   },
   {
     "sentence": "De oplichter had zich via de telefoon ______ als bankmedewerker.",
@@ -697,7 +739,26 @@
     "hint": "Een oplichter gebruikt een valse identiteit.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "zich",
+          "at": 17
+        },
+        {
+          "text": "als",
+          "at": 45
+        }
+      ],
+      "examples": {
+        "meegedaan": "We hebben aan de wedstrijd *meegedaan*.",
+        "overgedaan": "Ik heb de oefening *overgedaan*.",
+        "uitgedaan": "Ze heeft haar jas *uitgedaan*."
+      }
+    }
   },
   {
     "sentence": "Ze deed zich ______ als expert, maar ze wist er weinig van.",
@@ -717,7 +778,27 @@
     "hint": "Ze speelt een rol die niet klopt.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "split",
+      "fixed": "deed",
+      "anchors": [
+        {
+          "text": "zich",
+          "at": 8
+        },
+        {
+          "text": "als",
+          "at": 20
+        }
+      ],
+      "examples": {
+        "om": "Ik doe mijn sjaal *om*.",
+        "op": "Ze doet haar pet *op*.",
+        "uit": "Hij doet het licht *uit*."
+      }
+    }
   },
   {
     "sentence": "______ wat hij ervan vindt.",
@@ -1123,18 +1204,18 @@
     "sentence": "Zijn gedrag doet me denken ______ mijn oude buurman.",
     "options": [
       "aan",
-      "mee",
+      "met",
       "voor",
       "uit"
     ],
     "correct": 0,
-    "explanation": "'Doen denken aan' = iemand of iets herinneren aan iets anders. Zijn gedrag lijkt op dat van je oude buurman.",
+    "explanation": "Iemand aan iets doen denken betekent dat je een herinnering oproept. Zijn gedrag herinnert me aan mijn oude buurman.",
     "wrongExplanations": {
-      "1": "'Meedoen' = deelnemen. Denken mee is hier geen vaste combinatie.",
-      "2": "'Voordoen' = demonstreren. Hij demonstreert je buurman niet.",
-      "3": "'Uitdoen' = uitzetten of uittrekken. Dat past niet bij herinnering."
+      "1": "Je denkt met iemand mee als je samen naar een oplossing zoekt. Hier gaat het om een herinnering.",
+      "2": "Voor iemand denken betekent dat je invult wat die persoon denkt. Hier herinner je je iemand.",
+      "3": "Je kunt een plan uitdenken. Hier roept het gedrag een herinnering op."
     },
-    "hint": "Iets roept een herinnering of vergelijking op.",
+    "hint": "Welk voorzetsel hoort bij denken als er een herinnering bovenkomt?",
     "tense": "infinitive",
     "wordOrder": "standard",
     "register": "neutraal"
@@ -1240,24 +1321,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De instructeur heeft de oefening twee keer ___.",
+    "sentence": "De instructeur heeft de nieuwe oefening stap voor stap ___. De cursisten keken eerst toe om te zien hoe het moest.",
     "options": [
       "voorgedaan",
       "meegedaan",
-      "nagedaan",
-      "overgedaan"
+      "afgedaan",
+      "opgedaan"
     ],
     "correct": 0,
-    "explanation": "'Voordoen' = iets demonstreren zodat anderen het kunnen zien. De instructeur toonde de oefening.",
+    "explanation": "Een oefening voordoen betekent dat je laat zien hoe iemand die moet uitvoeren. De cursisten kijken eerst naar de instructeur.",
     "wrongExplanations": {
-      "1": "'Meedoen' = participeren. De instructeur deed niet mee — hij demonstreerde.",
-      "2": "'Nadoen' = imiteren. Nadoen doe je nádat iemand het heeft voorgedaan.",
-      "3": "'Overdoen' = opnieuw doen. Twee keer voordoen is niet hetzelfde als overdoen."
+      "1": "Meedoen betekent samen met anderen deelnemen. De groep kijkt eerst alleen toe.",
+      "2": "Je kunt een oefening afdoen als te makkelijk. Hier laat de instructeur zien hoe de oefening werkt.",
+      "3": "Je kunt ervaring opdoen door te oefenen. De instructeur laat hier een beweging zien."
     },
-    "hint": "De instructeur demonstreerde de beweging.",
+    "hint": "De instructeur geeft het voorbeeld voordat de groep aan de beurt is.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De instructeur heeft de oefening twee keer ___."
+    ],
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "participle",
+      "examples": {
+        "meegedaan": "We hebben aan de wedstrijd *meegedaan*.",
+        "afgedaan": "Hij heeft de oefening als te makkelijk *afgedaan*.",
+        "opgedaan": "Ik heb tijdens mijn stage veel ervaring *opgedaan*."
+      }
+    }
   },
   {
     "sentence": "Hij zei dat hij nooit eerder aan zo'n toernooi had ___.",
@@ -1380,24 +1473,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De instructeur heeft de zwembeweging rustig ___ voor de beginners.",
+    "sentence": "De beginners stonden aan de rand van het zwembad en keken toe. De zwemleraar heeft de armslag langzaam ___ zodat ze die konden nadoen.",
     "options": [
       "voorgedaan",
       "meegedaan",
-      "nagedaan",
-      "opgedaan"
+      "opgedaan",
+      "aangedaan"
     ],
     "correct": 0,
-    "explanation": "'Voordoen' = iets demonstreren zodat anderen het kunnen nadoen. De instructeur heeft de beweging laten zien.",
+    "explanation": "De leraar doet de armslag voor door zelf te laten zien hoe die gaat. Daarna zijn de beginners aan de beurt.",
     "wrongExplanations": {
-      "1": "'Meedoen' = deelnemen. De instructeur deed voor; hij deed niet mee met de beginners.",
-      "2": "'Nadoen' = imiteren. De instructeur deed voor; de beginners deden het daarna na.",
-      "3": "'Opdoen' = ervaring verwerven. Een beweging doe je voor, niet op."
+      "1": "Meedoen betekent dat je samen met anderen oefent. De beginners kijken nog toe.",
+      "2": "Door te oefenen kun je ervaring opdoen. De leraar laat hier een techniek zien.",
+      "3": "Je kunt een badjas aandoen. Een armslag is een beweging en geen kledingstuk."
     },
-    "hint": "De instructeur heeft de beweging laten zien zodat de beginners het konden nadoen.",
+    "hint": "Let op wie in het water is en wie alleen kijkt.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De instructeur heeft de zwembeweging rustig ___ voor de beginners."
+    ],
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "participle",
+      "examples": {
+        "meegedaan": "We hebben aan de wedstrijd *meegedaan*.",
+        "opgedaan": "Ik heb tijdens mijn stage veel ervaring *opgedaan*.",
+        "aangedaan": "Ze heeft haar badjas *aangedaan*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft al haar oude kleding na de verhuizing ___.",
@@ -1537,7 +1642,16 @@
     "hint": "De beweging is eerst gedemonstreerd voordat de leerlingen het zelf probeerden.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "participle",
+      "examples": {
+        "nagedaan": "De kinderen hebben de docent *nagedaan*.",
+        "meegedaan": "We hebben aan de wedstrijd *meegedaan*.",
+        "opgedaan": "Ik heb tijdens mijn stage veel ervaring *opgedaan*."
+      }
+    }
   },
   {
     "sentence": "Tijdens de grote schoonmaak werden al zijn oude schoolboeken ___.",
@@ -1602,42 +1716,45 @@
   {
     "sentence": "Na een uur uitleg ___ hij eindelijk ___ wat de docent bedoelde.",
     "options": [
-      "deed … door",
-      "doorzag … —",
+      "deed … na",
+      "zag … af",
       "deed … mee",
       "had … door"
     ],
     "correct": 3,
-    "explanation": "'Doorhebben' = begrijpen wat er gaande is. 'Had door' → scheidbaar, gesplitst in verleden tijd. Hij snapte het eindelijk.",
+    "explanation": "Doorhebben betekent begrijpen. Na de uitleg begreep hij wat de docent bedoelde.",
     "wrongExplanations": {
-      "0": "'Deed door' is niet de idiomatische uitdrukking voor 'begrijpen'.",
-      "1": "'Doorzag' (doorzien) = iemands plannen doorzien. Dat heeft een andere nuance.",
-      "2": "'Deed mee' = meedoen. Past niet."
+      "0": "Iets nadoen betekent dat je het voorbeeld van iemand volgt. De vraag gaat over begrijpen.",
+      "1": "Als je ergens van afziet, besluit je het niet te doen. Hier gaat het om inzicht.",
+      "2": "Meedoen betekent deelnemen. Je kunt meedoen zonder te begrijpen wat iemand bedoelt."
     },
-    "hint": "Hij snapte eindelijk wat de docent bedoelde — welk werkwoord?",
+    "hint": "Na een uur snapte hij de bedoeling van de docent.",
     "tense": "imperfectum",
-    "wordOrder": "standard",
+    "wordOrder": "inversion",
     "register": "neutraal"
   },
   {
-    "sentence": "Ze ___ al jaren van een betere baan, maar het lukt maar niet.",
+    "sentence": "Ze ___ al jaren van een betere baan, maar heeft nog niet gesolliciteerd.",
     "options": [
-      "ziet uit naar",
-      "ziet af van",
+      "hoopt",
+      "verlangt",
       "droomt",
-      "doet af van"
+      "denkt"
     ],
     "correct": 2,
-    "explanation": "'Dromen van' = verlangen naar iets. Hier als vergelijking: 'afzien van' (afzien = ergens van afstel nemen) is een valkuil die lossstaat van 'doen'.",
+    "explanation": "Dromen van iets betekent dat je er sterk naar verlangt. Ze zou graag een betere baan hebben.",
     "wrongExplanations": {
-      "0": "'Uitkijken naar' = ergens naar uitkijken. Past maar is hier niet het juiste werkwoord.",
-      "1": "'Afzien van' = iets niet doen wat je van plan was. Dat is het tegenovergestelde van verlangen.",
-      "3": "'Afdoen van' = afbreuk doen aan. Past niet."
+      "0": "Je hoopt op een betere baan. Hier staat van.",
+      "1": "Je verlangt naar een betere baan. Hier staat van.",
+      "3": "Je denkt aan een betere baan als je die overweegt. Hier gaat het om een wens."
     },
-    "hint": "Ze verlangde al jaren naar een betere baan — welk werkwoord?",
+    "hint": "Let op het woord van. Welk werkwoord past daarbij als je iets graag wilt?",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze ___ al jaren van een betere baan, maar het lukt maar niet."
+    ]
   },
   {
     "sentence": "Doe maar ___, hoor. Je hoeft geen rekening met mij te houden.",

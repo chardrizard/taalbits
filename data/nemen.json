@@ -1,23 +1,35 @@
 [
   {
-    "sentence": "De leraar heeft het examen zorgvuldig bij de studenten ______, en geeft de resultaten volgende week terug.",
+    "sentence": "De docent stelde elke student tien vragen en gaf daarna een cijfer. Hij heeft het mondelinge examen zelf ___.",
     "options": [
-      "opgenomen",
-      "afgenomen",
       "aangenomen",
-      "ingenomen"
+      "afgenomen",
+      "ingenomen",
+      "voorgenomen"
     ],
     "correct": 1,
-    "explanation": "'Afnemen' = als officiële beoordelaar een toets of examen geven en leiden. De context 'bij de studenten' en 'resultaten' maakt duidelijk dat het om een toetsmoment gaat.",
+    "explanation": "Een docent neemt een examen af. De student legt het examen af. Hier stelt de docent de vragen en beoordeelt hij de antwoorden.",
     "wrongExplanations": {
-      "0": "'Opnemen' = vastleggen op video of audio — 'een examen opnemen' zou betekenen dat je het filmt, niet dat je het afneemt als beoordelaar.",
-      "2": "'Aannemen' = accepteren of in dienst nemen — een examen wordt niet aangenomen; je zegt bijv. 'het voorstel is aangenomen'.",
-      "3": "'Innemen' = een positie bezetten — een examen wordt niet ingenomen; je zegt bijv. 'de troepen hebben de positie ingenomen'."
+      "0": "Je neemt een aanbod aan als je ermee instemt. De docent beoordeelt hier studenten.",
+      "2": "Een docent kan na afloop de toetsbladen innemen. Bij dit examen antwoorden de studenten mondeling.",
+      "3": "Je kunt je voornemen iets te doen. Hier heeft de docent het examen al geleid."
     },
-    "hint": "De leraar is de beoordelaar die het examen leidt. Welk prefix past bij 'als autoriteit een toets leiden'?",
-    "tense": "infinitive",
+    "hint": "Kijk naar de rol van de docent tijdens de toets.",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De leraar heeft het examen zorgvuldig bij de studenten ______, en geeft de resultaten volgende week terug."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "ingenomen": "De docent heeft de toetsbladen *ingenomen*.",
+        "voorgenomen": "Ik heb me *voorgenomen* om vaker te fietsen."
+      }
+    }
   },
   {
     "sentence": "De nieuwe patiënt is gisteren in het ziekenhuis ______, en ligt nu op de afdeling cardiologie.",
@@ -37,7 +49,16 @@
     "hint": "De patiënt gaat het ziekenhuis in voor een langere behandeling. Welk prefix past bij 'officieel toelaten in een instelling'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "ingenomen": "Ik heb mijn medicijnen al *ingenomen*.",
+        "afgenomen": "De wind is *afgenomen*."
+      }
+    }
   },
   {
     "sentence": "Na de storm is de wind langzaam in kracht ______, en nu is het weer rustig buiten.",
@@ -57,47 +78,71 @@
     "hint": "De wind wordt zwakker en het is nu rustig. Welk prefix past bij 'minder worden, dalen in kracht'?",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "De winkel heeft twee verkopers *aangenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "toegenomen": "De drukte is flink *toegenomen*."
+      }
+    }
   },
   {
-    "sentence": "Tijdens de vergadering nam de financieel directeur het woord ______ om de resultaten toe te lichten.",
+    "sentence": "Tijdens de vergadering ______ de financieel directeur het woord om de resultaten toe te lichten.",
     "options": [
-      "op",
-      "af",
-      "over",
-      "in"
+      "nam",
+      "deed",
+      "sprak",
+      "hield"
     ],
     "correct": 0,
-    "explanation": "'Het woord opnemen' = beginnen te spreken in een groep of vergadering. Dit is een vaste combinatie die je vaak hoort in formele contexten.",
+    "explanation": "Het woord nemen betekent dat je begint te spreken, bijvoorbeeld tijdens een vergadering.",
     "wrongExplanations": {
-      "1": "'Afnemen' = verminderen of iets van iemand wegnemen — 'het woord afnemen' bestaat niet als vaste uitdrukking in deze context.",
-      "2": "'Overnemen' = van iemand anders iets overnemen — 'het woord overnemen' zou betekenen dat je de spreekbeurt van iemand anders overneemt, wat hier niet de bedoeling is.",
-      "3": "'Innemen' = een positie bezetten of medicijnen slikken — 'het woord innemen' bestaat niet als vaste uitdrukking."
+      "1": "Je kunt het woord voeren of een mededeling doen. Het woord doen is geen vaste combinatie.",
+      "2": "Je spreekt een woord uit als je laat horen hoe het klinkt. De directeur begint hier aan zijn uitleg.",
+      "3": "Je kunt een toespraak houden. Bij het woord gebruik je een andere vaste combinatie."
     },
-    "hint": "De directeur begint te spreken in de vergadering. Welk prefix hoort bij de uitdrukking 'het woord ... nemen'?",
-    "tense": "infinitive",
+    "hint": "De directeur begint met zijn uitleg aan de aanwezigen.",
+    "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Tijdens de vergadering nam de financieel directeur het woord ______ om de resultaten toe te lichten."
+    ]
   },
   {
-    "sentence": "Het sollicitatiegesprek is door de HR-manager ______ als officieel beoordelingsmoment, niet als een informeel gesprek.",
+    "sentence": "Tijdens de sollicitatie moesten alle kandidaten een taaltoets maken. Een medewerker van de personeelsafdeling heeft de toets bij hen ___.",
     "options": [
-      "opgenomen",
-      "afgenomen",
       "aangenomen",
-      "ingenomen"
+      "afgenomen",
+      "meegenomen",
+      "toegenomen"
     ],
     "correct": 1,
-    "explanation": "'Afnemen' = als officiële beoordelaar een gesprek of interview leiden. De zin benadrukt 'officieel beoordelingsmoment', wat het verschil met opnemen (filmen) verduidelijkt.",
+    "explanation": "Een toets bij iemand afnemen betekent dat je de toets laat maken en in de gaten houdt hoe dat gaat.",
     "wrongExplanations": {
-      "0": "'Opnemen' = vastleggen op video of audio — 'een gesprek opnemen' betekent het filmen of opnemen met een recorder, niet het leiden als HR-beoordelaar.",
-      "2": "'Aannemen' = accepteren of in dienst nemen — de sollicitant wordt hier niet aangenomen; het gesprek vindt nog plaats.",
-      "3": "'Innemen' = een positie of ruimte bezetten — een gesprek wordt niet ingenomen; je zegt bijv. 'de troepen hebben de stad ingenomen'."
+      "0": "Je kunt een kandidaat aannemen na een sollicitatie. De zin gaat over de toets zelf.",
+      "2": "Een toets meenemen betekent dat je die naar een andere plek brengt. De medewerker begeleidt de kandidaten.",
+      "3": "Toenemen betekent groter worden. Het beschrijft geen handeling die iemand bij de kandidaten uitvoert."
     },
-    "hint": "De HR-manager leidt het gesprek als officieel beoordelaar. Welk prefix past bij 'als autoriteit een gesprek leiden'?",
-    "tense": "infinitive",
+    "hint": "De kandidaten maken de toets. Welke taak heeft de medewerker?",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het sollicitatiegesprek is door de HR-manager ______ als officieel beoordelingsmoment, niet als een informeel gesprek."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "De winkel heeft twee verkopers *aangenomen*.",
+        "meegenomen": "De docent heeft de toetsen *meegenomen* naar huis.",
+        "toegenomen": "De drukte is flink *toegenomen*."
+      }
+    }
   },
   {
     "sentence": "Ik ga morgen contact met de leverancier ______ over de vertraagde levering.",
@@ -137,7 +182,17 @@
     "hint": "Het bedrijf koopt diensten bij een leverancier. Welk prefix hoort bij 'producten of diensten kopen bij'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "split",
+      "fixed": "nemen",
+      "examples": {
+        "op": "We nemen morgen contact met je *op*.",
+        "aan": "Ik neem de uitnodiging graag *aan*.",
+        "mee": "Ik neem mijn lunch *mee* naar mijn werk."
+      }
+    }
   },
   {
     "sentence": "Het concert van vorig jaar is op video ______, zodat fans het later terug kunnen kijken.",
@@ -157,7 +212,16 @@
     "hint": "Het concert is gefilmd zodat mensen het later kunnen terugkijken. Welk prefix past bij 'vastleggen op video'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De docent heeft een mondeling examen *afgenomen*.",
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "ingenomen": "De soldaten hebben de brug *ingenomen*."
+      }
+    }
   },
   {
     "sentence": "Het voorstel voor de nieuwe kantoorindeling is gisteren door het management ______.",
@@ -177,27 +241,48 @@
     "hint": "Het management heeft het voorstel goedgekeurd. Welk prefix past bij 'officieel goedkeuren'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "ingenomen": "De soldaten hebben de brug *ingenomen*.",
+        "afgenomen": "De wind is *afgenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon."
+      }
+    }
   },
   {
-    "sentence": "De politie heeft bij de verdachte zijn telefoon en sleutels ______ als bewijsmateriaal.",
+    "sentence": "De verdachte wilde zijn mes niet afgeven. De agent heeft hem het mes met geweld ___.",
     "options": [
       "afgenomen",
-      "opgenomen",
       "aangenomen",
-      "ingenomen"
+      "opgenomen",
+      "toegenomen"
     ],
     "correct": 0,
-    "explanation": "'Afnemen' = iets wegnemen van iemand, in beslag nemen. De context 'als bewijsmateriaal' maakt duidelijk dat de politie spullen wegneemt.",
+    "explanation": "Iemand iets afnemen betekent dat je het van die persoon wegneemt. De verdachte wilde het mes niet vrijwillig afgeven.",
     "wrongExplanations": {
-      "1": "'Opnemen' = vastleggen op video — de politie legt de spullen niet op video vast; ze neemt ze in beslag.",
-      "2": "'Aannemen' = accepteren of in dienst nemen — de politie accepteert de spullen niet; ze neemt ze af als bewijs.",
-      "3": "'Innemen' = een positie bezetten of medicijnen slikken — 'spullen innemen' is minder gebruikelijk; 'afnemen' is de standaard term voor het wegnemen van bezittingen door autoriteiten."
+      "1": "Je neemt iets aan als iemand het je geeft. De verdachte werkte juist niet mee.",
+      "2": "Je kunt een verklaring opnemen om die vast te leggen. De agent pakt hier een voorwerp af.",
+      "3": "Toenemen betekent groter worden. De agent neemt hier iets weg bij iemand."
     },
-    "hint": "De politie pakt spullen weg van de verdachte voor het onderzoek. Welk prefix past bij 'wegnemen van iemand'?",
-    "tense": "infinitive",
+    "hint": "Let op wie het mes had en wie het nu heeft.",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De politie heeft bij de verdachte zijn telefoon en sleutels ______ als bewijsmateriaal."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "De buurman heeft mijn pakket *aangenomen*.",
+        "opgenomen": "De agent heeft mijn verklaring *opgenomen*.",
+        "toegenomen": "De drukte is flink *toegenomen*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft de kritiek van haar manager slecht ______ en is de rest van de dag stil geweest.",
@@ -217,27 +302,61 @@
     "hint": "Ze had moeite met de kritiek en reageerde er negatief op. Welk prefix past bij 'emotioneel moeilijk verwerken'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "slecht",
+          "at": 37
+        }
+      ],
+      "examples": {
+        "afgenomen": "De wind is *afgenomen*.",
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "ingenomen": "De soldaten hebben de brug *ingenomen*."
+      }
+    }
   },
   {
-    "sentence": "De kat nam een dreigende houding ______ zodra de hond de tuin in liep.",
+    "sentence": "De kat maakte een hoge rug en begon te blazen. Ze nam een dreigende houding ___.",
     "options": [
       "aan",
-      "op",
       "af",
-      "in"
+      "mee",
+      "door"
     ],
     "correct": 0,
-    "explanation": "'Een houding aannemen' = een bepaald gedrag of lichaamshouding laten zien. De context 'dreigend' en 'zodra de hond de tuin in liep' beschrijft een specifieke reactie.",
+    "explanation": "Een houding aannemen betekent dat je je lichaam op een bepaalde manier houdt. De kat laat zien dat ze zich bedreigd voelt.",
     "wrongExplanations": {
-      "1": "'Opnemen' = vastleggen — een houding neem je niet op; je neemt haar aan.",
-      "2": "'Afnemen' = verminderen — een houding neemt niet af; je zegt bijv. 'de pijn neemt af'.",
-      "3": "'Innemen' = een positie bezetten — hoewel vergelijkbaar, is 'een houding aannemen' de vaste uitdrukking, niet 'innemen'."
+      "1": "Afnemen kan betekenen dat iets minder wordt. De kat laat juist een nieuwe houding zien.",
+      "2": "Je neemt iets mee naar een andere plek. De kat verandert alleen haar houding.",
+      "3": "Je neemt een plan door als je het goed bekijkt. De kat bespreekt niets."
     },
-    "hint": "De kat laat een bepaald gedrag zien als reactie op de hond. Welk prefix hoort bij de vaste uitdrukking 'een houding ... nemen'?",
-    "tense": "infinitive",
+    "hint": "De houding van de kat verandert zodra ze gevaar voelt.",
+    "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De kat nam een dreigende houding ______ zodra de hond de tuin in liep."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "split",
+      "fixed": "nam",
+      "anchors": [
+        {
+          "text": "houding",
+          "at": 68
+        }
+      ],
+      "examples": {
+        "af": "De wind neemt vanavond *af*.",
+        "mee": "Ik neem mijn lunch *mee* naar mijn werk.",
+        "door": "We nemen het plan samen *door*."
+      }
+    }
   },
   {
     "sentence": "De luchtvochtigheid ______ terwijl de temperatuur stijgt — dat is normaal in de zomer.",
@@ -260,24 +379,27 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De minister nam tijdens het debat een duidelijk ______ over de belastingplannen.",
+    "sentence": "De minister nam tijdens het debat een duidelijk standpunt ______ over de belastingplannen.",
     "options": [
       "op",
-      "aan",
+      "terug",
       "in",
       "af"
     ],
     "correct": 2,
     "explanation": "'Een standpunt innemen' = een positie kiezen in een discussie of debat. Dit is een vaste combinatie met 'innemen'.",
     "wrongExplanations": {
-      "0": "'Opnemen' = vastleggen of contact starten — 'een standpunt opnemen' bestaat niet als vaste uitdrukking.",
-      "1": "'Aannemen' = accepteren of veronderstellen — 'een standpunt aannemen' bestaat niet; je neemt een standpunt in.",
+      "0": "Je kunt een standpunt opnemen in een verslag. Hier kiest de minister zelf een positie.",
+      "1": "Je kunt een uitspraak terugnemen als je er spijt van hebt. Hier maakt de minister zijn mening bekend.",
       "3": "'Afnemen' = verminderen — een standpunt neemt niet af; je zegt bijv. 'de pijn neemt af'."
     },
     "hint": "De minister kiest een positie in het debat. Welk prefix hoort bij de vaste uitdrukking 'een standpunt ... nemen'?",
-    "tense": "infinitive",
+    "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De minister nam tijdens het debat een duidelijk ______ over de belastingplannen."
+    ]
   },
   {
     "sentence": "De politie heeft de getuige zijn verklaring laten geven, en alles is zorgvuldig ______ in het systeem.",
@@ -297,27 +419,48 @@
     "hint": "De verklaring wordt ingevoerd en bewaard in een systeem. Welk prefix past bij 'officieel registreren, vastleggen'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De docent heeft een mondeling examen *afgenomen*.",
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis."
+      }
+    }
   },
   {
-    "sentence": "Het grote techbedrijf heeft de kleine startup vorig jaar ______ voor twintig miljoen euro.",
+    "sentence": "Na de verkoop is het kleine bedrijf volledig eigendom van een groot techbedrijf. Het techbedrijf heeft de onderneming voor twintig miljoen euro ___.",
     "options": [
       "aangenomen",
       "overgenomen",
-      "opgenomen",
+      "afgenomen",
       "ingenomen"
     ],
     "correct": 1,
-    "explanation": "'Overnemen' = een bedrijf of organisatie kopen en de controle erover krijgen. De prijs 'twintig miljoen euro' maakt duidelijk dat het om een aankoop gaat.",
+    "explanation": "Een bedrijf overnemen betekent dat je de nieuwe eigenaar wordt. Hier betaalde de koper twintig miljoen euro.",
     "wrongExplanations": {
-      "0": "'Aannemen' = in dienst nemen of accepteren — een bedrijf neem je niet aan als werknemer; je zegt bijv. 'de sollicitant is aangenomen'.",
-      "2": "'Opnemen' = in een groep includeren of vastleggen — hoewel een startup in een bedrijf kan worden opgenomen, is 'overnemen' de standaard term voor een bedrijfsaankoop.",
-      "3": "'Innemen' = een ruimte of positie bezetten — 'een bedrijf innemen' bestaat niet; je zegt bijv. 'de troepen hebben de stad ingenomen'."
+      "0": "Een bedrijf neemt personeel aan. Hier koopt het een hele onderneming.",
+      "2": "Je neemt producten af bij een leverancier. Hier verandert het bedrijf zelf van eigenaar.",
+      "3": "Een leger kan een stad innemen. Hier gaat het om een zakelijke aankoop."
     },
-    "hint": "Het grote bedrijf koopt de startup voor een bepaald bedrag. Welk prefix past bij 'een bedrijf kopen en overnemen'?",
-    "tense": "infinitive",
+    "hint": "Welk werkwoord beschrijft de verkoop vanuit het gezichtspunt van de koper?",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het grote techbedrijf heeft de kleine startup vorig jaar ______ voor twintig miljoen euro."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "De winkel heeft twee verkopers *aangenomen*.",
+        "afgenomen": "We hebben stroom *afgenomen* bij die leverancier.",
+        "ingenomen": "Het leger heeft de stad *ingenomen*."
+      }
+    }
   },
   {
     "sentence": "Het probleem heeft inmiddels een ernstigere vorm ______ dan we in het begin verwachtten.",
@@ -337,7 +480,16 @@
     "hint": "Het probleem heeft zich ontwikkeld en is nu ernstiger van aard. Welk prefix past bij 'een gedaante of vorm krijgen'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "ingenomen": "De soldaten hebben de brug *ingenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "afgenomen": "De wind is *afgenomen*."
+      }
+    }
   },
   {
     "sentence": "Hij heeft bij zijn arts gevraagd of het mogelijk is om zelf bloed te ______ voor een bloedtest.",
@@ -368,7 +520,7 @@
       "aan"
     ],
     "correct": 1,
-    "explanation": "'Innemen' = ruimte of een plek bezetten. De context 'kleine kantoor' en de suggestie om te vervangen bevestigen dat de tafel te veel ruimte gebruikt.",
+    "explanation": "De tafel gebruikt veel ruimte. Het eerste ‘in’ hoort bij ‘neemt’. Het tweede ‘in’ geeft de plek aan.",
     "wrongExplanations": {
       "0": "'Afnemen' = verminderen — 'ruimte afnemen' bestaat niet als beschrijving van het bezetten van een plek.",
       "2": "'Opnemen' = vastleggen — 'ruimte opnemen' bestaat niet in deze betekenis.",
@@ -377,27 +529,55 @@
     "hint": "De tafel bezet een groot deel van het kantoor. Welk prefix past bij 'ruimte bezetten'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "split",
+      "fixed": "neemt",
+      "anchors": [
+        {
+          "text": "ruimte",
+          "at": 35
+        }
+      ],
+      "examples": {
+        "af": "De wind neemt vanavond *af*.",
+        "op": "De zanger neemt een lied *op*.",
+        "aan": "Ik neem de uitnodiging graag *aan*."
+      }
+    }
   },
   {
-    "sentence": "Je vakantiedagen moeten voor het einde van het jaar ______ worden, anders vervallen ze.",
+    "sentence": "Je mag geen vrije dagen naar volgend jaar meenemen. Al je vakantiedagen moeten dus vóór 1 januari zijn ___.",
     "options": [
-      "aangenomen",
+      "meegenomen",
       "opgenomen",
-      "meenemen",
-      "afgenomen"
+      "aangenomen",
+      "toegenomen"
     ],
     "correct": 1,
-    "explanation": "'Opnemen' = verlof- of vakantiedagen officieel gebruiken. 'Anders vervallen ze' bevestigt de formele HR-context.",
+    "explanation": "Vakantiedagen opnemen betekent dat je vrij neemt. Je moet die dagen dit jaar gebruiken.",
     "wrongExplanations": {
-      "0": "'Aannemen' = accepteren of in dienst nemen — vakantiedagen worden niet aangenomen; je neemt ze op.",
-      "2": "'Meenemen' = meenemen naar een plek — vakantiedagen neem je niet fysiek mee; je neemt ze op bij je werkgever.",
-      "3": "'Afnemen' = verminderen of wegnemen — vakantiedagen worden niet afgepakt; je neemt ze op."
+      "0": "Dagen meenemen betekent dat je ze naar een volgend jaar verschuift. Dat mag hier juist niet.",
+      "2": "Je kunt een baan aannemen. Hier werk je er al en gaat het om je vrije dagen.",
+      "3": "Toenemen betekent dat het aantal stijgt. Je moet de dagen juist gebruiken."
     },
-    "hint": "Je moet je vrije dagen officieel gebruiken voordat ze verlopen. Welk prefix past bij 'verlof gebruiken' in formele HR-taal?",
-    "tense": "infinitive",
+    "hint": "Het gaat om vrije dagen die je nog dit jaar moet gebruiken.",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Je vakantiedagen moeten voor het einde van het jaar ______ worden, anders vervallen ze."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "meegenomen": "Ik heb vijf vakantiedagen *meegenomen* naar dit jaar.",
+        "aangenomen": "Ik heb die nieuwe baan *aangenomen*.",
+        "toegenomen": "De drukte is flink *toegenomen*."
+      }
+    }
   },
   {
     "sentence": "De directeur is met pensioen gegaan, en zijn adjunct heeft zijn functie definitief ______.",
@@ -417,7 +597,16 @@
     "hint": "De directeur gaat definitief weg en de adjunct neemt het permanent over. Is de vervanging tijdelijk of permanent?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "waargenomen": "Tijdens mijn verlof heeft Sara mijn functie *waargenomen*.",
+        "aangenomen": "De winkel heeft twee verkopers *aangenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon."
+      }
+    }
   },
   {
     "sentence": "Ik ga ervan ______ dat de vergadering om negen uur begint, tenzij je me iets anders stuurt.",
@@ -440,24 +629,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De rechter heeft de nieuwe advocaat de eed ______ bij de beëdiging vorige week.",
+    "sentence": "De nieuwe advocaat moest plechtig beloven dat ze zich aan de regels zou houden. De rechter heeft haar de eed ___.",
     "options": [
-      "opgenomen",
-      "aangenomen",
       "ingenomen",
+      "meegenomen",
+      "aangenomen",
       "afgenomen"
     ],
     "correct": 3,
-    "explanation": "'Een eed afnemen' = als autoriteit iemand een formele eed laten afleggen. De context 'rechter', 'advocaat' en 'beëdiging' beschrijft een officiële plechtigheid.",
+    "explanation": "De rechter neemt iemand de eed af. De advocaat zelf legt de eed af.",
     "wrongExplanations": {
-      "0": "'Opnemen' = vastleggen op video — de eed wordt hier niet gefilmd; de rechter neemt haar af als ceremoniemeester.",
-      "1": "'Aannemen' = accepteren — de rechter accepteert de eed niet; hij neemt haar af als officiële handeling.",
-      "2": "'Innemen' = een positie bezetten — een eed wordt niet ingenomen; ze wordt afgenomen."
+      "0": "Je kunt een standpunt innemen. Bij een officiële belofte heeft de rechter een andere rol.",
+      "1": "Meenemen betekent dat je iets ergens naartoe brengt. De eed is een belofte.",
+      "2": "Een voorstel kun je aannemen door ermee in te stemmen. Hier leidt de rechter een plechtigheid."
     },
-    "hint": "De rechter is de autoriteit die de eed officieel leidt. Welk prefix past bij 'als autoriteit een formele handeling leiden'?",
-    "tense": "infinitive",
+    "hint": "Wie spreekt de belofte uit en wie leidt de plechtigheid?",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De rechter heeft de nieuwe advocaat de eed ______ bij de beëdiging vorige week."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "ingenomen": "De partij heeft een duidelijk standpunt *ingenomen*.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis.",
+        "aangenomen": "De raad heeft het voorstel *aangenomen*."
+      }
+    }
   },
   {
     "sentence": "Meer dan 200 medewerkers nemen dit jaar ______ aan het interne leiderschapsprogramma.",
@@ -468,7 +669,7 @@
       "deel"
     ],
     "correct": 3,
-    "explanation": "'Deelnemen aan' = meedoen, participeren. Dit werkwoord heeft altijd het voorzetsel 'aan' en wordt niet gesplitst in 'deel ... nemen aan'.",
+    "explanation": "De medewerkers doen mee aan het programma. ‘Nemen’ en ‘deel’ horen bij elkaar. ‘Aan’ hoort bij het programma.",
     "wrongExplanations": {
       "0": "'Opnemen' = vastleggen of contact starten — je neemt een programma niet op; je neemt eraan deel.",
       "1": "'Afnemen' = verminderen — medewerkers verminderen niet; ze doen mee aan het programma.",
@@ -477,7 +678,23 @@
     "hint": "De medewerkers doen mee aan het programma. Welk prefix hoort bij 'participeren, meedoen aan'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "deel",
+      "pattern": "split",
+      "fixed": "nemen",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 47
+        }
+      ],
+      "examples": {
+        "op": "We nemen morgen contact met je *op*.",
+        "af": "De wind neemt vanavond *af*.",
+        "in": "De gasten nemen hun plaats *in*."
+      }
+    }
   },
   {
     "sentence": "Voordat je dit contract tekent, moet je het zorgvuldig ______ om alle voorwaarden te begrijpen.",
@@ -517,7 +734,16 @@
     "hint": "De troepen veroveren de brug na een gevecht. Welk prefix past bij 'veroveren, in bezit nemen'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "afgenomen": "De agent heeft hem zijn mes *afgenomen*.",
+        "aangenomen": "Ik heb het aanbod *aangenomen*."
+      }
+    }
   },
   {
     "sentence": "Ze werden hartelijk door de familie ______ en mochten twee weken logeren.",
@@ -537,7 +763,16 @@
     "hint": "De familie verwelkomt hen warmhartig. Welk prefix past bij 'iemand in een groep of huis verwelkomen'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis.",
+        "ingenomen": "De soldaten hebben de brug *ingenomen*."
+      }
+    }
   },
   {
     "sentence": "Mijn dochter heeft de gewoonte van haar grootmoeder ______ om elke ochtend thee te drinken.",
@@ -557,7 +792,16 @@
     "hint": "De dochter doet iets wat ze van haar grootmoeder heeft geleerd. Welk prefix past bij 'van iemand anders kopiëren'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Ze heeft de gewoonte *aangenomen* om vroeg op te staan.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon."
+      }
+    }
   },
   {
     "sentence": "Door de hogere energieprijzen zijn de maandelijkse kosten van ons bedrijf flink ______.",
@@ -577,7 +821,16 @@
     "hint": "Door hogere energieprijzen zijn de kosten hoger geworden. Welk prefix past bij 'stijgen, meer worden'?",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "De winkel heeft twee verkopers *aangenomen*.",
+        "afgenomen": "De wind is *afgenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon."
+      }
+    }
   },
   {
     "sentence": "Het bedrijf heeft drie nieuwe junior developers ______ na een selectieprocedure van zes weken.",
@@ -597,27 +850,48 @@
     "hint": "Het bedrijf geeft drie nieuwe mensen een baan. Welk prefix past bij 'in dienst nemen na selectie'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "afgenomen": "De wind is *afgenomen*.",
+        "ingenomen": "De soldaten hebben de brug *ingenomen*."
+      }
+    }
   },
   {
-    "sentence": "De politie heeft de ooggetuigen van het ongeluk nauwkeurig ______ in een apart kamertje.",
+    "sentence": "Bij de verkeerscontrole moest de bestuurder in een apparaat blazen. De agent heeft bij hem een blaastest ___.",
     "options": [
-      "opgenomen",
+      "ingenomen",
       "afgenomen",
-      "doorgenomen",
-      "meegenomen"
+      "aangenomen",
+      "toegenomen"
     ],
     "correct": 1,
-    "explanation": "'Een verklaring afnemen' = als autoriteit een getuigenis verzamelen van iemand. De context 'ooggetuigen', 'politie' en 'apart kamertje' beschrijft een officieel verhoorsituatie.",
+    "explanation": "Een agent neemt een blaastest af door de bestuurder in een apparaat te laten blazen.",
     "wrongExplanations": {
-      "0": "'Opnemen' = vastleggen op video of registreren in een systeem — hier gaat het om het actief ondervragen van getuigen door de politie, niet om het invoeren in een systeem.",
-      "2": "'Doornemen' = doorlezen of bespreken — je neemt getuigen niet door; je neemt hun verklaringen af.",
-      "3": "'Meenemen' = meenemen naar een andere plek — getuigen worden niet meegenomen in deze context; hun verklaringen worden afgenomen."
+      "0": "Een agent kan een rijbewijs innemen. Hier controleert hij de bestuurder met een test.",
+      "2": "Iets aannemen betekent bijvoorbeeld dat je iets accepteert. De agent voert de controle uit.",
+      "3": "Het aantal controles kan toenemen. Hier gaat het om één test die de agent uitvoert."
     },
-    "hint": "De politie ondervraagt de getuigen officieel. Welk prefix past bij 'als autoriteit een verklaring verzamelen'?",
-    "tense": "infinitive",
+    "hint": "De bestuurder doet de test. De agent leidt de test.",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De politie heeft de ooggetuigen van het ongeluk nauwkeurig ______ in een apart kamertje."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "ingenomen": "De agent heeft zijn rijbewijs *ingenomen*.",
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "toegenomen": "Het aantal controles is *toegenomen*."
+      }
+    }
   },
   {
     "sentence": "Wil jij ook ______ aan het klantonderzoek dat volgende maand start?",
@@ -660,24 +934,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De werknemer heeft zijn medicijnen al drie weken niet ______ zoals de dokter had voorgeschreven.",
+    "sentence": "Het tabletje zit nog in de verpakking. Ik heb mijn medicijn vandaag dus nog niet ___.",
     "options": [
-      "opgenomen",
       "afgenomen",
-      "aangenomen",
+      "toegenomen",
+      "doorgenomen",
       "ingenomen"
     ],
     "correct": 3,
-    "explanation": "'Innemen' = medicijnen slikken, tot je nemen. De context 'zoals de dokter had voorgeschreven' bevestigt dat het om het correct gebruiken van medicijnen gaat.",
+    "explanation": "Een medicijn innemen betekent dat je het gebruikt door het bijvoorbeeld door te slikken. Het tabletje zit nog in de verpakking.",
     "wrongExplanations": {
-      "0": "'Opnemen' = in het ziekenhuis toelaten of vastleggen — hier gaat het om dagelijkse medicatie slikken, niet om ziekenhuisopname.",
-      "1": "'Afnemen' = wegnemen of verminderen — medicijnen worden niet afgenomen; ze worden ingenomen.",
-      "2": "'Aannemen' = accepteren — je accepteert medicijnen niet; je neemt ze in als je ze slikt."
+      "0": "Bij een onderzoek kan iemand bloed afnemen. Hier gaat het om het slikken van een tablet.",
+      "1": "Toenemen betekent groter worden. Hier beschrijf je een handeling met een medicijn.",
+      "2": "Je kunt de bijsluiter doornemen door hem te lezen. Het tabletje zelf lees je niet."
     },
-    "hint": "Hij moet zijn pillen slikken zoals voorgeschreven. Welk prefix past bij 'medicijnen tot je nemen'?",
-    "tense": "infinitive",
+    "hint": "Het gaat om wat je met een tablet doet nadat je het uit de verpakking hebt gehaald.",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De werknemer heeft zijn medicijnen al drie weken niet ______ zoals de dokter had voorgeschreven."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De verpleegkundige heeft bloed *afgenomen*.",
+        "toegenomen": "De drukte is flink *toegenomen*.",
+        "doorgenomen": "Ik heb de bijsluiter *doorgenomen*."
+      }
+    }
   },
   {
     "sentence": "Als u klachten heeft over de levering, kunt u contact ______ met onze afdeling klantenservice.",
@@ -700,24 +986,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Mijn collega heeft haar taken ______ terwijl ik twee weken met zwangerschapsverlof was.",
+    "sentence": "Tijdens mijn verlof deed mijn collega al mijn werk. Ze heeft mijn taken twee weken lang ___.",
     "options": [
-      "afgenomen",
-      "overgenomen",
       "ingenomen",
+      "overgenomen",
+      "toegenomen",
       "meegenomen"
     ],
     "correct": 1,
-    "explanation": "'Overnemen' = de taken of rol van iemand anders tijdelijk of permanent op je nemen. De context 'terwijl ik met verlof was' beschrijft een tijdelijke taakovername.",
+    "explanation": "Taken overnemen betekent dat je het werk van iemand anders gaat doen. Mijn collega verving mij tijdens mijn verlof.",
     "wrongExplanations": {
-      "0": "'Afnemen' = wegnemen — taken worden niet afgepakt; ze worden overgenomen.",
-      "2": "'Innemen' = een positie bezetten — taken worden niet ingenomen; ze worden overgenomen.",
-      "3": "'Meenemen' = meenemen naar een andere plek — taken worden niet meegenomen; ze worden overgenomen."
+      "0": "Je kunt iemands plaats innemen. Bij de taken die de vervanger uitvoert, gebruik je een ander werkwoord.",
+      "2": "Als het aantal taken toeneemt, is er meer werk. Hier verandert wie het werk doet.",
+      "3": "Je kunt werk mee naar huis nemen. Hier gaat het om een collega die iemand vervangt."
     },
-    "hint": "Je collega deed jouw werk terwijl jij afwezig was. Welk prefix past bij 'de taken van iemand anders op je nemen'?",
-    "tense": "infinitive",
+    "hint": "Wie deed het werk toen ik afwezig was?",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Mijn collega heeft haar taken ______ terwijl ik twee weken met zwangerschapsverlof was."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "ingenomen": "Mijn collega heeft mijn plaats *ingenomen*.",
+        "toegenomen": "Het aantal taken is *toegenomen*.",
+        "meegenomen": "Ze heeft werk *meegenomen* naar huis."
+      }
+    }
   },
   {
     "sentence": "Hij wil zijn woorden ______ die hij in boosheid heeft gezegd, maar zijn collega is al weg.",
@@ -740,7 +1038,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De spanning tussen de twee afdelingen is de afgelopen weken sterk ______ door slechte communicatie.",
+    "sentence": "Eerst was er af en toe een meningsverschil. Nu is er dagelijks ruzie. De spanning tussen de afdelingen is duidelijk ___.",
     "options": [
       "afgenomen",
       "opgenomen",
@@ -748,16 +1046,28 @@
       "toegenomen"
     ],
     "correct": 3,
-    "explanation": "'Toenemen' = intensiveren, groter of sterker worden. De context 'slechte communicatie' geeft een oorzaak die leidt tot meer spanning, niet minder.",
+    "explanation": "Toenemen betekent sterker of groter worden. De afdelingen hebben steeds vaker ruzie.",
     "wrongExplanations": {
-      "0": "'Afnemen' = minder worden — dat is het tegenovergestelde; slechte communicatie vergroot de spanning.",
-      "1": "'Opnemen' = vastleggen of toelaten — spanning wordt niet opgenomen; je zegt bijv. 'de patiënt is opgenomen'.",
-      "2": "'Aannemen' = veronderstellen — spanning wordt niet aangenomen; je zegt bijv. 'ik neem aan dat het klopt'."
+      "0": "Als de spanning afneemt, wordt het rustiger. Hier is er juist vaker ruzie.",
+      "1": "Een gesprek kan worden opgenomen zodat je het later kunt beluisteren. Hier verandert de sfeer tussen twee groepen.",
+      "2": "Je kunt een voorstel aannemen. De spanning is hier een gevoel dat sterker wordt."
     },
-    "hint": "Door slechte communicatie is de spanning groter geworden. Welk prefix past bij 'sterker of groter worden'?",
-    "tense": "infinitive",
+    "hint": "Vergelijk af en toe met dagelijks. Hoe verandert de sfeer?",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De spanning tussen de twee afdelingen is de afgelopen weken sterk ______ door slechte communicatie."
+    ],
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De spanning is *afgenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "aangenomen": "De raad heeft het voorstel *aangenomen*."
+      }
+    }
   },
   {
     "sentence": "De huisarts is twee weken op vakantie; een collega-arts zal haar praktijk in die tijd ______.",
@@ -800,7 +1110,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Door de economische crisis is de vraag naar luxeproducten sterk ______.",
+    "sentence": "Vorig jaar wilden 800 klanten het horloge kopen. Nu zijn dat er nog maar 300. De vraag naar dit horloge is sterk ___.",
     "options": [
       "toegenomen",
       "aangenomen",
@@ -808,19 +1118,31 @@
       "afgenomen"
     ],
     "correct": 3,
-    "explanation": "'Afnemen' = minder worden, dalen. De context 'economische crisis' en 'luxeproducten' beschrijft een logische daling in vraag tijdens economisch slechte tijden.",
+    "explanation": "Afnemen betekent minder worden. Het aantal belangstellenden daalde van 800 naar 300.",
     "wrongExplanations": {
-      "0": "'Toenemen' = stijgen — dat is het tegenovergestelde; bij een crisis daalt de vraag naar luxeproducten.",
-      "1": "'Aannemen' = veronderstellen — vraag wordt niet aangenomen; ze stijgt of daalt.",
-      "2": "'Opnemen' = vastleggen — vraag wordt niet opgenomen; ze neemt af."
+      "0": "Toenemen betekent dat er meer vraag is. Het aantal klanten is juist lager.",
+      "1": "Een winkel kan een bestelling aannemen. Hier verandert de vraag naar een product.",
+      "2": "Een winkel kan een horloge in het assortiment opnemen. Dat zegt niets over het aantal klanten."
     },
-    "hint": "Mensen kopen minder luxeproducten tijdens de crisis. Welk prefix past bij 'dalen, minder worden'?",
-    "tense": "infinitive",
-    "wordOrder": "inversion",
-    "register": "neutraal"
+    "hint": "Vergelijk het aantal klanten van vorig jaar met dat van nu.",
+    "tense": "perfectum",
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "Door de economische crisis is de vraag naar luxeproducten sterk ______."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "toegenomen": "De vraag naar fietsen is *toegenomen*.",
+        "aangenomen": "De winkel heeft de bestelling *aangenomen*.",
+        "opgenomen": "De winkel heeft dit horloge in het assortiment *opgenomen*."
+      }
+    }
   },
   {
-    "sentence": "De populairste artiest neemt ______ aan zeven optredens dit jaar, waaronder een groot festival.",
+    "sentence": "De jury beoordeelt zijn optreden morgen. De zanger neemt dit jaar voor het eerst ___ aan een internationale zangwedstrijd.",
     "options": [
       "deel",
       "op",
@@ -828,16 +1150,35 @@
       "in"
     ],
     "correct": 0,
-    "explanation": "'Deelnemen aan' = meedoen, participeren. De context 'zeven optredens' en 'waaronder een groot festival' omschrijft actieve participatie.",
+    "explanation": "Deelnemen aan een wedstrijd betekent dat je meedoet. In deze zin staat deel los van neemt en hoort aan bij de wedstrijd.",
     "wrongExplanations": {
-      "1": "'Opnemen' = vastleggen — de artiest neemt de optredens niet op; ze doet eraan mee.",
-      "2": "'Afnemen' = verminderen — de artiest vermindert niet; ze doet mee.",
-      "3": "'Innemen' = een positie bezetten — de artiest neemt geen positie in bij optredens; ze neemt eraan deel."
+      "1": "Een lied opnemen betekent dat je het vastlegt. Hier doet de zanger zelf mee aan de wedstrijd.",
+      "2": "Een jury kan een toets afnemen. De zanger is degene die beoordeeld wordt.",
+      "3": "Je kunt een plaats innemen in de zaal. Hier gaat het om meedoen aan een wedstrijd."
     },
-    "hint": "De artiest doet mee aan de optredens. Welk prefix hoort bij 'meedoen, participeren'?",
-    "tense": "infinitive",
+    "hint": "De zanger staat zelf op het podium en de jury beoordeelt hem.",
+    "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De populairste artiest neemt ______ aan zeven optredens dit jaar, waaronder een groot festival."
+    ],
+    "lesson": {
+      "prefix": "deel",
+      "pattern": "split",
+      "fixed": "neemt",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 85
+        }
+      ],
+      "examples": {
+        "op": "De zanger neemt een lied *op*.",
+        "af": "De docent neemt een toets *af*.",
+        "in": "De gasten nemen hun plaats *in*."
+      }
+    }
   },
   {
     "sentence": "De vergadering heeft lang geduurd: ze hebben de jaarresultaten uitgebreid ______.",
@@ -868,7 +1209,7 @@
       "afgenomen"
     ],
     "correct": 1,
-    "explanation": "'Ingenomen zijn met' = blij zijn met, tevreden zijn over. De context 'enthousiast' bevestigt een positieve reactie op iets.",
+    "explanation": "‘Ingenomen met’ betekent hier ‘blij met’. Het beschrijft hoe ze zich voelt.",
     "wrongExplanations": {
       "0": "'Opgenomen' = in het ziekenhuis of vastgelegd — ze is niet opgenomen; ze is blij met de reacties.",
       "2": "'Aangenomen' = geaccepteerd of in dienst genomen — ze is niet aangenomen; ze is tevreden met de reacties.",
@@ -877,7 +1218,22 @@
     "hint": "Ze is heel tevreden en blij. Welk prefix past bij 'blij zijn met, tevreden zijn over'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "static",
+      "anchors": [
+        {
+          "text": "met",
+          "at": 17
+        }
+      ],
+      "examples": {
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "afgenomen": "De wind is *afgenomen*."
+      }
+    }
   },
   {
     "sentence": "De projectmanager heeft besloten een aantal nieuwe stappen ______ om de deadline te halen.",
@@ -937,7 +1293,16 @@
     "hint": "Ze doet nu iets wat ze van haar team heeft geleerd. Welk prefix past bij 'iets van een ander kopiëren'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Ze heeft de gewoonte *aangenomen* om vroeg op te staan.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon."
+      }
+    }
   },
   {
     "sentence": "De winkel heeft het defecte koffiezetapparaat zonder problemen ______, en het geld is al teruggestort.",
@@ -960,7 +1325,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het aantal mensen dat thuis werkt, is de afgelopen vijf jaar enorm ______.",
+    "sentence": "Vijf jaar geleden werkten 40 mensen in ons bedrijf vanuit huis. Nu zijn het er 120. Het aantal thuiswerkers is dus ___.",
     "options": [
       "afgenomen",
       "overgenomen",
@@ -968,16 +1333,28 @@
       "toegenomen"
     ],
     "correct": 3,
-    "explanation": "'Toenemen' = meer worden, groeien. De context 'enorm' en 'afgelopen vijf jaar' beschrijft een stijgende trend over meerdere jaren.",
+    "explanation": "Het aantal thuiswerkers is toegenomen. Het is gestegen van 40 naar 120.",
     "wrongExplanations": {
-      "0": "'Afnemen' = minder worden — dat is het tegenovergestelde; het aantal thuiswerkers is gestegen.",
-      "1": "'Overnemen' = van iemand anders overnemen — thuiswerkers worden niet overgenomen; hun aantal stijgt.",
-      "2": "'Aannemen' = veronderstellen of in dienst nemen — het aantal wordt niet aangenomen; het groeit."
+      "0": "Een afname betekent dat er minder thuiswerkers zijn. Nu zijn het er drie keer zoveel.",
+      "1": "Een bedrijf kan door een ander bedrijf worden overgenomen. Hier verandert alleen het aantal thuiswerkers.",
+      "2": "Een werkgever neemt mensen aan. De zin zegt hoeveel mensen thuiswerken, niet hoeveel nieuwe mensen er zijn."
     },
-    "hint": "Er zijn veel meer thuiswerkers dan vijf jaar geleden. Welk prefix past bij 'groeien, meer worden'?",
-    "tense": "infinitive",
-    "wordOrder": "bijzin",
-    "register": "neutraal"
+    "hint": "Vergelijk het vroegere aantal met het huidige aantal.",
+    "tense": "perfectum",
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "Het aantal mensen dat thuis werkt, is de afgelopen vijf jaar enorm ______."
+    ],
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "Het aantal thuiswerkers is *afgenomen*.",
+        "overgenomen": "Een concurrent heeft het bedrijf *overgenomen*.",
+        "aangenomen": "De winkel heeft twee verkopers *aangenomen*."
+      }
+    }
   },
   {
     "sentence": "Van de gemeente hebben we ______ dat de vergunning is goedgekeurd.",
@@ -1037,7 +1414,16 @@
     "hint": "Het parlement stemt voor de wet. Welk prefix past bij 'officieel goedkeuren door stemming'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "ingenomen": "De soldaten hebben de brug *ingenomen*.",
+        "afgenomen": "De wind is *afgenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon."
+      }
+    }
   },
   {
     "sentence": "Het bedrijf neemt jaarlijks diensten ______ bij drie vaste leveranciers voor IT, schoonmaak en beveiliging.",
@@ -1057,7 +1443,17 @@
     "hint": "Het bedrijf koopt diensten bij leveranciers. Welk prefix hoort bij 'diensten kopen bij een leverancier'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "split",
+      "fixed": "neemt",
+      "examples": {
+        "op": "We nemen morgen contact met je *op*.",
+        "aan": "Ik neem de uitnodiging graag *aan*.",
+        "mee": "Ik neem mijn lunch *mee* naar mijn werk."
+      }
+    }
   },
   {
     "sentence": "De studenten nemen dit semester ______ aan een internationaal uitwisselingsprogramma in Brussel.",
@@ -1068,7 +1464,7 @@
       "in"
     ],
     "correct": 2,
-    "explanation": "'Deelnemen aan' = participeren, meedoen. Altijd gecombineerd met 'aan'. De context 'internationaal uitwisselingsprogramma' beschrijft georganiseerde deelname.",
+    "explanation": "De studenten doen mee aan het programma. Je zegt ‘deelnemen aan’. In deze zin staan ‘nemen’ en ‘deel’ los van elkaar.",
     "wrongExplanations": {
       "0": "'Afnemen' = verminderen — de studenten verminderen niet; ze doen mee.",
       "1": "'Opnemen' = vastleggen of contact starten — de studenten nemen het programma niet op; ze nemen eraan deel.",
@@ -1077,7 +1473,23 @@
     "hint": "De studenten gaan mee naar het programma in Brussel. Welk prefix hoort bij 'meedoen aan, participeren'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "deel",
+      "pattern": "split",
+      "fixed": "nemen",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 39
+        }
+      ],
+      "examples": {
+        "af": "De wind neemt vanavond *af*.",
+        "op": "We nemen morgen contact met je *op*.",
+        "in": "De gasten nemen hun plaats *in*."
+      }
+    }
   },
   {
     "sentence": "De docent heeft haar leerlingen gevraagd de tekst thuis ______ voor de les van morgen.",
@@ -1100,24 +1512,43 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Hij nam in de discussie duidelijk het ______ dat meer investering in onderwijs nodig is.",
+    "sentence": "Tijdens het debat nam hij een duidelijk standpunt ___: de overheid moest meer geld besteden aan onderwijs.",
     "options": [
-      "afgenomen",
-      "ingenomen",
-      "opgenomen",
-      "aangenomen"
+      "af",
+      "in",
+      "toe",
+      "door"
     ],
     "correct": 1,
-    "explanation": "'Een standpunt innemen' = een positie kiezen in een discussie. De context 'in de discussie' en 'dat meer investering nodig is' beschrijft het innemen van een duidelijke positie.",
+    "explanation": "Een standpunt innemen betekent dat je duidelijk maakt wat je mening is. Hij pleitte voor meer geld voor onderwijs.",
     "wrongExplanations": {
-      "0": "'Afnemen' = verminderen — een standpunt neemt niet af; het wordt ingenomen.",
-      "2": "'Opnemen' = vastleggen — een standpunt wordt niet opgenomen; het wordt ingenomen.",
-      "3": "'Aannemen' = veronderstellen of accepteren — een standpunt wordt aangenomen als anderen het accepteren, maar men neemt zelf een standpunt in."
+      "0": "Iemand iets afnemen betekent iets weghalen. Hier maakt hij zijn mening bekend.",
+      "2": "Bij toenemen wordt iets groter. Hier vertelt de spreker wat hij zelf vindt.",
+      "3": "Een tekst doornemen betekent dat je hem aandachtig leest of bespreekt. Hier geeft hij zijn mening."
     },
-    "hint": "Hij kiest een duidelijke positie in de discussie. Welk prefix hoort bij 'een standpunt ... nemen'?",
-    "tense": "infinitive",
+    "hint": "Welke positie kiest de spreker tijdens het debat?",
+    "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij nam in de discussie duidelijk het ______ dat meer investering in onderwijs nodig is."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "split",
+      "fixed": "nam",
+      "anchors": [
+        {
+          "text": "standpunt",
+          "at": 40
+        }
+      ],
+      "examples": {
+        "af": "De agent neemt hem zijn mes *af*.",
+        "toe": "De druk op de regering neemt *toe*.",
+        "door": "Ik neem de tekst nog eens *door*."
+      }
+    }
   },
   {
     "sentence": "We moeten alle risico's ______ in onze beslissing voordat we tekenen.",
@@ -1180,24 +1611,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ons bedrijf heeft besloten de activiteiten van een concurrent ______ om marktaandeel te winnen.",
+    "sentence": "Een concurrent stopt met bezorgen. Ons bedrijf heeft besloten zijn bezorgdienst ___ en met dezelfde chauffeurs verder te gaan.",
     "options": [
-      "aangenomen",
-      "opgenomen",
-      "overgenomen",
-      "ingenomen"
+      "af te nemen",
+      "in te nemen",
+      "over te nemen",
+      "door te nemen"
     ],
     "correct": 2,
-    "explanation": "'Overnemen' = de activiteiten, het bedrijf of de taken van een ander kopen of in bezit nemen. De context 'concurrent' en 'marktaandeel winnen' beschrijft een strategische bedrijfsovername.",
+    "explanation": "Een dienst overnemen betekent dat je die voortzet in plaats van de vorige eigenaar. Na besluiten komt te tussen over en nemen.",
     "wrongExplanations": {
-      "0": "'Aannemen' = in dienst nemen — een bedrijf of activiteiten worden niet aangenomen; ze worden overgenomen.",
-      "1": "'Opnemen' = toelaten of vastleggen — activiteiten worden niet opgenomen; ze worden overgenomen.",
-      "3": "'Innemen' = een positie bezetten — activiteiten worden niet ingenomen; ze worden overgenomen."
+      "0": "Een dienst afnemen betekent dat je er als klant voor betaalt. Hier gaat het bedrijf de bezorgdienst zelf leiden.",
+      "1": "Je kunt een plaats innemen. Hier gaat een bestaande bezorgdienst naar een nieuwe eigenaar.",
+      "3": "Iets doornemen betekent dat je het bespreekt of controleert. Het bedrijf gaat de dienst zelf uitvoeren."
     },
-    "hint": "Het bedrijf koopt de activiteiten van een concurrent. Welk prefix past bij 'kopen en in bezit nemen'?",
+    "hint": "Dezelfde chauffeurs blijven rijden, maar voor een andere eigenaar.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ons bedrijf heeft besloten de activiteiten van een concurrent ______ om marktaandeel te winnen."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "te",
+      "examples": {
+        "af te nemen": "We betalen om die dienst *af te nemen*.",
+        "in te nemen": "De voorzitter vraagt ons om onze plaats *in te nemen*.",
+        "door te nemen": "We spreken af om het contract *door te nemen*."
+      }
+    }
   },
   {
     "sentence": "De advocaat heeft haar uitspraken later ______ omdat ze juridisch onjuist bleken te zijn.",
@@ -1220,7 +1663,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De populariteit van de nieuwe app is de afgelopen maand explosief ______.",
+    "sentence": "Vorige maand koos één op de tien leerlingen deze app als favoriet. Nu kiest de helft van de leerlingen deze app. De populariteit van de app is sterk ___.",
     "options": [
       "afgenomen",
       "overgenomen",
@@ -1228,16 +1671,28 @@
       "toegenomen"
     ],
     "correct": 3,
-    "explanation": "'Toenemen' = groeien, meer worden. De context 'explosief' en 'afgelopen maand' beschrijft snelle groei.",
+    "explanation": "De populariteit is toegenomen omdat een groter deel van de leerlingen de app nu als favoriet kiest.",
     "wrongExplanations": {
-      "0": "'Afnemen' = minder worden — dat is het tegenovergestelde; de app groeit explosief.",
-      "1": "'Overnemen' = van iemand anders overnemen — populariteit wordt niet overgenomen; ze groeit.",
-      "2": "'Aannemen' = veronderstellen — populariteit wordt niet aangenomen; ze neemt toe."
+      "0": "Bij een afname zouden minder leerlingen de app kiezen. Het zijn er juist meer.",
+      "1": "Een ander bedrijf kan de app overnemen. Het gaat hier om de voorkeur van leerlingen.",
+      "2": "Je kunt aannemen dat iets waar is. Hier zie je aan de cijfers hoe de voorkeur verandert."
     },
-    "hint": "De app heeft steeds meer gebruikers gekregen. Welk prefix past bij 'groeien, populairder worden'?",
-    "tense": "infinitive",
+    "hint": "Vergelijk één op de tien met één op de twee.",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De populariteit van de nieuwe app is de afgelopen maand explosief ______."
+    ],
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De populariteit van de app is *afgenomen*.",
+        "overgenomen": "Een ander bedrijf heeft de app *overgenomen*.",
+        "aangenomen": "Ik had *aangenomen* dat het verhaal klopte."
+      }
+    }
   },
   {
     "sentence": "Graag ______ wij van u of de bestelling op tijd zal aankomen.",
@@ -1317,7 +1772,23 @@
     "hint": "Hij zegt 'ja' op de uitdaging van zijn collega. Welk prefix past bij 'een uitdaging accepteren'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "split",
+      "fixed": "nam",
+      "anchors": [
+        {
+          "text": "de uitdaging",
+          "at": 8
+        }
+      ],
+      "examples": {
+        "op": "Hij neemt het morgen *op* tegen de kampioen.",
+        "mee": "Ik neem mijn lunch *mee* naar mijn werk.",
+        "in": "De gasten nemen hun plaats *in*."
+      }
+    }
   },
   {
     "sentence": "De verpleegkundige heeft 's ochtends vroeg bloed bij alle patiënten op de afdeling ______.",
@@ -1337,7 +1808,16 @@
     "hint": "De verpleegkundige prikt bloed bij de patiënten. Welk prefix past bij 'bloed wegnemen voor onderzoek'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "ingenomen": "Ik heb mijn medicijnen al *ingenomen*.",
+        "opgenomen": "Hij is gisteren in het ziekenhuis *opgenomen*.",
+        "aangenomen": "Ik heb het aanbod *aangenomen*."
+      }
+    }
   },
   {
     "sentence": "Ze nemen dit jaar ______ aan het EK voetbal, maar de kans op de finale is klein.",
@@ -1357,7 +1837,23 @@
     "hint": "Het team doet mee aan het toernooi. Welk prefix hoort bij 'participeren, meedoen aan'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "deel",
+      "pattern": "split",
+      "fixed": "nemen",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 25
+        }
+      ],
+      "examples": {
+        "af": "De wind neemt vanavond *af*.",
+        "in": "De troepen nemen de stad *in*.",
+        "op": "De zanger neemt een lied *op*."
+      }
+    }
   },
   {
     "sentence": "De trainer besprak de wedstrijd uitgebreid met zijn spelers: ze hebben elke fase samen ______.",
@@ -1380,24 +1876,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De verpleegkundige vroeg of hij zijn antibiotica al had ______, want ze mogen niet op een lege maag worden genomen.",
+    "sentence": "De verpleegkundige vroeg of de patiënt zijn antibiotica al had ___. Hij zei dat hij de tabletten net had doorgeslikt.",
     "options": [
-      "opgenomen",
       "afgenomen",
-      "aangenomen",
+      "toegenomen",
+      "doorgenomen",
       "ingenomen"
     ],
     "correct": 3,
-    "explanation": "'Innemen' = medicijnen slikken, tot je nemen. De context 'antibiotica' en 'lege maag' bevestigt het dagelijks gebruik van medicijnen.",
+    "explanation": "Medicijnen innemen betekent dat je ze gebruikt, bijvoorbeeld door ze door te slikken. De patiënt bevestigt dat hij dat heeft gedaan.",
     "wrongExplanations": {
-      "0": "'Opnemen' = in het ziekenhuis toelaten — de patiënt is al in het ziekenhuis; hier gaat het om het slikken van medicijnen.",
-      "1": "'Afnemen' = wegnemen — antibiotica worden niet afgepakt; je slikt ze.",
-      "2": "'Aannemen' = accepteren — medicijnen neem je niet aan; je neemt ze in."
+      "0": "Je kunt bij iemand bloed afnemen. Hier heeft de patiënt zelf de tabletten geslikt.",
+      "1": "Een hoeveelheid kan toenemen. De vraag gaat over wat de patiënt heeft gedaan.",
+      "2": "Je kunt de instructies doornemen. De patiënt beschrijft wat hij met de tabletten deed."
     },
-    "hint": "Hij moet zijn pillen elke dag slikken. Welk prefix past bij 'medicijnen tot je nemen'?",
-    "tense": "infinitive",
-    "wordOrder": "standard",
-    "register": "neutraal"
+    "hint": "Wat heeft de patiënt met de tabletten gedaan?",
+    "tense": "perfectum",
+    "wordOrder": "bijzin",
+    "register": "neutraal",
+    "previousSentences": [
+      "De verpleegkundige vroeg of hij zijn antibiotica al had ______, want ze mogen niet op een lege maag worden genomen."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De verpleegkundige heeft bloed *afgenomen*.",
+        "toegenomen": "De drukte is flink *toegenomen*.",
+        "doorgenomen": "De patiënt heeft de instructies *doorgenomen*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft haar collega ______ zodat hij ook bij het gesprek met de klant aanwezig kon zijn.",
@@ -1477,7 +1985,16 @@
     "hint": "De student kopieert tekst van iemand anders zonder bronvermelding. Welk prefix past bij 'tekst kopiëren van een bron'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "doorgenomen": "We hebben het contract samen *doorgenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "aangenomen": "Ik heb het aanbod *aangenomen*."
+      }
+    }
   },
   {
     "sentence": "Na de ruzie wilde hij zijn harde woorden ______, maar zijn vriendin had de telefoon al neergelegd.",
@@ -1500,7 +2017,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De interesse in duurzame energie is de afgelopen tien jaar enorm ______ in Nederland.",
+    "sentence": "Eerst kwamen er tien mensen naar onze informatieavonden over zonnepanelen. Nu zit de zaal met honderd plaatsen steeds vol. De belangstelling is ___.",
     "options": [
       "afgenomen",
       "opgenomen",
@@ -1508,16 +2025,28 @@
       "toegenomen"
     ],
     "correct": 3,
-    "explanation": "'Toenemen' = groeien, meer worden. De context 'enorm' en 'afgelopen tien jaar' beschrijft een langdurige stijging in interesse.",
+    "explanation": "De belangstelling is toegenomen. Meer mensen dan eerst willen informatie over zonnepanelen.",
     "wrongExplanations": {
-      "0": "'Afnemen' = minder worden — dat is het tegenovergestelde; de interesse is juist gegroeid.",
-      "1": "'Opnemen' = vastleggen of toelaten — interesse wordt niet opgenomen; ze groeit.",
-      "2": "'Aannemen' = veronderstellen — interesse wordt niet aangenomen; ze neemt toe."
+      "0": "Bij een afname zouden minder mensen belangstelling tonen. Hier willen steeds meer mensen informatie.",
+      "1": "Een informatieavond kan op video worden opgenomen. Hier gaat het om de belangstelling van de bewoners.",
+      "2": "Je kunt een uitnodiging aannemen. De belangstelling zelf verandert in deze zin."
     },
-    "hint": "Steeds meer mensen zijn geïnteresseerd in duurzame energie. Welk prefix past bij 'groeien, meer worden'?",
-    "tense": "infinitive",
+    "hint": "Kijk naar het aantal mensen dat belangstelling toont.",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De interesse in duurzame energie is de afgelopen tien jaar enorm ______ in Nederland."
+    ],
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De belangstelling voor de cursus is *afgenomen*.",
+        "opgenomen": "De hele informatieavond is op video *opgenomen*.",
+        "aangenomen": "We hebben de uitnodiging *aangenomen*."
+      }
+    }
   },
   {
     "sentence": "Wij hebben van de directie ______ dat het budget voor volgend jaar wordt verhoogd.",
@@ -1580,44 +2109,68 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het product van de startup heeft in korte tijd enorm grote proporties ______.",
-    "options": [
-      "ingenomen",
-      "opgenomen",
-      "aangenomen",
-      "afgenomen"
-    ],
-    "correct": 2,
-    "explanation": "'Proporties aannemen' = zich ontwikkelen en groeien naar een bepaalde omvang. 'Grote proporties aannemen' is een vaste uitdrukking voor iets dat snel groter wordt.",
-    "wrongExplanations": {
-      "0": "'Innemen' = een ruimte bezetten — 'proporties innemen' bestaat niet als uitdrukking.",
-      "1": "'Opnemen' = vastleggen — proporties worden niet opgenomen; ze worden aangenomen.",
-      "3": "'Afnemen' = verminderen — het product groeit juist; het neemt geen proporties af."
-    },
-    "hint": "Het product is snel gegroeid. Welk prefix hoort bij de uitdrukking 'grote proporties ... nemen'?",
-    "tense": "infinitive",
-    "wordOrder": "standard",
-    "register": "neutraal"
-  },
-  {
-    "sentence": "De journalist heeft het interview met de bekende schrijver helemaal ______ en er later een artikel over geschreven.",
+    "sentence": "Wat begon als een kleine ruzie, is nu een conflict tussen drie afdelingen. Het probleem heeft enorme proporties ___.",
     "options": [
       "afgenomen",
-      "meegenomen",
+      "ingenomen",
       "aangenomen",
-      "doorgenomen"
+      "opgenomen"
+    ],
+    "correct": 2,
+    "explanation": "Grote proporties aannemen betekent dat iets veel groter wordt. De ruzie raakt nu drie afdelingen.",
+    "wrongExplanations": {
+      "0": "Als een probleem afneemt, wordt het kleiner. Deze ruzie wordt juist groter.",
+      "1": "Je kunt veel ruimte innemen. Bij het woord proporties hoort hier een ander werkwoord.",
+      "3": "Je kunt informatie in een verslag opnemen. Hier gaat het om de omvang van het probleem."
+    },
+    "hint": "Let op het verschil tussen een kleine ruzie en een conflict tussen hele afdelingen.",
+    "tense": "perfectum",
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "Het product van de startup heeft in korte tijd enorm grote proporties ______."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De wind is *afgenomen*.",
+        "ingenomen": "De tent heeft de hele zomer veel ruimte *ingenomen*.",
+        "opgenomen": "Ze heeft die cijfers in haar verslag *opgenomen*."
+      }
+    }
+  },
+  {
+    "sentence": "De journalist stelde de schrijver vragen voor de krant. Ze heeft het interview bij hem thuis ___.",
+    "options": [
+      "afgenomen",
+      "ingenomen",
+      "aangenomen",
+      "toegenomen"
     ],
     "correct": 0,
-    "explanation": "'Afnemen' = als journalist of interviewer een gesprek leiden en afnemen. De context 'journalist' en 'later een artikel over geschreven' beschrijft journalistiek werk.",
+    "explanation": "Een interview afnemen betekent dat je de vragen stelt en naar de antwoorden luistert.",
     "wrongExplanations": {
-      "1": "'Meenemen' = meenemen naar een plek — het interview wordt niet meegenomen; het wordt afgenomen.",
-      "2": "'Aannemen' = accepteren — het interview wordt niet aangenomen; de journalist leidt het als interviewer.",
-      "3": "'Doornemen' = doorlezen of bespreken — een interview neem je door als je het later leest; hier leidt de journalist het gesprek actief."
+      "1": "Je kunt als journalist een standpunt innemen. De journalist voert hier een vraaggesprek.",
+      "2": "Je kunt een opdracht aannemen. Hier voert de journalist de opdracht al uit.",
+      "3": "Het aantal interviews kan toenemen. Deze zin beschrijft wat de journalist zelf deed."
     },
-    "hint": "De journalist leidt het gesprek met de schrijver als interviewer. Welk prefix past bij 'een interview leiden als journalist'?",
-    "tense": "infinitive",
+    "hint": "De journalist is degene die de vragen stelt.",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De journalist heeft het interview met de bekende schrijver helemaal ______ en er later een artikel over geschreven."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "ingenomen": "De partij heeft een duidelijk standpunt *ingenomen*.",
+        "aangenomen": "Ik heb de opdracht *aangenomen*.",
+        "toegenomen": "Het aantal interviews is *toegenomen*."
+      }
+    }
   },
   {
     "sentence": "Ze nemen ______ aan een intensief taalcursusprogramma van zes weken in Amsterdam.",
@@ -1628,7 +2181,7 @@
       "in"
     ],
     "correct": 0,
-    "explanation": "'Deelnemen aan' = meedoen, participeren. Altijd met het voorzetsel 'aan'. De context 'intensief taalcursusprogramma' en 'zes weken' beschrijft georganiseerde deelname.",
+    "explanation": "Ze doen mee aan de cursus. Je ziet ‘nemen’ en ‘deel’ los van elkaar. Na ‘deel’ volgt hier ‘aan’.",
     "wrongExplanations": {
       "1": "'Afnemen' = verminderen of wegnemen — de deelnemers verminderen niet; ze doen mee.",
       "2": "'Opnemen' = vastleggen of contact starten — de cursus wordt niet opgenomen; ze nemen eraan deel.",
@@ -1637,7 +2190,23 @@
     "hint": "Ze doen mee aan het cursusprogramma. Welk prefix hoort bij 'meedoen, participeren'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "deel",
+      "pattern": "split",
+      "fixed": "nemen",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 16
+        }
+      ],
+      "examples": {
+        "af": "De wind neemt vanavond *af*.",
+        "op": "De zanger neemt een lied *op*.",
+        "in": "De gasten nemen hun plaats *in*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft het kind meegenomen naar de markt en onderweg een boodschappenlijstje ______.",
@@ -1668,7 +2237,7 @@
       "in"
     ],
     "correct": 3,
-    "explanation": "'Iemand voor zich innemen' = iemands sympathie of vertrouwen winnen, iemand voor je charme. Dit is een vaste uitdrukking.",
+    "explanation": "‘Iemand voor zich innemen’ betekent dat je iemands sympathie wint. Hier staat ‘te’ tussen ‘in’ en ‘nemen’.",
     "wrongExplanations": {
       "0": "'Afnemen' = verminderen of wegnemen — 'het publiek voor zich afnemen' bestaat niet als uitdrukking.",
       "1": "'Aannemen' = accepteren — 'iemand voor zich aannemen' bestaat niet; je neemt iemand voor je in.",
@@ -1677,7 +2246,27 @@
     "hint": "Ze charmeert het publiek en wint hun sympathie. Welk prefix hoort bij de uitdrukking 'iemand voor zich ... nemen'?",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "te",
+      "fixed": "nemen",
+      "anchors": [
+        {
+          "text": "voor zich",
+          "at": 67
+        },
+        {
+          "text": "te",
+          "at": 84
+        }
+      ],
+      "examples": {
+        "af": "De wind neemt vanavond *af*.",
+        "aan": "Ik neem de uitnodiging graag *aan*.",
+        "op": "De zanger neemt een lied *op*."
+      }
+    }
   },
   {
     "sentence": "Alle feedback die we tijdens de presentatie hebben gekregen, moeten we ______ in onze planning.",
@@ -1720,24 +2309,42 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De nieuwe teamleider heeft snel alle namen en gezichten van zijn collega's ______.",
+    "sentence": "De nieuwe teamleider keek zwijgend rond. Ze heeft alle details van de ruimte aandachtig in zich ___.",
     "options": [
       "afgenomen",
-      "aangenomen",
+      "ingenomen",
       "doorgenomen",
       "opgenomen"
     ],
     "correct": 3,
-    "explanation": "'Opnemen' = informatie snel verwerken en onthouden. De context 'namen en gezichten' en 'snel' beschrijft het cognitief absorberen van nieuwe informatie.",
+    "explanation": "Iets in je opnemen betekent dat je er goed naar kijkt of luistert en het op je laat inwerken.",
     "wrongExplanations": {
-      "0": "'Afnemen' = verminderen of wegnemen — namen worden niet afgenomen; ze worden onthouden.",
-      "1": "'Aannemen' = accepteren — namen worden niet aangenomen; ze worden onthouden.",
-      "2": "'Doornemen' = doorlezen of bespreken — namen lees je niet door; je neemt ze op in je geheugen."
+      "0": "Iets afnemen betekent bijvoorbeeld dat je het bij iemand weghaalt. Ze kijkt alleen rond.",
+      "1": "Een meubel kan ruimte innemen. Hier bekijkt iemand de ruimte aandachtig.",
+      "2": "Je kunt een lijst met details doornemen. Bij de combinatie in zich hoort hier een ander werkwoord."
     },
-    "hint": "De teamleider onthoudt snel alle namen. Welk prefix past bij 'informatie snel verwerken en onthouden'?",
-    "tense": "infinitive",
+    "hint": "Ze neemt de tijd om te kijken en de details te onthouden.",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De nieuwe teamleider heeft snel alle namen en gezichten van zijn collega's ______."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "in zich",
+          "at": 88
+        }
+      ],
+      "examples": {
+        "afgenomen": "De agent heeft hem zijn mes *afgenomen*.",
+        "ingenomen": "De tent heeft de hele zomer veel ruimte *ingenomen*.",
+        "doorgenomen": "We hebben de lijst *doorgenomen*."
+      }
+    }
   },
   {
     "sentence": "De aannemer heeft het bouwproject ______ van de vorige aannemer, die failliet was gegaan.",
@@ -1757,7 +2364,16 @@
     "hint": "Een nieuwe aannemer zet het werk voort dat een ander heeft achtergelaten. Welk prefix past bij 'het werk van een ander voortzetten'?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "doorgenomen": "We hebben het contract samen *doorgenomen*.",
+        "aangenomen": "De winkel heeft twee verkopers *aangenomen*.",
+        "afgenomen": "De wind is *afgenomen*."
+      }
+    }
   },
   {
     "sentence": "De oud-werknemer heeft zijn beschuldiging uiteindelijk ______ nadat zijn advocaat hem had geadviseerd.",
@@ -1780,24 +2396,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het gebruik van sociale media onder tieners is de afgelopen jaren sterk ______, ondanks de zorgen van ouders.",
+    "sentence": "De leerlingen in deze klas besteden nu gemiddeld twee uur per dag aan sociale media. Vorig jaar was dat één uur. Hun gebruik van sociale media is ___.",
     "options": [
       "afgenomen",
       "overgenomen",
       "toegenomen",
-      "opgenomen"
+      "aangenomen"
     ],
     "correct": 2,
-    "explanation": "'Toenemen' = groter of meer worden. De context 'ondanks de zorgen van ouders' en 'sterk' signaleert een stijgende trend.",
+    "explanation": "Het gebruik is toegenomen. De leerlingen besteden er nu twee keer zoveel tijd aan als vorig jaar.",
     "wrongExplanations": {
-      "0": "'Afnemen' = minder worden — dat is het tegenovergestelde; het gebruik is gestegen.",
-      "1": "'Overnemen' = van iemand anders overnemen — gebruik wordt niet overgenomen; het neemt toe.",
-      "3": "'Opnemen' = vastleggen — gebruik wordt niet opgenomen; het groeit."
+      "0": "Afgenomen zou betekenen dat ze er nu minder tijd aan besteden. Twee uur is meer dan één uur.",
+      "1": "Je kunt een gewoonte van iemand overnemen. De zin vergelijkt de tijd die dezelfde klas eraan besteedt.",
+      "3": "Je kunt een bepaalde houding aannemen. Hier verandert de tijd die leerlingen online doorbrengen."
     },
-    "hint": "Tieners gebruiken steeds meer sociale media. Welk prefix past bij 'groter worden, stijgen'?",
-    "tense": "infinitive",
+    "hint": "Let op de volgorde van de cijfers. Het eerste cijfer gaat over nu.",
+    "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het gebruik van sociale media onder tieners is de afgelopen jaren sterk ______, ondanks de zorgen van ouders."
+    ],
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "Het gebruik van sociale media is *afgenomen*.",
+        "overgenomen": "Ik heb die gewoonte van mijn vader *overgenomen*.",
+        "aangenomen": "De kat heeft een dreigende houding *aangenomen*."
+      }
+    }
   },
   {
     "sentence": "Van het ministerie hebben we ______ dat de subsidieaanvraag is goedgekeurd.",
@@ -1877,27 +2505,48 @@
     "hint": "Het bedrijf heeft nieuwe mensen aangesteld.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "afgenomen": "De wind is *afgenomen*.",
+        "ingenomen": "Ik heb mijn medicijnen al *ingenomen*."
+      }
+    }
   },
   {
-    "sentence": "Gisteren heeft de politie zijn verklaring ___.",
+    "sentence": "De politie heeft de verklaring met een microfoon ___. De advocaat kon het geluidsbestand later beluisteren.",
     "options": [
       "opgenomen",
       "aangenomen",
-      "afgenomen",
+      "ingenomen",
       "meegenomen"
     ],
     "correct": 0,
-    "explanation": "'Opnemen' = officieel vastleggen of registreren (een verklaring). De politie heeft zijn verklaring geregistreerd.",
+    "explanation": "Geluid opnemen betekent dat je het vastlegt zodat je het later kunt afspelen.",
     "wrongExplanations": {
-      "1": "'Aannemen' = accepteren of in dienst nemen. Een verklaring neem je op, niet aan.",
-      "2": "'Afnemen' = een examen afnemen of dalen. Een verklaring afnemen is mogelijk, maar opnemen is de vaste combinatie hier.",
-      "3": "'Meenemen' = iets meepakken. De politie neemt de verklaring op, niet mee."
+      "1": "Een verklaring aannemen kan betekenen dat je die gelooft. Daarmee maak je geen geluidsbestand.",
+      "2": "Je kunt een voorwerp innemen. De agent legt hier vast wat iemand zegt.",
+      "3": "Een verklaring meenemen kan als die op papier staat. Een microfoon gebruik je om geluid vast te leggen."
     },
-    "hint": "De politie heeft zijn verklaring officieel geregistreerd.",
+    "hint": "Waarom kan de advocaat de stem van de getuige later nog horen?",
     "tense": "perfectum",
-    "wordOrder": "inversion",
-    "register": "formeel"
+    "wordOrder": "standard",
+    "register": "formeel",
+    "previousSentences": [
+      "Gisteren heeft de politie zijn verklaring ___."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Ik had *aangenomen* dat het verhaal klopte.",
+        "ingenomen": "De bewaker heeft mijn zakmes *ingenomen*.",
+        "meegenomen": "Ik heb mijn schriftelijke verklaring *meegenomen*."
+      }
+    }
   },
   {
     "sentence": "Na de piek in de zomer is het toerisme sterk ___.",
@@ -1917,7 +2566,16 @@
     "hint": "Na de zomer daalde het aantal toeristen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "ingenomen": "De soldaten hebben de brug *ingenomen*."
+      }
+    }
   },
   {
     "sentence": "De arts vroeg of ze de medicijnen al had ___.",
@@ -1937,7 +2595,16 @@
     "hint": "Had ze de pillen al geslikt?",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis."
+      }
+    }
   },
   {
     "sentence": "Hij heeft zijn laptop naar de vergadering ___.",
@@ -1977,7 +2644,16 @@
     "hint": "De raad heeft voor het voorstel gestemd en het officieel goedgekeurd.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "afgenomen": "De wind is *afgenomen*.",
+        "ingenomen": "Ik heb mijn medicijnen al *ingenomen*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft vanochtend contact met de verzekeraar ___.",
@@ -1988,7 +2664,7 @@
       "meegenomen"
     ],
     "correct": 0,
-    "explanation": "'Contact opnemen' = iemand bellen of mailen om iets te bespreken. Ze heeft de verzekeraar gebeld.",
+    "explanation": "Ze heeft de verzekeraar bijvoorbeeld gebeld of gemaild. Dat heet contact opnemen.",
     "wrongExplanations": {
       "1": "'Aannemen' = accepteren of in dienst nemen. Contact wordt opgenomen, niet aangenomen.",
       "2": "'Afnemen' = dalen of iets afpakken. Contact wordt opgenomen, niet afgenomen.",
@@ -1997,10 +2673,25 @@
     "hint": "Ze heeft de verzekeraar gebeld om iets te bespreken.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "contact",
+          "at": 20
+        }
+      ],
+      "examples": {
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "afgenomen": "De wind is *afgenomen*.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis."
+      }
+    }
   },
   {
-    "sentence": "De populariteit van fietsen in de stad is de laatste jaren sterk ___.",
+    "sentence": "Bij een peiling koos eerst 30% van de inwoners de fiets als favoriet vervoermiddel. Nu kiest 55% de fiets. De populariteit van fietsen is ___.",
     "options": [
       "toegenomen",
       "afgenomen",
@@ -2008,16 +2699,28 @@
       "overgenomen"
     ],
     "correct": 0,
-    "explanation": "'Toenemen' = groter of meer worden. Steeds meer mensen in de stad gaan fietsen.",
+    "explanation": "De populariteit is toegenomen. Een groter deel van de inwoners kiest nu voor de fiets.",
     "wrongExplanations": {
-      "1": "'Afnemen' = minder worden. Dat is het tegenovergestelde — de populariteit is juist groter geworden.",
-      "2": "'Opnemen' = vastleggen. Populariteit neemt niet op.",
-      "3": "'Overnemen' = van iemand anders overnemen. Populariteit wordt niet overgenomen."
+      "1": "Als de populariteit afneemt, kiezen minder mensen de fiets. Het percentage is juist hoger.",
+      "2": "Je kunt een vraag opnemen in een peiling. Hier gaat het om de verandering die uit de antwoorden blijkt.",
+      "3": "Een stad kan een idee van een andere stad overnemen. Hier worden twee metingen in dezelfde stad vergeleken."
     },
-    "hint": "Steeds meer mensen fietsen — het aantal is dus groter geworden.",
+    "hint": "Welk percentage is hoger, dat van de eerste peiling of dat van nu?",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De populariteit van fietsen in de stad is de laatste jaren sterk ___."
+    ],
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De populariteit van fietsen is *afgenomen*.",
+        "opgenomen": "Die vraag is in de peiling *opgenomen*.",
+        "overgenomen": "De gemeente heeft het idee van Utrecht *overgenomen*."
+      }
+    }
   },
   {
     "sentence": "Ruim tweehonderd vrijwilligers hebben aan het wetenschappelijk onderzoek ___.",
@@ -2037,7 +2740,22 @@
     "hint": "De vrijwilligers hebben meegedaan aan het onderzoek.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "prefix": "deel",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 38
+        }
+      ],
+      "examples": {
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "overgenomen": "Een concurrent heeft het bedrijf *overgenomen*."
+      }
+    }
   },
   {
     "sentence": "Ze vergat haar oplader — gelukkig heeft haar vriend zijn oplader ___.",
@@ -2077,7 +2795,16 @@
     "hint": "De collega heeft de dienst voor haar gedaan.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "De winkel heeft twee verkopers *aangenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis."
+      }
+    }
   },
   {
     "sentence": "Na het gesprek met de leidinggevende hebben ze concrete stappen ___.",
@@ -2140,24 +2867,42 @@
     "register": "formeel"
   },
   {
-    "sentence": "De partij heeft een duidelijk standpunt over de woningcrisis ___.",
+    "sentence": "Na lang overleg heeft de partij voor het eerst een eigen standpunt ___ over de woningcrisis.",
     "options": [
       "ingenomen",
-      "opgenomen",
-      "aangenomen",
-      "overgenomen"
+      "afgenomen",
+      "toegenomen",
+      "meegenomen"
     ],
     "correct": 0,
-    "explanation": "'Een standpunt innemen' = een duidelijke mening of positie kiezen. De partij heeft haar mening gegeven.",
+    "explanation": "Een standpunt innemen betekent dat je een positie kiest. De partij heeft nu een eigen mening over de woningcrisis.",
     "wrongExplanations": {
-      "1": "'Opnemen' = vastleggen. Een standpunt wordt ingenomen, niet opgenomen.",
-      "2": "'Aannemen' = accepteren. Een standpunt wordt ingenomen, niet aangenomen.",
-      "3": "'Overnemen' = van iemand anders kopiëren. Een standpunt wordt ingenomen, niet overgenomen."
+      "1": "Afnemen kan betekenen dat iets minder wordt. Hier kiest de partij een positie.",
+      "2": "De steun voor een standpunt kan toenemen. De partij bepaalt hier wat ze zelf vindt.",
+      "3": "Je kunt een mening meenemen in je afweging. Hier is de eigen mening juist het resultaat van het overleg."
     },
-    "hint": "De partij heeft haar mening over de woningcrisis duidelijk gemaakt.",
+    "hint": "De partij maakt duidelijk hoe ze zelf over dit onderwerp denkt.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De partij heeft een duidelijk standpunt over de woningcrisis ___."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "standpunt",
+          "at": 57
+        }
+      ],
+      "examples": {
+        "afgenomen": "De wind is *afgenomen*.",
+        "toegenomen": "De steun voor het plan is *toegenomen*.",
+        "meegenomen": "We hebben je mening *meegenomen* in ons besluit."
+      }
+    }
   },
   {
     "sentence": "Het wetsvoorstel werd pas na jaren van discussie door het parlement ___.",
@@ -2177,7 +2922,16 @@
     "hint": "Het parlement stemde uiteindelijk voor het wetsvoorstel.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "afgenomen": "De wind is *afgenomen*.",
+        "ingenomen": "Ik heb mijn medicijnen al *ingenomen*."
+      }
+    }
   },
   {
     "sentence": "Het kleine familiebedrijf werd in de jaren tachtig door een groot concern ___.",
@@ -2197,10 +2951,19 @@
     "hint": "Het grote concern kocht het familiebedrijf en nam de controle over.",
     "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "De winkel heeft twee verkopers *aangenomen*.",
+        "afgenomen": "De wind is *afgenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon."
+      }
+    }
   },
   {
-    "sentence": "Tegen het einde van het schooljaar was de spanning bij de leerlingen aanzienlijk ___.",
+    "sentence": "Aan het begin van de week waren de leerlingen nog rustig. Vlak voor het examen zat iedereen zenuwachtig te wiebelen. De spanning was flink ___.",
     "options": [
       "toegenomen",
       "afgenomen",
@@ -2208,16 +2971,28 @@
       "aangenomen"
     ],
     "correct": 0,
-    "explanation": "'Toenemen' = groter worden. De leerlingen voelden meer spanning aan het einde van het jaar.",
+    "explanation": "De spanning was toegenomen. De leerlingen waren vlak voor het examen veel zenuwachtiger dan eerst.",
     "wrongExplanations": {
-      "1": "'Afnemen' = minder worden. Dat is het tegenovergestelde — de spanning was juist groter geworden.",
-      "2": "'Opnemen' = vastleggen. Spanning neemt niet op.",
-      "3": "'Aannemen' = accepteren. Spanning neemt niet aan."
+      "1": "Als de spanning was afgenomen, waren de leerlingen rustiger geworden. Het omgekeerde gebeurde.",
+      "2": "Je kunt een examen op video opnemen. De zin beschrijft hoe de leerlingen zich voelden.",
+      "3": "Je kunt een houding aannemen. Hier gaat het om de verandering van een gevoel."
     },
-    "hint": "Aan het einde van het jaar voelden de leerlingen meer spanning dan aan het begin.",
-    "tense": "imperfectum",
-    "wordOrder": "inversion",
-    "register": "neutraal"
+    "hint": "Vergelijk het gedrag van de leerlingen op de twee momenten.",
+    "tense": "perfectum",
+    "wordOrder": "standard",
+    "register": "neutraal",
+    "previousSentences": [
+      "Tegen het einde van het schooljaar was de spanning bij de leerlingen aanzienlijk ___."
+    ],
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De spanning is *afgenomen*.",
+        "opgenomen": "De school heeft het examen op video *opgenomen*.",
+        "aangenomen": "De kat heeft een dreigende houding *aangenomen*."
+      }
+    }
   },
   {
     "sentence": "Bij de huiszoeking werd al het bewijsmateriaal door de politie ___.",
@@ -2257,24 +3032,33 @@
     "hint": "De troepen veroverden de stad na een lang beleg.",
     "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
+        "overgenomen": "Een concurrent heeft het bedrijf *overgenomen*."
+      }
+    }
   },
   {
     "sentence": "De concurrent ___ de lokale supermarktketen ___ voor 50 miljoen euro.",
     "options": [
       "nam … over",
-      "overnam … —",
+      "nam … mee",
       "nam … aan",
       "nam … op"
     ],
     "correct": 0,
-    "explanation": "'Overnemen' als scheidbaar (óver­nemen, accent op óver-) = kopen van een ander bedrijf. 'Nam over' → scheidbaar, gesplitst in verleden tijd.",
+    "explanation": "Een bedrijf overnemen betekent dat je het koopt en de nieuwe eigenaar wordt. In de verleden tijd zeg je: de concurrent nam de keten over.",
     "wrongExplanations": {
-      "1": "'Overnam' is de onscheidbare vorm (overnémen, accent op -nemen) = iets overnemen als taak of rol. Hier gaat het om een bedrijfsovername.",
-      "2": "'Nam aan' = aannemen. Past niet bij een bedrijfsovername.",
-      "3": "'Nam op' = opnemen. Past niet."
+      "1": "Meenemen betekent dat je iets met je meebrengt. Een bedrijf kopen is een andere handeling.",
+      "2": "Je kunt een aanbod aannemen. Hier koopt de concurrent de keten zelf.",
+      "3": "Je kunt een bedrijf opnemen in een groep. De prijs wijst hier op de aankoop."
     },
-    "hint": "De concurrent kocht de supermarktketen — scheidbaar of onscheidbaar?",
+    "hint": "Na de verkoop heeft de supermarktketen een nieuwe eigenaar.",
     "tense": "imperfectum",
     "wordOrder": "standard",
     "register": "neutraal"
@@ -2283,18 +3067,18 @@
     "sentence": "Kun jij de vergadering van me ___? Ik moet eerder weg.",
     "options": [
       "overnemen",
-      "overnemen",
+      "doornemen",
       "aannemen",
       "innemen"
     ],
     "correct": 0,
-    "explanation": "'Overnemen' (overnémen, onscheidbaar, accent op -nemen) = een taak of rol van iemand anders overnemen. Onscheidbaar in de infinitief.",
+    "explanation": "Een vergadering van iemand overnemen betekent dat je die in zijn plaats leidt. Vergelijk: jij neemt de vergadering van me over.",
     "wrongExplanations": {
-      "1": "Identieke spelling, maar de scheidbare variant (óver­nemen = bedrijf kopen) past semantisch niet — hier neem je een taak over, geen eigendom.",
-      "2": "'Aannemen' = accepteren of in dienst nemen. Past niet.",
-      "3": "'Innemen' = een positie of stad innemen. Past niet."
+      "1": "Je kunt de agenda doornemen als voorbereiding. Hier vraagt iemand je om de leiding over te nemen.",
+      "2": "Je kunt een uitnodiging aannemen. Hier zoekt iemand een vervanger om de vergadering te leiden.",
+      "3": "Je kunt iemands plaats innemen. Bij een vergadering van iemand past die combinatie niet."
     },
-    "hint": "Iemand neemt jouw taak/verantwoordelijkheid — welke vorm?",
+    "hint": "Iemand anders moet de vergadering verder leiden.",
     "tense": "infinitive",
     "wordOrder": "standard",
     "register": "neutraal"

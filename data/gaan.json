@@ -960,24 +960,27 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze had geen zin, maar ___ toch mee op de teamuitje.",
+    "sentence": "Ze had geen zin, maar ___ uiteindelijk toch mee op het teamuitje.",
     "options": [
       "ging",
-      "deed",
-      "kwam",
-      "liep"
+      "gingen",
+      "gaat",
+      "gegaan"
     ],
     "correct": 0,
-    "explanation": "'Meegaan' (ging mee) = met iemand meekomen. Ze ging ondanks haar tegenzin mee.",
+    "explanation": "Meegaan betekent dat je samen met anderen ergens naartoe gaat. Bij één persoon in de verleden tijd hoort ging mee.",
     "wrongExplanations": {
-      "1": "'Deed mee' = deed mee aan. Ze ging mee (meekomen), ze deed niet mee (deelnemen).",
-      "2": "'Kwam mee' = meekomen. Beide zijn grammaticaal mogelijk, maar de vraag vraagt naar 'meegaan' (gaan, niet komen).",
-      "3": "'Liep mee' = meeliepen. Ze ging mee, ze liep niet mee."
+      "1": "Gingen hoort bij meerdere personen. Aan had zie je dat ze hier één persoon is.",
+      "2": "Gaat staat in de tegenwoordige tijd. Had geeft aan dat het om het verleden gaat.",
+      "3": "Gegaan is een voltooid deelwoord. Dan zou je zeggen: ze is meegegaan."
     },
-    "hint": "Ze ging ondanks haar tegenzin mee op het teamuitje.",
+    "hint": "Kijk naar had. Het gaat om één persoon en het uitje is al geweest.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze had geen zin, maar ___ toch mee op de teamuitje."
+    ]
   },
   {
     "sentence": "De nieuwe regels ___ per 1 maart in, eerder dan verwacht.",

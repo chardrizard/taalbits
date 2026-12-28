@@ -1504,17 +1504,17 @@
     "options": [
       "op",
       "bij",
-      "mee",
-      "toe"
+      "naar",
+      "tegen"
     ],
     "correct": 0,
-    "explanation": "'Neerkijken op' = iemand als minderwaardig beschouwen. Hij beschouwde zijn buurman als minderwaardig.",
+    "explanation": "Op iemand neerkijken betekent dat je jezelf beter vindt dan die persoon. Neer hoort bij kijken. Het voorzetsel op geeft aan om wie het gaat.",
     "wrongExplanations": {
-      "1": "'Bijkijken' = er even bij kijken. Hij keek neer op zijn buurman, niet bij.",
-      "2": "'Meekijken' = samen kijken. Hij keek neer op zijn buurman, hij keek niet mee.",
-      "3": "'Toekijken' = passief kijken. Hij keek neer op zijn buurman, hij keek niet toe."
+      "1": "Bij iemand kijken kan betekenen dat je bij die persoon gaat kijken. Hier gaat het om een oordeel.",
+      "2": "Naar iemand kijken gaat over waar je je blik op richt. Hij vindt zijn buurman minderwaardig.",
+      "3": "Je kunt tegen iemand opkijken als je die persoon bewondert. Hier voelt hij juist geen bewondering."
     },
-    "hint": "Hij beschouwde zijn buurman als minderwaardig omdat die niet had gestudeerd.",
+    "hint": "Hij vond zichzelf beter dan zijn buurman.",
     "tense": "imperfectum",
     "wordOrder": "standard",
     "register": "neutraal"
