@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1024" height="1024">
+  <title>Taalbits</title>
+  <rect rx="19" width="100" height="100" fill="#101410"/>
+  <g fill="#c8f559" transform="translate(52 48) scale(3.75) skewX(-17)">
+    <rect x="-8.5" y="-9.5" width="7" height="19" rx="2"/>
+    <rect x="1.5" y="-3.5" width="7" height="13" rx="2"/>
+  </g>
+</svg>
