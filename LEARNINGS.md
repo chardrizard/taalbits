@@ -55,3 +55,7 @@ Entry format:
 ## 2026-12-28 — Repeated words in motion prompts
 - Matching companion words by text alone picked up extra occurrences of “voor” and “op” in komen:17 and komen:50.
 - Store and verify the character position with the word. Recheck the position whenever a sentence changes.
+
+## 2026-12-29 — Joined infinitives and punctuation
+- A short joined answer such as “inhalen” inherited the long gap’s minimum width. That left a visible space before the full stop even though the text and motion tests passed.
+- Let the hidden answer reserve its natural width for joined forms. Inspect punctuation after the reveal and check the gap position before and after the animation.

@@ -145,7 +145,7 @@
     }
   },
   {
-    "sentence": "Ik ga morgen contact met de leverancier ______ over de vertraagde levering.",
+    "sentence": "Ik ga morgen contact ______ met de leverancier over de vertraagde levering.",
     "options": [
       "opnemen",
       "innemen",
@@ -153,16 +153,34 @@
       "meenemen"
     ],
     "correct": 0,
-    "explanation": "'Contact opnemen met' = iemand benaderen om een gesprek of communicatie te starten. Dit is een zeer gebruikelijke zakelijke uitdrukking.",
+    "explanation": "Contact opnemen betekent met iemand communiceren, bijvoorbeeld per telefoon of mail.",
     "wrongExplanations": {
-      "1": "'Innemen' = een positie bezetten of medicijnen slikken — 'contact innemen' bestaat niet als vaste uitdrukking in het Nederlands.",
-      "2": "'Afnemen' = verminderen of wegnemen — je zegt bijv. 'de pijn neemt af', niet 'contact afnemen'.",
-      "3": "'Meenemen' = iets meenemen naar een andere plek — 'contact meenemen' bestaat niet; je neemt contact op."
+      "1": "Innemen betekent ruimte vullen of medicijnen slikken, en past niet bij contact.",
+      "2": "Je kunt bloed afnemen. Bij contact leggen hoort het werkwoord opnemen.",
+      "3": "Meenemen betekent iets bij je hebben als je ergens naartoe gaat. Hier wil je iemand bereiken."
     },
-    "hint": "Je wilt de leverancier bellen of mailen. Welk prefix past bij 'communicatie starten met iemand'?",
+    "hint": "Het gaat om iemand benaderen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik ga morgen contact met de leverancier ______ over de vertraagde levering."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "innemen": "Die kast gaat veel ruimte *innemen*.",
+        "afnemen": "De arts moet bloed *afnemen*.",
+        "meenemen": "Ik wil een paraplu *meenemen*."
+      },
+      "anchors": [
+        {
+          "text": "contact",
+          "at": 13
+        }
+      ]
+    }
   },
   {
     "sentence": "Wij nemen IT-diensten al drie jaar ______ bij dezelfde leverancier, omdat we tevreden zijn over de kwaliteit.",
@@ -721,16 +739,25 @@
       "afnemen"
     ],
     "correct": 1,
-    "explanation": "'Doornemen' = iets stap voor stap lezen en bestuderen om de inhoud te begrijpen. 'Zorgvuldig' en 'alle voorwaarden begrijpen' passen bij grondig doorlezen.",
+    "explanation": "Doornemen betekent iets van begin tot eind lezen of bekijken.",
     "wrongExplanations": {
-      "0": "'Opnemen' = vastleggen op video of toelaten — een contract neem je niet op; je leest het door.",
-      "2": "'Aannemen' = accepteren — 'het contract aannemen' betekent dat je het al ondertekent; hier gaat het om lezen vóór het tekenen.",
-      "3": "'Afnemen' = verminderen of een toets leiden — een contract wordt niet afgenomen; je zegt bijv. 'een examen afnemen'."
+      "0": "Opnemen betekent vastleggen of in iets opnemen, niet punt voor punt bekijken.",
+      "2": "Aannemen betekent accepteren, niet kritisch lezen.",
+      "3": "Afnemen betekent iets wegnemen, niet een tekst bekijken."
     },
-    "hint": "Je moet het contract lezen en alles begrijpen vóór je tekent. Welk prefix past bij 'aandachtig doorlezen'?",
+    "hint": "Het gaat om iets punt voor punt bekijken.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "door",
+      "examples": {
+        "opnemen": "Ik wil het gesprek *opnemen*.",
+        "aannemen": "Hij wil de baan *aannemen*.",
+        "afnemen": "De arts moet bloed *afnemen*."
+      }
+    }
   },
   {
     "sentence": "De troepen hebben na een lang gevecht de strategische brug ______ en bewaken haar nu.",
@@ -918,16 +945,31 @@
       "meenemen"
     ],
     "correct": 0,
-    "explanation": "'Deelnemen aan' = meedoen, participeren. Altijd gecombineerd met het voorzetsel 'aan'. De context 'klantonderzoek' en 'start' wijst op een toekomstige deelname.",
+    "explanation": "Deelnemen aan betekent meedoen aan een activiteit of onderzoek.",
     "wrongExplanations": {
-      "1": "'Opnemen' = vastleggen of contact starten — je neemt het onderzoek niet op op video; je doet eraan mee.",
-      "2": "'Innemen' = een positie bezetten — je neemt geen positie in bij een onderzoek; je participeert.",
-      "3": "'Meenemen' = iets meenemen naar een plek — het onderzoek neem je niet mee; je neemt eraan deel."
+      "1": "Opnemen past niet met 'aan' en betekent niet meedoen.",
+      "2": "Innemen betekent ruimte vullen of slikken, niet meedoen.",
+      "3": "Meenemen betekent iets of iemand meebrengen, niet meedoen aan onderzoek."
     },
-    "hint": "Je wordt gevraagd om mee te doen aan het onderzoek. Welk werkwoord past bij 'participeren aan'?",
+    "hint": "Het gaat om meedoen aan een activiteit.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "deel",
+      "examples": {
+        "opnemen": "Ik wil dat gesprek *opnemen*.",
+        "innemen": "Die tafel gaat veel ruimte *innemen*.",
+        "meenemen": "Mag ik mijn vriend *meenemen*?"
+      },
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 19
+        }
+      ]
+    }
   },
   {
     "sentence": "We hebben de agenda voor morgen punt voor punt ___ om te kijken of er iets ontbrak.",
@@ -994,7 +1036,7 @@
     }
   },
   {
-    "sentence": "Als u klachten heeft over de levering, kunt u contact ______ met onze afdeling klantenservice.",
+    "sentence": "Als u klachten heeft over de levering, kunt u contact ______ met onze klantenservice.",
     "options": [
       "aannemen",
       "meenemen",
@@ -1002,16 +1044,34 @@
       "afnemen"
     ],
     "correct": 2,
-    "explanation": "'Contact opnemen met' = iemand benaderen om een gesprek of communicatie te starten. Dit is de standaard uitdrukking in zakelijke communicatie.",
+    "explanation": "Contact opnemen betekent met iemand communiceren, bijvoorbeeld per telefoon of mail.",
     "wrongExplanations": {
-      "0": "'Aannemen' = accepteren — je neemt contact niet aan; je neemt het op met iemand.",
-      "1": "'Meenemen' = meenemen naar een andere plek — contact neem je niet mee; je neemt het op.",
-      "3": "'Afnemen' = verminderen of wegnemen — contact wordt niet afgenomen; je neemt het op."
+      "0": "Aannemen betekent in ontvangst nemen of accepteren, niet contact leggen.",
+      "1": "Meenemen betekent meebrengen, niet contact leggen.",
+      "3": "Afnemen betekent bijvoorbeeld een test houden of iets wegnemen, niet contact leggen."
     },
-    "hint": "U wilt de klantenservice bereiken. Welk prefix past bij 'communicatie starten met'?",
+    "hint": "Het gaat om een bedrijf benaderen.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Als u klachten heeft over de levering, kunt u contact ______ met onze afdeling klantenservice."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "aannemen": "Ik kan dit pakket wel *aannemen*.",
+        "meenemen": "Ik wil mijn paspoort *meenemen*.",
+        "afnemen": "De docent gaat morgen een toets *afnemen*."
+      },
+      "anchors": [
+        {
+          "text": "contact",
+          "at": 46
+        }
+      ]
+    }
   },
   {
     "sentence": "Tijdens mijn verlof deed mijn collega al mijn werk. Ze heeft mijn taken twee weken lang ___.",
@@ -1046,7 +1106,7 @@
     }
   },
   {
-    "sentence": "Hij wil zijn woorden ______ die hij in boosheid heeft gezegd, maar zijn collega is al weg.",
+    "sentence": "Hij heeft in boosheid iets gezegd en wil zijn woorden nu ______, maar zijn collega is al weg.",
     "options": [
       "opnemen",
       "terugnemen",
@@ -1054,16 +1114,28 @@
       "meenemen"
     ],
     "correct": 1,
-    "explanation": "'Terugnemen' = iets intrekken dat je eerder hebt gezegd of gedaan. De context 'in boosheid gezegd' en 'maar zijn collega is al weg' maakt duidelijk dat hij spijt heeft.",
+    "explanation": "Terugnemen betekent iets wat je zei intrekken of herroepen.",
     "wrongExplanations": {
-      "0": "'Opnemen' = vastleggen of emotioneel verwerken — 'woorden opnemen' heeft een andere betekenis; hier gaat het om intrekken.",
-      "2": "'Aannemen' = accepteren — hij trekt zijn woorden niet aan; hij wil ze terugnemen.",
-      "3": "'Meenemen' = iets meenemen naar een plek — woorden neem je niet mee; je neemt ze terug."
+      "0": "Opnemen betekent vastleggen, niet iets intrekken.",
+      "2": "Aannemen betekent accepteren, niet intrekken.",
+      "3": "Meenemen betekent meebrengen, niet woorden intrekken."
     },
-    "hint": "Hij heeft spijt van wat hij zei en wil het ongedaan maken. Welk prefix past bij 'intrekken wat je hebt gezegd'?",
+    "hint": "Hij heeft spijt en wil niet meer achter zijn uitspraak staan.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij wil zijn woorden ______ die hij in boosheid heeft gezegd, maar zijn collega is al weg."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "terug",
+      "examples": {
+        "opnemen": "Ik wil dit gesprek *opnemen*.",
+        "aannemen": "Zij wil het aanbod *aannemen*.",
+        "meenemen": "Hij wil zijn laptop *meenemen*."
+      }
+    }
   },
   {
     "sentence": "Eerst was er af en toe een meningsverschil. Nu is er dagelijks ruzie. De spanning tussen de afdelingen is duidelijk ___.",
@@ -1098,24 +1170,36 @@
     }
   },
   {
-    "sentence": "De huisarts is twee weken op vakantie; een collega-arts zal haar praktijk in die tijd ______.",
+    "sentence": "De huisarts is twee weken op vakantie. Een collega zal haar praktijk in die tijd ______.",
     "options": [
-      "overnemen",
+      "innemen",
       "waarnemen",
       "aannemen",
       "opnemen"
     ],
     "correct": 1,
-    "explanation": "'Waarnemen' = tijdelijk iemands functie of taken vervullen terwijl die persoon afwezig maar niet weg is. 'Twee weken' en 'in die tijd' signaleren een tijdelijke situatie.",
+    "explanation": "Waarnemen betekent tijdelijk het werk van een afwezige collega doen, vooral van een arts.",
     "wrongExplanations": {
-      "0": "'Overnemen' = definitief de functie van iemand anders op je nemen — de huisarts komt terug na vakantie, dus het is tijdelijk, niet definitief.",
-      "2": "'Aannemen' = in dienst nemen — de collega wordt niet aangenomen; ze vervangt tijdelijk.",
-      "3": "'Opnemen' = vastleggen of toelaten — een praktijk wordt niet opgenomen; je zegt bijv. 'de patiënt is opgenomen'."
+      "0": "Innemen betekent ruimte vullen of slikken, niet iemands werk tijdelijk doen.",
+      "2": "Aannemen betekent in dienst nemen, niet iemand vervangen.",
+      "3": "Opnemen betekent vastleggen, niet iemands praktijk tijdelijk overnemen."
     },
-    "hint": "De huisarts komt terug na vakantie. Is de vervanging tijdelijk of definitief? Welk prefix past bij 'tijdelijk vervangen'?",
+    "hint": "Het gaat om tijdelijk werk van een afwezige arts.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De huisarts is twee weken op vakantie; een collega-arts zal haar praktijk in die tijd ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "waar",
+      "examples": {
+        "innemen": "Die kast gaat veel ruimte *innemen*.",
+        "aannemen": "Het bedrijf wil nieuwe mensen *aannemen*.",
+        "opnemen": "Ik wil het gesprek *opnemen*."
+      }
+    }
   },
   {
     "sentence": "Er staat iemand aan de deur met een pakket. Kun je het even ______?",
@@ -1126,16 +1210,25 @@
       "afnemen"
     ],
     "correct": 0,
-    "explanation": "'Aannemen' = iets ontvangen dat iemand je aanreikt. De context 'aan de deur' en 'pakket' maakt duidelijk dat je iets van de bezorger ontvangt.",
+    "explanation": "Aannemen betekent iets in ontvangst nemen dat iemand aanbiedt of bezorgt.",
     "wrongExplanations": {
-      "1": "'Opnemen' = de telefoon beantwoorden of vastleggen — een pakket neem je niet op; je zegt bijv. 'de telefoon opnemen'.",
-      "2": "'Meenemen' = iets meenemen naar een andere plek — je neemt het pakket niet mee; je ontvangt het ter plekke.",
-      "3": "'Afnemen' = wegnemen van iemand — je pakt het pakket niet af van de bezorger; je ontvangt het vriendelijk."
+      "1": "Je kunt de telefoon opnemen. Een pakket neem je aan van de bezorger.",
+      "2": "Meenemen betekent meebrengen, niet in ontvangst nemen aan de deur.",
+      "3": "Afnemen betekent iets wegnemen, niet een pakket ontvangen."
     },
-    "hint": "De bezorger geeft je iets. Welk prefix past bij 'ontvangen wat iemand je aanreikt'?",
+    "hint": "Het gaat om iets in ontvangst nemen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "aan",
+      "examples": {
+        "opnemen": "Ik wil het gesprek *opnemen*.",
+        "meenemen": "Ik wil dit pakket *meenemen*.",
+        "afnemen": "De arts moet bloed *afnemen*."
+      }
+    }
   },
   {
     "sentence": "Vorig jaar wilden 800 klanten het horloge kopen. Nu zijn dat er nog maar 300. De vraag naar dit horloge is sterk ___.",
@@ -1296,24 +1389,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Er was zoveel nieuwe informatie tijdens de training dat ik niet alles kon ______.",
+    "sentence": "Na een uur kon ik geen nieuwe informatie meer ______. Mijn hoofd zat vol.",
     "options": [
-      "meenemen",
-      "doornemen",
+      "innemen",
+      "afnemen",
       "opnemen",
       "aannemen"
     ],
     "correct": 2,
-    "explanation": "'Opnemen' = informatie cognitief verwerken en absorberen. De context 'zoveel nieuwe informatie' en 'niet alles' beschrijft een cognitieve overbelasting.",
+    "explanation": "Informatie opnemen betekent dat je die begrijpt en onthoudt.",
     "wrongExplanations": {
-      "0": "'Meenemen' = iets meenemen naar een plek of betrekken in een overweging — hier gaat het om cognitieve verwerking, niet om meenemen.",
-      "1": "'Doornemen' = iets doorlezen of bespreken — je leest de informatie niet door; je verwerkt hem.",
-      "3": "'Aannemen' = accepteren of veronderstellen — je veronderstelt de informatie niet; je verwerkt hem."
+      "0": "Innemen past bij medicijnen. Hier gaat het om leren.",
+      "1": "Afnemen betekent hier minder worden. Het gaat om wat je kunt onthouden.",
+      "3": "Aannemen betekent ontvangen of accepteren, niet informatie verwerken."
     },
-    "hint": "Er was te veel informatie om allemaal te verwerken. Welk prefix past bij 'informatie cognitief absorberen'?",
+    "hint": "Ik kon niets meer onthouden.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Er was zoveel nieuwe informatie tijdens de training dat ik niet alles kon ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "innemen": "Je moet dit medicijn na het eten *innemen*.",
+        "afnemen": "De wind zal vannacht *afnemen*.",
+        "aannemen": "Ik wil dat pakket *aannemen*."
+      }
+    }
   },
   {
     "sentence": "De nieuwe medewerker heeft de gewoonte van haar team ______ om elke ochtend te beginnen met een korte standup.",
@@ -1556,7 +1661,7 @@
     }
   },
   {
-    "sentence": "De docent heeft haar leerlingen gevraagd de tekst thuis ______ voor de les van morgen.",
+    "sentence": "De leerlingen moeten de tekst thuis aandachtig ______ en de belangrijkste zinnen onderstrepen.",
     "options": [
       "opnemen",
       "doornemen",
@@ -1564,16 +1669,28 @@
       "afnemen"
     ],
     "correct": 1,
-    "explanation": "'Doornemen' = een tekst lezen en bestuderen. De context 'thuis' en 'voor de les van morgen' beschrijft huiswerkopdracht om de tekst te lezen.",
+    "explanation": "Doornemen betekent een tekst helemaal lezen of bekijken om je voor te bereiden.",
     "wrongExplanations": {
-      "0": "'Opnemen' = vastleggen — de leerlingen filmen de tekst niet; ze lezen hem door.",
-      "2": "'Aannemen' = accepteren — leerlingen accepteren de tekst niet; ze lezen hem door.",
-      "3": "'Afnemen' = wegnemen of een toets leiden — de tekst wordt niet afgenomen; leerlingen lezen hem door."
+      "0": "Opnemen betekent vastleggen, niet een tekst lezen ter voorbereiding.",
+      "2": "Aannemen betekent accepteren, niet een tekst bestuderen.",
+      "3": "Afnemen betekent een toets houden of wegnemen, niet zelf een tekst voorbereiden."
     },
-    "hint": "De leerlingen moeten de tekst lezen als huiswerk. Welk prefix past bij 'lezen en bestuderen'?",
+    "hint": "Het gaat om huiswerk voorbereiden door te lezen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De docent heeft haar leerlingen gevraagd de tekst thuis ______ voor de les van morgen."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "door",
+      "examples": {
+        "opnemen": "Ik wil de les *opnemen*.",
+        "aannemen": "Zij wil de baan *aannemen*.",
+        "afnemen": "De docent moet de toets *afnemen*."
+      }
+    }
   },
   {
     "sentence": "Tijdens het debat nam hij een duidelijk standpunt ___: de overheid moest meer geld besteden aan onderwijs.",
@@ -1617,22 +1734,37 @@
   {
     "sentence": "We moeten alle risico's ______ in onze beslissing voordat we tekenen.",
     "options": [
-      "opnemen",
+      "overnemen",
       "aannemen",
       "meenemen",
       "innemen"
     ],
     "correct": 2,
-    "explanation": "'Meenemen' = iets betrekken bij een overweging, rekening houden met. De context 'voordat we tekenen' geeft aan dat de risico's deel moeten uitmaken van de beslissing.",
+    "explanation": "Meenemen in betekent iets meewegen bij het nemen van een besluit.",
     "wrongExplanations": {
-      "0": "'Opnemen' = vastleggen of toelaten — risico's worden niet opgenomen in een beslissing; ze worden meegenomen.",
-      "1": "'Aannemen' = veronderstellen — risico's worden niet verondersteld; ze worden meegenomen in de afweging.",
-      "3": "'Innemen' = een positie bezetten — risico's nemen geen positie in; ze worden meegewogen."
+      "0": "Je kunt een bedrijf overnemen. Hier wil je rekening houden met risico’s.",
+      "1": "Aannemen betekent accepteren, niet meewegen.",
+      "3": "Innemen betekent slikken of bezetten, niet meewegen."
     },
-    "hint": "Je moet rekening houden met alle risico's bij het nemen van de beslissing. Welk prefix past bij 'betrekken bij een overweging'?",
+    "hint": "Het gaat om iets meewegen in een besluit.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "mee",
+      "examples": {
+        "overnemen": "Zij wil het bedrijf *overnemen*.",
+        "aannemen": "Ik wil dit werk *aannemen*.",
+        "innemen": "Hij moet zijn medicijnen *innemen*."
+      },
+      "anchors": [
+        {
+          "text": "in",
+          "at": 31
+        }
+      ]
+    }
   },
   {
     "sentence": "Ze hebben samen een lange expeditie ______ door de bergen van Nepal.",
@@ -1655,7 +1787,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De feedback van de klant is erg nuttig; laten we die ______ in de volgende versie van het product.",
+    "sentence": "Deze tip is nuttig. Laten we hem ______ in de volgende versie van de handleiding.",
     "options": [
       "opnemen",
       "aannemen",
@@ -1663,16 +1795,34 @@
       "afnemen"
     ],
     "correct": 0,
-    "explanation": "'Opnemen' = iets includeren, toevoegen aan iets. De context 'in de volgende versie van het product' beschrijft het integreren van feedback in een nieuw product.",
+    "explanation": "Een tip opnemen in een tekst betekent dat je die eraan toevoegt.",
     "wrongExplanations": {
-      "1": "'Aannemen' = accepteren in het algemeen — 'feedback aannemen' betekent het accepteren, maar 'opnemen in het product' beschrijft actieve integratie.",
-      "2": "'Innemen' = een positie bezetten of medicijnen slikken — feedback wordt niet ingenomen; je neemt het op in het product.",
-      "3": "'Afnemen' = verminderen of wegnemen — feedback wordt niet afgenomen; je verwerkt het."
+      "1": "Je kunt een tip aannemen van iemand. Hier wil je de tip aan een tekst toevoegen.",
+      "2": "Innemen betekent slikken of ruimte vullen, niet iets toevoegen.",
+      "3": "Een docent kan een toets afnemen. Hier gaat het om een tip toevoegen."
     },
-    "hint": "De feedback moet worden verwerkt en toegevoegd aan het product. Welk prefix past bij 'iets includeren in iets anders'?",
+    "hint": "De tip moet straks in de tekst staan.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De feedback van de klant is erg nuttig; laten we die ______ in de volgende versie van het product."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "aannemen": "Hij wil het aanbod *aannemen*.",
+        "innemen": "Zij moet haar medicijnen *innemen*.",
+        "afnemen": "De docent gaat morgen een toets *afnemen*."
+      },
+      "anchors": [
+        {
+          "text": "in",
+          "at": 40
+        }
+      ]
+    }
   },
   {
     "sentence": "Een concurrent stopt met bezorgen. Ons bedrijf heeft besloten zijn bezorgdienst ___ en met dezelfde chauffeurs verder te gaan.",
@@ -1826,7 +1976,7 @@
     }
   },
   {
-    "sentence": "Kun jij volgende week mijn taken ______ terwijl ik op cursus ben? Ik ben dan drie dagen weg.",
+    "sentence": "Wie kan tijdens mijn vakantie mijn functie als voorzitter ______ en de vergaderingen leiden?",
     "options": [
       "waarnemen",
       "doornemen",
@@ -1834,16 +1984,28 @@
       "afnemen"
     ],
     "correct": 0,
-    "explanation": "'Waarnemen' = tijdelijk iemands taken of functie vervullen. 'Terwijl ik op cursus ben' en 'drie dagen weg' signaleren een korte, tijdelijke afwezigheid.",
+    "explanation": "Waarnemen betekent tijdelijk het werk van een afwezige collega doen.",
     "wrongExplanations": {
-      "1": "'Doornemen' = iets doorlezen of bespreken — taken neem je niet door; je leest een rapport door.",
-      "2": "'Innemen' = een positie bezetten of medicijnen slikken — taken worden niet ingenomen; je zegt bijv. 'een standpunt innemen'.",
-      "3": "'Afnemen' = wegnemen of verminderen — taken worden niet afgepakt van een collega in vriendelijke context; je zegt bijv. 'bloed afnemen'."
+      "1": "Doornemen betekent bekijken, niet tijdelijk uitvoeren.",
+      "2": "Innemen betekent slikken of ruimte bezetten, niet werk vervangen.",
+      "3": "Afnemen betekent een toets houden of wegnemen, niet werk tijdelijk doen."
     },
-    "hint": "Je vraagt een collega om jouw werk tijdelijk te doen terwijl jij weg bent. Welk prefix past bij 'tijdelijk vervangen'?",
+    "hint": "Het gaat om tijdelijk werk voor een afwezige collega.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Kun jij volgende week mijn taken ______ terwijl ik op cursus ben? Ik ben dan drie dagen weg."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "waar",
+      "examples": {
+        "doornemen": "Ik wil het rapport *doornemen*.",
+        "innemen": "Hij moet zijn medicijnen *innemen*.",
+        "afnemen": "De docent moet de toets *afnemen*."
+      }
+    }
   },
   {
     "sentence": "Hij nam de uitdaging van zijn collega ______ om het project in drie weken af te ronden.",
@@ -2068,16 +2230,25 @@
       "meenemen"
     ],
     "correct": 2,
-    "explanation": "'Opnemen' = geld van je bankrekening halen bij een automaat of bank. De context 'pinautomaat' en 'voor de boodschappen' beschrijft het opnemen van contant geld.",
+    "explanation": "Opnemen betekent geld van je rekening halen.",
     "wrongExplanations": {
-      "0": "'Afnemen' = verminderen of wegnemen — geld neem je niet af bij een automaat; je neemt het op van je rekening.",
-      "1": "'Aannemen' = accepteren of in dienst nemen — geld neem je niet aan van een automaat; je neemt het op.",
-      "3": "'Meenemen' = meenemen naar een plek — geld neem je niet mee van de automaat in technische zin; je neemt het op van je rekening."
+      "0": "Afnemen betekent iets wegnemen, en niet geld van een rekening halen.",
+      "1": "Aannemen betekent ontvangen of accepteren, niet geld halen.",
+      "3": "Meenemen betekent meebrengen, niet geld van een rekening halen."
     },
-    "hint": "Je haalt geld van je bankrekening via de automaat. Welk prefix past bij 'geld van je rekening halen'?",
+    "hint": "Het gaat om geld van je rekening halen.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "afnemen": "De arts moet bloed *afnemen*.",
+        "aannemen": "Ik wil dit pakket *aannemen*.",
+        "meenemen": "Ik wil mijn tas *meenemen*."
+      }
+    }
   },
   {
     "sentence": "De student heeft hele paragrafen letterlijk uit het bronnenboek ______, zonder de bron te vermelden.",
@@ -2117,16 +2288,25 @@
       "meenemen"
     ],
     "correct": 2,
-    "explanation": "'Terugnemen' = iets intrekken dat je eerder hebt gezegd. De context 'ruzie', 'harde woorden' en 'telefoon neergelegd' beschrijft een situatie van spijt.",
+    "explanation": "Terugnemen betekent iets wat je zei intrekken.",
     "wrongExplanations": {
-      "0": "'Opnemen' = vastleggen of emotioneel verwerken — hij wil zijn woorden niet vastleggen; hij wil ze intrekken.",
-      "1": "'Aannemen' = accepteren — hij accepteert zijn woorden niet; hij wil ze terugnemen.",
-      "3": "'Meenemen' = meenemen naar een plek — woorden neem je niet mee; je neemt ze terug."
+      "0": "Opnemen betekent bijvoorbeeld een telefoon beantwoorden, niet woorden intrekken.",
+      "1": "Aannemen betekent accepteren, niet iets intrekken.",
+      "3": "Meenemen betekent meebrengen, niet woorden intrekken."
     },
-    "hint": "Hij heeft spijt en wil ongedaan maken wat hij zei. Welk prefix past bij 'intrekken wat je hebt gezegd'?",
+    "hint": "Hij heeft spijt van wat hij zei.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "terug",
+      "examples": {
+        "opnemen": "Ik wil de telefoon *opnemen*.",
+        "aannemen": "Zij wil het aanbod *aannemen*.",
+        "meenemen": "Hij wil zijn jas *meenemen*."
+      }
+    }
   },
   {
     "sentence": "Eerst kwamen er tien mensen naar onze informatieavonden over zonnepanelen. Nu zit de zaal met honderd plaatsen steeds vol. De belangstelling is ___.",
@@ -3302,7 +3482,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Kun jij de vergadering van me ___? Ik moet eerder weg.",
+    "sentence": "Kun jij de leiding van de vergadering van me ______? Ik moet eerder weg.",
     "options": [
       "overnemen",
       "doornemen",
@@ -3310,16 +3490,28 @@
       "innemen"
     ],
     "correct": 0,
-    "explanation": "Een vergadering van iemand overnemen betekent dat je die in zijn plaats leidt. Vergelijk: jij neemt de vergadering van me over.",
+    "explanation": "Overnemen betekent een taak of verantwoordelijkheid van iemand anders voortzetten.",
     "wrongExplanations": {
-      "1": "Je kunt de agenda doornemen als voorbereiding. Hier vraagt iemand je om de leiding over te nemen.",
-      "2": "Je kunt een uitnodiging aannemen. Hier zoekt iemand een vervanger om de vergadering te leiden.",
-      "3": "Je kunt iemands plaats innemen. Bij een vergadering van iemand past die combinatie niet."
+      "1": "Doornemen betekent bekijken of lezen, niet de leiding van iemand overnemen.",
+      "2": "Aannemen betekent accepteren, niet iemands taak voortzetten.",
+      "3": "Innemen betekent slikken of bezetten, niet een taak overnemen."
     },
-    "hint": "Iemand anders moet de vergadering verder leiden.",
+    "hint": "Het gaat om iemands taak voortzetten.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Kun jij de vergadering van me ___? Ik moet eerder weg."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "over",
+      "examples": {
+        "doornemen": "Ik wil het contract *doornemen*.",
+        "aannemen": "Zij wil het aanbod *aannemen*.",
+        "innemen": "Hij moet zijn medicijnen *innemen*."
+      }
+    }
   },
   {
     "sentence": "Doe even normaal, joh. ___ het niet zo serieus.",

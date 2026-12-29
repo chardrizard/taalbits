@@ -8,16 +8,25 @@
       "uitvallen"
     ],
     "correct": 0,
-    "explanation": "'Opvallen' = de aandacht trekken, zichtbaar anders zijn dan de omgeving. Een opvallend jasje zorgt ervoor dat iemand opgemerkt wordt.",
+    "explanation": "Opvallen betekent door iets bijzonders de aandacht trekken.",
     "wrongExplanations": {
-      "1": "'Afvallen' = gewicht verliezen of ergens af vallen. Dat past niet bij zichtbaar zijn in een groep.",
-      "2": "'Tegenvallen' = minder goed zijn dan verwacht. Dat gaat over een teleurstelling, niet over opvallen.",
-      "3": "'Uitvallen' = uitvallen zoals een machine of iemand aanvallen. Dat past niet bij de aandacht trekken."
+      "1": "Afvallen is gewicht verliezen, niet de aandacht trekken.",
+      "2": "Tegenvallen is slechter zijn dan verwacht, niet opvallen.",
+      "3": "Uitvallen is ophouden te werken of wegblijven. Het past niet bij een kleurrijk jasje."
     },
-    "hint": "Ze trekt de aandacht — ze is duidelijk anders dan de rest. Welk prefix past bij 'de aandacht trekken of zichtbaar anders zijn'?",
+    "hint": "Haar kleding trekt de aandacht van anderen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "afvallen": "Hij wil graag tien kilo *afvallen*.",
+        "tegenvallen": "Het examen kan *tegenvallen*.",
+        "uitvallen": "Bij storm kan de stroom *uitvallen*."
+      }
+    }
   },
   {
     "sentence": "Tijdens de presentatie is het ons ___ dat hij steeds naar de klok keek. We hadden dat gedrag niet eerder gezien.",
@@ -52,7 +61,7 @@
     }
   },
   {
-    "sentence": "Ik hoop dat de nieuwe film niet zal ______; de trailer zag er geweldig uit.",
+    "sentence": "De trailer was geweldig. Ik hoop dat de film zelf niet zal ______ en net zo goed is.",
     "options": [
       "tegenvallen",
       "meevallen",
@@ -60,16 +69,28 @@
       "uitvallen"
     ],
     "correct": 0,
-    "explanation": "'Tegenvallen' = minder goed zijn dan verwacht of gehoopt. Als iets tegenvalt, ben je teleurgesteld omdat het niet aan je verwachtingen voldoet.",
+    "explanation": "Tegenvallen betekent minder goed zijn dan je had verwacht.",
     "wrongExplanations": {
-      "1": "'Meevallen' = beter zijn dan verwacht. Dat is het tegenovergestelde — de film zou dan juist meevallen.",
-      "2": "'Opvallen' = de aandacht trekken. Dat gaat over opgemerkt worden, niet over een verwachtingsoordeel.",
-      "3": "'Uitvallen' = uitvallen zoals een apparaat. Een film valt niet 'uit'."
+      "1": "Meevallen is beter dan verwacht. Hier wil je juist geen teleurstelling.",
+      "2": "Opvallen is de aandacht trekken en heeft geen verband met verwachtingen.",
+      "3": "Een projector kan uitvallen. Hier gaat het om de kwaliteit van de film."
     },
-    "hint": "De trailer zag er goed uit — je hoopt dat de film je niet teleurstelt. Welk prefix past bij 'minder goed zijn dan verwacht'?",
+    "hint": "Je verwacht veel en wilt niet teleurgesteld worden.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik hoop dat de nieuwe film niet zal ______; de trailer zag er geweldig uit."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "tegen",
+      "examples": {
+        "meevallen": "Het weer kan nog *meevallen*.",
+        "opvallen": "Met die hoed zul je zeker *opvallen*.",
+        "uitvallen": "Door de storing kan het systeem *uitvallen*."
+      }
+    }
   },
   {
     "sentence": "De voorstelling is me enorm ___. Ik had er veel meer van verwacht.",
@@ -156,7 +177,7 @@
     }
   },
   {
-    "sentence": "Na maanden gezond eten en sporten wil hij eindelijk ______.",
+    "sentence": "Hij wil vijf kilo ______ en gaat daarom vaker fietsen.",
     "options": [
       "afvallen",
       "opvallen",
@@ -164,16 +185,28 @@
       "uitvallen"
     ],
     "correct": 0,
-    "explanation": "'Afvallen' = gewicht verliezen. De combinatie met 'gezond eten en sporten' maakt duidelijk dat het om afvallen in de zin van gewichtsverlies gaat.",
+    "explanation": "Afvallen betekent gewicht verliezen.",
     "wrongExplanations": {
-      "1": "'Opvallen' = de aandacht trekken. Dat is wel een mogelijk gevolg, maar niet de directe betekenis die hier past.",
-      "2": "'Tegenvallen' = teleurstellen. Dat past niet bij het doel van gezond eten en sporten.",
-      "3": "'Uitvallen' = uitvallen zoals een apparaat. Dat past niet bij gewichtsverlies."
+      "1": "Opvallen is de aandacht trekken, niet gewicht verliezen.",
+      "2": "Tegenvallen betekent minder goed zijn dan verwacht. Hier gaat het om kilo’s verliezen.",
+      "3": "Uitvallen is ophouden te werken of wegblijven, geen gewicht verliezen."
     },
-    "hint": "Hij eet gezond en sport — wat is zijn doel? Welk prefix past bij 'gewicht verliezen'?",
+    "hint": "Hij wil gewicht kwijtraken.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na maanden gezond eten en sporten wil hij eindelijk ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "af",
+      "examples": {
+        "opvallen": "Met die hoed zul je zeker *opvallen*.",
+        "tegenvallen": "De opbrengst kan *tegenvallen*.",
+        "uitvallen": "Door de storing kan het systeem *uitvallen*."
+      }
+    }
   },
   {
     "sentence": "Door meer te bewegen is ze in een jaar vijf kilo ___.",
@@ -280,16 +313,25 @@
       "tegenvallen"
     ],
     "correct": 0,
-    "explanation": "'Uitvallen' = loslaten en vallen, zoals haar of tanden die uitvallen. Als haar uitvalt, verlies je het.",
+    "explanation": "Uitvallen betekent dat haar losraakt en van je hoofd valt.",
     "wrongExplanations": {
-      "1": "'Afvallen' = ergens af vallen of gewicht verliezen. Haar 'valt af' is geen gebruikelijke combinatie — haar valt uit.",
-      "2": "'Opvallen' = de aandacht trekken. Dat gaat over zichtbaarheid, niet over haarverlies.",
-      "3": "'Tegenvallen' = teleurstellen. Dat is een verwachtingsoordeel, geen beschrijving van haarverlies."
+      "1": "Afvallen is gewicht verliezen, niet dat haar uitvalt.",
+      "2": "Opvallen is de aandacht trekken, niet haarverlies.",
+      "3": "Tegenvallen is slechter zijn dan verwacht, niet haarverlies."
     },
-    "hint": "Door stress raak je haar kwijt — het laat los. Welk prefix past bij 'loslaten en vallen, zoals haar'?",
+    "hint": "Stress heeft invloed op je haar.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "uit",
+      "examples": {
+        "afvallen": "Ik wil volgend jaar *afvallen*.",
+        "opvallen": "In die jurk zul je *opvallen*.",
+        "tegenvallen": "Het eten kan *tegenvallen*."
+      }
+    }
   },
   {
     "sentence": "Ze was zo moe dat ze op haar collega's ______.",
@@ -312,7 +354,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Door een blessure kan hij de rest van het seizoen ______.",
+    "sentence": "De speler heeft nog last van zijn knie. Als hij te vroeg begint, kan hij opnieuw ______ en weken niet spelen.",
     "options": [
       "uitvallen",
       "afvallen",
@@ -320,16 +362,28 @@
       "invallen"
     ],
     "correct": 0,
-    "explanation": "'Uitvallen' = niet meer mee kunnen doen door een blessure of ziekte. Als een speler uitvalt, is die de rest van het seizoen niet inzetbaar.",
+    "explanation": "Uitvallen betekent niet meer kunnen meedoen, bijvoorbeeld door ziekte of blessure.",
     "wrongExplanations": {
-      "1": "'Afvallen' = gewicht verliezen of ergens af vallen. Dat past niet bij een blessure in sportcontext.",
-      "2": "'Opvallen' = de aandacht trekken. Dat past niet bij een speler die niet meer mee kan doen.",
-      "3": "'Invallen' = als vervanger spelen. Dat is het tegenovergestelde: invallen betekent juist meedoen als vervanger."
+      "1": "Afvallen is gewicht verliezen, geen uitval door een blessure.",
+      "2": "Opvallen is de aandacht trekken en past niet bij een blessure.",
+      "3": "Invallen is een afwezige vervangen. Dit gaat over de speler die zelf wegvalt."
     },
-    "hint": "Hij is geblesseerd en kan de rest van het seizoen niet spelen. Welk prefix past bij 'niet meer kunnen meedoen door een blessure'?",
+    "hint": "Een lichamelijk probleem houdt hem lang uit de wedstrijden.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Door een blessure kan hij de rest van het seizoen ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "uit",
+      "examples": {
+        "afvallen": "Hij wil voor de zomer *afvallen*.",
+        "opvallen": "Haar rode jas zal *opvallen*.",
+        "invallen": "Wie kan er morgen voor de zieke collega *invallen*?"
+      }
+    }
   },
   {
     "sentence": "De vaste leraar was ziek, dus moest iemand anders ______.",
@@ -340,16 +394,25 @@
       "opvallen"
     ],
     "correct": 0,
-    "explanation": "'Invallen' = tijdelijk de taak van iemand anders overnemen. Als je invalt, doe je het werk van de afwezige persoon.",
+    "explanation": "Invallen betekent tijdelijk het werk van een afwezige collega overnemen.",
     "wrongExplanations": {
-      "1": "'Uitvallen' = niet meer werken of meedoen. Hier is de leraar al uitgevallen — iemand anders moet invallen.",
-      "2": "'Afvallen' = gewicht verliezen of iemand in de steek laten. Dat past niet bij het overnemen van iemands taak.",
-      "3": "'Opvallen' = de aandacht trekken. Dat past niet bij het tijdelijk overnemen van een taak."
+      "1": "Uitvallen is zelf wegvallen. Hier gaat het om degene die vervangt.",
+      "2": "Afvallen is gewicht verliezen, niet vervangen.",
+      "3": "Opvallen is de aandacht trekken, niet een collega vervangen."
     },
-    "hint": "De leraar is absent — iemand neemt zijn plek tijdelijk over. Welk prefix past bij 'als vervanger optreden'?",
+    "hint": "Een vervanger neemt de lessen over.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "in",
+      "examples": {
+        "uitvallen": "De leraar kan door ziekte *uitvallen*.",
+        "afvallen": "Hij wil graag tien kilo *afvallen*.",
+        "opvallen": "Met die hoed zul je zeker *opvallen*."
+      }
+    }
   },
   {
     "sentence": "Hij reed al een kwartier toen het hem plotseling ______ dat hij zijn paspoort thuis had laten liggen.",
@@ -894,24 +957,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze vond het pijnlijk dat zoveel vrienden haar lieten ___ in moeilijke tijden.",
+    "sentence": "Iedereen was tegen haar plan, maar haar vrienden bleven haar steunen. Ze wilden haar niet ______.",
     "options": [
       "afvallen",
       "opvallen",
-      "aanvallen",
-      "tegenvallen"
+      "omvallen",
+      "invallen"
     ],
     "correct": 0,
-    "explanation": "'Afvallen' = iemand in de steek laten, iemand teleurstellen. Haar vrienden lieten haar in de steek.",
+    "explanation": "Iemand afvallen betekent dat je die persoon niet meer steunt.",
     "wrongExplanations": {
-      "1": "'Opvallen' = de aandacht trekken. Vrienden laten je afvallen, ze vallen niet op.",
-      "2": "'Aanvallen' = aanvallen. Vrienden vallen af (laten je in de steek), ze vallen niet aan.",
-      "3": "'Tegenvallen' = minder goed zijn dan verwacht. Afvallen = in de steek laten; tegenvallen = teleurstellen qua kwaliteit."
+      "1": "Opvallen betekent de aandacht trekken. Het gaat hier om trouw blijven aan een vriendin.",
+      "2": "Omvallen betekent je evenwicht verliezen en vallen. Het gaat hier om steun aan een vriendin.",
+      "3": "Invallen betekent iemand tijdelijk vervangen. De vrienden blijven achter haar staan."
     },
-    "hint": "Haar vrienden lieten haar in de steek in moeilijke tijden.",
+    "hint": "Haar vrienden bleven aan haar kant staan.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze vond het pijnlijk dat zoveel vrienden haar lieten ___ in moeilijke tijden."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "af",
+      "examples": {
+        "opvallen": "Zij wil niet *opvallen* op het feest.",
+        "omvallen": "De boom kan bij harde wind *omvallen*.",
+        "invallen": "Kun je morgen voor je collega *invallen*?"
+      }
+    }
   },
   {
     "sentence": "Als de verwarming blijft ___, wordt het appartement ijskoud.",

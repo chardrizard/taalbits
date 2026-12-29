@@ -1,43 +1,67 @@
 [
   {
-    "sentence": "Kun je de televisie ______? Ik wil het nieuws zien.",
+    "sentence": "De tv staat uit. Kun je hem ______? Ik wil het nieuws zien.",
     "options": [
       "aanzetten",
-      "opzetten",
+      "omzetten",
       "neerzetten",
       "afzetten"
     ],
     "correct": 0,
-    "explanation": "'Aanzetten' = een apparaat inschakelen. Tegenovergestelde: uitzetten. Gebruik voor alle apparaten: tv aanzetten, radio aanzetten, verwarming aanzetten.",
+    "explanation": "Aanzetten betekent een apparaat inschakelen, zodat het aan staat.",
     "wrongExplanations": {
-      "1": "'Opzetten' = oprichten of starten (bedrijf, project). Een televisie richt je niet op — je schakelt hem in.",
-      "2": "'Neerzetten' = ergens plaatsen. Je plaatst de tv niet — je schakelt hem in.",
-      "3": "'Afzetten' = uitschakelen of een gebied afsluiten. Je wilt de tv juist aanzetten, niet uitzetten."
+      "1": "Omzetten betekent iets van vorm veranderen. De tv moet gaan werken.",
+      "2": "Neerzetten betekent op een plek plaatsen, niet inschakelen.",
+      "3": "Afzetten betekent uitschakelen, het tegenovergestelde van wat je wilt."
     },
-    "hint": "Het apparaat staat uit en je wilt het laten werken. Welk prefix past bij inschakelen?",
+    "hint": "Een apparaat moet gaan werken.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Kun je de televisie ______? Ik wil het nieuws zien."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "aan",
+      "examples": {
+        "omzetten": "Je kunt het bedrag in euro’s *omzetten*.",
+        "neerzetten": "Mag ik mijn tas hier *neerzetten*?",
+        "afzetten": "Je moet de motor eerst *afzetten*."
+      }
+    }
   },
   {
-    "sentence": "We gaan een nieuw bedrijf ______.",
+    "sentence": "We willen volgend jaar samen een nieuw bedrijf ______.",
     "options": [
       "aanzetten",
       "opzetten",
-      "neerzetten",
+      "afzetten",
       "doorzetten"
     ],
     "correct": 1,
-    "explanation": "'Opzetten' = van de grond af opbouwen, oprichten, starten. Gebruik ook voor: een project opzetten, een systeem opzetten, een evenement opzetten.",
+    "explanation": "Opzetten betekent iets nieuws beginnen en organiseren, zoals een bedrijf.",
     "wrongExplanations": {
-      "0": "'Aanzetten' = inschakelen. Een bedrijf is geen apparaat dat je aanzet.",
-      "2": "'Neerzetten' gebruik je als je iets presenteert als een prestatie. Als je iets opricht en start, gebruik je 'opzetten'.",
-      "3": "'Doorzetten' = volhouden als het moeilijk is. Je start niet iets nieuws — je richt het op."
+      "0": "Aanzetten betekent inschakelen of aansporen, niet een bedrijf oprichten.",
+      "2": "Afzetten betekent iemand laten uitstappen of uitschakelen, niet oprichten.",
+      "3": "Doorzetten betekent volhouden, niet iets nieuws beginnen."
     },
-    "hint": "Je begint iets van de grond af aan. Welk prefix past bij iets dat je opbouwt?",
+    "hint": "Je start iets nieuws als ondernemer.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "We gaan een nieuw bedrijf ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "aanzetten": "Mag ik de lamp even *aanzetten*?",
+        "afzetten": "De taxi kan je bij het station *afzetten*.",
+        "doorzetten": "Je moet *doorzetten* als het moeilijk wordt."
+      }
+    }
   },
   {
     "sentence": "Kun je de verwarming ______? Het is te warm.",
@@ -48,16 +72,25 @@
       "neerzetten"
     ],
     "correct": 2,
-    "explanation": "'Uitzetten' = een apparaat uitschakelen. Tegenovergestelde van aanzetten. Gebruik voor alle apparaten: computer, tv, verwarming, licht, radio.",
+    "explanation": "De verwarming uitzetten betekent dat je die uitschakelt.",
     "wrongExplanations": {
-      "0": "'Aanzetten' = inschakelen. Het is juist te warm — je wilt het apparaat uit, niet aan.",
-      "1": "'Opzetten' = oprichten. De verwarming richt je niet op.",
-      "3": "'Neerzetten' = ergens plaatsen. De verwarming staat al — je wilt hem uitschakelen."
+      "0": "Aanzetten betekent inschakelen, het tegenovergestelde van wat je wilt.",
+      "1": "Opzetten gaat over een pet of iets organiseren, niet een apparaat uitschakelen.",
+      "3": "Neerzetten betekent neerplaatsen, niet uitschakelen."
     },
-    "hint": "Het is te warm, dus je wilt het apparaat stoppen. Welk prefix is het tegenovergestelde van 'aan'?",
+    "hint": "Het is al warm genoeg in huis.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "uit",
+      "examples": {
+        "aanzetten": "Het is koud, dus ik wil de verwarming *aanzetten*.",
+        "opzetten": "Zij moet haar pet *opzetten*.",
+        "neerzetten": "Kun je de koffers in de gang *neerzetten*?"
+      }
+    }
   },
   {
     "sentence": "Het beeld stond eerst op de vloer. Ik heb het opgetild en voorzichtig op de eettafel ___.",
@@ -259,7 +292,7 @@
     }
   },
   {
-    "sentence": "Hij bleef ______ ondanks alle tegenslag.",
+    "sentence": "De finish was in zicht. Ondanks de pijn wilde hij toch ______.",
     "options": [
       "opzetten",
       "afzetten",
@@ -267,16 +300,28 @@
       "neerzetten"
     ],
     "correct": 2,
-    "explanation": "'Doorzetten' = volhouden, niet opgeven als het moeilijk is. Synoniemen: volhouden, niet opgeven, doorgaan.",
+    "explanation": "Doorzetten betekent volhouden en doorgaan, ook als het moeilijk is.",
     "wrongExplanations": {
-      "0": "'Opzetten' = oprichten. Hij richt niets op — hij houdt vol.",
-      "1": "'Afzetten' = bedriegen of blokkeren. Hij bedriegt niemand — hij geeft niet op.",
-      "3": "'Neerzetten' = plaatsen of presenteren. Hij plaatst niets — hij houdt vol."
+      "0": "Opzetten betekent iets beginnen. Het betekent niet volhouden.",
+      "1": "Afzetten betekent iemand laten uitstappen of uitschakelen, niet volhouden.",
+      "3": "Neerzetten betekent plaatsen, niet volhouden."
     },
-    "hint": "Er zijn problemen maar hij gaat door. Welk prefix past bij 'er doorheen gaan'?",
+    "hint": "Hij gaf niet op.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij bleef ______ ondanks alle tegenslag."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "door",
+      "examples": {
+        "opzetten": "Ze willen een nieuwe webwinkel *opzetten*.",
+        "afzetten": "Kun je me bij de bushalte *afzetten*?",
+        "neerzetten": "Je kunt de doos op tafel *neerzetten*."
+      }
+    }
   },
   {
     "sentence": "Kun je het geluid wat zachter ______?",
@@ -391,16 +436,25 @@
       "afzetten"
     ],
     "correct": 3,
-    "explanation": "'Afzetten' = iemand naar een bestemming brengen en laten uitstappen. De chauffeur zet jou af — jij stapt uit.",
+    "explanation": "Afzetten betekent iemand op een plek laten uitstappen of achterlaten.",
     "wrongExplanations": {
-      "0": "'Opzetten' = oprichten of starten. Bij een station richt je niets op.",
-      "1": "'Doorzetten' = volhouden. Je houdt niet vol — je stapt uit.",
-      "2": "'Wegzetten' = opbergen of mentaal loslaten. Je bergt een persoon niet op."
+      "0": "Opzetten betekent organiseren of iets op je hoofd doen, niet iemand afzetten.",
+      "1": "Doorzetten betekent volhouden, niet iemand ergens laten uitstappen.",
+      "2": "Wegzetten betekent opbergen en past niet bij een persoon bij het station."
     },
-    "hint": "De chauffeur brengt je naar het station en je stapt daar uit. Welk prefix past bij 'iemand ergens laten uitstappen'?",
+    "hint": "Je wilt dat iemand je laat uitstappen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "af",
+      "examples": {
+        "opzetten": "We gaan een nieuwe afdeling *opzetten*.",
+        "doorzetten": "Hij wil ondanks de pijn *doorzetten*.",
+        "wegzetten": "Kun je de boodschappen in de kast *wegzetten*?"
+      }
+    }
   },
   {
     "sentence": "Met tentstokken, haringen en scheerlijnen hebben we de tent op de camping ___.",
@@ -443,16 +497,25 @@
       "afzetten"
     ],
     "correct": 1,
-    "explanation": "'Voortzetten' = doorgaan met iets dat al loopt. Verschil met 'doorzetten': 'voortzetten' = gewoon verder gaan; 'doorzetten' = volhouden ondanks weerstand of moeilijkheden.",
+    "explanation": "Voortzetten betekent doorgaan met iets wat al bezig is.",
     "wrongExplanations": {
-      "0": "'Opzetten' = oprichten. Het werk bestaat al — je richt het niet opnieuw op.",
-      "2": "'Neerzetten' = plaatsen of een prestatie leveren. Het werk loopt — je plaatst het niet.",
-      "3": "'Afzetten' = stoppen of blokkeren. Je wilt juist doorgaan, niet stoppen."
+      "0": "Opzetten betekent iets nieuws beginnen, terwijl het werk al loopt.",
+      "2": "Neerzetten betekent neerplaatsen, niet doorgaan met werk.",
+      "3": "Afzetten betekent iemand laten uitstappen of uitschakelen, niet doorgaan."
     },
-    "hint": "Het gaat goed en je wilt doorgaan. Welk prefix past bij 'verder gaan'?",
+    "hint": "Je gaat verder met wat al loopt.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "voort",
+      "examples": {
+        "opzetten": "Ze wil een eigen praktijk *opzetten*.",
+        "neerzetten": "Je kunt je koffer daar *neerzetten*.",
+        "afzetten": "Ik moet mijn zoon bij school *afzetten*."
+      }
+    }
   },
   {
     "sentence": "Ik wil de radio harder ______.",
@@ -495,7 +558,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Je moet de computer ______ voordat je weggaat.",
+    "sentence": "De computer mag niet aan blijven staan. Je moet hem ______ voordat je weggaat.",
     "options": [
       "uitzetten",
       "neerzetten",
@@ -503,16 +566,28 @@
       "doorzetten"
     ],
     "correct": 0,
-    "explanation": "'Uitzetten' = uitschakelen. Gebruik voor alle apparaten: computer, tv, verwarming, licht, radio.",
+    "explanation": "Uitzetten betekent een apparaat uitschakelen.",
     "wrongExplanations": {
-      "1": "'Neerzetten' = ergens plaatsen. De computer staat al — je wilt hem uitschakelen.",
-      "2": "'Opzetten' = oprichten. De computer is al opgestart — je wilt hem uit.",
-      "3": "'Doorzetten' = volhouden. De computer houdt niet vol — hij moet uit."
+      "1": "Neerzetten betekent plaatsen, niet uitschakelen.",
+      "2": "Opzetten gaat over een helm of iets organiseren, niet een computer uitschakelen.",
+      "3": "Doorzetten betekent volhouden, niet uitschakelen."
     },
-    "hint": "Je vertrekt en het apparaat moet uit. Welk prefix is het tegenovergestelde van 'aan'?",
+    "hint": "Je laat het apparaat niet aan.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Je moet de computer ______ voordat je weggaat."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "uit",
+      "examples": {
+        "neerzetten": "Je kunt je koffer daar *neerzetten*.",
+        "opzetten": "Hij moet een helm *opzetten*.",
+        "doorzetten": "Je moet *doorzetten* tot je klaar bent."
+      }
+    }
   },
   {
     "sentence": "Het bedrijf werkte al jaren met ons samen. Na de fusie heeft het die samenwerking zonder onderbreking ___.",
@@ -567,7 +642,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "We moeten meer middelen ______ voor dit project.",
+    "sentence": "We moeten meer mensen en middelen ______ voor dit project.",
     "options": [
       "opzetten",
       "afzetten",
@@ -575,16 +650,28 @@
       "inzetten"
     ],
     "correct": 3,
-    "explanation": "'Inzetten' = beschikbaar stellen of gebruiken voor een doel. Gebruik: 'middelen inzetten', 'agenten inzetten', 'technologie inzetten', 'je best inzetten'.",
+    "explanation": "Inzetten betekent mensen of middelen gebruiken voor een doel.",
     "wrongExplanations": {
-      "0": "'Opzetten' = oprichten. Je richt middelen niet op — je gebruikt ze.",
-      "1": "'Afzetten' = blokkeren of bedriegen. Je blokkeert middelen niet — je zet ze in.",
-      "2": "'Neerzetten' = plaatsen. Middelen zet je niet fysiek neer — je maakt ze beschikbaar."
+      "0": "Opzetten betekent beginnen of organiseren, niet mensen of middelen gebruiken.",
+      "1": "Afzetten betekent oplichten of laten uitstappen, niet gebruiken voor een project.",
+      "2": "Neerzetten betekent plaatsen, niet gebruiken voor een doel."
     },
-    "hint": "Het project heeft meer resources nodig. Welk prefix past bij 'beschikbaar stellen'?",
+    "hint": "Je zorgt dat er meer capaciteit beschikbaar is.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "We moeten meer middelen ______ voor dit project."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "in",
+      "examples": {
+        "opzetten": "We willen een jeugdopleiding *opzetten*.",
+        "afzetten": "Hij laat zich niet door een verkoper *afzetten*.",
+        "neerzetten": "Mag ik de sporttas hier *neerzetten*?"
+      }
+    }
   },
   {
     "sentence": "Drie spelers maakten gisteren hun debuut. De trainer heeft ze voor het eerst in een officiële wedstrijd ___.",
@@ -714,16 +801,25 @@
       "voortzetten"
     ],
     "correct": 0,
-    "explanation": "'Neerzetten' = ergens parkeren of plaatsen. Gebruik voor voertuigen: fiets neerzetten, auto neerzetten.",
+    "explanation": "Neerzetten betekent iets op een plek plaatsen of parkeren.",
     "wrongExplanations": {
-      "1": "'Doorzetten' = volhouden. Een fiets doorzetten slaat nergens op.",
-      "2": "'Opzetten' = oprichten. Een fiets richt je niet op — je parkeert hem.",
-      "3": "'Voortzetten' = doorgaan met iets. Een fiets voortzetten is geen parkeeractie."
+      "1": "Doorzetten betekent volhouden, niet iets plaatsen.",
+      "2": "Opzetten betekent organiseren of op het hoofd doen, niet parkeren.",
+      "3": "Voortzetten betekent doorgaan met iets, niet iets plaatsen."
     },
-    "hint": "Je zoekt een plek om je fiets te parkeren. Welk prefix past bij 'ergens plaatsen'?",
+    "hint": "Er is geen plek om hem te plaatsen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "neer",
+      "examples": {
+        "doorzetten": "Je moet bij tegenslag *doorzetten*.",
+        "opzetten": "We willen een nieuwe club *opzetten*.",
+        "voortzetten": "Na de pauze willen we het gesprek *voortzetten*."
+      }
+    }
   },
   {
     "sentence": "Wil je hier je handtekening ______?",
@@ -882,7 +978,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze wil haar ideeën beter ______ bij de klant.",
+    "sentence": "De regisseur wil de hoofdpersoon als een echte held ______.",
     "options": [
       "doorzetten",
       "afzetten",
@@ -890,16 +986,28 @@
       "neerzetten"
     ],
     "correct": 3,
-    "explanation": "'Neerzetten' = presenteren op een overtuigende manier. Gebruik: 'je ideeën neerzetten', 'een voorstel neerzetten', 'jezelf neerzetten'.",
+    "explanation": "Iemand als een held neerzetten betekent dat je die persoon als een held laat zien.",
     "wrongExplanations": {
-      "0": "'Doorzetten' = volhouden. Ze houdt niet vol — ze wil haar ideeën goed presenteren.",
-      "1": "'Afzetten' = bedriegen. Ze bedriegt de klant niet — ze presenteert haar ideeën.",
-      "2": "'Opzetten' = oprichten. Ze richt haar ideeën niet op — ze presenteert ze."
+      "0": "Doorzetten betekent volhouden. Hier gaat het om hoe de regisseur iemand laat zien.",
+      "1": "Afzetten betekent iemand laten uitstappen of oplichten, niet presenteren.",
+      "2": "Je kunt een productie opzetten, maar hier gaat het om hoe je iemand in beeld brengt."
     },
-    "hint": "Ze wil haar ideeën goed presenteren. Welk werkwoord past bij 'iets goed laten zien'?",
+    "hint": "Het gaat om het beeld dat de kijker van de hoofdpersoon krijgt.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze wil haar ideeën beter ______ bij de klant."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "neer",
+      "examples": {
+        "doorzetten": "Je moet *doorzetten* als het even tegenzit.",
+        "afzetten": "Ik wil mijn kind bij school *afzetten*.",
+        "opzetten": "We willen een nieuw team *opzetten*."
+      }
+    }
   },
   {
     "sentence": "We moeten de klok een uur ______.",
@@ -974,27 +1082,39 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het bedrijf wil de winst ______ in nieuwe technologie.",
+    "sentence": "De trainer wil de jonge spits vanavond al in de eerste helft ______.",
     "options": [
       "opzetten",
       "afzetten",
-      "neerzetten",
+      "omzetten",
       "inzetten"
     ],
     "correct": 3,
-    "explanation": "'Inzetten' = besteden, investeren, gebruiken voor een doel. Let op: 'inzetten voor' (voor een doel) vs. 'inzetten in' (in iets investeren).",
+    "explanation": "Inzetten betekent iemand of iets laten meedoen of gebruiken voor een taak.",
     "wrongExplanations": {
-      "0": "'Opzetten' = oprichten. Je richt winst niet op — je investeert het.",
-      "1": "'Afzetten' = blokkeren of bedriegen. Je blokkeert winst niet — je investeert het.",
-      "2": "'Neerzetten' = plaatsen. Winst wordt niet fysiek geplaatst — het wordt ergens voor gebruikt."
+      "0": "Opzetten betekent beginnen of organiseren, niet een speler laten spelen.",
+      "1": "Afzetten betekent iemand laten uitstappen, niet iemand laten meedoen.",
+      "2": "Omzetten betekent van vorm veranderen. Het gaat om een speler laten meedoen."
     },
-    "hint": "Het bedrijf wil geld besteden aan iets nuttigs. Welk prefix past bij 'ergens voor gebruiken'?",
+    "hint": "Een speler mag meedoen aan de wedstrijd.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het bedrijf wil de winst ______ in nieuwe technologie."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "in",
+      "examples": {
+        "opzetten": "We willen een jeugdopleiding *opzetten*.",
+        "afzetten": "Ik moet haar even bij de club *afzetten*.",
+        "omzetten": "De club wil de lening *omzetten* in een gift."
+      }
+    }
   },
   {
-    "sentence": "Kun je de melk in de koelkast ______?",
+    "sentence": "Kun je de melk na het ontbijt weer in de koelkast ______?",
     "options": [
       "opzetten",
       "wegzetten",
@@ -1002,19 +1122,31 @@
       "inzetten"
     ],
     "correct": 1,
-    "explanation": "'Wegzetten' = opbergen, uit het zicht plaatsen. Gebruik: 'de melk wegzetten', 'je fiets wegzetten'. Figuurlijk: 'een idee wegzetten' = het voor later bewaren.",
+    "explanation": "Wegzetten betekent iets op de juiste plek opbergen.",
     "wrongExplanations": {
-      "0": "'Opzetten' = oprichten. Melk richt je niet op.",
-      "2": "'Doorzetten' = volhouden. Melk doorzetten slaat nergens op.",
-      "3": "'Inzetten' = gebruiken voor een doel. Je gebruikt de melk hier niet — je bergt haar op."
+      "0": "Opzetten betekent beginnen of organiseren, niet opbergen.",
+      "2": "Doorzetten betekent volhouden, niet iets opbergen.",
+      "3": "Inzetten betekent laten werken of gebruiken, niet opbergen."
     },
-    "hint": "Je wilt de melk opbergen. Welk prefix past bij 'opbergen, uit het zicht plaatsen'?",
+    "hint": "Je ruimt iets op.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Kun je de melk in de koelkast ______?"
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "weg",
+      "examples": {
+        "opzetten": "We willen een nieuwe club *opzetten*.",
+        "doorzetten": "Je moet bij tegenslag *doorzetten*.",
+        "inzetten": "De club wil extra bewakers *inzetten*."
+      }
+    }
   },
   {
-    "sentence": "Na het feest moeten we alle stoelen ______.",
+    "sentence": "Na het feest moeten we alle stoelen weer in de berging ______.",
     "options": [
       "doorzetten",
       "wegzetten",
@@ -1022,16 +1154,28 @@
       "uitzetten"
     ],
     "correct": 1,
-    "explanation": "'Wegzetten' = opruimen, ergens neerzetten zodat het niet meer in de weg staat. Net als de melk: wegzetten = opruimen en ergens opbergen.",
+    "explanation": "Wegzetten betekent spullen opruimen en op hun plek zetten.",
     "wrongExplanations": {
-      "0": "'Doorzetten' = volhouden. Stoelen doorzetten slaat nergens op.",
-      "2": "'Voortzetten' = doorgaan. Je gaat niet door met stoelen — je ruimt ze op.",
-      "3": "'Uitzetten' = uitschakelen. Stoelen zijn geen apparaten."
+      "0": "Doorzetten betekent volhouden, niet opruimen.",
+      "2": "Voortzetten betekent doorgaan, niet opruimen.",
+      "3": "Uitzetten betekent uitschakelen, niet stoelen opruimen."
     },
-    "hint": "De stoelen moeten opgeruimd worden. Welk prefix past bij 'opruimen, opbergen'?",
+    "hint": "Het huis moet weer opgeruimd worden.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na het feest moeten we alle stoelen ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "weg",
+      "examples": {
+        "doorzetten": "Hij wil ondanks de pijn *doorzetten*.",
+        "voortzetten": "We willen het gesprek morgen *voortzetten*.",
+        "uitzetten": "Je moet de verlichting *uitzetten*."
+      }
+    }
   },
   {
     "sentence": "We moeten het plan ______ in concrete acties.",
@@ -1042,16 +1186,31 @@
       "opzetten"
     ],
     "correct": 2,
-    "explanation": "'Omzetten' = transformeren, van het ene naar het andere brengen. Hier: een abstract plan → concrete stappen. Net als data omzetten: omzetten = van de ene vorm naar de andere.",
+    "explanation": "Omzetten betekent iets veranderen in een andere vorm, zoals een plan in acties.",
     "wrongExplanations": {
-      "0": "'Neerzetten' = plaatsen of presenteren. Een plan wordt niet geplaatst — het wordt omgezet in acties.",
-      "1": "'Doorzetten' = volhouden. Het plan wordt niet volgehouden — het wordt uitgevoerd.",
-      "3": "'Opzetten' = oprichten. Het plan bestaat al — het wordt nu omgezet in acties."
+      "0": "Neerzetten betekent iets plaatsen. Het plan moet hier van vorm veranderen.",
+      "1": "Doorzetten betekent volhouden en verandert niets in een andere vorm.",
+      "3": "Opzetten betekent beginnen of organiseren, niet omzetten in iets anders."
     },
-    "hint": "Je verandert een idee in iets uitvoerbaar. Welk prefix past bij 'transformeren'?",
+    "hint": "Een idee moet praktisch worden.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "om",
+      "examples": {
+        "neerzetten": "Kun je de doos op tafel *neerzetten*?",
+        "doorzetten": "Je moet *doorzetten* als het moeilijk wordt.",
+        "opzetten": "Ze willen een eigen bedrijf *opzetten*."
+      },
+      "anchors": [
+        {
+          "text": "in",
+          "at": 26
+        }
+      ]
+    }
   },
   {
     "sentence": "Voor zijn reis heeft hij bij de bank zijn euro’s ___ in dollars.",
@@ -1252,7 +1411,7 @@
     }
   },
   {
-    "sentence": "Ik moet me ______ — dit probleem laat me niet los.",
+    "sentence": "Je kunt haar zorgen niet zomaar ______ als overdreven.",
     "options": [
       "doorzetten",
       "wegzetten",
@@ -1260,16 +1419,34 @@
       "uitzetten"
     ],
     "correct": 1,
-    "explanation": "'Wegzetten' heeft twee betekenissen: (1) fysiek opbergen (melk, stoelen), (2) mentaal loslaten (gedachten, zorgen). Hier is het betekenis 2.",
+    "explanation": "Iets wegzetten als overdreven betekent dat je het niet serieus neemt.",
     "wrongExplanations": {
-      "0": "'Doorzetten' = volhouden. Je wilt het juist loslaten — niet doorgaan met denken erover.",
-      "2": "'Opzetten' = oprichten. Je richt jezelf niet op.",
-      "3": "'Uitzetten' = uitschakelen. Gedachten schakel je niet uit als een apparaat — je zet ze mentaal weg."
+      "0": "Doorzetten betekent volhouden, niet iemand afdoen met een etiket.",
+      "2": "Opzetten gaat over een pet of iets organiseren, niet over afdoen als overdreven.",
+      "3": "Uitzetten betekent uitschakelen, niet afdoen als overdreven."
     },
-    "hint": "Je wilt stoppen met aan iets te denken. Welk prefix past bij 'mentaal loslaten'?",
+    "hint": "Je neemt iemands gevoel niet serieus.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik moet me ______ — dit probleem laat me niet los."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "weg",
+      "examples": {
+        "doorzetten": "Je moet *doorzetten* als het even tegenzit.",
+        "opzetten": "Hij moet een pet *opzetten*.",
+        "uitzetten": "Ik wil de computer *uitzetten*."
+      },
+      "anchors": [
+        {
+          "text": "als",
+          "at": 39
+        }
+      ]
+    }
   },
   {
     "sentence": "De werksfeer wordt door de onzekerheid over de reorganisatie onder druk ______.",
@@ -1292,7 +1469,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De manager wil de nieuwe werkwijze ______ binnen het team.",
+    "sentence": "De manager wil de nieuwe werkwijze ondanks de weerstand ______.",
     "options": [
       "doorzetten",
       "wegzetten",
@@ -1300,16 +1477,28 @@
       "neerzetten"
     ],
     "correct": 0,
-    "explanation": "'Doorzetten' = iets doorvoeren ondanks weerstand, volhouden. Verschil met 'voortzetten': 'doorzetten' impliceert weerstand; 'voortzetten' is neutraal doorgaan.",
+    "explanation": "Doorzetten betekent iets met vastberadenheid uitvoeren, ook als anderen tegenwerken.",
     "wrongExplanations": {
-      "1": "'Wegzetten' = opbergen of mentaal loslaten. Je bergt een werkwijze niet op.",
-      "2": "'Uitzetten' = uitschakelen. Een werkwijze schakel je niet uit.",
-      "3": "'Neerzetten' = plaatsen of presenteren. De manager presenteert de werkwijze niet alleen — hij voert hem door ondanks weerstand."
+      "1": "Wegzetten betekent opbergen of afdoen als, niet iets uitvoeren.",
+      "2": "Uitzetten betekent uitstippelen of uitschakelen, niet volhouden tegen weerstand.",
+      "3": "Neerzetten betekent plaatsen, niet iets doorvoeren."
     },
-    "hint": "Er is weerstand maar de manager wil het toch invoeren. Welk prefix past bij 'volhouden, doorvoeren'?",
+    "hint": "Hij laat het plan niet vallen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De manager wil de nieuwe werkwijze ______ binnen het team."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "door",
+      "examples": {
+        "wegzetten": "Kun je de boodschappen in de kast *wegzetten*?",
+        "uitzetten": "Ze willen een nieuwe route *uitzetten*.",
+        "neerzetten": "Je mag je tas hier *neerzetten*."
+      }
+    }
   },
   {
     "sentence": "Kun je een vraagteken ______ bij deze aanname?",
@@ -1932,7 +2121,7 @@
     ]
   },
   {
-    "sentence": "Het bedrijf wil zijn medewerkers beter ______ voor klanttevredenheid.",
+    "sentence": "Het bedrijf wil zijn medewerkers slimmer ______, zodat klanten sneller geholpen worden.",
     "options": [
       "opzetten",
       "neerzetten",
@@ -1940,16 +2129,28 @@
       "afzetten"
     ],
     "correct": 2,
-    "explanation": "'Inzetten' = gebruiken, beschikbaar stellen voor een doel. 'Medewerkers inzetten voor' = medewerkers laten werken aan een specifiek doel.",
+    "explanation": "Medewerkers inzetten betekent dat je ze een taak geeft waarvoor je ze nodig hebt.",
     "wrongExplanations": {
-      "0": "'Opzetten' = oprichten. Medewerkers worden niet opgericht.",
-      "1": "'Neerzetten' = plaatsen of presenteren. Medewerkers worden niet als objecten geplaatst.",
-      "3": "'Afzetten' = bedriegen. Het bedrijf bedriegt de medewerkers niet."
+      "0": "Opzetten betekent iets oprichten of starten, niet mensen gebruiken.",
+      "1": "Neerzetten betekent iets ergens plaatsen, niet personeel gebruiken.",
+      "3": "Afzetten betekent uitschakelen of iemand oplichten, niet mensen laten werken."
     },
-    "hint": "Het bedrijf wil medewerkers gebruiken voor een specifiek doel. Welk prefix past bij 'beschikbaar stellen voor'?",
+    "hint": "De manager wil het werk beter over het team verdelen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het bedrijf wil zijn medewerkers beter ______ voor klanttevredenheid."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "in",
+      "examples": {
+        "opzetten": "Ze willen samen een eigen bedrijf *opzetten*.",
+        "neerzetten": "Mag ik mijn koffer even hier *neerzetten*?",
+        "afzetten": "Ik moet de motor eerst *afzetten*."
+      }
+    }
   },
   {
     "sentence": "Ik heb de wekker op zes uur ______.",
@@ -1972,7 +2173,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De reclame moet de klant ______ tot het kopen van het product.",
+    "sentence": "De campagne moet meer mensen ______ tot bewegen.",
     "options": [
       "opzetten",
       "aanzetten",
@@ -1980,16 +2181,34 @@
       "inzetten"
     ],
     "correct": 1,
-    "explanation": "'Aanzetten tot' = aansporen, ertoe bewegen. Reclame zet consumenten aan tot kopen. Let op: dit is een andere betekenis dan 'aanzetten' (inschakelen).",
+    "explanation": "Iemand aanzetten tot iets betekent iemand stimuleren om iets te doen.",
     "wrongExplanations": {
-      "0": "'Opzetten' = oprichten of manipuleren. De reclame richt de klant niet op.",
-      "2": "'Neerzetten' = plaatsen of presenteren. De klant wordt niet neergezet.",
-      "3": "'Inzetten' = gebruiken. De klant wordt niet als middel ingezet."
+      "0": "Opzetten betekent iets op het hoofd doen of starten, en past niet met 'tot'.",
+      "2": "Neerzetten betekent plaatsen en kan niet met 'tot' iemand motiveren.",
+      "3": "Inzetten betekent gebruiken en wordt niet gebruikt met 'tot'."
     },
-    "hint": "De reclame moet de klant motiveren om te kopen. Welk prefix past bij 'aansporen tot actie'?",
+    "hint": "De campagne moet mensen stimuleren om actiever te worden.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De reclame moet de klant ______ tot het kopen van het product."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "aan",
+      "examples": {
+        "opzetten": "Ik moet eerst mijn muts *opzetten*.",
+        "neerzetten": "Ze wil de vaas op tafel *neerzetten*.",
+        "inzetten": "We willen extra personeel *inzetten*."
+      },
+      "anchors": [
+        {
+          "text": "tot",
+          "at": 36
+        }
+      ]
+    }
   },
   {
     "sentence": "De trainer heeft de video precies bij het doelpunt ___. Het beeld bleef staan terwijl hij uitleg gaf.",
@@ -2073,7 +2292,7 @@
     }
   },
   {
-    "sentence": "Ik moet deze kasten ______ aan de muur zodat ze niet omvallen.",
+    "sentence": "Ik moet deze kasten aan de muur ______, zodat ze niet omvallen.",
     "options": [
       "neerzetten",
       "vastzetten",
@@ -2081,16 +2300,28 @@
       "doorzetten"
     ],
     "correct": 1,
-    "explanation": "'Vastzetten' = bevestigen, fixeren zodat iets niet beweegt. Gebruik: kasten vastzetten aan de muur, een schroef vastzetten, een riem vastzetten.",
+    "explanation": "Vastzetten betekent iets stevig bevestigen zodat het niet meer kan bewegen.",
     "wrongExplanations": {
-      "0": "'Neerzetten' = ergens plaatsen. Je plaatst de kasten niet alleen — je bevestigt ze.",
-      "2": "'Afzetten' = afsluiten of bedriegen. Je sluit de kasten niet af.",
-      "3": "'Doorzetten' = volhouden. Kasten doorzetten slaat nergens op."
+      "0": "Neerzetten is alleen plaatsen, niet bevestigen aan de muur.",
+      "2": "Afzetten betekent afsluiten, niet bevestigen.",
+      "3": "Doorzetten betekent volhouden, niet iets bevestigen."
     },
-    "hint": "De kasten moeten stevig aan de muur bevestigd worden. Welk prefix past bij 'fixeren, bevestigen'?",
+    "hint": "Het gaat om iets stevig bevestigen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik moet deze kasten ______ aan de muur zodat ze niet omvallen."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vast",
+      "examples": {
+        "neerzetten": "Mag ik de tas even hier *neerzetten*?",
+        "afzetten": "De politie wil de straat *afzetten*.",
+        "doorzetten": "Je moet *doorzetten* als het moeilijk wordt."
+      }
+    }
   },
   {
     "sentence": "Kun je de verwarming wat lager ______? Het is hier bloedheet.",
@@ -2142,24 +2373,36 @@
     }
   },
   {
-    "sentence": "De kinderen mogen hun schoenen bij de deur ______.",
+    "sentence": "De kinderen mogen hun schoenen op de mat bij de deur ______.",
     "options": [
       "afzetten",
       "neerzetten",
-      "wegzetten",
+      "doorzetten",
       "uitzetten"
     ],
     "correct": 1,
-    "explanation": "'Neerzetten' = ergens plaatsen. Standaard voor objecten die je op een specifieke plek zet. Vergelijk: 'wegzetten' (opbergen, uit het zicht) vs. 'neerzetten' (ergens neerleggen).",
+    "explanation": "Neerzetten betekent iets op een bepaalde plek plaatsen.",
     "wrongExplanations": {
-      "0": "'Afzetten' = van je hoofd/lichaam halen. 'Afzetten' gebruik je voor petten en hoeden — schoenen doe je uit, niet af. Daarna zet je ze neer.",
-      "2": "'Wegzetten' = opbergen. Je bergt schoenen op in een kast — bij de deur zet je ze neer.",
-      "3": "'Uitzetten' = uitschakelen. Schoenen zijn geen apparaten."
+      "0": "Je kunt iemand bij de deur afzetten. Hier gaat het om schoenen die je op de mat plaatst.",
+      "2": "Doorzetten betekent hier volhouden. De kinderen plaatsen hun schoenen ergens.",
+      "3": "Uitzetten betekent uitschakelen, niet iets neerplaatsen."
     },
-    "hint": "De schoenen worden op een specifieke plek bij de deur gezet. Welk prefix past bij 'ergens plaatsen'?",
+    "hint": "De schoenen krijgen een plek op de mat.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De kinderen mogen hun schoenen bij de deur ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "neer",
+      "examples": {
+        "afzetten": "Kun je me bij het station *afzetten*?",
+        "doorzetten": "Bij tegenslag moet je *doorzetten*.",
+        "uitzetten": "Kun je de verwarming *uitzetten*?"
+      }
+    }
   },
   {
     "sentence": "Het lukt me niet om dat nummer uit mijn hoofd te ______.",

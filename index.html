@@ -240,6 +240,7 @@ header .title{text-align:center}
 .gap.half,.done .gap.half{min-width:1.9em}
 .gap.long,.done .gap.long{min-width:4.7em}
 .gap.long:after{width:96%}
+.gap.long.joined,.done .gap.long.joined{min-width:0}
 article.extended .prompt{font-size:clamp(21px,6.35cqw,28px);line-height:1.34}
 article.extended .word{height:clamp(76px,14dvh,126px)}
 article.dense .prompt{font-size:clamp(19px,5.75cqw,25px)}
@@ -393,6 +394,7 @@ function prepare(t,raw,i){
  q.label=l.pattern==='static'?'ingenomen met':pre+base;
  q.pre=pre;q.base=base;q.lesson=l;
  q.form='P'+pre;
+ if(l.pattern==='joined')q.form+='|S'+base;
  if(l.pattern==='participle')q.form+='|Ige|S'+key.slice(pre.length+2);
  if(l.pattern==='te'&&!l.fixed)q.form+='|I te |S'+base;
  q.motion=l.pattern!=='static';
@@ -413,7 +415,7 @@ async function load(){
   screen('error',brand,'<div class="screen"><h1>De zinnen laden niet.</h1></div>',button('load','Opnieuw proberen'))
  }
 }
-// Sample different verbs, with split and te forms represented in every round.
+// Include each moving form and leave one slot open to all lessons.
 function lessonRound(){
  if(!featured.length)return shuffle([...dictionary.keys()]).slice(0,10);
  const list=[],seen=new Set();
@@ -423,7 +425,7 @@ function lessonRound(){
    seen.add(q.label);list.push(q.id);if(!--n)break
   }
  }
- for(const [form,n] of [['te',1],['split',3],['participle',5]])take(featured.filter(q=>q.lesson.pattern===form),n);
+ for(const [form,n] of [['te',1],['split',3],['participle',3],['joined',2]])take(featured.filter(q=>q.lesson.pattern===form),n);
  if(list.length<10)take(featured,10-list.length);
  return shuffle(list)
 }
@@ -544,7 +546,7 @@ function renderPrompt(q){
   return '<article class="traditional"><div class="category">'+safe(q.theme)+'</div><p class="prompt">'+(q.lesson?lessonText(q,'<span class="inline">_____</span>'):safe(q.raw.sentence).replace(/_{2,}/g,()=>'<span class="inline">_____</span>'))+'</p><div class="feedback" aria-live="polite"></div></article>'
  }
  const parts=q.form.split('|').map(p=>span(p[0],safe(p.slice(1)))).join('');
- return '<article class="'+(q.raw.sentence.length>138?'dense extended':q.raw.sentence.length>88?'extended':'')+'"><div class="word" aria-hidden="true"><div class="whole">'+dots+span('S',q.base)+'</div></div>' +'<p class="prompt">'+lessonText(q,'<span class="gap '+(q.form.includes('|')?'long':'half')+'" role="img" aria-label="open plek">'+parts+'</span>')+'</p><div class="feedback" aria-live="polite"></div></article>';
+ return '<article class="'+(q.raw.sentence.length>138?'dense extended':q.raw.sentence.length>88?'extended':'')+'"><div class="word" aria-hidden="true"><div class="whole">'+dots+span('S',q.base)+'</div></div>' +'<p class="prompt">'+lessonText(q,'<span class="gap '+(q.lesson.pattern==='joined'?'long joined':q.form.includes('|')?'long':'half')+'" role="img" aria-label="open plek">'+parts+'</span>')+'</p><div class="feedback" aria-live="polite"></div></article>';
 }
 function question(){
  const q=current(),r=active,done=r.answers.length>r.pos;

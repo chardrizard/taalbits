@@ -1,23 +1,35 @@
 [
   {
-    "sentence": "De politie wil de verdachte ___ voor nader verhoor.",
+    "sentence": "De politie heeft genoeg bewijs. De agenten zullen de verdachte vandaag ______ en naar het bureau brengen.",
     "options": [
       "aanhouden",
-      "ophouden",
-      "tegenhouden",
+      "inhouden",
+      "volhouden",
       "bijhouden"
     ],
     "correct": 0,
-    "explanation": "'Aanhouden' = iemand arresteren of staande houden. Dit is de vaste politieterm voor het in hechtenis nemen van een verdachte voor verhoor.",
+    "explanation": "Een verdachte aanhouden betekent dat de politie die persoon arresteert.",
     "wrongExplanations": {
-      "1": "'Ophouden' = stoppen. Je houdt iemand niet 'op' voor verhoor — dat is geen vaste politieterm.",
-      "2": "'Tegenhouden' = blokkeren of verhinderen. Je kunt iemand tegenhouden om door te gaan, maar 'aanhouden' is de vaste term voor een arrestatie.",
-      "3": "'Bijhouden' = iets volgen of registreren. Je houdt geen verdachte 'bij' voor verhoor."
+      "1": "Je kunt je lach inhouden. Hier gaat het om een arrestatie.",
+      "2": "Volhouden gaat over doorgaan. Hier arresteert de politie iemand.",
+      "3": "Bijhouden betekent registreren of bijblijven, niet arresteren."
     },
-    "hint": "De politie wil de verdachte niet laten gaan. Welk prefix is de vaste politieterm voor iemand arresteren?",
+    "hint": "De agenten gaan de verdachte arresteren.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De politie wil de verdachte ___ voor nader verhoor."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "aan",
+      "examples": {
+        "inhouden": "Ik moet mijn lach *inhouden*.",
+        "volhouden": "Kun je dit tempo *volhouden*?",
+        "bijhouden": "Ze wil haar uitgaven goed *bijhouden*."
+      }
+    }
   },
   {
     "sentence": "Zou je even ___ met dat lawaai? Ik kan me totaal niet concentreren.",
@@ -28,16 +40,25 @@
       "volhouden"
     ],
     "correct": 0,
-    "explanation": "'Ophouden met' = stoppen met iets. 'Houd op met dat lawaai' is de vaste combinatie als je iemand vraagt iets te staken.",
+    "explanation": "Ophouden met betekent stoppen met een handeling.",
     "wrongExplanations": {
-      "1": "'Aanhouden' = iemand arresteren of iets laten voortduren. Dat is het tegenovergestelde van stoppen.",
-      "2": "'Bijhouden' = iets volgen of registreren. Je houdt lawaai niet 'bij'.",
-      "3": "'Volhouden' = doorzetten. Dat is ook het tegenovergestelde — je wilt juist dat iemand stopt."
+      "1": "Aanhouden betekent voortduren of arresteren, niet stoppen met iets.",
+      "2": "Bijhouden betekent registreren of bijblijven, niet stoppen.",
+      "3": "Volhouden betekent doorzetten, dus het tegenovergestelde van stoppen."
     },
-    "hint": "Je wilt dat iemand stopt met iets. 'Houd ___ met dat lawaai' — welk prefix past bij stoppen?",
+    "hint": "Je vraagt iemand om te stoppen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "aanhouden": "De regen kan nog uren *aanhouden*.",
+        "bijhouden": "Ze wil een dagboek *bijhouden*.",
+        "volhouden": "Hij kan dit tempo niet *volhouden*."
+      }
+    }
   },
   {
     "sentence": "Ze wil een dagboek ___ om haar ervaringen vast te leggen.",
@@ -48,39 +69,60 @@
       "inhouden"
     ],
     "correct": 0,
-    "explanation": "'Bijhouden' = regelmatig invullen of updaten. Een dagboek 'bijhouden' is de vaste combinatie voor het regelmatig schrijven van je ervaringen.",
+    "explanation": "Bijhouden betekent regelmatig noteren of registreren.",
     "wrongExplanations": {
-      "1": "'Aanhouden' = iemand arresteren of iets laten voortduren. Je houdt een dagboek niet 'aan'.",
-      "2": "'Ophouden' = stoppen. Dat is het tegenovergestelde van regelmatig schrijven.",
-      "3": "'Inhouden' = bevatten of impliceren. Je houdt een dagboek niet 'in'."
+      "1": "Aanhouden betekent arresteren of voortduren, niet regelmatig noteren.",
+      "2": "Ophouden betekent stoppen of omhoog houden, niet noteren.",
+      "3": "Inhouden betekent binnenhouden of achterhouden, niet iets noteren."
     },
-    "hint": "Ze schrijft regelmatig in haar dagboek. Welk prefix past bij 'iets regelmatig updaten of invullen'?",
+    "hint": "Het gaat om iets regelmatig opschrijven.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "bij",
+      "examples": {
+        "aanhouden": "De politie wil de verdachte *aanhouden*.",
+        "ophouden": "Zou je even met dat lawaai *ophouden*?",
+        "inhouden": "Ik moet mijn adem even *inhouden*."
+      }
+    }
   },
   {
-    "sentence": "De bewaker kon de opgewonden menigte niet meer ___.",
+    "sentence": "De bewaker kon de fans niet meer ______. Ze duwden hem opzij en stormden het podium op.",
     "options": [
       "tegenhouden",
-      "aanhouden",
-      "ophouden",
+      "volhouden",
+      "inhouden",
       "bijhouden"
     ],
     "correct": 0,
-    "explanation": "'Tegenhouden' = verhinderen dat iemand of iets doorkomt. De bewaker kon de massa niet langer blokkeren of stoppen.",
+    "explanation": "Tegenhouden betekent iemand of iets stoppen of verhinderen om verder te gaan.",
     "wrongExplanations": {
-      "1": "'Aanhouden' = arresteren. Één persoon kun je aanhouden, maar een menigte 'tegenhouden' is de vaste term voor blokkeren.",
-      "2": "'Ophouden' = stoppen (intransitief). Je houdt iets niet 'op' als je het blokkeert.",
-      "3": "'Bijhouden' = registreren of gelijke tred houden. Je houdt een menigte niet 'bij'."
+      "1": "Volhouden betekent dat je niet opgeeft. De bewaker probeert de fans te stoppen.",
+      "2": "Je kunt je adem inhouden. De bewaker probeert te voorkomen dat de fans doorlopen.",
+      "3": "Bijhouden betekent registreren of bijblijven, niet stoppen of verhinderen."
     },
-    "hint": "De bewaker probeert te voorkomen dat de menigte doorkomt. Welk prefix past bij 'blokkeren of verhinderen'?",
+    "hint": "De fans kwamen langs de bewaker.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De bewaker kon de opgewonden menigte niet meer ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "tegen",
+      "examples": {
+        "volhouden": "Kun je dat tempo *volhouden*?",
+        "inhouden": "Onder water moet je je adem *inhouden*.",
+        "bijhouden": "Ze wil haar uitgaven goed *bijhouden*."
+      }
+    }
   },
   {
-    "sentence": "Toch moet je ___; de finish is al bijna in zicht.",
+    "sentence": "Je benen doen pijn, maar je moet nog even ______. De finish is al in zicht.",
     "options": [
       "volhouden",
       "aanhouden",
@@ -88,19 +130,31 @@
       "ophouden"
     ],
     "correct": 0,
-    "explanation": "'Volhouden' = doorzetten, niet opgeven. Als de finish in zicht is, moet je doorzetten en niet stoppen.",
+    "explanation": "Volhouden betekent doorzetten en niet opgeven.",
     "wrongExplanations": {
-      "1": "'Aanhouden' = iemand arresteren of iets laten voortduren. Dat past niet bij doorzetten in een race.",
-      "2": "'Bijhouden' = iets registreren of bijblijven. 'Bijhouden' gaat over iets volgen, niet over doorzetten.",
-      "3": "'Ophouden' = stoppen. Dat is het tegenovergestelde — je wilt juist niet opgeven."
+      "1": "Aanhouden betekent voortduren of arresteren, niet persoonlijk doorzetten.",
+      "2": "Bijhouden betekent bijblijven of registreren, niet doorzetten tot de finish.",
+      "3": "Ophouden betekent stoppen, dus het tegenovergestelde van doorzetten."
     },
-    "hint": "Je bent bijna bij de finish — geef niet op. Welk prefix past bij 'doorzetten ondanks moeilijkheden'?",
+    "hint": "Je moet doorzetten ondanks de vermoeidheid.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Toch moet je ___; de finish is al bijna in zicht."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vol",
+      "examples": {
+        "aanhouden": "Deze koude periode kan nog weken *aanhouden*.",
+        "bijhouden": "Hij kan het tempo van de groep niet *bijhouden*.",
+        "ophouden": "Zou je met dat lawaai *ophouden*?"
+      }
+    }
   },
   {
-    "sentence": "Deze beslissing kan grote gevolgen voor ons ___.",
+    "sentence": "Kun je in gewone taal uitleggen wat deze nieuwe regels precies ______?",
     "options": [
       "inhouden",
       "aanhouden",
@@ -108,16 +162,28 @@
       "tegenhouden"
     ],
     "correct": 0,
-    "explanation": "'Inhouden' = betekenen of impliceren. 'Dat houdt in dat...' is de vaste combinatie voor het aangeven van gevolgen of consequenties.",
+    "explanation": "Inhouden betekent hier betekenen. Je vraagt wat er in de regels staat.",
     "wrongExplanations": {
-      "1": "'Aanhouden' = iemand arresteren of iets laten voortduren. Dat past niet bij het aangeven van gevolgen.",
-      "2": "'Bijhouden' = iets registreren of bijblijven. Je houdt gevolgen niet 'bij' in deze betekenis.",
-      "3": "'Tegenhouden' = blokkeren. Je houdt gevolgen niet 'tegen'."
+      "1": "Aanhouden betekent bijvoorbeeld iemand arresteren. Je vraagt hier naar de betekenis van de regels.",
+      "2": "Bijhouden betekent bijvoorbeeld iets regelmatig noteren. Je vraagt hier naar de betekenis van de regels.",
+      "3": "Tegenhouden betekent bijvoorbeeld iets stoppen. Je vraagt hier naar de betekenis van de regels."
     },
-    "hint": "De beslissing impliceert iets — er zijn gevolgen aan verbonden. Welk prefix past bij 'betekenen of impliceren'?",
+    "hint": "Je wilt weten wat de regels betekenen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Deze beslissing kan grote gevolgen voor ons ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "in",
+      "examples": {
+        "aanhouden": "De politie gaat de verdachte *aanhouden*.",
+        "bijhouden": "Ik wil mijn uitgaven goed *bijhouden*.",
+        "tegenhouden": "Niemand kan hem *tegenhouden*."
+      }
+    }
   },
   {
     "sentence": "Het slechte weer heeft de hele week ___. Het bleef maar regenen.",
@@ -335,27 +401,39 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze moest haar adem ___ toen de rechter het vonnis voorlas.",
+    "sentence": "De zwemmer moest onder water zijn adem ______ tot hij de andere kant van het bad bereikte.",
     "options": [
       "inhouden",
-      "ophouden",
-      "tegenhouden",
+      "volhouden",
+      "aanhouden",
       "bijhouden"
     ],
     "correct": 0,
-    "explanation": "'Inhouden' = niet naar buiten laten, binnenhouden. 'Adem inhouden' is de vaste combinatie voor het stoppen van je ademhaling, vaak uit spanning of concentratie.",
+    "explanation": "Je adem inhouden betekent bewust even niet ademen, bijvoorbeeld door spanning.",
     "wrongExplanations": {
-      "1": "'Ophouden' = stoppen. 'Adem ophouden' klinkt begrijpelijk, maar 'adem inhouden' is de vaste Nederlandse uitdrukking.",
-      "2": "'Tegenhouden' = blokkeren. 'Adem tegenhouden' is geen gebruikelijke combinatie.",
-      "3": "'Bijhouden' = registreren of bijblijven. 'Adem bijhouden' is geen vaste uitdrukking in deze context."
+      "1": "Een tempo volhouden betekent even snel doorgaan. Hier gaat het om niet ademen.",
+      "2": "Aanhouden kan betekenen dat je je jas blijft dragen. Hier gaat het om je adem.",
+      "3": "Bijhouden betekent bijwerken of bijblijven. Het is geen vaste combinatie met 'adem'."
     },
-    "hint": "Ze ademde even niet terwijl ze luisterde. Welk prefix is de vaste uitdrukking voor 'je adem vasthouden'?",
+    "hint": "Hij kon onder water geen lucht halen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze moest haar adem ___ toen de rechter het vonnis voorlas."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "in",
+      "examples": {
+        "volhouden": "Kun je dat tempo nog even *volhouden*?",
+        "aanhouden": "Je mag je jas *aanhouden*.",
+        "bijhouden": "Hij moet zijn administratie *bijhouden*."
+      }
+    }
   },
   {
-    "sentence": "Hij merkte dat hij de snel veranderende markt niet meer kon ___.",
+    "sentence": "Hij leest elke dag vakbladen, want hij wil de nieuwste ontwikkelingen in de markt kunnen ______.",
     "options": [
       "bijhouden",
       "aanhouden",
@@ -363,16 +441,28 @@
       "volhouden"
     ],
     "correct": 0,
-    "explanation": "'Bijhouden' = gelijke tred houden met iets, niet achterblijven. Als je een markt niet kunt bijhouden, loop je achter op de laatste ontwikkelingen.",
+    "explanation": "Ontwikkelingen bijhouden betekent dat je blijft volgen wat er verandert.",
     "wrongExplanations": {
-      "1": "'Aanhouden' = iemand arresteren of iets laten voortduren. Dat past niet bij het volgen van een markt.",
-      "2": "'Tegenhouden' = blokkeren. Je houdt een markt niet 'tegen'.",
-      "3": "'Volhouden' = doorzetten of een standpunt handhaven. Dat is niet hetzelfde als bijblijven in een snel veranderende situatie."
+      "1": "Aanhouden betekent voortduren of arresteren. Het past niet bij 'ontwikkelingen in de markt'.",
+      "2": "Tegenhouden betekent beletten. Het past niet bij leren van ontwikkelingen.",
+      "3": "Volhouden betekent doorzetten. Je houdt geen informatie of ontwikkelingen 'vol'."
     },
-    "hint": "De markt verandert zo snel dat hij er niet meer op kan reageren. Welk prefix past bij 'gelijke tred houden, niet achterblijven'?",
+    "hint": "Hij wil goed op de hoogte blijven van wat er verandert.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij merkte dat hij de snel veranderende markt niet meer kon ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "bij",
+      "examples": {
+        "aanhouden": "Het slechte weer zal nog een week *aanhouden*.",
+        "tegenhouden": "De organisatie wil de plannen *tegenhouden*.",
+        "volhouden": "Ze wil de lange training *volhouden*."
+      }
+    }
   },
   {
     "sentence": "De journalist vroeg of hij echt ___ dat hij van niets wist.",
@@ -435,7 +525,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze moest het stuur stevig ___ door de harde wind op de snelweg.",
+    "sentence": "Ze moest het stuur stevig ______ vanwege de harde wind op de snelweg.",
     "options": [
       "vasthouden",
       "tegenhouden",
@@ -443,16 +533,28 @@
       "aanhouden"
     ],
     "correct": 0,
-    "explanation": "'Vasthouden' = iets stevig vasthouden, niet loslaten. Ze hield het stuur stevig vast.",
+    "explanation": "Vasthouden betekent hier: met je handen stevig beetpakken en niet loslaten.",
     "wrongExplanations": {
-      "1": "'Tegenhouden' = stoppen, beletten. Ze houdt het stuur vast, ze houdt iets niet tegen.",
-      "2": "'Buitenhouden' = buiten houden. Ze houdt het stuur vast, ze houdt niets buiten.",
-      "3": "'Aanhouden' = doorgaan of arresteren. Ze houdt het stuur vast, ze houdt niets aan."
+      "1": "Tegenhouden betekent stoppen of beletten. Je houdt een stuur niet 'tegen'.",
+      "2": "Buitenhouden betekent niet binnenlaten. Het past niet bij 'het stuur'.",
+      "3": "Aanhouden betekent arresteren of doorgaan. Het past niet bij 'het stuur'."
     },
-    "hint": "Ze hield het stuur stevig vast vanwege de harde wind.",
+    "hint": "Ze wil de controle over de auto niet verliezen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze moest het stuur stevig ___ door de harde wind op de snelweg."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vast",
+      "examples": {
+        "tegenhouden": "De agent wil de auto *tegenhouden*.",
+        "buitenhouden": "We willen de kou *buitenhouden*.",
+        "aanhouden": "De politie gaat de dader *aanhouden*."
+      }
+    }
   },
   {
     "sentence": "Als je een goed idee hebt, moet je eraan ___.",
@@ -463,19 +565,34 @@
       "tegenhouden"
     ],
     "correct": 0,
-    "explanation": "'Vasthouden aan' = iets niet loslaten, trouw blijven aan. Je moet het goede idee niet loslaten.",
+    "explanation": "Ergens aan vasthouden betekent het niet opgeven en erbij blijven.",
     "wrongExplanations": {
-      "1": "'Ophouden' = stoppen. Je houdt vast aan een idee, je houdt er niet mee op.",
-      "2": "'Bijhouden' = bijhouden (administratie, tempo). Je houdt vast aan een idee, je houdt het niet bij.",
-      "3": "'Tegenhouden' = beletten. Je houdt vast aan een idee, je houdt het niet tegen."
+      "1": "Ophouden betekent stoppen. 'Eraan ophouden' is geen normale constructie.",
+      "2": "Bijhouden betekent bijwerken of bijblijven. Het past niet bij 'eraan'.",
+      "3": "Tegenhouden betekent stoppen of beletten. Het past niet bij 'eraan'."
     },
-    "hint": "Je moet trouw blijven aan het goede idee.",
+    "hint": "Je moet je idee niet zomaar opgeven.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vast",
+      "examples": {
+        "ophouden": "Kun je even *ophouden* met praten?",
+        "bijhouden": "Zij wil haar boeken goed *bijhouden*.",
+        "tegenhouden": "Niemand kan haar *tegenhouden*."
+      },
+      "anchors": [
+        {
+          "text": "eraan",
+          "at": 35
+        }
+      ]
+    }
   },
   {
-    "sentence": "In moeilijke tijden wil je je vrienden graag ___.",
+    "sentence": "Mijn dochtertje was bang in het donker. Ze wilde mijn hand ______ tot ze in slaap viel.",
     "options": [
       "vasthouden",
       "tegenhouden",
@@ -483,16 +600,28 @@
       "ophouden"
     ],
     "correct": 0,
-    "explanation": "'Vasthouden' = iemand bij je houden, niet loslaten. Je wilt je vrienden niet kwijtraken.",
+    "explanation": "Iemands hand vasthouden betekent dat je die in je eigen hand houdt.",
     "wrongExplanations": {
-      "1": "'Tegenhouden' = stoppen, beletten. Je houdt vrienden vast (bij je), je houdt ze niet tegen.",
-      "2": "'Buitenhouden' = buiten houden. Je houdt vrienden vast, je houdt ze niet buiten.",
-      "3": "'Ophouden' = stoppen. Je houdt vrienden vast, je houdt er niet mee op."
+      "1": "Tegenhouden betekent bijvoorbeeld iemand stoppen. Het meisje wil de hand van haar ouder niet loslaten.",
+      "2": "Buitenhouden betekent bijvoorbeeld iemand niet binnenlaten. Het meisje wil de hand van haar ouder niet loslaten.",
+      "3": "Ophouden betekent bijvoorbeeld ergens mee stoppen. Het meisje wil de hand van haar ouder niet loslaten."
     },
-    "hint": "Je wilt je vrienden niet kwijtraken in moeilijke tijden.",
+    "hint": "Ze zocht troost door mijn hand niet los te laten.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "In moeilijke tijden wil je je vrienden graag ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vast",
+      "examples": {
+        "tegenhouden": "De bewaker wil de man *tegenhouden*.",
+        "buitenhouden": "Met dit hek kunnen we de honden *buitenhouden*.",
+        "ophouden": "Ze willen met roken *ophouden*."
+      }
+    }
   },
   {
     "sentence": "We sluiten de ramen om de kou ___. Binnen moet het warm blijven.",
@@ -652,24 +781,36 @@
     }
   },
   {
-    "sentence": "Zou je die plek op de parkeerplaats voor me kunnen ___?",
+    "sentence": "Ik kom pas over tien minuten. Zou je die plek op de parkeerplaats voor me kunnen ______ tot ik er ben?",
     "options": [
       "vrijhouden",
-      "vasthouden",
+      "inhouden",
       "bijhouden",
       "tegenhouden"
     ],
     "correct": 0,
-    "explanation": "'Vrijhouden' = ervoor zorgen dat iets beschikbaar blijft. Hij vraagt de plek te reserveren.",
+    "explanation": "Vrijhouden betekent iets leeg laten, zodat iemand het later kan gebruiken.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Hij vraagt de plek vrij te houden, niet vast te houden.",
-      "2": "'Bijhouden' = bijhouden. Hij vraagt de plek vrij te houden, niet bij te houden.",
-      "3": "'Tegenhouden' = stoppen. Hij vraagt de plek vrij te houden, niet iets tegen te houden."
+      "1": "Inhouden betekent achterhouden of beheersen. Het betekent niet een plek leeg laten.",
+      "2": "Bijhouden betekent bijwerken of bijblijven. Het past niet bij een parkeerplek.",
+      "3": "Tegenhouden betekent stoppen of beletten. Het betekent niet dat je een plek voor iemand reserveert."
     },
-    "hint": "Hij vraagt of ze de parkeerplaats voor hem wil reserveren.",
+    "hint": "Iemand moet een plek leeg laten voor jou.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Zou je die plek op de parkeerplaats voor me kunnen ___?"
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vrij",
+      "examples": {
+        "inhouden": "De werkgever zal het geld *inhouden*.",
+        "bijhouden": "Ik wil mijn agenda goed *bijhouden*.",
+        "tegenhouden": "De agent wil de auto *tegenhouden*."
+      }
+    }
   },
   {
     "sentence": "Niets kon hem ___ om zijn droom na te jagen.",
@@ -840,21 +981,30 @@
     "sentence": "Het is zo koud buiten — je kunt je jas beter ___.",
     "options": [
       "aanhouden",
-      "vasthouden",
+      "uithouden",
       "bijhouden",
       "ophouden"
     ],
     "correct": 0,
-    "explanation": "'Aanhouden' = aan blijven houden (kleding). Het is beter de jas aan te houden vanwege de kou.",
+    "explanation": "Aanhouden betekent hier: kleding blijven dragen en niet uitdoen.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Je houdt je jas aan, je houdt hem niet vast.",
-      "2": "'Bijhouden' = bijhouden. Je houdt je jas aan, je houdt hem niet bij.",
-      "3": "'Ophouden' = stoppen. Je houdt je jas aan, je houdt er niet mee op."
+      "1": "Uithouden betekent verdragen. Het betekent niet dat je kleding blijft dragen.",
+      "2": "Bijhouden betekent bijwerken of bijblijven. Het past niet bij een jas.",
+      "3": "Ophouden betekent stoppen. Het past niet bij 'je jas'."
     },
-    "hint": "Het is zo koud dat je je jas beter aan kunt houden.",
+    "hint": "Je moet kleding niet uitdoen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "aan",
+      "examples": {
+        "uithouden": "Zonder airco kan ik het hier niet *uithouden*.",
+        "bijhouden": "Hij moet zijn administratie *bijhouden*.",
+        "ophouden": "Kun je even *ophouden* met klagen?"
+      }
+    }
   },
   {
     "sentence": "Onder water probeerde hij zo lang mogelijk zijn adem ___.",
@@ -985,7 +1135,7 @@
     }
   },
   {
-    "sentence": "Kun je je lachen ___ als hij die grap vertelt?",
+    "sentence": "Kun je je lach ______ als hij die grap vertelt? Probeer geen geluid te maken.",
     "options": [
       "inhouden",
       "vasthouden",
@@ -993,16 +1143,28 @@
       "ophouden"
     ],
     "correct": 0,
-    "explanation": "'Inhouden' = onderdrukken, niet laten merken. Ze vraagt of je kunt voorkomen dat je lacht.",
+    "explanation": "Je lach inhouden betekent dat je probeert niet te lachen.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Je houdt je lachen in, je houdt het niet vast.",
-      "2": "'Bijhouden' = bijhouden. Je houdt je lachen in, je houdt het niet bij.",
-      "3": "'Ophouden' = stoppen. Je houdt je lachen in (onderdrukt het), je houdt er niet mee op."
+      "1": "Vasthouden betekent met je handen beethouden. Je kunt een lach niet 'vasthouden'.",
+      "2": "Je kunt een tempo bijhouden. Hier probeer je niet te lachen.",
+      "3": "Ophouden met lachen betekent dat je al lacht. Hier probeer je je lach te onderdrukken."
     },
-    "hint": "Ze vraagt of je het lachen kunt onderdrukken als hij die grap vertelt.",
+    "hint": "Het gaat om je lach onderdrukken.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Kun je je lachen ___ als hij die grap vertelt?"
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "in",
+      "examples": {
+        "vasthouden": "Kun je deze ladder even *vasthouden*?",
+        "bijhouden": "Ik wil mijn uitgaven goed *bijhouden*.",
+        "ophouden": "Wanneer gaat het eindelijk *ophouden* met regenen?"
+      }
+    }
   },
   {
     "sentence": "De gemeente moet de oude brug beter ___; hij is bijna niet meer veilig.",

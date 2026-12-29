@@ -453,16 +453,25 @@
       "opmaken"
     ],
     "correct": 0,
-    "explanation": "'Goedmaken' = compenseren, herstellen wat fout ging. Hij wil de fout compenseren met een cadeautje.",
+    "explanation": "Goedmaken betekent iets herstellen of compenseren na een fout.",
     "wrongExplanations": {
-      "1": "'Uitmaken' = beëindigen of van belang zijn. Een fout maak je goed, je maakt hem niet uit.",
-      "2": "'Afmaken' = voltooien of slachten. Een fout maak je goed, je maakt hem niet af.",
-      "3": "'Opmaken' = opmaken (make-up, geld). Een fout maak je goed, je maakt hem niet op."
+      "1": "Uitmaken betekent beëindigen of bepalen. Het betekent niet dat je een fout herstelt.",
+      "2": "Afmaken betekent voltooien. Het betekent niet dat je een fout herstelt.",
+      "3": "Opmaken betekent een tekst vormgeven of geld uitgeven. Het past niet bij een fout."
     },
-    "hint": "Hij wil de fout compenseren met een gebaar.",
+    "hint": "Hij wil iets herstellen na een fout.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "goed",
+      "examples": {
+        "uitmaken": "Ze wil het *uitmaken* met haar vriend.",
+        "afmaken": "Hij wil zijn werk vandaag nog *afmaken*.",
+        "opmaken": "Ze wil de tekst netjes *opmaken*."
+      }
+    }
   },
   {
     "sentence": "Het bedrijf heeft beloofd de schade aan de omwonenden te ___.",
@@ -505,24 +514,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze wil haar make-up ___ voordat het feest begint.",
+    "sentence": "Ze wil zich met lippenstift en oogschaduw ______ voordat het feest begint.",
     "options": [
       "opmaken",
       "afmaken",
       "goedmaken",
-      "klaarmaken"
+      "meemaken"
     ],
     "correct": 0,
-    "explanation": "'Opmaken' = make-up aanbrengen. Ze wil haar make-up doen voordat het feest begint.",
+    "explanation": "Zich opmaken betekent make-up aanbrengen om er mooi uit te zien.",
     "wrongExplanations": {
-      "1": "'Afmaken' = voltooien of slachten. Make-up maak je op, je maakt hem niet af.",
-      "2": "'Goedmaken' = compenseren. Make-up maak je op, je maakt het niet goed.",
-      "3": "'Klaarmaken' = voorbereiden. Make-up maak je op, je maakt het niet klaar."
+      "1": "Afmaken betekent voltooien. 'Zich afmaken' past niet bij make-up.",
+      "2": "Goedmaken betekent herstellen na een fout. Het past niet bij make-up.",
+      "3": "Meemaken betekent iets ervaren. Het past niet bij 'zich' en make-up."
     },
-    "hint": "Ze wil haar make-up aanbrengen voor het feest.",
+    "hint": "Ze maakt zich mooi voor een feest.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze wil haar make-up ___ voordat het feest begint."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "afmaken": "Ik wil mijn huiswerk eerst *afmaken*.",
+        "goedmaken": "Hij wil zijn fout *goedmaken*.",
+        "meemaken": "Ze wil het concert *meemaken*."
+      }
+    }
   },
   {
     "sentence": "De notaris moet een officieel document ___.",
@@ -545,7 +566,7 @@
     "register": "formeel"
   },
   {
-    "sentence": "Ze heeft al haar spaargeld kunnen ___ in één weekend in Parijs.",
+    "sentence": "Ze wil tijdens haar reis niet al haar spaargeld ______. Er moet nog wat overblijven voor de huur.",
     "options": [
       "opmaken",
       "goedmaken",
@@ -553,16 +574,28 @@
       "meemaken"
     ],
     "correct": 0,
-    "explanation": "'Opmaken' = al je geld uitgeven. Ze heeft al haar spaargeld uitgegeven in één weekend.",
+    "explanation": "Opmaken betekent hier: al het geld uitgeven tot er niets meer is.",
     "wrongExplanations": {
-      "1": "'Goedmaken' = compenseren. Geld maak je op (geef je uit), je maakt het niet goed.",
-      "2": "'Afmaken' = voltooien. Geld maak je op, je maakt het niet af.",
-      "3": "'Meemaken' = beleven. Geld maak je op, je maakt het niet mee."
+      "1": "Goedmaken betekent herstellen na een fout. Het betekent niet geld uitgeven.",
+      "2": "Afmaken betekent voltooien. Het is geen woord voor geld besteden.",
+      "3": "Meemaken betekent iets ervaren. Je ervaart geen spaargeld."
     },
-    "hint": "Ze heeft al haar spaargeld in één weekend uitgegeven.",
+    "hint": "Ze wil een deel van haar geld bewaren.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft al haar spaargeld kunnen ___ in één weekend in Parijs."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "goedmaken": "Hij wil zijn fout *goedmaken*.",
+        "afmaken": "Ze wil haar werk *afmaken*.",
+        "meemaken": "Zij zullen een bijzondere reis *meemaken*."
+      }
+    }
   },
   {
     "sentence": "Hij heeft zijn verslag bijna ___. Alleen de laatste alinea ontbreekt nog.",
@@ -630,24 +663,36 @@
     }
   },
   {
-    "sentence": "Na de scheiding heeft hij een zware periode moeten ___.",
+    "sentence": "Na de scheiding moest hij een moeilijke periode ______.",
     "options": [
       "doormaken",
-      "meemaken",
+      "losmaken",
       "goedmaken",
       "afmaken"
     ],
     "correct": 0,
-    "explanation": "'Doormaken' = een moeilijke periode ondergaan. Hij heeft na de scheiding een zware tijd doorstaan.",
+    "explanation": "Doormaken betekent hier: een moeilijke periode of ontwikkeling zelf ervaren.",
     "wrongExplanations": {
-      "1": "'Meemaken' = beleven, ervaren. Doormaken = doorstaan (moeilijk); meemaken = beleven (neutraal of positief).",
-      "2": "'Goedmaken' = compenseren. Een periode maak je door, je maakt hem niet goed.",
-      "3": "'Afmaken' = voltooien. Een periode maak je door, je maakt hem niet af."
+      "1": "Losmaken betekent losdraaien of loshalen. Het past niet bij een periode.",
+      "2": "Goedmaken betekent herstellen na een fout. Het past niet bij een zware periode.",
+      "3": "Afmaken betekent voltooien. Het past niet bij een periode die je meemaakt."
     },
-    "hint": "Hij heeft na de scheiding een moeilijke periode doorstaan.",
+    "hint": "Het gaat om een moeilijke tijd die hij zelf heeft gehad.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na de scheiding heeft hij een zware periode moeten ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "door",
+      "examples": {
+        "losmaken": "Ze wil de knoop *losmaken*.",
+        "goedmaken": "Hij wil het na de ruzie weer *goedmaken* met zijn zus.",
+        "afmaken": "Ze moet haar werk nog *afmaken*."
+      }
+    }
   },
   {
     "sentence": "De jonge onderneming heeft in een jaar een sterke groei ___. Ze heeft nu vier keer zoveel klanten.",
@@ -682,47 +727,71 @@
     }
   },
   {
-    "sentence": "Om een taal te leren, moet je een intensief leerproces ___.",
+    "sentence": "Een kind kan in een paar maanden een enorme ontwikkeling ______.",
     "options": [
       "doormaken",
-      "meemaken",
-      "afmaken",
+      "vrijmaken",
+      "opmaken",
       "goedmaken"
     ],
     "correct": 0,
-    "explanation": "'Doormaken' = een proces ondergaan. Om een taal te leren, moet je een intensief leerproces doorlopen.",
+    "explanation": "Een ontwikkeling doormaken betekent dat je verandert of nieuwe dingen leert.",
     "wrongExplanations": {
-      "1": "'Meemaken' = beleven. Je doorloopt (maakt door) een leerproces; je maakt het ook mee, maar doormaken benadrukt het ondergaan.",
-      "2": "'Afmaken' = voltooien. Een leerproces maak je door, je maakt het niet af.",
-      "3": "'Goedmaken' = compenseren. Een leerproces maak je door, je maakt het niet goed."
+      "1": "Vrijmaken betekent bijvoorbeeld tijd beschikbaar maken. Het gaat om de ontwikkeling van het kind.",
+      "2": "Opmaken betekent bijvoorbeeld geld uitgeven. Het gaat om de ontwikkeling van het kind.",
+      "3": "Goedmaken betekent bijvoorbeeld een fout herstellen. Het gaat om de ontwikkeling van het kind."
     },
-    "hint": "Om een taal te leren, moet je een intensief leerproces doorlopen.",
+    "hint": "Het kind verandert en leert veel in korte tijd.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Om een taal te leren, moet je een intensief leerproces ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "door",
+      "examples": {
+        "vrijmaken": "Kun je morgen tijd *vrijmaken*?",
+        "opmaken": "Ze wil de tekst netjes *opmaken*.",
+        "goedmaken": "Hij wil zijn fout *goedmaken*."
+      }
+    }
   },
   {
-    "sentence": "De ketting van zijn fiets zit vast — hij wil hem ___.",
+    "sentence": "De hond zit met zijn riem vast aan een paal. Kun jij de riem ______?",
     "options": [
       "losmaken",
-      "vrijmaken",
+      "opmaken",
       "afmaken",
       "goedmaken"
     ],
     "correct": 0,
-    "explanation": "'Losmaken' = iets dat vastzit los weten te krijgen. Hij wil de ketting loswrikken.",
+    "explanation": "Een riem losmaken betekent dat je die ergens van loshaalt.",
     "wrongExplanations": {
-      "1": "'Vrijmaken' = tijd vrijmaken of bevrijden. Je maakt een ketting los, je maakt hem niet vrij.",
-      "2": "'Afmaken' = voltooien. Een ketting maak je los, je maakt hem niet af.",
-      "3": "'Goedmaken' = compenseren. Een ketting maak je los, je maakt hem niet goed."
+      "1": "Opmaken betekent een tekst vormgeven of geld uitgeven. Het betekent niet iets losmaken.",
+      "2": "Afmaken betekent voltooien. Het betekent niet iets losmaken.",
+      "3": "Je kunt een fout goedmaken. Hier gaat het om een riem die ergens aan vastzit."
     },
-    "hint": "De ketting zit vast — hij wil hem loswrikken.",
+    "hint": "De hond moet weer vrij kunnen lopen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De ketting van zijn fiets zit vast — hij wil hem ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "los",
+      "examples": {
+        "opmaken": "Ze wil de tekst netjes *opmaken*.",
+        "afmaken": "Hij moet het karwei nog *afmaken*.",
+        "goedmaken": "Hij wil zijn fout *goedmaken*."
+      }
+    }
   },
   {
-    "sentence": "Ze wil het lint ___ dat de verpakking sluit.",
+    "sentence": "Kun je het lint om het cadeau voorzichtig ______ zonder het door te knippen?",
     "options": [
       "losmaken",
       "vrijmaken",
@@ -730,56 +799,86 @@
       "opmaken"
     ],
     "correct": 0,
-    "explanation": "'Losmaken' = iets losmaken, losknopen. Ze wil het lint dat om de verpakking zit verwijderen.",
+    "explanation": "Losmaken betekent iets wat vastzit of dichtzit losdoen.",
     "wrongExplanations": {
-      "1": "'Vrijmaken' = tijd vrijmaken. Je maakt een lint los, je maakt het niet vrij.",
-      "2": "'Afmaken' = voltooien. Je maakt een lint los, je maakt het niet af.",
-      "3": "'Opmaken' = opmaken. Je maakt een lint los, je maakt het niet op."
+      "1": "Vrijmaken betekent tijd of ruimte beschikbaar maken. Het past niet bij een lint.",
+      "2": "Afmaken betekent voltooien. Het betekent niet een lint losdoen.",
+      "3": "Opmaken betekent een tekst vormgeven of geld uitgeven. Het betekent niet een lint losdoen."
     },
-    "hint": "Ze wil het lint dat om de verpakking zit verwijderen.",
+    "hint": "Het lint zit om het pakje.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze wil het lint ___ dat de verpakking sluit."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "los",
+      "examples": {
+        "vrijmaken": "Hij wil een uur *vrijmaken* voor het gesprek.",
+        "afmaken": "Ze wil haar verhaal *afmaken*.",
+        "opmaken": "Ze wil de uitnodiging mooi *opmaken*."
+      }
+    }
   },
   {
     "sentence": "Kun je morgenochtend een uur ___ voor een bespreking?",
     "options": [
       "vrijmaken",
-      "losmaken",
+      "meemaken",
       "goedmaken",
       "afmaken"
     ],
     "correct": 0,
-    "explanation": "'Vrijmaken' = tijd beschikbaar stellen. Hij vraagt of ze morgenochtend een uur kunnen reserveren.",
+    "explanation": "Vrijmaken betekent hier: tijd beschikbaar maken voor iets.",
     "wrongExplanations": {
-      "1": "'Losmaken' = iets los weten te maken. Je maakt tijd vrij, je maakt het niet los.",
-      "2": "'Goedmaken' = compenseren. Je maakt tijd vrij, je maakt het niet goed.",
-      "3": "'Afmaken' = voltooien. Je maakt tijd vrij, je maakt het niet af."
+      "1": "Meemaken betekent iets ervaren. Het betekent niet tijd beschikbaar maken.",
+      "2": "Goedmaken betekent herstellen na een fout. Het past niet bij tijd voor een bespreking.",
+      "3": "Afmaken betekent voltooien. Het betekent niet tijd beschikbaar maken."
     },
-    "hint": "Hij vraagt of ze morgenochtend een uur kunnen reserveren voor een bespreking.",
+    "hint": "Het gaat om tijd in een agenda.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vrij",
+      "examples": {
+        "meemaken": "Ik wil dat concert graag *meemaken*.",
+        "goedmaken": "Hij wil zijn fout *goedmaken*.",
+        "afmaken": "Ze wil het rapport *afmaken*."
+      }
+    }
   },
   {
     "sentence": "Ze wil komende week wat tijd ___ om haar ouders te bezoeken.",
     "options": [
       "vrijmaken",
-      "losmaken",
+      "opmaken",
       "goedmaken",
       "klaarmaken"
     ],
     "correct": 0,
-    "explanation": "'Vrijmaken' = tijd beschikbaar stellen. Ze wil komende week tijd reserveren voor een bezoek.",
+    "explanation": "Vrijmaken betekent hier: bewust tijd beschikbaar maken voor iets of iemand.",
     "wrongExplanations": {
-      "1": "'Losmaken' = iets los weten te maken. Je maakt tijd vrij, je maakt het niet los.",
-      "2": "'Goedmaken' = compenseren. Je maakt tijd vrij, je maakt het niet goed.",
-      "3": "'Klaarmaken' = voorbereiden. Je maakt tijd vrij, je maakt het niet klaar."
+      "1": "Opmaken betekent een tekst vormgeven of geld uitgeven. Je maakt geen tijd 'op'.",
+      "2": "Goedmaken betekent herstellen na een fout. Het betekent niet tijd beschikbaar maken.",
+      "3": "Klaarmaken betekent gereedmaken. Je maakt tijd niet klaar voor een bezoek."
     },
-    "hint": "Ze wil komende week tijd reserveren om haar ouders te bezoeken.",
+    "hint": "Ze plant tijd in haar agenda voor familie.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vrij",
+      "examples": {
+        "opmaken": "Ze wil de tekst netjes *opmaken*.",
+        "goedmaken": "Hij wil het na de ruzie weer *goedmaken* met zijn zus.",
+        "klaarmaken": "Hij wil het eten *klaarmaken*."
+      }
+    }
   },
   {
     "sentence": "Op de eerste dag wil hij graag ___ met zijn nieuwe collega's.",
@@ -790,19 +889,34 @@
       "meemaken"
     ],
     "correct": 0,
-    "explanation": "'Kennismaken' = voor het eerst iemand ontmoeten. Hij wil zijn nieuwe collega's leren kennen.",
+    "explanation": "Kennismaken betekent iemand voor het eerst leren kennen.",
     "wrongExplanations": {
-      "1": "'Goedmaken' = compenseren. Je maakt kennis, je maakt niets goed.",
-      "2": "'Uitmaken' = beëindigen of van belang zijn. Je maakt kennis, je maakt niets uit.",
-      "3": "'Meemaken' = beleven. Je maakt kennis, je maakt niets mee."
+      "1": "Goedmaken betekent herstellen na een fout. Op de eerste dag is er nog niets goed te maken.",
+      "2": "Uitmaken betekent beëindigen of bepalen. Het past niet bij een eerste ontmoeting.",
+      "3": "Meemaken betekent iets ervaren. Het past niet bij 'met zijn nieuwe collega's'."
     },
-    "hint": "Hij wil zijn nieuwe collega's op de eerste dag leren kennen.",
+    "hint": "Hij ontmoet mensen die hij nog niet kent.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "kennis",
+      "examples": {
+        "goedmaken": "Hij wil zijn fout *goedmaken*.",
+        "uitmaken": "Ze wil het *uitmaken* met haar vriend.",
+        "meemaken": "Zij wil veel *meemaken* tijdens haar reis."
+      },
+      "anchors": [
+        {
+          "text": "met",
+          "at": 35
+        }
+      ]
+    }
   },
   {
-    "sentence": "Als je naar een nieuw land verhuist, moet je met veel nieuwe gewoonten ___.",
+    "sentence": "Op reis kun je ______ met de gewoonten van een ander land.",
     "options": [
       "kennismaken",
       "goedmaken",
@@ -810,16 +924,34 @@
       "doormaken"
     ],
     "correct": 0,
-    "explanation": "'Kennismaken' = voor het eerst iets leren kennen. Je leert de nieuwe gewoonten kennen als je naar een nieuw land verhuist.",
+    "explanation": "Kennismaken met betekent voor het eerst met iets nieuws in aanraking komen.",
     "wrongExplanations": {
-      "1": "'Goedmaken' = compenseren. Je maakt kennis met gewoonten, je maakt ze niet goed.",
-      "2": "'Uitmaken' = beëindigen. Je maakt kennis met gewoonten, je maakt ze niet uit.",
-      "3": "'Doormaken' = ondergaan. Je maakt kennis met gewoonten, je maakt ze niet door."
+      "1": "Goedmaken betekent herstellen na een fout. Het past niet bij nieuwe gewoonten.",
+      "2": "Uitmaken betekent beëindigen of bepalen. Het past niet bij nieuwe gewoonten.",
+      "3": "Doormaken betekent zelf ervaren, maar het combineert niet met 'met'. Hier hoort 'kennismaken met'."
     },
-    "hint": "Je leert de nieuwe gewoonten kennen als je naar een nieuw land verhuist.",
+    "hint": "Je ontdekt gebruiken die je nog niet kende.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Als je naar een nieuw land verhuist, moet je met veel nieuwe gewoonten ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "kennis",
+      "examples": {
+        "goedmaken": "Hij wil het na de ruzie weer *goedmaken* met zijn zus.",
+        "uitmaken": "Ze wil het *uitmaken* met haar vriend.",
+        "doormaken": "Ze moet een moeilijke tijd *doormaken*."
+      },
+      "anchors": [
+        {
+          "text": "met",
+          "at": 22
+        }
+      ]
+    }
   },
   {
     "sentence": "Hij was zo boos dat hij zijn telefoon dreigde te ___.",
@@ -850,19 +982,28 @@
       "goedmaken"
     ],
     "correct": 0,
-    "explanation": "'Kapotmaken' = iets beschadigen of breken. Kinderen kunnen speelgoed breken als ze er ruw mee omgaan.",
+    "explanation": "Kapotmaken betekent iets beschadigen zodat het niet meer werkt of heel is.",
     "wrongExplanations": {
-      "1": "'Afmaken' = voltooien. Speelgoed maak je kapot, je maakt het niet af.",
-      "2": "'Losmaken' = iets losm aken. Speelgoed maak je kapot, je maakt het niet los.",
-      "3": "'Goedmaken' = compenseren. Speelgoed maak je kapot, je maakt het niet goed."
+      "1": "Afmaken betekent voltooien, niet beschadigen.",
+      "2": "Losmaken betekent iets losknopen of losdraaien; het gaat niet kapot.",
+      "3": "Goedmaken betekent herstellen of compenseren, het tegenovergestelde van kapotmaken."
     },
-    "hint": "Als kinderen er ruw mee omgaan, kunnen ze speelgoed breken.",
+    "hint": "Het speelgoed raakt beschadigd door ruw gebruik.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "kapot",
+      "examples": {
+        "afmaken": "Ik wil dit werk vandaag nog *afmaken*.",
+        "losmaken": "Hij kan de boot van de kade *losmaken*.",
+        "goedmaken": "Ik wil mijn fout snel *goedmaken*."
+      }
+    }
   },
   {
-    "sentence": "Het kan negatieve ervaringen op school het zelfvertrouwen van kinderen ___.",
+    "sentence": "Pesten op school kan het zelfvertrouwen van kinderen ______.",
     "options": [
       "kapotmaken",
       "goedmaken",
@@ -870,16 +1011,28 @@
       "vrijmaken"
     ],
     "correct": 0,
-    "explanation": "'Kapotmaken' = iets vernietigen of ernstig beschadigen. Negatieve ervaringen kunnen het zelfvertrouwen ernstig beschadigen.",
+    "explanation": "Kapotmaken betekent hier iets ernstig beschadigen, zodat het zelfvertrouwen bijna verdwijnt.",
     "wrongExplanations": {
-      "1": "'Goedmaken' = compenseren. Zelfvertrouwen maak je kapot, je maakt het niet goed (in deze context).",
-      "2": "'Afmaken' = voltooien of neerhalen. Kapotmaken gaat hier over vernietigen; afmaken over neerhalen van een persoon.",
-      "3": "'Vrijmaken' = tijd beschikbaar stellen. Zelfvertrouwen maak je kapot, je maakt het niet vrij."
+      "1": "Goedmaken betekent herstellen; het past niet bij negatieve ervaringen die schade doen.",
+      "2": "Afmaken betekent voltooien en past niet bij zelfvertrouwen.",
+      "3": "Vrijmaken betekent ruimte of tijd creëren; het past niet bij zelfvertrouwen."
     },
-    "hint": "Negatieve ervaringen kunnen het zelfvertrouwen van kinderen ernstig beschadigen.",
+    "hint": "Het gaat om psychische schade bij kinderen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het kan negatieve ervaringen op school het zelfvertrouwen van kinderen ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "kapot",
+      "examples": {
+        "goedmaken": "Hij wil het na de ruzie weer *goedmaken* met zijn zus.",
+        "afmaken": "Ik moet mijn huiswerk nog *afmaken*.",
+        "vrijmaken": "Ik wil tijd *vrijmaken* voor sport."
+      }
+    }
   },
   {
     "sentence": "Of we het doen of niet, het maakt voor het resultaat toch niet veel ___.",

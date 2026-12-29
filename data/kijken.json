@@ -8,16 +8,25 @@
       "rondkijken"
     ],
     "correct": 0,
-    "explanation": "'Aankijken' = naar iemand kijken, vaak in het gezicht. Hier praat iemand direct met je en wil die oogcontact.",
+    "explanation": "Iemand aankijken betekent dat je naar het gezicht van die persoon kijkt.",
     "wrongExplanations": {
-      "1": "'Meekijken' = samen met iemand naar iets kijken. Hier gaat het niet om samen kijken, maar om oogcontact.",
-      "2": "'Toekijken' = kijken hoe iemand iets doet, zonder zelf mee te doen. Dat past niet bij direct praten met iemand.",
-      "3": "'Rondkijken' = om je heen kijken. Hier moet je juist naar een persoon kijken."
+      "1": "Meekijken is samen naar iets kijken, niet je blik op iemand richten.",
+      "2": "Toekijken is passief kijken naar wat er gebeurt, niet oogcontact maken.",
+      "3": "Rondkijken is om je heen kijken, niet naar één persoon."
     },
-    "hint": "De persoon vraagt om oogcontact. Welk werkwoord past bij iemand direct in het gezicht kijken?",
+    "hint": "Je wilt oogcontact met je gesprekspartner.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "aan",
+      "examples": {
+        "meekijken": "Mag ik even met je *meekijken* op je scherm?",
+        "toekijken": "Hij bleef rustig *toekijken* terwijl ze werkten.",
+        "rondkijken": "We willen even in de stad *rondkijken*."
+      }
+    }
   },
   {
     "sentence": "Ik weet nog niet of ik ga verhuizen. Ik wil het eerst even ______.",
@@ -40,7 +49,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De arts wilde mijn klachten nog een paar dagen ______.",
+    "sentence": "De arts wilde het nog een paar dagen ______. Misschien zouden de klachten vanzelf verdwijnen.",
     "options": [
       "aankijken",
       "nakijken",
@@ -48,19 +57,31 @@
       "afkijken"
     ],
     "correct": 0,
-    "explanation": "'Aankijken' = een situatie even volgen voordat je actie neemt. De arts wacht af of de klachten vanzelf minder worden.",
+    "explanation": "Aankijken betekent hier even afwachten hoe iets zich ontwikkelt.",
     "wrongExplanations": {
-      "1": "'Nakijken' = controleren of corrigeren. Een arts kan iets nakijken, maar klachten een paar dagen volgen is 'aankijken'.",
-      "2": "'Doorkijken' = een tekst snel lezen. Klachten zijn geen document.",
-      "3": "'Afkijken' = spieken of iets van iemand overnemen. Dat past niet bij medische klachten."
+      "1": "Nakijken is werk controleren, niet afwachten.",
+      "2": "Doorkijken is iets vluchtig bekijken, niet afwachten.",
+      "3": "Afkijken is spieken of nadoen, niet afwachten."
     },
-    "hint": "De arts neemt nog geen beslissing en volgt eerst wat er gebeurt.",
+    "hint": "De arts wacht eerst af.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De arts wilde mijn klachten nog een paar dagen ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "aan",
+      "examples": {
+        "nakijken": "De docent moet vanavond de toetsen *nakijken*.",
+        "doorkijken": "Ik wil het rapport vandaag *doorkijken*.",
+        "afkijken": "Je mag tijdens het examen niet *afkijken*."
+      }
+    }
   },
   {
-    "sentence": "Toen hij loog, durfde hij zijn moeder niet ______.",
+    "sentence": "Hij schaamde zich zo voor zijn leugen dat hij zijn moeder niet meer recht kon ______.",
     "options": [
       "aankijken",
       "opkijken",
@@ -68,16 +89,28 @@
       "toekijken"
     ],
     "correct": 0,
-    "explanation": "'Aankijken' = iemand direct aankijken. Omdat hij liegt, durft hij zijn moeder niet in de ogen te kijken.",
+    "explanation": "Aankijken betekent iemand recht in de ogen kijken.",
     "wrongExplanations": {
-      "1": "'Opkijken' = omhoog kijken of verbaasd zijn. Zijn moeder staat niet centraal als richting omhoog.",
-      "2": "'Omkijken' = achterom kijken. Hier staat zijn moeder voor hem, niet achter hem.",
-      "3": "'Toekijken' = kijken hoe iets gebeurt. Hier gaat het om direct oogcontact."
+      "1": "Opkijken is je hoofd optillen, niet iemand in de ogen kijken.",
+      "2": "Omkijken is achterom kijken, niet iemand aankijken.",
+      "3": "Toekijken is passief kijken naar iets, niet iemand in de ogen kijken."
     },
-    "hint": "Denk aan iemand in de ogen kijken.",
+    "hint": "Hij schaamt zich voor zijn leugen.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Toen hij loog, durfde hij zijn moeder niet ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "aan",
+      "examples": {
+        "opkijken": "Ik zag haar even van haar boek *opkijken*.",
+        "omkijken": "Ik hoorde voetstappen en wilde even *omkijken*.",
+        "toekijken": "Ze moest hulpeloos *toekijken* bij het ongeluk."
+      }
+    }
   },
   {
     "sentence": "Tijdens de toets heeft hij stiekem de antwoorden van zijn buurman ___. Hij schreef zelfs dezelfde fouten op.",
@@ -279,7 +312,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ik zal de informatie straks even ______.",
+    "sentence": "Ik wil de informatie straks nog even vluchtig ______ voordat ik reageer.",
     "options": [
       "doorkijken",
       "aankijken",
@@ -287,16 +320,28 @@
       "rondkijken"
     ],
     "correct": 0,
-    "explanation": "'Doorkijken' = een tekst of informatie snel lezen om te zien wat erin staat. Hier gaat het om informatie later even lezen.",
+    "explanation": "Doorkijken betekent iets vluchtig bekijken of doorlezen.",
     "wrongExplanations": {
-      "1": "'Aankijken' = iemand aankijken of een situatie afwachten. Informatie wacht je niet aan.",
-      "2": "'Opkijken' = omhoog kijken of verbaasd zijn. Dat past niet bij informatie lezen.",
-      "3": "'Rondkijken' = in een ruimte om je heen kijken. Informatie lees je door."
+      "1": "Aankijken is afwachten of iemand recht aankijken, geen tekst doorlezen.",
+      "2": "Opkijken is verrast zijn of omhoog kijken, geen tekst doorlezen.",
+      "3": "Rondkijken is om je heen kijken, geen informatie doorlezen."
     },
-    "hint": "Je leest de informatie later globaal door.",
+    "hint": "Je leest het later vluchtig na.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik zal de informatie straks even ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "door",
+      "examples": {
+        "aankijken": "Wil je me *aankijken* als ik tegen je praat?",
+        "opkijken": "Hij zal ervan *opkijken* als hij wint.",
+        "rondkijken": "Mag ik even in de winkel *rondkijken*?"
+      }
+    }
   },
   {
     "sentence": "Voor de vergadering heb ik de agenda van begin tot eind vluchtig ___.",
@@ -331,7 +376,7 @@
     }
   },
   {
-    "sentence": "Kun jij mijn presentatie nog even ______ op rare fouten?",
+    "sentence": "Kun jij de dia’s van mijn presentatie even ______ en zeggen of je fouten ziet?",
     "options": [
       "doorkijken",
       "afkijken",
@@ -339,16 +384,28 @@
       "aankijken"
     ],
     "correct": 0,
-    "explanation": "'Doorkijken' = iets even doorlezen of bekijken om fouten te vinden. Hier vraag je om een snelle controle van de presentatie.",
+    "explanation": "Doorkijken betekent iets nalezen of bekijken om fouten te vinden.",
     "wrongExplanations": {
-      "1": "'Afkijken' = spieken of overnemen. Je wilt geen presentatie kopiëren.",
-      "2": "'Rondkijken' = om je heen kijken in een ruimte. Een presentatie is geen ruimte.",
-      "3": "'Aankijken' = iemand aankijken of een situatie afwachten. Je kijkt een presentatie niet aan."
+      "1": "Afkijken is spieken of nadoen, niet controleren op fouten.",
+      "2": "Rondkijken is om je heen kijken, geen tekst controleren.",
+      "3": "Aankijken is iemand recht aankijken of afwachten, geen controle op fouten."
     },
-    "hint": "Je vraagt om een snelle check van de hele presentatie.",
+    "hint": "Een collega controleert je werk.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Kun jij mijn presentatie nog even ______ op rare fouten?"
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "door",
+      "examples": {
+        "afkijken": "Bij de toets mag je niet van je buurman *afkijken*.",
+        "rondkijken": "We willen in het museum even *rondkijken*.",
+        "aankijken": "Ik kon mijn baas niet meer *aankijken*."
+      }
+    }
   },
   {
     "sentence": "Ik heb het rapport nog niet helemaal gelezen, maar wel alvast ______.",
@@ -555,24 +612,36 @@
     }
   },
   {
-    "sentence": "Ik weet niet of ik dit goed doe. Wil je even ______?",
+    "sentence": "Ik weet niet of ik dit goed doe. Wil je even op mijn scherm ______ en me tips geven?",
     "options": [
       "meekijken",
-      "toekijken",
+      "opkijken",
       "afkijken",
       "rondkijken"
     ],
     "correct": 0,
-    "explanation": "'Meekijken' = samen met iemand kijken om te volgen of te helpen. Je vraagt iemand om mee te controleren.",
+    "explanation": "Meekijken betekent samen met iemand naar iets kijken om te controleren of te helpen.",
     "wrongExplanations": {
-      "1": "'Toekijken' = alleen kijken hoe iemand iets doet. Hier wil je hulp of controle, niet alleen publiek.",
-      "2": "'Afkijken' = spieken of overnemen. Je vraagt om hulp, niet om verboden kopieerwerk.",
-      "3": "'Rondkijken' = om je heen kijken. Hier gaat het om samen naar hetzelfde kijken."
+      "1": "Opkijken is omhoog kijken of verrast zijn, niet samen kijken.",
+      "2": "Afkijken is iets nadoen wat je ziet, niet met iemand meekijken om te helpen.",
+      "3": "Rondkijken is om je heen kijken, niet meekijken op een scherm."
     },
-    "hint": "Je wilt dat iemand naast je kijkt en helpt.",
+    "hint": "Je wilt dat iemand je werk volgt en helpt.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik weet niet of ik dit goed doe. Wil je even ______?"
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "mee",
+      "examples": {
+        "opkijken": "Ze zal ervan *opkijken* als je haar belt.",
+        "afkijken": "Bij het koken kun je veel van je vader *afkijken*.",
+        "rondkijken": "Ik wil nog even in het dorp *rondkijken*."
+      }
+    }
   },
   {
     "sentence": "Mijn collega ______ terwijl ik de software installeerde.",
@@ -615,24 +684,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De monteur vroeg of ik even wilde ______, zodat ik het later zelf kon doen.",
+    "sentence": "De monteur liet me zien hoe hij de rem repareerde. Ik mocht over zijn schouder ______ zodat ik het later zelf kon doen.",
     "options": [
       "meekijken",
-      "afkijken",
+      "opkijken",
       "aankijken",
       "terugkijken"
     ],
     "correct": 0,
-    "explanation": "'Meekijken' = kijken terwijl iemand iets voordoet, zodat je het begrijpt. De monteur laat zien hoe het moet.",
+    "explanation": "Meekijken is samen met iemand kijken terwijl die persoon iets doet.",
     "wrongExplanations": {
-      "1": "'Afkijken' = spieken of iets overnemen op een oneerlijke manier. Hier leer je openlijk mee.",
-      "2": "'Aankijken' = iemand aankijken of een situatie afwachten. Je kijkt niet de monteur aan, maar volgt zijn werk.",
-      "3": "'Terugkijken' = later opnieuw kijken of terugdenken. De uitleg gebeurt nu."
+      "1": "Opkijken betekent hier verbaasd zijn. Je volgt de handelingen van de monteur.",
+      "2": "Aankijken is naar iemands gezicht kijken, niet meekijken om te leren.",
+      "3": "Terugkijken is later opnieuw bekijken, niet live meekijken."
     },
-    "hint": "Je kijkt mee om te leren hoe iets werkt.",
+    "hint": "Je volgt wat de monteur doet om ervan te leren.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De monteur vroeg of ik even wilde ______, zodat ik het later zelf kon doen."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "mee",
+      "examples": {
+        "opkijken": "Je zult ervan *opkijken* hoe snel het gaat.",
+        "aankijken": "Ik wil hem recht in de ogen *aankijken*.",
+        "terugkijken": "Ik wil de wedstrijd morgen nog eens *terugkijken*."
+      }
+    }
   },
   {
     "sentence": "Wil je mijn schrijfopdracht ______ voordat ik hem inlever?",
@@ -687,7 +768,7 @@
     }
   },
   {
-    "sentence": "Ik moet nog even ______ of de factuur klopt.",
+    "sentence": "Ik wil de factuur nog even ______ op fouten voordat ik betaal.",
     "options": [
       "nakijken",
       "rondkijken",
@@ -695,16 +776,28 @@
       "terugkijken"
     ],
     "correct": 0,
-    "explanation": "'Nakijken' = controleren of iets klopt. Bij een factuur controleer je bedragen en gegevens.",
+    "explanation": "Nakijken is iets controleren op fouten of juistheid.",
     "wrongExplanations": {
-      "1": "'Rondkijken' = om je heen kijken. Een factuur controleer je, je kijkt er niet in rond.",
-      "2": "'Opkijken' = omhoog kijken of verbaasd zijn. Dat past niet bij bedragen controleren.",
-      "3": "'Terugkijken' = opnieuw kijken of terugdenken. Een factuur controleren is 'nakijken'."
+      "1": "Rondkijken is je omgeving bekijken, niet iets controleren.",
+      "2": "Opkijken is je blik omhoog richten en heeft geen object.",
+      "3": "Terugkijken is opnieuw bekijken, niet controleren op fouten."
     },
-    "hint": "Je controleert of de informatie juist is.",
+    "hint": "Je controleert iets voordat je het afrondt.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik moet nog even ______ of de factuur klopt."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "na",
+      "examples": {
+        "rondkijken": "Ik wil even in de winkel *rondkijken*.",
+        "opkijken": "Hij zal even van zijn boek *opkijken*.",
+        "terugkijken": "Ik wil het interview nog een keer *terugkijken*."
+      }
+    }
   },
   {
     "sentence": "Kun je mijn mail nog even ______ op taalfouten?",
@@ -962,16 +1055,25 @@
       "opkijken"
     ],
     "correct": 0,
-    "explanation": "'Rondkijken' = een nieuwe plek verkennen. Je wilt de buurt leren kennen door er rond te lopen en te kijken.",
+    "explanation": "Rondkijken is je omgeving verkennen door overal te kijken.",
     "wrongExplanations": {
-      "1": "'Nakijken' = controleren. Een buurt controleer je niet zoals een tekst of factuur.",
-      "2": "'Toekijken' = kijken hoe iets gebeurt. Hier wil je zelf de buurt verkennen.",
-      "3": "'Opkijken' = omhoog kijken of verbaasd zijn. Dat past niet bij een buurt ontdekken."
+      "1": "Nakijken is controleren en past niet bij een buurt verkennen.",
+      "2": "Toekijken is passief kijken zonder mee te doen, niet verkennen.",
+      "3": "Opkijken is je blik omhoog richten, niet een buurt verkennen."
     },
-    "hint": "Je wilt een nieuwe omgeving verkennen.",
+    "hint": "Je verkent een nieuwe omgeving.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "rond",
+      "examples": {
+        "nakijken": "De docent moet vanavond de toetsen *nakijken*.",
+        "toekijken": "Ik kan niet blijven *toekijken* terwijl jij alles alleen doet.",
+        "opkijken": "Ze zal niet snel van haar werk *opkijken*."
+      }
+    }
   },
   {
     "sentence": "In de winkel ______ voordat ze iets kocht.",
@@ -1022,16 +1124,31 @@
       "afkijken"
     ],
     "correct": 0,
-    "explanation": "'Terugkijken op' = nadenken over iets uit het verleden. Hier denk je terug aan een jaar en wat je hebt geleerd.",
+    "explanation": "Op een jaar terugkijken betekent dat je nadenkt over wat er toen is gebeurd.",
     "wrongExplanations": {
-      "1": "'Opkijken' = omhoog kijken of verbaasd zijn. 'Op dat jaar opkijken' is hier niet de juiste combinatie.",
-      "2": "'Meekijken' = samen kijken. Hier gaat het om reflectie op het verleden.",
-      "3": "'Afkijken' = spieken of overnemen. Dat past niet bij nadenken over een jaar."
+      "1": "Opkijken is verbaasd zijn of omhoog kijken, geen terugblik.",
+      "2": "Meekijken is samen kijken, niet terugblikken.",
+      "3": "Afkijken is iets van een ander overnemen, niet terugblikken."
     },
-    "hint": "Je denkt terug aan een periode in het verleden.",
+    "hint": "Je denkt aan wat er dat jaar is gebeurd.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "terug",
+      "examples": {
+        "opkijken": "Je zult ervan *opkijken* als je de prijs ziet.",
+        "meekijken": "Mijn collega wil even met me *meekijken*.",
+        "afkijken": "Kinderen willen graag alles van hun ouders *afkijken*."
+      },
+      "anchors": [
+        {
+          "text": "op",
+          "at": 7
+        }
+      ]
+    }
   },
   {
     "sentence": "Je kunt de uitzending tot zondag online ______.",
@@ -1062,16 +1179,31 @@
       "afkijken"
     ],
     "correct": 0,
-    "explanation": "'Terugkijken op' = later nadenken over iets dat voorbij is. 'Met trots' laat zien dat het om reflectie gaat.",
+    "explanation": "Met trots op iets terugkijken betekent dat je er later met een goed gevoel aan denkt.",
     "wrongExplanations": {
-      "1": "'Rondkijken' = om je heen kijken. Een periode is geen plek.",
-      "2": "'Doorkijken' = tekst of informatie snel lezen. Een periode lees je niet door.",
-      "3": "'Afkijken' = spieken of overnemen. Dat past niet bij trots op het verleden."
+      "1": "Rondkijken is een plek verkennen, niet terugdenken aan een periode.",
+      "2": "Een verslag kun je doorkijken. Bij een herinnering gebruik je terugkijken op.",
+      "3": "Afkijken is iets van iemand overnemen, niet terugblikken."
     },
-    "hint": "Je denkt later terug aan wat er is gebeurd.",
+    "hint": "Je stelt je voor hoe je je deze tijd later zult herinneren.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "terug",
+      "examples": {
+        "rondkijken": "Wij willen eerst even in het dorp *rondkijken*.",
+        "doorkijken": "Ik wil het verslag nog even *doorkijken*.",
+        "afkijken": "Ze wil de truc van haar broer *afkijken*."
+      },
+      "anchors": [
+        {
+          "text": "op",
+          "at": 26
+        }
+      ]
+    }
   },
   {
     "sentence": "______ hoe ik het doe.",

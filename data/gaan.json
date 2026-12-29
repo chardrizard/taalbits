@@ -1,26 +1,38 @@
 [
   {
-    "sentence": "Op vrijdagavond wil hij altijd ______; hij houdt van gezelligheid en muziek.",
+    "sentence": "Op vrijdagavond wil hij graag ______ met vrienden. Ze gaan eerst naar de kroeg en daarna dansen.",
     "options": [
       "uitgaan",
-      "weggaan",
+      "afgaan",
       "doorgaan",
       "overgaan"
     ],
     "correct": 0,
-    "explanation": "'Uitgaan' = 's avonds naar buiten gaan voor vermaak, zoals naar een café, restaurant of club. De context 'gezelligheid en muziek' maakt duidelijk dat het om een sociale avond gaat.",
+    "explanation": "Uitgaan betekent hier dat je voor je plezier naar bijvoorbeeld een café of club gaat.",
     "wrongExplanations": {
-      "1": "'Weggaan' = vertrekken van een plek. Dat zegt niets over wat je gaat doen of waar je naartoe gaat.",
-      "2": "'Doorgaan' = verdergaan of iets voortzetten. Dat past niet bij een avond uit.",
-      "3": "'Overgaan' = overstappen naar iets anders of rinkelen. Dat past niet bij sociaal uitgaan."
+      "1": "Afgaan past bij een wekker die een signaal geeft. Hier gaat het om een avondje stappen.",
+      "2": "Doorgaan betekent verdergaan met iets, niet een avondje uit gaan.",
+      "3": "Overgaan betekent naar een volgende klas of fase gaan, niet uit gaan om te dansen."
     },
-    "hint": "Hij gaat de avond door in de stad voor vermaak. Welk prefix past bij 'naar buiten gaan voor plezier'?",
+    "hint": "Het gaat om een gezellig avondje buiten de deur.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Op vrijdagavond wil hij altijd ______; hij houdt van gezelligheid en muziek."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "uit",
+      "examples": {
+        "afgaan": "De wekker zal om zes uur *afgaan*.",
+        "doorgaan": "Na de pauze willen we met de les *doorgaan*.",
+        "overgaan": "De pijn zal vanzelf *overgaan*."
+      }
+    }
   },
   {
-    "sentence": "We kunnen er niet van ______ dat het congres op tijd begint.",
+    "sentence": "We kunnen er niet zomaar van ______ dat het congres op tijd begint.",
     "options": [
       "uitgaan",
       "doorgaan",
@@ -28,16 +40,34 @@
       "weggaan"
     ],
     "correct": 0,
-    "explanation": "'Uitgaan van' = iets aannemen als startpunt, iets als gegeven beschouwen. 'Er van uitgaan' is een vaste combinatie voor het maken van een aanname.",
+    "explanation": "Ergens van uitgaan betekent dat je aanneemt dat het zo is.",
     "wrongExplanations": {
-      "1": "'Doorgaan' = verdergaan of plaatsvinden. 'Doorgaan van' is geen vaste combinatie voor aannames.",
-      "2": "'Overgaan' = overstappen of een volgende fase ingaan. 'Overgaan van' past niet in deze betekenis.",
-      "3": "'Weggaan' = vertrekken. 'Weggaan van' past niet bij het maken van een aanname."
+      "1": "Doorgaan betekent plaatsvinden of verdergaan en past niet bij 'er van ... dat'.",
+      "2": "Overgaan betekent bijvoorbeeld bellen of naar iets anders overstappen, niet iets aannemen.",
+      "3": "Weggaan betekent vertrekken en kan niet met 'van ... dat' een aanname uitdrukken."
     },
-    "hint": "Je behandelt iets als zeker zonder het te weten. 'Er ___ van' is een vaste combinatie voor aannames.",
+    "hint": "Het gaat om iets wat je als zeker aanneemt.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "We kunnen er niet van ______ dat het congres op tijd begint."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "uit",
+      "examples": {
+        "doorgaan": "Het congres kan gewoon *doorgaan*.",
+        "overgaan": "De bel zal zo *overgaan*.",
+        "weggaan": "Ik moet nu echt *weggaan*."
+      },
+      "anchors": [
+        {
+          "text": "van",
+          "at": 25
+        }
+      ]
+    }
   },
   {
     "sentence": "Nadat het licht was ______, konden we niets meer zien.",
@@ -69,24 +99,36 @@
     }
   },
   {
-    "sentence": "De vergadering begint over vijf minuten. Je moet nu ______.",
+    "sentence": "De laatste bus vertrekt over vijf minuten. Als je hem wilt halen, moet je nu meteen ______.",
     "options": [
       "weggaan",
-      "uitgaan",
       "doorgaan",
+      "uitgaan",
       "overgaan"
     ],
     "correct": 0,
-    "explanation": "'Weggaan' = vertrekken, de huidige plek verlaten. Je moet nu de deur uit om op tijd bij de vergadering te zijn.",
+    "explanation": "Weggaan betekent een plek verlaten, vertrekken.",
     "wrongExplanations": {
-      "1": "'Uitgaan' = naar buiten gaan voor vermaak. Dat is voor een sociale avond, niet voor een zakelijke afspraak.",
-      "2": "'Doorgaan' = verdergaan of iets voortzetten. Hier wil je juist stoppen met wat je doet en vertrekken.",
-      "3": "'Overgaan' = overstappen of een volgende fase ingaan. Dat past niet bij het verlaten van een plek."
+      "1": "Doorgaan betekent verdergaan, niet vertrekken.",
+      "2": "Uitgaan past bij een avondje stappen. Hier moet je vertrekken om de bus te halen.",
+      "3": "Overgaan betekent naar een volgende klas gaan, niet vertrekken."
     },
-    "hint": "Je verlaat de huidige plek om ergens anders op tijd te zijn. Welk prefix betekent 'vertrekken'?",
+    "hint": "Je hebt haast en moet vertrekken.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De vergadering begint over vijf minuten. Je moet nu ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "weg",
+      "examples": {
+        "doorgaan": "Ondanks de regen willen we *doorgaan*.",
+        "uitgaan": "Zaterdag wil ik met vrienden *uitgaan*.",
+        "overgaan": "De school wil volgend jaar *overgaan* op een nieuw systeem."
+      }
+    }
   },
   {
     "sentence": "Na de ruzie heeft zij haar spullen gepakt en is ze meteen ___. Ze liet ons alleen achter.",
@@ -121,7 +163,7 @@
     }
   },
   {
-    "sentence": "Toch moet je ______; opgeven is geen optie.",
+    "sentence": "Je bent pas halverwege. Je moet nog even ______ met de oefening, ook als het lastig wordt.",
     "options": [
       "doorgaan",
       "weggaan",
@@ -129,16 +171,28 @@
       "overgaan"
     ],
     "correct": 0,
-    "explanation": "'Doorgaan' = verdergaan, niet stoppen, iets voortzetten. Ondanks de moeilijkheden ga je verder met wat je aan het doen bent.",
+    "explanation": "Doorgaan met iets betekent dat je er niet mee stopt.",
     "wrongExplanations": {
-      "1": "'Weggaan' = vertrekken. Hier gaat het juist om niet stoppen, niet om weggaan.",
-      "2": "'Uitgaan' = voor vermaak de avond ingaan. Dat past niet bij een context van doorzetten.",
-      "3": "'Overgaan' = een overgang maken. Hier gaat het om voortgaan, niet om overstappen."
+      "1": "Weggaan betekent vertrekken, niet volhouden.",
+      "2": "Uitgaan betekent een avondje uit, niet blijven proberen.",
+      "3": "Overgaan betekent naar een volgende klas gaan, niet volhouden."
     },
-    "hint": "Opgeven is geen optie — je zet door. Welk prefix past bij 'niet stoppen, verdergaan'?",
+    "hint": "Je moet blijven proberen.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Toch moet je ______; opgeven is geen optie."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "door",
+      "examples": {
+        "weggaan": "Na het eten wil ik snel *weggaan*.",
+        "uitgaan": "Vanavond wil ik lekker *uitgaan*.",
+        "overgaan": "De bel zal zo *overgaan*."
+      }
+    }
   },
   {
     "sentence": "Ondanks de hevige regen is het festival toch ______.",
@@ -210,24 +264,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Als hij dit jaar genoeg punten haalt, mag hij ______.",
+    "sentence": "Als hij dit jaar genoeg punten haalt, mag hij ______ naar de volgende klas.",
     "options": [
       "overgaan",
-      "doorgaan",
+      "afgaan",
       "uitgaan",
       "weggaan"
     ],
     "correct": 0,
-    "explanation": "'Overgaan' = naar de volgende klas of het volgende niveau gaan. In het onderwijs gebruik je 'overgaan' als een leerling voldoende resultaten heeft om door te stromen.",
+    "explanation": "Overgaan betekent op school naar een hogere klas gaan.",
     "wrongExplanations": {
-      "1": "'Doorgaan' = verdergaan. 'Doorgaan' zou hier betekenen dat je in dezelfde situatie verdergaat, niet dat je doorstroomt.",
-      "2": "'Uitgaan' = voor vermaak uitgaan. Dat past niet bij een schoolcontext.",
-      "3": "'Weggaan' = vertrekken. Dat past niet bij promotie naar de volgende klas."
+      "1": "Afgaan past bij een wekker. Hier gaat het om het volgende schooljaar.",
+      "2": "Uitgaan betekent een avondje uit, niet naar een hogere klas gaan.",
+      "3": "Weggaan betekent vertrekken, niet naar een volgende klas gaan."
     },
-    "hint": "Hij heeft genoeg punten voor de volgende klas. Welk prefix past bij 'doorstromen naar het volgende niveau'?",
+    "hint": "Het gaat om school en een volgend jaar.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Als hij dit jaar genoeg punten haalt, mag hij ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "over",
+      "examples": {
+        "afgaan": "De wekker zal zo *afgaan*.",
+        "uitgaan": "Na zijn examen wil hij lekker *uitgaan*.",
+        "weggaan": "Na de les mag hij meteen *weggaan*."
+      }
+    }
   },
   {
     "sentence": "Iedereen was stil totdat de bel ______.",
@@ -326,7 +392,7 @@
     }
   },
   {
-    "sentence": "Je kunt die kans niet laten ______; dit is je enige keer.",
+    "sentence": "Dit is je enige kans op die baan. Je mag die kans niet zomaar laten ______.",
     "options": [
       "voorbijgaan",
       "weggaan",
@@ -334,16 +400,28 @@
       "overgaan"
     ],
     "correct": 0,
-    "explanation": "'Voorbijgaan' = passeren zonder te benutten. 'Een kans laten voorbijgaan' is een vaste uitdrukking voor het missen van een gelegenheid.",
+    "explanation": "Een kans laten voorbijgaan betekent dat je er geen gebruik van maakt.",
     "wrongExplanations": {
-      "1": "'Weggaan' = vertrekken. 'Een kans laten weggaan' is geen gebruikelijke combinatie.",
-      "2": "'Doorgaan' = verdergaan of plaatsvinden. Dat past niet bij het missen van een kans.",
-      "3": "'Overgaan' = overstappen of pijn die verdwijnt. 'Een kans laten overgaan' is geen vaste combinatie."
+      "1": "Weggaan betekent vertrekken, niet een kans laten verstrijken.",
+      "2": "Doorgaan betekent verdergaan, niet een kans voorbij laten gaan.",
+      "3": "Overgaan betekent ophouden of veranderen, niet een kans missen."
     },
-    "hint": "De kans komt niet terug — laat hem niet passeren. Welk prefix past bij 'laten passeren zonder te benutten'?",
+    "hint": "Het gaat om een kans die je niet moet missen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Je kunt die kans niet laten ______; dit is je enige keer."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "voorbij",
+      "examples": {
+        "weggaan": "Ik wil niet zonder jou *weggaan*.",
+        "doorgaan": "Ik wil graag met mijn werk *doorgaan*.",
+        "overgaan": "De pijn zal wel snel *overgaan*."
+      }
+    }
   },
   {
     "sentence": "De rechter is volledig ______ aan de bezwaren van de verdachte.",
@@ -545,7 +623,7 @@
     }
   },
   {
-    "sentence": "Hij wilde tijdens het optreden absoluut niet ___.",
+    "sentence": "Hij oefende wekenlang, want hij wilde tijdens het optreden niet ______ als een gieter.",
     "options": [
       "afgaan",
       "meegaan",
@@ -553,36 +631,66 @@
       "weggaan"
     ],
     "correct": 0,
-    "explanation": "'Afgaan' = voor schut staan, zich schamen door een misser. Hij wilde niet voor schut staan.",
+    "explanation": "Afgaan betekent je belachelijk maken of falen voor anderen.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. Hij wil niet afgaan, hij wil niet meegaan.",
-      "2": "'Opgaan' = geabsorbeerd worden. Hij wil niet afgaan, hij wil niet opgaan.",
-      "3": "'Weggaan' = vertrekken. Hij wil niet afgaan, hij wil niet weggaan."
+      "1": "Meegaan betekent samen met anderen gaan, niet falen voor publiek.",
+      "2": "Opgaan betekent helemaal in iets verdwijnen of ermee samenvallen, niet falen.",
+      "3": "Weggaan betekent vertrekken, niet je belachelijk maken."
     },
-    "hint": "Hij wilde niet voor schut staan tijdens het optreden.",
+    "hint": "Het gaat om de angst om te falen voor publiek.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij wilde tijdens het optreden absoluut niet ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "af",
+      "examples": {
+        "meegaan": "Wil je morgen met ons *meegaan*?",
+        "opgaan": "Ze kan helemaal in haar werk *opgaan*.",
+        "weggaan": "Ik wil na het optreden snel *weggaan*."
+      }
+    }
   },
   {
-    "sentence": "Je kunt beter niet ___ op geruchten — zoek de feiten zelf op.",
+    "sentence": "Je kunt beter niet blindelings ______ op wat anderen zeggen. Controleer zelf of het klopt.",
     "options": [
       "afgaan",
-      "ingaan",
+      "weggaan",
       "meegaan",
       "opgaan"
     ],
     "correct": 0,
-    "explanation": "'Afgaan op' = vertrouwen op iets zonder het te controleren. Je kunt beter zelf de feiten controleren.",
+    "explanation": "Afgaan op betekent vertrouwen op wat je hoort of ziet.",
     "wrongExplanations": {
-      "1": "'Ingaan op' = reageren op. Je gaat af op informatie; je gaat in op een vraag.",
-      "2": "'Meegaan' = meekomen of meegaan met een idee. Je gaat af op geruchten, je gaat niet mee.",
-      "3": "'Opgaan' = van toepassing zijn. Je gaat af op geruchten, je gaat niet op."
+      "1": "Weggaan betekent vertrekken. Hier gaat het om vertrouwen op informatie.",
+      "2": "Meegaan betekent samen met anderen gaan of instemmen, niet vertrouwen op geruchten.",
+      "3": "Opgaan betekent helemaal in iets verdwijnen, niet vertrouwen op geruchten."
     },
-    "hint": "Je vertrouwt blindelings op geruchten zonder ze te controleren.",
+    "hint": "Het gaat om vertrouwen op informatie zonder te controleren.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Je kunt beter niet ___ op geruchten — zoek de feiten zelf op."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "af",
+      "examples": {
+        "weggaan": "Ik moet nu echt *weggaan*.",
+        "meegaan": "Ik wil niet altijd met iedereen *meegaan*.",
+        "opgaan": "Ze kan helemaal in een boek *opgaan*."
+      },
+      "anchors": [
+        {
+          "text": "op",
+          "at": 38
+        }
+      ]
+    }
   },
   {
     "sentence": "Als het alarm ___, moet iedereen direct het gebouw verlaten.",
@@ -605,7 +713,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Wil jij morgen ___ naar het concert, of heb je andere plannen?",
+    "sentence": "Wij gaan morgen naar het concert. Wil jij ______, of heb je andere plannen?",
     "options": [
       "meegaan",
       "weggaan",
@@ -613,19 +721,31 @@
       "ingaan"
     ],
     "correct": 0,
-    "explanation": "'Meegaan' = met iemand meekomen naar een plek. Hij is uitgenodigd om mee te gaan.",
+    "explanation": "Meegaan betekent samen met anderen ergens naartoe gaan.",
     "wrongExplanations": {
-      "1": "'Weggaan' = vertrekken. Meegaan is met iemand mee naar een concert; weggaan is gewoon vertrekken.",
-      "2": "'Opgaan' = geabsorbeerd worden of van toepassing zijn. Je gaat mee naar het concert, je gaat er niet in op.",
-      "3": "'Ingaan' = van kracht worden of ingaan op. Je gaat mee, je gaat niet in."
+      "1": "Weggaan betekent vertrekken, niet samen met anderen gaan.",
+      "2": "Opgaan betekent helemaal in iets verdwijnen, niet een uitnodiging aannemen.",
+      "3": "Ingaan betekent beginnen of gelden, niet met iemand meegaan."
     },
-    "hint": "Hij is uitgenodigd om mee te komen naar het concert.",
+    "hint": "Je wordt uitgenodigd om samen te gaan.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Wil jij morgen ___ naar het concert, of heb je andere plannen?"
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "mee",
+      "examples": {
+        "weggaan": "Ik moet nu echt *weggaan*.",
+        "opgaan": "Hij kan helemaal in zijn werk *opgaan*.",
+        "ingaan": "De nieuwe regels zullen morgen *ingaan*."
+      }
+    }
   },
   {
-    "sentence": "Een goede winterjas moet minstens vijf jaar ___.",
+    "sentence": "Een goede winterjas moet minstens vijf jaar ______ zonder te verslijten.",
     "options": [
       "meegaan",
       "opgaan",
@@ -633,19 +753,31 @@
       "weggaan"
     ],
     "correct": 0,
-    "explanation": "'Meegaan' = zo lang in goede staat blijven. Een goede jas gaat vijf jaar mee.",
+    "explanation": "Meegaan betekent hier lang bruikbaar blijven.",
     "wrongExplanations": {
-      "1": "'Opgaan' = verbruikt worden. Een jas gaat mee (duurt lang), hij gaat niet op.",
-      "2": "'Doorgaan' = verdergaan. Een jas gaat mee in de zin van duurzaamheid, niet in de zin van doorgaan.",
-      "3": "'Weggaan' = vertrekken. Een jas gaat mee, hij gaat niet weg."
+      "1": "Opgaan betekent in iets verdwijnen, niet lang meegaan.",
+      "2": "Doorgaan betekent verdergaan, niet een levensduur hebben.",
+      "3": "Weggaan betekent vertrekken, niet lang bruikbaar zijn."
     },
-    "hint": "Een goede jas blijft minstens vijf jaar in goede staat.",
+    "hint": "Het gaat om de levensduur van een product.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Een goede winterjas moet minstens vijf jaar ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "mee",
+      "examples": {
+        "opgaan": "Hij kan helemaal in zijn werk *opgaan*.",
+        "doorgaan": "Na de pauze willen we *doorgaan*.",
+        "weggaan": "Ik wil nu echt *weggaan*."
+      }
+    }
   },
   {
-    "sentence": "Ze wil niet ___ naar haar oude baan; dat hoofdstuk is gesloten.",
+    "sentence": "Ze wil niet ______ naar haar oude baan. Dat hoofdstuk is voor haar afgesloten.",
     "options": [
       "teruggaan",
       "meegaan",
@@ -653,16 +785,28 @@
       "opgaan"
     ],
     "correct": 0,
-    "explanation": "'Teruggaan' = terugkeren naar een eerdere situatie of plek. Ze wil niet terugkeren naar haar oude baan.",
+    "explanation": "Teruggaan betekent terugkeren naar een plek of situatie van vroeger.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. Ze wil niet teruggaan, ze wil niet meegaan.",
-      "2": "'Doorgaan' = verdergaan. Ze wil niet teruggaan naar haar baan, ze wil wel doorgaan.",
-      "3": "'Opgaan' = geabsorbeerd worden. Ze wil niet teruggaan, ze wil niet opgaan."
+      "1": "Meegaan betekent samen gaan, niet terugkeren naar vroeger.",
+      "2": "Doorgaan betekent verdergaan, niet terugkeren.",
+      "3": "Opgaan betekent in iets verdwijnen, niet terugkeren."
     },
-    "hint": "Ze wil niet terugkeren naar haar oude baan.",
+    "hint": "Het gaat om terugkeren naar iets uit het verleden.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze wil niet ___ naar haar oude baan; dat hoofdstuk is gesloten."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "terug",
+      "examples": {
+        "meegaan": "Wil je morgen met ons *meegaan*?",
+        "doorgaan": "Ik wil met mijn werk *doorgaan*.",
+        "opgaan": "Een acteur kan helemaal in zijn rol *opgaan*."
+      }
+    }
   },
   {
     "sentence": "Om de oorzaak te begrijpen, moeten we even ___ in de tijd.",
@@ -673,16 +817,25 @@
       "afgaan"
     ],
     "correct": 0,
-    "explanation": "'Teruggaan' = terugkeren in de tijd. We kijken naar het verleden om de oorzaak te vinden.",
+    "explanation": "Teruggaan betekent naar een eerdere tijd of situatie terugkeren, ook in je gedachten.",
     "wrongExplanations": {
-      "1": "'Doorgaan' = verdergaan. We gaan terug in de tijd, we gaan niet door.",
-      "2": "'Ingaan' = ingaan op of van kracht worden. We gaan terug in de tijd, we gaan niet in.",
-      "3": "'Afgaan' = voor schut staan. We gaan terug in de tijd, we gaan niet af."
+      "1": "Doorgaan betekent verdergaan, niet terug in de tijd gaan.",
+      "2": "Ingaan betekent beginnen of gelden, niet terug in de tijd gaan.",
+      "3": "Afgaan op betekent vertrouwen op iets, niet terug in de tijd gaan."
     },
-    "hint": "We kijken naar het verleden om de oorzaak te begrijpen.",
+    "hint": "Je kijkt naar een eerdere periode.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "terug",
+      "examples": {
+        "doorgaan": "Na de pauze willen we *doorgaan*.",
+        "ingaan": "De regel zal morgen *ingaan*.",
+        "afgaan": "Je moet niet op geruchten *afgaan*."
+      }
+    }
   },
   {
     "sentence": "De nieuwe cao gaat pas op 1 januari ___ en geldt vanaf die dag voor alle medewerkers.",
@@ -826,7 +979,7 @@
     }
   },
   {
-    "sentence": "Ze zijn al jaren bevriend — ze weten hoe ze met elkaar moeten ___.",
+    "sentence": "De trainer legt uit hoe spelers respectvol met elkaar moeten ______.",
     "options": [
       "omgaan",
       "meegaan",
@@ -834,16 +987,34 @@
       "doorgaan"
     ],
     "correct": 0,
-    "explanation": "'Omgaan met' = in de omgang zijn met iemand, met elkaar overweg kunnen. Ze weten hoe ze met elkaar overweg kunnen.",
+    "explanation": "Met iemand omgaan betekent dat je je op een bepaalde manier tegenover die persoon gedraagt.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. Ze gaan om met elkaar, ze gaan niet mee.",
-      "2": "'Ingaan' = van kracht worden of reageren. Ze gaan om met elkaar, ze gaan niet in.",
-      "3": "'Doorgaan' = verdergaan. Ze gaan om met elkaar, ze gaan niet alleen maar door."
+      "1": "Meegaan betekent samen gaan, niet de omgang tussen mensen.",
+      "2": "Ingaan betekent beginnen of gelden, niet hoe je met elkaar omgaat.",
+      "3": "Doorgaan betekent verdergaan, niet de omgang tussen mensen."
     },
-    "hint": "Ze weten hoe ze met elkaar overweg kunnen.",
+    "hint": "Het gaat om hoe mensen zich tegenover elkaar gedragen.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze zijn al jaren bevriend — ze weten hoe ze met elkaar moeten ___."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "om",
+      "examples": {
+        "meegaan": "Ik wil graag met je *meegaan*.",
+        "ingaan": "De nieuwe regels zullen morgen *ingaan*.",
+        "doorgaan": "We willen na de pauze *doorgaan*."
+      },
+      "anchors": [
+        {
+          "text": "met",
+          "at": 43
+        }
+      ]
+    }
   },
   {
     "sentence": "Ze beloofde deze week even bij ons ___.",
@@ -889,16 +1060,31 @@
       "doorgaan"
     ],
     "correct": 0,
-    "explanation": "'Langsgaan' = even aanlopen bij een plek. Ze kan even bij het postkantoor aanlopen.",
+    "explanation": "Langsgaan betekent kort ergens naartoe gaan, bijvoorbeeld om iets te doen of iemand te bezoeken.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. Je gaat langs bij het postkantoor, je gaat er niet mee.",
-      "2": "'Ingaan' = naar binnen gaan of van kracht worden. Langsgaan is even aanlopen; ingaan is naar binnen gaan.",
-      "3": "'Doorgaan' = verdergaan. Je gaat langs, je gaat niet door."
+      "1": "Meegaan betekent samen met iemand gaan, niet even ergens binnenlopen.",
+      "2": "Ingaan betekent beginnen of gelden, niet even langskomen.",
+      "3": "Doorgaan betekent verdergaan, niet even ergens langsgaan."
     },
-    "hint": "Ze kan even aanlopen bij het postkantoor.",
+    "hint": "Je maakt een korte tussenstop.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "langs",
+      "examples": {
+        "meegaan": "Ik wil graag met je *meegaan*.",
+        "ingaan": "De nieuwe regels zullen morgen *ingaan*.",
+        "doorgaan": "Hij wil met zijn werk *doorgaan*."
+      },
+      "anchors": [
+        {
+          "text": "bij",
+          "at": 42
+        }
+      ]
+    }
   },
   {
     "sentence": "Groei en duurzaamheid kunnen prima ___.",
@@ -909,16 +1095,25 @@
       "ingaan"
     ],
     "correct": 0,
-    "explanation": "'Samengaan' = compatibel zijn, goed bij elkaar passen. Groei en duurzaamheid sluiten elkaar niet uit.",
+    "explanation": "Samengaan betekent tegelijk bestaan of goed bij elkaar passen.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. Ze gaan samen (zijn compatibel), ze gaan niet mee.",
-      "2": "'Doorgaan' = verdergaan. Ze gaan samen, ze gaan niet alleen door.",
-      "3": "'Ingaan' = van kracht worden of reageren. Ze gaan samen, ze gaan niet in."
+      "1": "Meegaan betekent met iemand meegaan of lang bruikbaar zijn, niet tegelijk bestaan.",
+      "2": "Doorgaan betekent plaatsvinden of verdergaan, niet samengaan.",
+      "3": "Ingaan betekent beginnen of gelden, niet samengaan."
     },
-    "hint": "Groei en duurzaamheid zijn verenigbaar.",
+    "hint": "Het gaat om twee dingen die elkaar niet uitsluiten.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "samen",
+      "examples": {
+        "meegaan": "Ik wil graag met je *meegaan*.",
+        "doorgaan": "De wedstrijd kan *doorgaan*.",
+        "ingaan": "De regel zal morgen *ingaan*."
+      }
+    }
   },
   {
     "sentence": "Stijl en comfort hoeven niet altijd goed te ___.",

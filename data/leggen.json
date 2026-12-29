@@ -8,16 +8,25 @@
       "wegleggen"
     ],
     "correct": 0,
-    "explanation": "'Aanleggen' = met een boot of schip naar de kant gaan en daar stoppen. De haven is hier de duidelijke context.",
+    "explanation": "Een boot aanleggen betekent dat je hem naar de kant brengt en vastmaakt.",
     "wrongExplanations": {
-      "1": "'Neerleggen' = iets ergens op leggen. Dat zeg je niet over een boot die in de haven stopt.",
-      "2": "'Omleggen' = een route veranderen of iemand doden. Dat past niet bij een boot in de haven.",
-      "3": "'Wegleggen' = iets opbergen of aan de kant leggen. Een boot leg je niet weg."
+      "1": "Neerleggen is iets ergens neer laten liggen. Het is niet het goed afmeren van een boot.",
+      "2": "Omleggen is een route of leiding verleggen, niet afmeren.",
+      "3": "Wegleggen is iets opbergen. Een boot kan je niet zo in de haven wegleggen."
     },
-    "hint": "Het gaat om een schip dat bij de kant stopt.",
+    "hint": "Door de wind kon de schipper de boot niet veilig naar de kade brengen.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "aan",
+      "examples": {
+        "neerleggen": "Je moet het boek op tafel *neerleggen*.",
+        "omleggen": "De gemeente gaat het verkeer *omleggen*.",
+        "wegleggen": "Ik wil mijn paspoort veilig *wegleggen*."
+      }
+    }
   },
   {
     "sentence": "Het schip heeft vannacht aan de kade in Rotterdam ___. Nu kunnen de passagiers van boord.",
@@ -288,21 +297,30 @@
     "sentence": "Kun je de formulieren alvast op tafel ______ voor de cursisten?",
     "options": [
       "klaarleggen",
-      "uitleggen",
+      "bijleggen",
       "aanleggen",
       "omleggen"
     ],
     "correct": 0,
-    "explanation": "'Klaarleggen' = iets alvast neerleggen zodat het klaar is voor gebruik. De formulieren zijn voor de cursisten voorbereid.",
+    "explanation": "Klaarleggen betekent iets voorbereiden door het op een plek neer te leggen.",
     "wrongExplanations": {
-      "1": "'Uitleggen' = iets duidelijk maken. Formulieren kun je uitleggen, maar hier moeten ze op tafel liggen.",
-      "2": "'Aanleggen' = iets bouwen of een schip laten stoppen. Dat past niet bij formulieren.",
-      "3": "'Omleggen' = een route veranderen. Formulieren kun je niet omleggen in deze betekenis."
+      "1": "Bijleggen is extra geld toevoegen of een ruzie beëindigen, niet iets klaarzetten.",
+      "2": "Aanleggen is bouwen of aanbrengen, zoals een weg. Dat past niet bij formulieren.",
+      "3": "Omleggen is een route verleggen, niet iets voorbereiden."
     },
-    "hint": "Je bereidt spullen voor door ze op de juiste plek te leggen.",
+    "hint": "De cursisten komen zo binnen en alles moet voorbereid zijn.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "klaar",
+      "examples": {
+        "bijleggen": "Als het te duur wordt, moeten we zelf geld *bijleggen*.",
+        "aanleggen": "De gemeente wil een nieuw fietspad *aanleggen*.",
+        "omleggen": "Ze willen het verkeer tijdelijk *omleggen*."
+      }
+    }
   },
   {
     "sentence": "Ik heb je boeken alvast bij de deur ______.",
@@ -408,16 +426,31 @@
       "voorleggen"
     ],
     "correct": 0,
-    "explanation": "'Zich neerleggen bij' = iets accepteren, ook als je het jammer vindt. Ze accepteert de uitslag uiteindelijk.",
+    "explanation": "Zich ergens bij neerleggen betekent iets accepteren, ook al wil je dat eigenlijk niet.",
     "wrongExplanations": {
-      "1": "'Bijleggen' = een ruzie oplossen. Hier gaat het om een uitslag accepteren.",
-      "2": "'Vastleggen' = iets noteren of officieel maken. Je legt je niet vast bij een uitslag.",
-      "3": "'Voorleggen' = iets aan iemand presenteren. Dat past niet bij accepteren."
+      "1": "Bijleggen is een ruzie beëindigen of geld bijpassen. 'Zich erbij bijleggen' bestaat niet.",
+      "2": "Vastleggen is noteren of registreren, niet accepteren.",
+      "3": "Voorleggen is iets laten beoordelen. 'Zich erbij voorleggen' bestaat niet."
     },
-    "hint": "Ze kan de situatie niet veranderen en accepteert die.",
+    "hint": "Ze accepteert het resultaat, hoewel ze het er niet mee eens is.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "neer",
+      "examples": {
+        "bijleggen": "Ze willen hun ruzie snel *bijleggen*.",
+        "vastleggen": "We moeten de afspraak *vastleggen*.",
+        "voorleggen": "Ik wil het plan aan de directeur *voorleggen*."
+      },
+      "anchors": [
+        {
+          "text": "erbij",
+          "at": 69
+        }
+      ]
+    }
   },
   {
     "sentence": "Ik snap deze regel niet. Kun je hem nog eens rustig ______?",
@@ -1115,36 +1148,54 @@
       "afleggen"
     ],
     "correct": 0,
-    "explanation": "'Vastleggen' = officieel noteren of registreren. Een klacht in een systeem moet bewaard worden voor later.",
+    "explanation": "Vastleggen betekent iets officieel noteren of registreren zodat het bewaard blijft.",
     "wrongExplanations": {
-      "1": "'Uitleggen' = duidelijk maken. De klacht wordt hier niet uitgelegd, maar geregistreerd.",
-      "2": "'Bijleggen' = een ruzie oplossen. Dat past niet bij een klacht in een systeem.",
-      "3": "'Afleggen' = een afstand reizen of een verklaring afleggen. Een klacht leg je niet af."
+      "1": "Uitleggen is duidelijk maken. Een klacht registreer je daarmee niet.",
+      "2": "Bijleggen is een ruzie beëindigen of geld bijpassen, niet registreren.",
+      "3": "Afleggen gebruik je met een verklaring, eed of afstand. Het past niet bij een klacht in het systeem."
     },
-    "hint": "Het moet officieel worden geregistreerd.",
+    "hint": "De gegevens moeten blijvend worden opgeslagen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vast",
+      "examples": {
+        "uitleggen": "Kun je de regels nog even *uitleggen*?",
+        "bijleggen": "Ze willen hun ruzie snel *bijleggen*.",
+        "afleggen": "Hij moet morgen een verklaring *afleggen*."
+      }
+    }
   },
   {
     "sentence": "De afspraken zijn mondeling gemaakt, maar we moeten ze nog schriftelijk ______.",
     "options": [
       "vastleggen",
-      "neerleggen",
+      "bijleggen",
       "wegleggen",
       "aanleggen"
     ],
     "correct": 0,
-    "explanation": "'Vastleggen' = afspraken opschrijven of documenteren. Mondelinge afspraken worden schriftelijk duidelijk gemaakt.",
+    "explanation": "Afspraken vastleggen betekent dat je ze opschrijft zodat je ze later kunt nalezen.",
     "wrongExplanations": {
-      "1": "'Neerleggen' = iets ergens plaatsen. Afspraken plaats je niet letterlijk ergens.",
-      "2": "'Wegleggen' = iets opbergen of aan de kant leggen. Dan worden de afspraken juist niet duidelijk bewaard.",
-      "3": "'Aanleggen' = iets bouwen of een schip laten stoppen. Dat past niet bij afspraken."
+      "1": "Bijleggen is een ruzie beëindigen of geld bijpassen, niet iets op papier zetten.",
+      "2": "Wegleggen is opbergen. Daarmee zijn de afspraken nog niet op papier gezet.",
+      "3": "Aanleggen is bouwen of aanbrengen, niet noteren."
     },
-    "hint": "Je schrijft afspraken op zodat iedereen ze later kan terugvinden.",
+    "hint": "Wat jullie mondeling hebben afgesproken, moet op papier komen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vast",
+      "examples": {
+        "bijleggen": "Na de ruzie wilden ze het snel *bijleggen*.",
+        "wegleggen": "Ik ga het contract veilig *wegleggen*.",
+        "aanleggen": "Zij willen een tuin *aanleggen*."
+      }
+    }
   },
   {
     "sentence": "Ik wil dit idee graag aan het team ______ voordat we verdergaan.",

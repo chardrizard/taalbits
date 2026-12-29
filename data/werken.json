@@ -281,24 +281,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De printer bleef gewoon ______ terwijl wij al naar huis wilden.",
+    "sentence": "Ik zat alleen op kantoor. Ik wilde zonder pauze ______ tot de klus klaar was.",
     "options": [
       "doorwerken",
-      "meewerken",
+      "bijwerken",
       "uitwerken",
       "samenwerken"
     ],
     "correct": 0,
-    "explanation": "'Doorwerken' = blijven werken of functioneren. De printer bleef doorgaan terwijl jullie wilden stoppen.",
+    "explanation": "Doorwerken betekent hier dat je blijft werken zonder pauze.",
     "wrongExplanations": {
-      "1": "'Meewerken' = helpen of goed functioneren in samenwerking. Hier gaat het vooral om blijven doorgaan.",
-      "2": "'Uitwerken' = ophouden met effect hebben of een idee verder maken. Een printer werkt hier juist door.",
-      "3": "'Samenwerken' = met anderen werken. Een printer werkt niet samen als collega."
+      "1": "Je kunt je agenda bijwerken. Hier gaat het om werken zonder pauze.",
+      "2": "Uitwerken heeft een object en betekent iets in detail maken.",
+      "3": "Samenwerken is met anderen werken, niet doorgaan zonder stoppen."
     },
-    "hint": "Het apparaat stopt niet en gaat verder.",
+    "hint": "We konden niet stoppen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De printer bleef gewoon ______ terwijl wij al naar huis wilden."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "door",
+      "examples": {
+        "bijwerken": "Ik moet mijn agenda nog *bijwerken*.",
+        "uitwerken": "Ik wil het idee morgen verder *uitwerken*.",
+        "samenwerken": "Wij willen graag met jullie *samenwerken*."
+      }
+    }
   },
   {
     "sentence": "De onderzoeker vraagt hem om hulp, maar hij werkt niet ___ aan het onderzoek.",
@@ -373,7 +385,7 @@
     }
   },
   {
-    "sentence": "Zonder jullie hulp kunnen we dit plan niet ______.",
+    "sentence": "Zonder jullie ideeën kunnen we dit plan niet ______ tot een concreet voorstel.",
     "options": [
       "meewerken",
       "uitwerken",
@@ -381,16 +393,28 @@
       "zwartwerken"
     ],
     "correct": 1,
-    "explanation": "'Uitwerken' = een plan verder concreet maken. Zonder hulp kan het plan niet goed worden uitgewerkt.",
+    "explanation": "Een plan uitwerken betekent dat je de details invult.",
     "wrongExplanations": {
-      "0": "'Meewerken' = helpen of goed functioneren. Een plan zelf werkt niet mee; mensen werken mee aan een plan.",
-      "2": "'Overwerken' = langer werken dan normaal. Een plan werkt niet over.",
-      "3": "'Zwartwerken' = illegaal werken. Dat past niet bij een plan concreet maken."
+      "0": "Meewerken heeft geen object en betekent deelnemen.",
+      "2": "Overwerken is extra uren werken en heeft geen object.",
+      "3": "Zwartwerken betekent werken zonder de inkomsten op te geven. Het zegt niets over het afmaken van een taak."
     },
-    "hint": "Een plan moet concreter en verder uitgewerkt worden.",
+    "hint": "Een idee moet een duidelijke vorm krijgen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Zonder jullie hulp kunnen we dit plan niet ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "uit",
+      "examples": {
+        "meewerken": "Wij willen graag aan de actie *meewerken*.",
+        "overwerken": "Ik wil vanavond nog even *overwerken*.",
+        "zwartwerken": "De werkgever wil me contant betalen, maar ik wil niet *zwartwerken*."
+      }
+    }
   },
   {
     "sentence": "Wil je even ______ aan dit onderzoek?",
@@ -529,24 +553,36 @@
     }
   },
   {
-    "sentence": "Vanwege al het werk moet iedereen vanavond ______.",
+    "sentence": "Normaal zijn we om vijf uur klaar. Door de deadline moeten we vanavond drie uur ______.",
     "options": [
       "overwerken",
-      "doorwerken",
-      "meewerken",
-      "samenwerken"
+      "tegenwerken",
+      "inwerken",
+      "bijwerken"
     ],
     "correct": 0,
-    "explanation": "'Overwerken' = langer werken dan je normale werktijd. Vanavond extra werken door drukte is overwerken.",
+    "explanation": "Overwerken is langer werken dan normaal is afgesproken.",
     "wrongExplanations": {
-      "1": "'Doorwerken' = blijven werken. Dat kan lijken, maar 'vanavond' en 'vanwege al het werk' wijzen op extra uren.",
-      "2": "'Meewerken' = helpen of bijdragen. Hier gaat het om extra werktijd.",
-      "3": "'Samenwerken' = met anderen werken. De zin zegt niet dat samenwerking het probleem is."
+      "1": "Tegenwerken is iemand dwarsbomen en heeft een object.",
+      "2": "Inwerken is iemand wegwijs maken en heeft een object.",
+      "3": "Bijwerken is iets actualiseren en heeft een object."
     },
-    "hint": "Iedereen moet extra uren maken.",
+    "hint": "Je werkt langer dan de normale werktijd.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Vanwege al het werk moet iedereen vanavond ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "over",
+      "examples": {
+        "tegenwerken": "Ik wil mijn collega niet *tegenwerken*.",
+        "inwerken": "Ik wil de nieuwe stagiair goed *inwerken*.",
+        "bijwerken": "Ik wil mijn agenda nog even *bijwerken*."
+      }
+    }
   },
   {
     "sentence": "Haar dienst eindigde om vijf uur, maar ze bleef elke avond tot acht uur. Ze heeft de hele week ___.",
@@ -1145,7 +1181,7 @@
     }
   },
   {
-    "sentence": "We moeten alle openstaande tickets deze week ______.",
+    "sentence": "We moeten de achterstand bij de klantenservice deze week ______.",
     "options": [
       "wegwerken",
       "samenwerken",
@@ -1153,16 +1189,28 @@
       "zwartwerken"
     ],
     "correct": 0,
-    "explanation": "'Wegwerken' = achterstand of werk afhandelen totdat het weg is. Openstaande tickets moeten opgelost worden.",
+    "explanation": "Wegwerken is een achterstand of lijst met taken afhandelen.",
     "wrongExplanations": {
-      "1": "'Samenwerken' = met anderen werken. Dat kan helpen, maar de tickets moeten worden weggewerkt.",
-      "2": "'Inwerken' = iemand trainen of effect laten beginnen. Tickets werk je niet in.",
-      "3": "'Zwartwerken' = illegaal werken. Dat past niet bij tickets."
+      "1": "Samenwerken is met anderen werken, geen achterstand afhandelen.",
+      "2": "Je kunt een nieuwe medewerker inwerken. Hier moeten de achterstallige taken af.",
+      "3": "Zwartwerken betekent werken zonder de inkomsten op te geven. Het zegt niets over het afmaken van een taak."
     },
-    "hint": "Je werkt een lijst met taken weg.",
+    "hint": "Er ligt een achterstand die weg moet.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "We moeten alle openstaande tickets deze week ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "weg",
+      "examples": {
+        "samenwerken": "Wij willen graag met jullie *samenwerken*.",
+        "inwerken": "Ik wil de nieuwe stagiair goed *inwerken*.",
+        "zwartwerken": "De werkgever wil me contant betalen, maar ik wil niet *zwartwerken*."
+      }
+    }
   },
   {
     "sentence": "Na de vakantie moest ik een grote achterstand ______.",
@@ -1285,16 +1333,25 @@
       "zwartwerken"
     ],
     "correct": 0,
-    "explanation": "'Uitwerken' = een idee concreter maken. Het concept moet meer detail krijgen voor vrijdag.",
+    "explanation": "Uitwerken is een globaal idee of concept verder in detail uitschrijven.",
     "wrongExplanations": {
-      "1": "'Overwerken' = extra uren maken. Dat kan nodig zijn, maar het concept zelf moet uitgewerkt worden.",
-      "2": "'Meewerken' = helpen of bijdragen. Het concept werkt niet mee.",
-      "3": "'Zwartwerken' = illegaal werken. Dat past niet bij een concept."
+      "1": "Overwerken is extra uren werken, geen concept uitwerken.",
+      "2": "Meewerken is deelnemen en heeft geen object.",
+      "3": "Zwartwerken betekent werken zonder de inkomsten op te geven. Het zegt niets over het afmaken van een taak."
     },
-    "hint": "Een idee krijgt meer detail en vorm.",
+    "hint": "Je maakt een eerste versie completer.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "uit",
+      "examples": {
+        "overwerken": "Ik wil vanavond nog even *overwerken*.",
+        "meewerken": "Alle leerlingen willen aan het project *meewerken*.",
+        "zwartwerken": "De werkgever wil me contant betalen, maar ik wil niet *zwartwerken*."
+      }
+    }
   },
   {
     "sentence": "Het voorstel is tot in detail ___. Per stap staat beschreven wie wat gaat doen.",
@@ -1329,7 +1386,7 @@
     }
   },
   {
-    "sentence": "De afdelingen moeten beter ______ om dubbele taken te voorkomen.",
+    "sentence": "De afdelingen moeten beter ______ om dubbel werk te voorkomen.",
     "options": [
       "samenwerken",
       "bijwerken",
@@ -1337,16 +1394,28 @@
       "wegwerken"
     ],
     "correct": 0,
-    "explanation": "'Samenwerken' = met elkaar werken aan hetzelfde doel. Afdelingen moeten beter afstemmen.",
+    "explanation": "Samenwerken is met anderen werken aan een gezamenlijk doel.",
     "wrongExplanations": {
-      "1": "'Bijwerken' = updaten. Afdelingen werk je niet bij.",
-      "2": "'Uitwerken' = een idee concreet maken. Afdelingen worden niet uitgewerkt.",
-      "3": "'Wegwerken' = achterstand afhandelen of iets laten verdwijnen. Hier gaat het om samenwerking."
+      "1": "Bijwerken is iets actualiseren en heeft een object.",
+      "2": "Uitwerken is iets in detail maken, geen samenwerking.",
+      "3": "Wegwerken heeft een object, zoals een achterstand."
     },
-    "hint": "Teams moeten beter met elkaar werken.",
+    "hint": "De teams moeten hun werk op elkaar afstemmen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De afdelingen moeten beter ______ om dubbele taken te voorkomen."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "samen",
+      "examples": {
+        "bijwerken": "Ik moet mijn administratie nog *bijwerken*.",
+        "uitwerken": "Ik wil het plan morgen *uitwerken*.",
+        "wegwerken": "We willen de achterstand snel *wegwerken*."
+      }
+    }
   },
   {
     "sentence": "Zonder jouw hulp kan ik dit onderzoek niet goed ______.",
@@ -1498,16 +1567,25 @@
       "tegenwerken"
     ],
     "correct": 0,
-    "explanation": "'Doorwerken' = blijven werken. Na zijn pensioen stopte hij niet helemaal, maar bleef actief als vrijwilliger.",
+    "explanation": "Doorwerken is blijven werken na een bepaald moment.",
     "wrongExplanations": {
-      "1": "'Inwerken' = wennen aan werk of iemand trainen. Hier gaat het om blijven werken.",
-      "2": "'Bijwerken' = updaten. Een persoon werkt zichzelf hier niet bij.",
-      "3": "'Tegenwerken' = hinderen. Hij blijft juist actief helpen."
+      "1": "Inwerken is iemand wegwijs maken en heeft een object.",
+      "2": "Bijwerken is iets actualiseren en heeft een object.",
+      "3": "Tegenwerken is iemand dwarsbomen en heeft een object."
     },
-    "hint": "Hij blijft werken na een moment waarop veel mensen stoppen.",
+    "hint": "Hij stopte niet met werken na zijn pensioen.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "door",
+      "examples": {
+        "inwerken": "Ik wil de nieuwe stagiair goed *inwerken*.",
+        "bijwerken": "Ik wil mijn agenda nog even *bijwerken*.",
+        "tegenwerken": "Ik wil mijn collega niet *tegenwerken*."
+      }
+    }
   },
   {
     "sentence": "We moeten naar één duidelijke oplossing ______.",

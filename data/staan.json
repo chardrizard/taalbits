@@ -173,7 +173,7 @@
     }
   },
   {
-    "sentence": "Tijdens het gesprek zal een advocaat haar ______.",
+    "sentence": "Tijdens het gesprek met de politie mag een advocaat haar ______.",
     "options": [
       "bijstaan",
       "afstaan",
@@ -181,16 +181,28 @@
       "opstaan"
     ],
     "correct": 0,
-    "explanation": "'Bijstaan' = helpen of ondersteunen. Een advocaat kan iemand tijdens een gesprek juridisch steunen.",
+    "explanation": "Bijstaan betekent iemand helpen of steunen, bijvoorbeeld juridisch.",
     "wrongExplanations": {
-      "1": "'Afstaan' = iets weggeven of overdragen. De advocaat geeft haar niet weg.",
-      "2": "'Aanstaan' = bevallen of ingeschakeld zijn. Dat past niet bij juridische hulp.",
-      "3": "'Opstaan' = overeind komen of uit bed komen. Dat is geen hulp in een gesprek."
+      "1": "Afstaan betekent overdragen; hier kan 'haar' niet het object zijn.",
+      "2": "Iets kan haar aanstaan als het haar bevalt. Hier biedt de advocaat haar hulp.",
+      "3": "Opstaan betekent overeind komen en heeft geen object."
     },
-    "hint": "De advocaat helpt haar tijdens het gesprek.",
+    "hint": "Een jurist helpt iemand bij een officieel gesprek.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Tijdens het gesprek zal een advocaat haar ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "bij",
+      "examples": {
+        "afstaan": "Ik wil mijn plek in de trein *afstaan*.",
+        "aanstaan": "De tv mag niet de hele dag *aanstaan*.",
+        "opstaan": "Ik moet morgen vroeg *opstaan*."
+      }
+    }
   },
   {
     "sentence": "De vrijwilliger heeft de bewoners ___ bij het invullen van hun formulieren.",
@@ -411,16 +423,25 @@
       "klaarstaan"
     ],
     "correct": 0,
-    "explanation": "'Niet kunnen uitstaan' = iets niet kunnen verdragen. Het constante getik irriteert de spreker sterk.",
+    "explanation": "Iets niet kunnen uitstaan betekent dat je het niet kunt verdragen.",
     "wrongExplanations": {
-      "1": "'Aanstaan' = bevallen of ingeschakeld zijn. Het getik bevalt de spreker juist niet.",
-      "2": "'Opstaan' = overeind komen of uit bed komen. Geluid kan je niet 'opstaan'.",
-      "3": "'Klaarstaan' = klaar zijn om te helpen of te vertrekken. Dat past niet bij irritatie."
+      "1": "Aanstaan betekent aan zijn; het betekent hier niet verdragen.",
+      "2": "Opstaan betekent overeind komen, niet verdragen.",
+      "3": "Klaarstaan betekent gereed staan; het past niet bij irritatie."
     },
-    "hint": "Het geluid irriteert hem zo erg dat hij het niet kan verdragen.",
+    "hint": "Het geluid ergert de spreker enorm.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "uit",
+      "examples": {
+        "aanstaan": "Laat de verwarming niet de hele nacht *aanstaan*.",
+        "opstaan": "Hij moet elke dag om zes uur *opstaan*.",
+        "klaarstaan": "De taxi moet om acht uur *klaarstaan*."
+      }
+    }
   },
   {
     "sentence": "Na de presentatie wil de docent even ______ bij de belangrijkste fouten.",
@@ -431,16 +452,31 @@
       "afstaan"
     ],
     "correct": 0,
-    "explanation": "'Stilstaan bij' = ergens bewust aandacht aan geven. De docent wil de belangrijkste fouten kort bespreken.",
+    "explanation": "Stilstaan bij betekent er extra aandacht aan besteden of er langer over nadenken.",
     "wrongExplanations": {
-      "1": "'Opstaan' = overeind komen of uit bed komen. De docent hoeft niet fysiek op te staan.",
-      "2": "'Aanstaan' = bevallen of ingeschakeld zijn. Dat past niet bij fouten bespreken.",
-      "3": "'Afstaan' = iets weggeven of overdragen. De docent geeft de fouten niet weg."
+      "1": "Opstaan betekent overeind komen en past niet met 'bij'.",
+      "2": "Aanstaan betekent aan zijn en past niet bij aandacht voor fouten.",
+      "3": "Afstaan betekent overdragen en past niet met 'bij fouten'."
     },
-    "hint": "De docent pauzeert inhoudelijk om aandacht te geven aan de fouten.",
+    "hint": "De docent besteedt er extra aandacht aan.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "stil",
+      "examples": {
+        "opstaan": "Ik moet morgen vroeg *opstaan*.",
+        "aanstaan": "De computer moet de hele dag *aanstaan*.",
+        "afstaan": "Zij wil haar kamer *afstaan*."
+      },
+      "anchors": [
+        {
+          "text": "bij",
+          "at": 44
+        }
+      ]
+    }
   },
   {
     "sentence": "Bij de evaluatie hebben we lang ______ bij de klachten van klanten.",
@@ -616,7 +652,7 @@
     }
   },
   {
-    "sentence": "Het museum wil ______ om zijn rustige sfeer en kleine tentoonstellingen.",
+    "sentence": "Het museum wil graag ______ om zijn rustige sfeer en kleine tentoonstellingen.",
     "options": [
       "bekendstaan",
       "openstaan",
@@ -624,16 +660,34 @@
       "vaststaan"
     ],
     "correct": 0,
-    "explanation": "'Bekendstaan om' = bekend zijn door een eigenschap. Het museum wil dat mensen het kennen door de rustige sfeer en kleine tentoonstellingen.",
+    "explanation": "Bekendstaan om betekent een bepaalde reputatie hebben.",
     "wrongExplanations": {
-      "1": "'Openstaan voor' = bereid zijn om iets te ontvangen. Dat past niet bij een reputatie.",
-      "2": "'Klaarstaan' = klaar zijn om te helpen of te vertrekken. Een museum kan niet om zijn sfeer 'klaarstaan'.",
-      "3": "'Vaststaan' = zeker zijn. Dat beschrijft geen reputatie."
+      "1": "Openstaan gaat met 'voor' en betekent ontvankelijk zijn, niet een reputatie hebben.",
+      "2": "Klaarstaan betekent gereed zijn. Het gaat hier om de reputatie van het museum.",
+      "3": "Vaststaan betekent zeker zijn, niet een reputatie hebben."
     },
     "hint": "Het gaat om de reputatie van het museum.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het museum wil ______ om zijn rustige sfeer en kleine tentoonstellingen."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "bekend",
+      "examples": {
+        "openstaan": "Hij wil *openstaan* voor kritiek.",
+        "klaarstaan": "Ik wil altijd *klaarstaan* voor mijn vrienden.",
+        "vaststaan": "Het resultaat moet morgen *vaststaan*."
+      },
+      "anchors": [
+        {
+          "text": "om",
+          "at": 28
+        }
+      ]
+    }
   },
   {
     "sentence": "Werknemers kunnen in deze fabriek aan veel lawaai ______.",
@@ -644,16 +698,31 @@
       "toestaan"
     ],
     "correct": 0,
-    "explanation": "'Blootstaan aan' = te maken krijgen met iets schadelijks of belastends. In de fabriek kunnen werknemers veel lawaai ervaren.",
+    "explanation": "Blootstaan aan betekent ergens aan worden blootgesteld, meestal iets onaangenaams.",
     "wrongExplanations": {
-      "1": "'Openstaan voor' = bereid zijn om iets te ontvangen. Werknemers zijn niet vrijwillig open voor lawaai.",
-      "2": "'Bijstaan' = helpen of ondersteunen. Lawaai is geen persoon die je bijstaat.",
-      "3": "'Toestaan' = toestemming geven. Werknemers geven geen toestemming aan het lawaai."
+      "1": "Openstaan betekent open zijn en past niet met 'aan lawaai'.",
+      "2": "Bijstaan betekent helpen en past niet met 'aan lawaai'.",
+      "3": "Toestaan betekent goedkeuren en past niet met 'aan'."
     },
-    "hint": "Het lawaai is iets waar werknemers aan worden blootgesteld.",
+    "hint": "Ze hebben last van hun omgeving op het werk.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "bloot",
+      "examples": {
+        "openstaan": "De deur mag niet de hele dag *openstaan*.",
+        "bijstaan": "Een vriend wil je in moeilijke tijden *bijstaan*.",
+        "toestaan": "De school wil dat niet *toestaan*."
+      },
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 34
+        }
+      ]
+    }
   },
   {
     "sentence": "Die manier van werken heeft me altijd ___. Ik vind het prettig om zo te werken.",
@@ -789,7 +858,7 @@
     }
   },
   {
-    "sentence": "We moeten ______ voor andere oplossingen als dit plan niet werkt.",
+    "sentence": "Als dit plan niet werkt, moeten we ______ voor ideeën van anderen.",
     "options": [
       "openstaan",
       "vaststaan",
@@ -797,16 +866,34 @@
       "tegenstaan"
     ],
     "correct": 0,
-    "explanation": "'Openstaan voor' = bereid zijn om iets te overwegen. Als het plan niet werkt, moeten andere oplossingen serieus worden bekeken.",
+    "explanation": "Openstaan voor ideeën betekent dat je bereid bent ernaar te luisteren en erover na te denken.",
     "wrongExplanations": {
-      "1": "'Vaststaan' = zeker of definitief zijn. Andere oplossingen staan niet vast; je moet er juist open voor zijn.",
-      "2": "'Klaarstaan' = klaar zijn om te helpen of te vertrekken. Dat past niet bij oplossingen overwegen.",
-      "3": "'Tegenstaan' = onaangenaam zijn. De zin gaat niet over afkeer, maar over bereidheid."
+      "1": "Vaststaan betekent zeker zijn en past niet met 'voor ideeën'.",
+      "2": "Klaarstaan betekent gereed staan, niet ontvankelijk zijn.",
+      "3": "Iets staat je tegen als je het vervelend vindt. Hier gaat het om bereid zijn naar ideeën te luisteren."
     },
-    "hint": "Je bent bereid om andere opties serieus te bekijken.",
+    "hint": "We moeten bereid zijn om andere ideeën te overwegen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "We moeten ______ voor andere oplossingen als dit plan niet werkt."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "open",
+      "examples": {
+        "vaststaan": "De uitkomst moet morgen *vaststaan*.",
+        "klaarstaan": "De bus moet om acht uur *klaarstaan*.",
+        "tegenstaan": "Zo'n bazige toon kan mensen *tegenstaan*."
+      },
+      "anchors": [
+        {
+          "text": "voor",
+          "at": 42
+        }
+      ]
+    }
   },
   {
     "sentence": "De organisatie heeft jarenlang ______ voor nieuwe ideeën van jonge leden.",
@@ -852,16 +939,25 @@
       "bekendstaan"
     ],
     "correct": 0,
-    "explanation": "'Vaststaan' = zeker of bewezen zijn. Voor de rechter moet duidelijk en bewezen zijn wat er is gebeurd.",
+    "explanation": "Vaststaan betekent zeker en onbetwist zijn.",
     "wrongExplanations": {
-      "1": "'Openstaan' = open zijn of bereid zijn. Feiten moeten niet openstaan, maar vaststaan.",
-      "2": "'Klaarstaan' = klaar zijn om te helpen of te vertrekken. Dat past niet bij bewijs.",
-      "3": "'Bekendstaan' = bekend zijn om iets. De zin gaat niet over reputatie, maar over zekerheid."
+      "1": "Openstaan betekent open zijn en past niet bij zekere feiten.",
+      "2": "Klaarstaan betekent gereed staan, niet zeker zijn.",
+      "3": "Bekendstaan om betekent een reputatie hebben, niet zeker zijn."
     },
-    "hint": "In een rechtszaak moeten de feiten zeker en bewezen zijn.",
+    "hint": "De feiten moeten zeker zijn.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vast",
+      "examples": {
+        "openstaan": "Het raam mag vannacht *openstaan*.",
+        "klaarstaan": "Het eten moet om zes uur *klaarstaan*.",
+        "bekendstaan": "Die bakker wil *bekendstaan* om zijn brood."
+      }
+    }
   },
   {
     "sentence": "Het heeft nooit helemaal ______ wie de beslissing heeft genomen.",
@@ -893,7 +989,7 @@
     }
   },
   {
-    "sentence": "Ik denk dat deze aanpak veel mensen zal ______.",
+    "sentence": "Ze vindt hem nu al veel te bazig. Zijn toon zal haar op den duur steeds meer ______.",
     "options": [
       "tegenstaan",
       "aanstaan",
@@ -901,16 +997,28 @@
       "openstaan"
     ],
     "correct": 0,
-    "explanation": "'Tegenstaan' = onaangenaam zijn of afstoten. De spreker verwacht dat mensen de aanpak niet prettig vinden.",
+    "explanation": "Iets staat je tegen als je het vervelend of onaangenaam vindt.",
     "wrongExplanations": {
-      "1": "'Aanstaan' = bevallen. Dat is juist positief, terwijl de spreker een negatieve reactie verwacht.",
-      "2": "'Bijstaan' = helpen of steunen. Een aanpak staat mensen niet bij.",
-      "3": "'Openstaan' = open zijn voor iets. Dat past grammaticaal en inhoudelijk niet in deze zin."
+      "1": "Aanstaan betekent bevallen, dus het tegenovergestelde van wat hier bedoeld wordt.",
+      "2": "Bijstaan betekent helpen en past niet bij een bazige aanpak.",
+      "3": "Openstaan betekent ontvankelijk zijn en heeft hier geen passend object."
     },
-    "hint": "De aanpak zal mensen waarschijnlijk niet bevallen.",
+    "hint": "De medewerkers vinden de toon vervelend.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik denk dat deze aanpak veel mensen zal ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "tegen",
+      "examples": {
+        "aanstaan": "Dat idee zal haar wel *aanstaan*.",
+        "bijstaan": "Een goede advocaat kan je *bijstaan*.",
+        "openstaan": "Hij wil *openstaan* voor nieuwe ideeën."
+      }
+    }
   },
   {
     "sentence": "De koude sfeer heeft haar vanaf het begin ___. Ze voelde zich er zo ongemakkelijk dat ze ontslag nam.",
@@ -994,16 +1102,31 @@
       "toestaan"
     ],
     "correct": 0,
-    "explanation": "'Blootstaan aan' = te maken krijgen met iets dat invloed op je heeft. Buiten spelende kinderen krijgen vaker kou en regen over zich heen.",
+    "explanation": "Blootstaan aan betekent worden blootgesteld aan iets, zoals weer of risico.",
     "wrongExplanations": {
-      "1": "'Openstaan voor' = bereid zijn om iets te ontvangen. Kinderen kiezen niet bewust om open te staan voor kou en regen.",
-      "2": "'Bijstaan' = helpen of ondersteunen. Kou en regen zijn geen mensen die je helpt.",
-      "3": "'Toestaan' = toestemming geven. Kinderen geven geen toestemming aan kou en regen."
+      "1": "Openstaan betekent open zijn en past niet met 'aan kou'.",
+      "2": "Bijstaan betekent helpen en past niet bij blootstelling aan weer.",
+      "3": "Toestaan betekent toelaten en past niet met 'aan kou'."
     },
-    "hint": "Ze krijgen kou en regen over zich heen.",
+    "hint": "Het gaat om blootstelling aan het weer.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "bloot",
+      "examples": {
+        "openstaan": "Het raam mag een uurtje *openstaan*.",
+        "bijstaan": "Zij wil haar zus *bijstaan*.",
+        "toestaan": "De ouders willen dat niet *toestaan*."
+      },
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 46
+        }
+      ]
+    }
   },
   {
     "sentence": "Tijdens de crisis heeft het personeel maandenlang aan grote druk ___.",
@@ -1164,7 +1287,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Deze klacht moet ______ van je persoonlijke mening over de manager.",
+    "sentence": "Je beoordeling van het werk moet ______ van je persoonlijke mening over de schrijver.",
     "options": [
       "losstaan",
       "vaststaan",
@@ -1172,16 +1295,34 @@
       "bekendstaan"
     ],
     "correct": 0,
-    "explanation": "'Losstaan van' = apart gezien worden van iets anders. De klacht moet onafhankelijk van je persoonlijke mening worden beoordeeld.",
+    "explanation": "Losstaan van iets betekent dat het ene geen verband heeft met het andere.",
     "wrongExplanations": {
-      "1": "'Vaststaan' = zeker of bewezen zijn. Dat past niet bij iets apart beoordelen.",
-      "2": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij afstand houden tussen twee zaken.",
-      "3": "'Bekendstaan' = een reputatie hebben. De klacht heeft hier geen reputatie."
+      "1": "Vaststaan betekent zeker zijn en past niet met 'van'.",
+      "2": "Openstaan betekent open zijn, niet onafhankelijk zijn.",
+      "3": "Bekendstaan betekent een reputatie hebben, niet onafhankelijk zijn."
     },
-    "hint": "De klacht moet apart worden bekeken, zonder persoonlijke mening erbij.",
+    "hint": "Je mening over de persoon mag geen invloed hebben op je oordeel.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Deze klacht moet ______ van je persoonlijke mening over de manager."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "los",
+      "examples": {
+        "vaststaan": "De prijs moet morgen *vaststaan*.",
+        "openstaan": "De deur blijft vandaag *openstaan*.",
+        "bekendstaan": "Dit café wil *bekendstaan* om zijn koffie."
+      },
+      "anchors": [
+        {
+          "text": "van",
+          "at": 40
+        }
+      ]
+    }
   },
   {
     "sentence": "De cijfers hebben nooit helemaal ___ van de politieke discussie. Ze hadden er steeds mee te maken.",
@@ -1334,7 +1475,7 @@
     "register": "formeel"
   },
   {
-    "sentence": "Na de val kon hij niet meteen ______.",
+    "sentence": "Na de val lag hij op de grond en kon hij niet meteen ______.",
     "options": [
       "opstaan",
       "aanstaan",
@@ -1342,16 +1483,28 @@
       "stilstaan"
     ],
     "correct": 0,
-    "explanation": "'Opstaan' = overeind komen. Na een val moet iemand eerst weer rechtop komen.",
+    "explanation": "Opstaan betekent overeind komen uit liggende of zittende positie.",
     "wrongExplanations": {
-      "1": "'Aanstaan' = bevallen of ingeschakeld zijn. Dat past niet bij iemand die gevallen is.",
-      "2": "'Uitstaan' = uitgeschakeld zijn of iets verdragen. Dat past niet bij overeind komen.",
-      "3": "'Stilstaan' = niet bewegen of ergens bij nadenken. Na een val gaat het om weer overeind komen."
+      "1": "Aanstaan betekent aan zijn en past niet bij overeind komen.",
+      "2": "Uitstaan betekent verdragen of uit zijn, niet overeind komen.",
+      "3": "Stilstaan betekent niet bewegen en past niet bij overeind komen."
     },
-    "hint": "Hij ligt of zit na de val en moet weer overeind komen.",
+    "hint": "Hij kon na de val niet direct overeind komen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na de val kon hij niet meteen ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "aanstaan": "De lamp mag de hele nacht *aanstaan*.",
+        "uitstaan": "Ik kan die man niet *uitstaan*.",
+        "stilstaan": "De auto moet voor het rode licht *stilstaan*."
+      }
+    }
   },
   {
     "sentence": "Ik kan haar door het lawaai bijna niet ______.",
@@ -1514,16 +1667,25 @@
       "stilstaan"
     ],
     "correct": 0,
-    "explanation": "'Opstaan' = uit bed komen. De kinderen moeten vroeg wakker worden en uit bed voor school.",
+    "explanation": "Opstaan betekent uit bed komen.",
     "wrongExplanations": {
-      "1": "'Aanstaan' = bevallen of ingeschakeld zijn. Dat past niet bij kinderen die uit bed moeten.",
-      "2": "'Uitstaan' = uitgeschakeld zijn of iets verdragen. Kinderen staan niet uit voor school.",
-      "3": "'Stilstaan' = niet bewegen of ergens bij nadenken. De zin gaat over uit bed komen."
+      "1": "Aanstaan betekent bevallen of aan zijn en past niet bij uit bed komen.",
+      "2": "Uitstaan betekent verdragen en past niet bij ochtendroutine.",
+      "3": "Stilstaan betekent niet bewegen, niet uit bed komen."
     },
-    "hint": "Ze moeten vroeg uit bed.",
+    "hint": "Het gaat om het begin van de schooldag.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "aanstaan": "Die muziek zal hem niet *aanstaan*.",
+        "uitstaan": "Ze kan haar buurman niet *uitstaan*.",
+        "stilstaan": "Het verkeer moet bij de brug *stilstaan*."
+      }
+    }
   },
   {
     "sentence": "Toen de bel ging, stond iedereen ___ uit zijn stoel en liep naar buiten.",
@@ -2311,16 +2473,25 @@
       "klaarstaan"
     ],
     "correct": 0,
-    "explanation": "'Niet kunnen uitstaan' = iets niet kunnen verdragen. De geur stoort de spreker sterk.",
+    "explanation": "Een geur niet kunnen uitstaan betekent dat je die geur heel vervelend vindt.",
     "wrongExplanations": {
-      "1": "'Aanstaan' = bevallen. De geur bevalt de spreker juist niet.",
-      "2": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij een geur verdragen.",
-      "3": "'Klaarstaan' = klaar zijn om te helpen of te vertrekken. Dat past niet bij irritatie door een geur."
+      "1": "Je kunt zeggen dat een geur je niet aanstaat. Hier is de persoon het onderwerp, niet de geur.",
+      "2": "Openstaan betekent open zijn, niet verdragen.",
+      "3": "Klaarstaan betekent gereed staan, niet verdragen."
     },
-    "hint": "De geur stoort hem zo erg dat hij die niet kan verdragen.",
+    "hint": "De spreker vindt de geur onaangenaam.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "uit",
+      "examples": {
+        "aanstaan": "Het licht mag in de gang *aanstaan*.",
+        "openstaan": "Het raam moet vandaag *openstaan*.",
+        "klaarstaan": "De koffie moet om negen uur *klaarstaan*."
+      }
+    }
   },
   {
     "sentence": "De computer was gisteravond uit en is pas vanmorgen weer aangezet. Hij heeft de hele nacht ___.",
@@ -2418,7 +2589,7 @@
     }
   },
   {
-    "sentence": "Zodra de afspraken ______, sturen we iedereen een bevestiging.",
+    "sentence": "Zodra de datum en het tijdstip van de afspraak ______, sturen we iedereen een bevestiging.",
     "options": [
       "vaststaan",
       "openstaan",
@@ -2426,19 +2597,31 @@
       "tegenstaan"
     ],
     "correct": 0,
-    "explanation": "'Vaststaan' = definitief zijn. Pas als de afspraken zeker zijn, kan de bevestiging worden gestuurd.",
+    "explanation": "Vaststaan betekent definitief en zeker zijn.",
     "wrongExplanations": {
-      "1": "'Openstaan' = open of beschikbaar zijn. Openstaande afspraken zijn juist nog niet definitief.",
-      "2": "'Klaarstaan' = klaar zijn om te helpen of te vertrekken. Afspraken staan niet klaar.",
-      "3": "'Tegenstaan' = onaangenaam zijn. Dat past niet bij afspraken bevestigen."
+      "1": "Openstaan betekent open zijn en past niet bij definitieve afspraken.",
+      "2": "Klaarstaan betekent gereed staan, niet definitief zijn.",
+      "3": "Iets kan je tegenstaan als je het vervelend vindt. Hier moeten de datum en het tijdstip zeker zijn."
     },
-    "hint": "De afspraken moeten eerst definitief zijn.",
+    "hint": "Eerst moet alles zeker zijn.",
     "tense": "present",
     "wordOrder": "bijzin",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Zodra de afspraken ______, sturen we iedereen een bevestiging."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "vast",
+      "examples": {
+        "openstaan": "De deur kan nog even *openstaan*.",
+        "klaarstaan": "Het eten moet om zes uur *klaarstaan*.",
+        "tegenstaan": "Dat werk kan je snel *tegenstaan*."
+      }
+    }
   },
   {
-    "sentence": "De advocaat zal de verdachte tijdens het verhoor ______.",
+    "sentence": "De advocaat moet de verdachte tijdens het verhoor ______.",
     "options": [
       "bijstaan",
       "afstaan",
@@ -2446,16 +2629,28 @@
       "openstaan"
     ],
     "correct": 0,
-    "explanation": "'Bijstaan' = helpen of ondersteunen, vaak juridisch. De advocaat ondersteunt de verdachte tijdens het verhoor.",
+    "explanation": "Bijstaan betekent iemand helpen of juridisch ondersteunen.",
     "wrongExplanations": {
-      "1": "'Afstaan' = iets overdragen of weggeven. De advocaat geeft de verdachte niet weg.",
-      "2": "'Toestaan' = toestemming geven. De advocaat geeft hier geen toestemming; hij helpt.",
-      "3": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij juridische hulp."
+      "1": "Afstaan betekent overdragen en past niet bij helpen tijdens een verhoor.",
+      "2": "Toestaan betekent toelaten en past niet bij 'de verdachte' als object.",
+      "3": "Openstaan betekent open zijn en heeft geen object."
     },
-    "hint": "De advocaat helpt de verdachte juridisch.",
+    "hint": "De jurist helpt de verdachte bij een officiële ondervraging.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De advocaat zal de verdachte tijdens het verhoor ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "bij",
+      "examples": {
+        "afstaan": "Zij wil haar kamer *afstaan*.",
+        "toestaan": "De rechter wil dat niet *toestaan*.",
+        "openstaan": "De deur mag niet *openstaan*."
+      }
+    }
   },
   {
     "sentence": "De stichting heeft een deel van haar budget ______ aan lokale scholen.",

@@ -80,7 +80,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Wil je je schoenen even ______ voordat je binnenkomt?",
+    "sentence": "De vloer is net gedweild. Wil je je modderige schoenen ______ en op de mat laten staan?",
     "options": [
       "uitdoen",
       "aandoen",
@@ -88,16 +88,28 @@
       "meedoen"
     ],
     "correct": 0,
-    "explanation": "'Uitdoen' = kleding of schoenen uittrekken. Je doet je schoenen uit voordat je naar binnen gaat.",
+    "explanation": "Je schoenen uitdoen betekent dat je ze van je voeten haalt.",
     "wrongExplanations": {
-      "1": "'Aandoen' = kleding of schoenen aantrekken. Je hebt de schoenen al aan.",
-      "2": "'Omdoen' = iets om je nek, pols of lichaam doen. Schoenen doe je niet om.",
-      "3": "'Meedoen' = deelnemen. Schoenen kunnen niet meedoen."
+      "1": "Aandoen is kleding aantrekken, het tegenovergestelde.",
+      "2": "Omdoen is iets om je lichaam doen, zoals een sjaal.",
+      "3": "Meedoen is deelnemen, niet schoenen uittrekken."
     },
-    "hint": "Je haalt je schoenen van je voeten.",
+    "hint": "Er mag geen modder op de schone vloer komen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Wil je je schoenen even ______ voordat je binnenkomt?"
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "uit",
+      "examples": {
+        "aandoen": "Ik wil mijn jas *aandoen*.",
+        "omdoen": "Hij moet een sjaal *omdoen*.",
+        "meedoen": "Ik wil graag aan het spel *meedoen*."
+      }
+    }
   },
   {
     "sentence": "Ik ga slapen, dus ______.",
@@ -364,16 +376,25 @@
       "overdoen"
     ],
     "correct": 0,
-    "explanation": "'Afdoen' = iets verwijderen dat je draagt. De pet moet van je hoofd.",
+    "explanation": "Je pet afdoen betekent dat je die van je hoofd haalt.",
     "wrongExplanations": {
-      "1": "'Meedoen' = deelnemen. Een pet kan niet deelnemen.",
-      "2": "'Voordoen' = demonstreren. Je hoeft de pet niet voor te doen.",
-      "3": "'Overdoen' = opnieuw doen. De pet moet af, niet opnieuw."
+      "1": "Meedoen is deelnemen, geen hoofddeksel afnemen.",
+      "2": "Voordoen is laten zien hoe iets moet.",
+      "3": "Overdoen is iets opnieuw doen, niet iets afnemen."
     },
-    "hint": "De pet moet van je hoofd.",
+    "hint": "Een hoofddeksel mag niet op.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "af",
+      "examples": {
+        "meedoen": "Ik wil graag aan het spel *meedoen*.",
+        "voordoen": "Ik wil de oefening even *voordoen*.",
+        "overdoen": "Ik wil de som nog een keer *overdoen*."
+      }
+    }
   },
   {
     "sentence": "Doe je pet ___ om je hoofd tegen de felle zon te beschermen.",
@@ -409,7 +430,7 @@
     }
   },
   {
-    "sentence": "In de keuken moet je een haarnetje ______.",
+    "sentence": "In de keuken moet je een haarnetje ______ zodat er geen haren in het eten komen.",
     "options": [
       "opdoen",
       "afdoen",
@@ -417,16 +438,28 @@
       "voordoen"
     ],
     "correct": 0,
-    "explanation": "'Opdoen' = iets op je hoofd zetten. Een haarnetje doe je op in de keuken.",
+    "explanation": "Opdoen is iets op je hoofd zetten, zoals een haarnetje.",
     "wrongExplanations": {
-      "1": "'Afdoen' = iets verwijderen. In de keuken moet het haarnetje juist op.",
-      "2": "'Overdoen' = iets opnieuw doen. Dat past niet bij een haarnetje dragen.",
-      "3": "'Voordoen' = demonstreren hoe iets moet. Hier gaat het om dragen."
+      "1": "Afdoen is afnemen, terwijl het haarnetje juist op moet.",
+      "2": "Overdoen is opnieuw doen, niet iets opzetten.",
+      "3": "Voordoen is laten zien hoe iets moet."
     },
-    "hint": "Het gaat om iets op je hoofd zetten.",
+    "hint": "Het gaat om hygiëne bij het koken.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "In de keuken moet je een haarnetje ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "op",
+      "examples": {
+        "afdoen": "Je moet je pet in de klas *afdoen*.",
+        "overdoen": "Ik wil de opdracht nog een keer *overdoen*.",
+        "voordoen": "Ik wil de oefening even *voordoen*."
+      }
+    }
   },
   {
     "sentence": "Zet je fietshelm niet in je tas, maar ______.",
@@ -490,16 +523,25 @@
       "afdoen"
     ],
     "correct": 0,
-    "explanation": "'Overdoen' = opnieuw doen. Als een opname mislukt, neem je de scène opnieuw op.",
+    "explanation": "Overdoen is iets opnieuw doen omdat het de eerste keer mislukte.",
     "wrongExplanations": {
-      "1": "'Meedoen' = deelnemen. De scène moet niet deelnemen, maar opnieuw gedaan worden.",
-      "2": "'Voordoen' = laten zien hoe iets moet. Hier is de opname mislukt.",
-      "3": "'Afdoen' = iets verwijderen dat je draagt. Dat past niet bij een scène."
+      "1": "Meedoen is deelnemen, niet opnieuw doen.",
+      "2": "Voordoen is laten zien hoe iets moet, niet opnieuw doen.",
+      "3": "Afdoen is iets afnemen, niet iets herhalen."
     },
-    "hint": "Een mislukte opname moet opnieuw.",
+    "hint": "Iets is niet goed gelukt en moet nog een keer.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "over",
+      "examples": {
+        "meedoen": "Ik wil graag aan het spel *meedoen*.",
+        "voordoen": "Ik wil de oefening even *voordoen*.",
+        "afdoen": "Je moet je pet in de klas *afdoen*."
+      }
+    }
   },
   {
     "sentence": "Mijn toets was kwijt, dus ik moest hem helemaal ______.",
@@ -510,16 +552,25 @@
       "aandoen"
     ],
     "correct": 0,
-    "explanation": "'Overdoen' = opnieuw maken of opnieuw doen. Als een toets kwijt is, moet je hem misschien opnieuw maken.",
+    "explanation": "Overdoen is hetzelfde werk opnieuw maken.",
     "wrongExplanations": {
-      "1": "'Uitdoen' = kleding uittrekken of een apparaat uitzetten. Een toets doe je niet uit.",
-      "2": "'Omdoen' = iets om je lichaam doen. Een toets doe je niet om.",
-      "3": "'Aandoen' = kleding aantrekken of een lamp aanzetten. Een toets doe je niet aan."
+      "1": "Uitdoen is iets uitzetten of uittrekken, niet opnieuw doen.",
+      "2": "Omdoen is iets om je lichaam doen, niet iets herhalen.",
+      "3": "Aandoen is kleding aantrekken of iets aanzetten, niet herhalen."
     },
-    "hint": "De toets moet opnieuw gemaakt worden.",
+    "hint": "Het werk moest opnieuw worden gemaakt.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "over",
+      "examples": {
+        "uitdoen": "Ik wil het licht *uitdoen*.",
+        "omdoen": "Ik wil mijn sjaal *omdoen*.",
+        "aandoen": "Ik wil mijn jas *aandoen*."
+      }
+    }
   },
   {
     "sentence": "Als je de opdracht slordig maakt, moet je die later ______.",
@@ -572,7 +623,7 @@
     }
   },
   {
-    "sentence": "Door een fout in de inschrijving mochten we niet ______.",
+    "sentence": "Door een fout in de inschrijving mochten we niet ______ aan de wedstrijd.",
     "options": [
       "meedoen",
       "overdoen",
@@ -580,16 +631,34 @@
       "uitdoen"
     ],
     "correct": 0,
-    "explanation": "'Meedoen' = deelnemen. Door de fout mochten jullie niet deelnemen aan het toernooi of de activiteit.",
+    "explanation": "Meedoen betekent deelnemen aan een activiteit of wedstrijd.",
     "wrongExplanations": {
-      "1": "'Overdoen' = opnieuw doen. Het probleem is deelname, niet herhaling.",
-      "2": "'Aandoen' = kleding aantrekken of een lamp aanzetten. Dat past niet bij inschrijving.",
-      "3": "'Uitdoen' = kleding uittrekken of iets uitzetten. Dat past niet bij inschrijving."
+      "1": "Overdoen betekent iets opnieuw doen. Het past niet bij 'aan de wedstrijd'.",
+      "2": "Je kunt een jas aandoen. Hier gaat het om deelnemen aan een wedstrijd.",
+      "3": "Uitdoen betekent uitzetten of uittrekken en past niet bij een wedstrijd."
     },
-    "hint": "Een inschrijving bepaalt of je mag deelnemen.",
+    "hint": "Door een fout mochten jullie niet aan de wedstrijd deelnemen.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Door een fout in de inschrijving mochten we niet ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "mee",
+      "examples": {
+        "overdoen": "Ik wil de toets graag *overdoen*.",
+        "aandoen": "Het is koud, dus ik ga mijn jas *aandoen*.",
+        "uitdoen": "Wil je het licht even *uitdoen*?"
+      },
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 56
+        }
+      ]
+    }
   },
   {
     "sentence": "Iedereen in de klas deed enthousiast ______ aan het spel.",
@@ -648,24 +717,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Weet je niet hoe het moet? Ik zal het even ______.",
+    "sentence": "Weet je niet hoe het moet? Ik zal het je even ______. Kijk maar goed.",
     "options": [
       "voordoen",
       "meedoen",
-      "overdoen",
+      "opdoen",
       "uitdoen"
     ],
     "correct": 0,
-    "explanation": "'Voordoen' = laten zien hoe iets moet. Iemand demonstreert de handeling.",
+    "explanation": "Voordoen betekent iets laten zien door het zelf te doen, zodat een ander het kan leren.",
     "wrongExplanations": {
-      "1": "'Meedoen' = deelnemen. Hier wil iemand uitleg geven door het te laten zien.",
-      "2": "'Overdoen' = opnieuw doen. Het gaat niet om opnieuw, maar om demonstreren.",
-      "3": "'Uitdoen' = kleding uittrekken of iets uitzetten. Dat past niet bij uitleg geven."
+      "1": "Meedoen is deelnemen. Het betekent niet dat je iets demonstreert.",
+      "2": "Ervaring opdoen betekent iets leren door te oefenen. Hier geeft iemand een voorbeeld.",
+      "3": "Uitdoen is uitzetten of uittrekken, niet iets laten zien."
     },
-    "hint": "Iemand laat zien hoe je iets doet.",
+    "hint": "Iemand laat zien hoe een handeling werkt.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Weet je niet hoe het moet? Ik zal het even ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "voor",
+      "examples": {
+        "meedoen": "Wil je morgen aan het toernooi *meedoen*?",
+        "opdoen": "Je kunt hier veel ervaring *opdoen*.",
+        "uitdoen": "Zullen we de tv *uitdoen*?"
+      }
+    }
   },
   {
     "sentence": "De instructeur heeft de veiligheidsprocedure duidelijk ______.",
@@ -705,16 +786,25 @@
       "opdoen"
     ],
     "correct": 0,
-    "explanation": "'Voordoen' = laten zien hoe iets moet. Je vraagt om een demonstratie van de knop.",
+    "explanation": "Voordoen betekent laten zien hoe iets werkt door het zelf uit te voeren.",
     "wrongExplanations": {
-      "1": "'Meedoen' = deelnemen. De vraag gaat om uitleg en demonstratie.",
-      "2": "'Afdoen' = iets verwijderen. Een knop doe je niet af.",
-      "3": "'Opdoen' = iets op je hoofd zetten. Dat past niet bij een knop gebruiken."
+      "1": "Meedoen is deelnemen en past niet bij 'hoe ik deze knop gebruik'.",
+      "2": "Afdoen betekent afhandelen of eraf halen, niet demonstreren.",
+      "3": "Opdoen is iets verwerven, zoals ervaring. Het betekent niet laten zien."
     },
-    "hint": "Je wilt dat iemand het laat zien.",
+    "hint": "Je vraagt iemand om de handeling te demonstreren.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "voor",
+      "examples": {
+        "meedoen": "Ik wil graag *meedoen* met de quiz.",
+        "afdoen": "Hij wil de zaak snel *afdoen*.",
+        "opdoen": "Op reis kun je veel ervaring *opdoen*."
+      }
+    }
   },
   {
     "sentence": "De docent deed de nieuwe klank eerst langzaam ___. Daarna probeerden de leerlingen hem precies zo uit te spreken.",
@@ -1038,24 +1128,36 @@
     }
   },
   {
-    "sentence": "Kun je deze zin langzaam ______? Dan kan ik de uitspraak oefenen.",
+    "sentence": "Ik weet niet hoe ik dit woord moet uitspreken. Kun jij het eerst langzaam ______? Dan probeer ik het daarna.",
     "options": [
       "voordoen",
       "nadoen",
       "meedoen",
-      "overdoen"
+      "afdoen"
     ],
     "correct": 0,
-    "explanation": "'Voordoen' = laten zien of horen hoe iets moet. Iemand geeft eerst het voorbeeld van de uitspraak.",
+    "explanation": "Voordoen betekent een voorbeeld geven door het zelf te laten zien of horen.",
     "wrongExplanations": {
-      "1": "'Nadoen' = imiteren. De leerling doet na; de spreker doet voor.",
-      "2": "'Meedoen' = deelnemen. Hier gaat het om een voorbeeld geven.",
-      "3": "'Overdoen' = opnieuw doen. De vraag is niet om herhaling, maar om een voorbeeld."
+      "1": "Nadoen is imiteren. Hier moet de ander juist eerst het voorbeeld geven.",
+      "2": "Meedoen betekent deelnemen. Je wilt hier eerst een voorbeeld horen.",
+      "3": "Een helm afdoen gaat over iets van je hoofd halen. Hier wil je een voorbeeld horen."
     },
-    "hint": "Iemand geeft een voorbeeld dat jij daarna kunt volgen.",
+    "hint": "Je wilt eerst een voorbeeld van iemand anders horen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Kun je deze zin langzaam ______? Dan kan ik de uitspraak oefenen."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "voor",
+      "examples": {
+        "nadoen": "Kinderen willen hun grote broer graag *nadoen*.",
+        "meedoen": "Mag ik vanavond ook *meedoen*?",
+        "afdoen": "Je mag je helm nu *afdoen*."
+      }
+    }
   },
   {
     "sentence": "Die oude stoel gebruiken we nooit meer. We kunnen hem beter ______.",
@@ -1066,16 +1168,25 @@
       "meedoen"
     ],
     "correct": 0,
-    "explanation": "'Wegdoen' = iets verwijderen, weggeven of weggooien. De oude stoel wordt niet meer gebruikt.",
+    "explanation": "Een stoel wegdoen betekent dat je hem niet meer houdt. Je geeft hem bijvoorbeeld weg.",
     "wrongExplanations": {
-      "1": "'Aandoen' = kleding aantrekken of een apparaat aanzetten. Een stoel doe je niet aan.",
-      "2": "'Voordoen' = demonstreren. Je demonstreert de stoel niet.",
-      "3": "'Meedoen' = deelnemen. Een stoel doet niet mee."
+      "1": "Je kunt een jas aandoen. Hier gaat het om een stoel die je niet meer wilt houden.",
+      "2": "Voordoen is laten zien hoe iets moet. Dat past niet bij een oude stoel.",
+      "3": "Meedoen is deelnemen en kan niet met een voorwerp."
     },
-    "hint": "Je wilt iets niet meer houden.",
+    "hint": "De stoel wordt niet meer gebruikt en moet weg.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "weg",
+      "examples": {
+        "aandoen": "Hij wil zijn nieuwe jas *aandoen*.",
+        "voordoen": "Zal ik het even *voordoen*?",
+        "meedoen": "Zij wil graag *meedoen* met het project."
+      }
+    }
   },
   {
     "sentence": "Hij heeft veel ervaring ______ tijdens zijn stage.",
@@ -1263,7 +1374,7 @@
     }
   },
   {
-    "sentence": "We moeten deze klacht vandaag nog ______.",
+    "sentence": "We willen deze klacht vandaag nog ______, zodat het dossier gesloten kan worden.",
     "options": [
       "afdoen",
       "voordoen",
@@ -1271,16 +1382,28 @@
       "omdoen"
     ],
     "correct": 0,
-    "explanation": "'Afdoen' kan betekenen: afhandelen of afronden. De klacht moet vandaag behandeld en afgesloten worden.",
+    "explanation": "Afdoen betekent een zaak afhandelen en afsluiten.",
     "wrongExplanations": {
-      "1": "'Voordoen' = demonstreren. Je demonstreert een klacht niet.",
-      "2": "'Aandoen' = kleding aantrekken of iemand iets veroorzaken. Een klacht doe je niet aan.",
-      "3": "'Omdoen' = iets om je lichaam doen. Dat past niet bij een klacht."
+      "1": "Voordoen is iets laten zien. Een klacht sluit je er niet mee af.",
+      "2": "Je kunt een jas aandoen. Hier gaat het om een klacht afhandelen.",
+      "3": "Omdoen is kleding omhangen of omknopen. Een klacht kun je niet omdoen."
     },
-    "hint": "De klacht moet afgehandeld worden.",
+    "hint": "De zaak moet vandaag helemaal klaar zijn.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "We moeten deze klacht vandaag nog ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "af",
+      "examples": {
+        "voordoen": "Kun je even *voordoen* hoe het werkt?",
+        "aandoen": "Ik moet mijn jas nog *aandoen*.",
+        "omdoen": "Je moet je schort *omdoen* voordat je gaat koken."
+      }
+    }
   },
   {
     "sentence": "Ik wil graag ______ aan de workshop, maar ik heb nog geen ticket.",
@@ -1291,19 +1414,34 @@
       "uitdoen"
     ],
     "correct": 0,
-    "explanation": "'Meedoen aan' = deelnemen aan iets. Je wilt deelnemen aan de workshop.",
+    "explanation": "Meedoen betekent deelnemen aan een activiteit.",
     "wrongExplanations": {
-      "1": "'Nadoen' = imiteren. Een workshop doe je niet na in deze zin.",
-      "2": "'Wegdoen' = verwijderen. Je wilt de workshop niet wegdoen.",
-      "3": "'Uitdoen' = uittrekken of uitzetten. Dat past niet bij deelname."
+      "1": "Nadoen is imiteren. Het past niet bij 'aan de workshop'.",
+      "2": "Wegdoen is iets kwijtraken. Je kunt niet 'wegdoen aan' een workshop.",
+      "3": "Uitdoen is uitzetten of uittrekken, niet deelnemen."
     },
-    "hint": "Je wilt deelnemen aan een activiteit.",
+    "hint": "Je wilt erbij zijn, maar de toegang is nog niet geregeld.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "mee",
+      "examples": {
+        "nadoen": "Hij kan de leraar perfect *nadoen*.",
+        "wegdoen": "We moeten de oude spullen *wegdoen*.",
+        "uitdoen": "Kun je het licht *uitdoen*?"
+      },
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 20
+        }
+      ]
+    }
   },
   {
-    "sentence": "Na de fout moest de designer het hele scherm opnieuw ______.",
+    "sentence": "De eerste tekening was mislukt. De ontwerper moest het werk helemaal ______.",
     "options": [
       "overdoen",
       "meedoen",
@@ -1311,16 +1449,28 @@
       "aandoen"
     ],
     "correct": 0,
-    "explanation": "'Overdoen' = opnieuw doen of maken. Door de fout moet het scherm opnieuw gemaakt worden.",
+    "explanation": "Overdoen betekent iets nog een keer maken omdat de eerste poging mislukt is.",
     "wrongExplanations": {
-      "1": "'Meedoen' = deelnemen. Het scherm neemt niet deel.",
-      "2": "'Afdoen' = verwijderen of afhandelen. Hier moet het werk opnieuw.",
-      "3": "'Aandoen' = kleding aantrekken of aanzetten. Een scherm doe je niet aan in deze betekenis."
+      "1": "Meedoen is deelnemen, het betekent niet iets opnieuw maken.",
+      "2": "Je kunt een klacht afdoen. Hier moet de ontwerper een tekening opnieuw maken.",
+      "3": "Je kunt een trui aandoen. Hier gaat het om werk dat opnieuw moet."
     },
-    "hint": "Door een fout moet het opnieuw.",
+    "hint": "Het eerste resultaat was niet goed genoeg.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na de fout moest de designer het hele scherm opnieuw ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "over",
+      "examples": {
+        "meedoen": "Ik wil graag *meedoen* met het project.",
+        "afdoen": "We willen de klacht vandaag *afdoen*.",
+        "aandoen": "Het is koud, dus je moet een trui *aandoen*."
+      }
+    }
   },
   {
     "sentence": "Hij zei dat hij alleen had gekeken, maar op de foto zag ik dat hij zelf aan de wedstrijd had ___.",

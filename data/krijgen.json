@@ -40,7 +40,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Kun je deze jas zelf ______, of moet ik helpen?",
+    "sentence": "Mijn nieuwe laarzen zijn erg strak. Zou ik ze zonder hulp ______? Ik wil ze vandaag dragen.",
     "options": [
       "aankrijgen",
       "doorkrijgen",
@@ -48,16 +48,28 @@
       "afkrijgen"
     ],
     "correct": 0,
-    "explanation": "'Aankrijgen' = kleding aan kunnen krijgen. De vraag is of iemand de jas zelf aan kan doen.",
+    "explanation": "Je krijgt je laarzen aan als het je lukt om ze aan te trekken.",
     "wrongExplanations": {
-      "1": "'Doorkrijgen' = iets begrijpen. Een jas is geen uitleg of spelregel.",
-      "2": "'Uitkrijgen' = kleding uit kunnen krijgen. Hier moet de jas aan.",
-      "3": "'Afkrijgen' = iets klaar krijgen. Een jas krijg je niet af in deze betekenis."
+      "1": "Je kunt een uitslag doorkrijgen, maar hier wil je laarzen aantrekken.",
+      "2": "Je wilt de laarzen aantrekken. Uitkrijgen zou betekenen dat je ze al draagt.",
+      "3": "Afkrijgen is iets afmaken, geen kleding aandoen."
     },
-    "hint": "Het gaat om een jas aantrekken.",
+    "hint": "Je probeert je voeten in de laarzen te krijgen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Kun je deze jas zelf ______, of moet ik helpen?"
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "aan",
+      "examples": {
+        "doorkrijgen": "Wanneer zullen we de uitslag *doorkrijgen*?",
+        "uitkrijgen": "Ik wil dit boek vandaag nog *uitkrijgen*.",
+        "afkrijgen": "Ik wil mijn werk vandaag nog *afkrijgen*."
+      }
+    }
   },
   {
     "sentence": "Door de kou ______.",
@@ -281,7 +293,7 @@
     }
   },
   {
-    "sentence": "Denk je dat we dit verslag vandaag nog ______?",
+    "sentence": "We moeten alleen de conclusie nog schrijven. Denk je dat we het verslag vandaag ______?",
     "options": [
       "afkrijgen",
       "doorkrijgen",
@@ -289,16 +301,28 @@
       "uitkrijgen"
     ],
     "correct": 0,
-    "explanation": "'Afkrijgen' = iets klaar krijgen. Een verslag moet geschreven en afgerond worden.",
+    "explanation": "Je krijgt een verslag af als het je lukt om het helemaal te schrijven.",
     "wrongExplanations": {
-      "1": "'Doorkrijgen' = begrijpen. Een verslag moet hier niet begrepen worden, maar afgemaakt.",
-      "2": "'Aankrijgen' = kleding aan kunnen doen. Een verslag is geen kleding.",
-      "3": "'Uitkrijgen' = uitlezen of uitdoen. Een verslag schrijf je af."
+      "1": "Doorkrijgen kan betekenen dat je iets begrijpt. Hier schrijf je zelf de laatste stukken.",
+      "2": "Aankrijgen gaat over kleding, niet over een verslag.",
+      "3": "Uitkrijgen is uitlezen en past niet bij een verslag schrijven."
     },
-    "hint": "Het verslag moet vandaag klaar zijn.",
+    "hint": "De laatste alinea moet voor de deadline klaar zijn.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Denk je dat we dit verslag vandaag nog ______?"
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "af",
+      "examples": {
+        "doorkrijgen": "Hij zal de truc snel *doorkrijgen*.",
+        "aankrijgen": "Ik wil mijn nieuwe laarzen zelf *aankrijgen*.",
+        "uitkrijgen": "Ik wil dit boek vandaag nog *uitkrijgen*."
+      }
+    }
   },
   {
     "sentence": "Zonder overwerken hadden we die klus nooit ______.",
@@ -1161,7 +1185,7 @@
     }
   },
   {
-    "sentence": "Kun je het raam goed ______ voordat we weggaan?",
+    "sentence": "Het raam staat nog open en klemt. Kun jij het ______? Anders regent het straks naar binnen.",
     "options": [
       "dichtkrijgen",
       "openkrijgen",
@@ -1169,16 +1193,28 @@
       "meekrijgen"
     ],
     "correct": 0,
-    "explanation": "'Dichtkrijgen' = iets kunnen sluiten. Het raam moet goed dicht voordat jullie weggaan.",
+    "explanation": "Je krijgt een raam dicht als het je lukt om het te sluiten.",
     "wrongExplanations": {
-      "1": "'Openkrijgen' = iets open kunnen maken. Hier moet het raam juist dicht.",
-      "2": "'Opkrijgen' = iets opeten of opmaken. Een raam krijg je niet op.",
-      "3": "'Meekrijgen' = iets mee mogen nemen of horen. Een raam neem je niet mee."
+      "1": "Openkrijgen is het tegenovergestelde: iets open krijgen.",
+      "2": "Opkrijgen is iets op krijgen, meestal eten, en past niet bij een raam.",
+      "3": "Meekrijgen is iets meegegeven krijgen, niet iets sluiten."
     },
-    "hint": "Je sluit het raam.",
+    "hint": "Er mag geen opening meer zijn.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Kun je het raam goed ______ voordat we weggaan?"
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "dicht",
+      "examples": {
+        "openkrijgen": "Ik kan deze pot niet *openkrijgen*.",
+        "opkrijgen": "Ik zal die grote pizza nooit in mijn eentje *opkrijgen*.",
+        "meekrijgen": "Ik wil graag wat eten *meekrijgen*."
+      }
+    }
   },
   {
     "sentence": "De koffer zat zo vol dat ik hem bijna niet ______.",

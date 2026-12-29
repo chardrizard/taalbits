@@ -200,7 +200,7 @@
     }
   },
   {
-    "sentence": "Na de operatie moest hij langzaam ______.",
+    "sentence": "Na de operatie moest hij nog even ______ van de narcose.",
     "options": [
       "uitkomen",
       "aankomen",
@@ -208,16 +208,34 @@
       "bijkomen"
     ],
     "correct": 3,
-    "explanation": "'Bijkomen' = herstellen na een operatie, narcose, ziekte of schrik. Gebruik: bijkomen van een operatie, bijkomen van de schrik.",
+    "explanation": "Bijkomen betekent weer tot jezelf komen na narcose, bewusteloosheid of schrik.",
     "wrongExplanations": {
-      "0": "'Uitkomen' = openbaar worden of kloppen; past niet bij lichamelijk herstel na narcose.",
-      "1": "'Aankomen' = arriveren of zwaarder worden; na een operatie herstel je — je arriveert nergens.",
-      "2": "'Opkomen' = verschijnen of opstaan voor een zaak; past niet bij herstel na een ingreep."
+      "0": "Uitkomen betekent verschijnen of lukken. Het past niet bij herstel van narcose.",
+      "1": "Aankomen betekent arriveren of dikker worden, niet herstellen.",
+      "2": "Opkomen betekent beginnen of verschijnen, niet bijkomen van narcose."
     },
-    "hint": "Na narcose moet je weer tot jezelf komen. Welk prefix past bij 'er weer bij komen'?",
+    "hint": "Hij werd wakker en moest weer helder worden.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na de operatie moest hij langzaam ______."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "bij",
+      "examples": {
+        "uitkomen": "Het nieuwe boek moet in mei *uitkomen*.",
+        "aankomen": "We willen om acht uur in Utrecht *aankomen*.",
+        "opkomen": "Aan het eind van de middag kan er onweer *opkomen*."
+      },
+      "anchors": [
+        {
+          "text": "van",
+          "at": 41
+        }
+      ]
+    }
   },
   {
     "sentence": "Ze is helemaal ______ van de schrik nadat ze bijna gevallen was.",
@@ -871,24 +889,36 @@
     }
   },
   {
-    "sentence": "Ken je een plek waar ik vanavond ______ kan, want ik heb geen hotel gereserveerd?",
+    "sentence": "Als je de verkeerde afslag neemt, kun je zomaar midden in een weiland ______.",
     "options": [
-      "aankomen",
+      "opkomen",
       "bijkomen",
       "langskomen",
       "terechtkomen"
     ],
     "correct": 3,
-    "explanation": "'Terechtkomen' = ergens onderdak vinden of ergens belanden voor de nacht. Gebruik: ergens voor de nacht terechtkomen, ergens terecht kunnen.",
+    "explanation": "Terechtkomen betekent hier dat je ergens belandt zonder dat dit je bedoeling was.",
     "wrongExplanations": {
-      "0": "'Aankomen' = arriveren; je vraagt niet alleen om aan te komen — je zoekt een plek om te slapen.",
-      "1": "'Bijkomen' = herstellen; je zoekt onderdak — je herstelt niet van iets.",
-      "2": "'Langskomen' = even op bezoek komen; je zoekt niet een bezoekplek — je hebt een slaapplek nodig voor de nacht."
+      "0": "Opkomen past bij de zon. Hier gaat het om de plek waar je belandt.",
+      "1": "Bijkomen betekent herstellen van een schok, niet een plek vinden.",
+      "2": "Langskomen betekent iemand bezoeken. Hier beland je per ongeluk in een weiland."
     },
-    "hint": "Je zoekt een plek om vanavond te overnachten. Welk werkwoord past bij 'ergens onderdak vinden'?",
+    "hint": "Je belandt per ongeluk op een onverwachte plek.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ken je een plek waar ik vanavond ______ kan, want ik heb geen hotel gereserveerd?"
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "terecht",
+      "examples": {
+        "opkomen": "Morgen zal de zon om zes uur *opkomen*.",
+        "bijkomen": "Na de schrik moest ze even *bijkomen*.",
+        "langskomen": "Mag ik morgen even *langskomen*?"
+      }
+    }
   },
   {
     "sentence": "Ik ben er net ______ dat hij gelogen heeft in zijn rapport.",
@@ -1230,16 +1260,25 @@
       "binnenkomen"
     ],
     "correct": 1,
-    "explanation": "'Nakomen' = naleven, doen wat je hebt beloofd. Gebruik: afspraken nakomen, verplichtingen nakomen, beloften nakomen.",
+    "explanation": "Nakomen betekent doen wat je hebt afgesproken of beloofd.",
     "wrongExplanations": {
-      "0": "'Bijkomen' = herstellen of erbij komen; je herstelt niet van afspraken.",
-      "2": "'Terugkomen' = teruggaan naar een eerdere plek of onderwerp; afspraken haal je niet terug — je komt ze na.",
-      "3": "'Binnenkomen' = naar binnen gaan of ontvangen worden; afspraken komen niet naar binnen."
+      "0": "Bijkomen betekent herstellen of extra komen. Je kunt er geen afspraken mee uitvoeren.",
+      "2": "Terugkomen heeft hier een voorzetsel nodig (terugkomen op) en betekent iets opnieuw bespreken.",
+      "3": "Binnenkomen betekent naar binnen gaan. Het past niet bij afspraken."
     },
-    "hint": "Je moet doen wat je hebt beloofd. Welk prefix past bij 'beloften waarmaken'?",
+    "hint": "Je doet wat je hebt beloofd.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "na",
+      "examples": {
+        "bijkomen": "Na de marathon moest hij even *bijkomen*.",
+        "terugkomen": "Ik wil later nog op dat voorstel *terugkomen*.",
+        "binnenkomen": "Je mag zo meteen *binnenkomen*."
+      }
+    }
   },
   {
     "sentence": "Het bedrijf beloofde op tijd te leveren, maar de levering bleef uit. Het bedrijf is zijn verplichtingen dus niet ___.",
@@ -2637,7 +2676,7 @@
     ]
   },
   {
-    "sentence": "Na het gesprek met zijn coach was hij langzaam aan het ______ van zijn burn-out.",
+    "sentence": "Na de schrik moest ze eerst even ______.",
     "options": [
       "loskomen",
       "bijkomen",
@@ -2645,16 +2684,28 @@
       "doorkomen"
     ],
     "correct": 1,
-    "explanation": "'Bijkomen van' = herstellen van iets ingrijpends. Gebruik: bijkomen van een burn-out, bijkomen van de schrik, bijkomen van een operatie.",
+    "explanation": "Bijkomen betekent weer rustig worden en tot jezelf komen na een schok.",
     "wrongExplanations": {
-      "0": "'Loskomen van' = je bevrijden van iets dat je vasthield; bijkomen is herstel na een klap — loskomen is een langduriger bevrijdingsproces.",
-      "2": "'Opkomen' = omhoog verschijnen of opstaan voor een zaak; je staat niet op van een burn-out — je herstelt ervan.",
-      "3": "'Doorkomen' = overleven of door een selectie komen; hier gaat het over herstel ná de moeilijke periode, niet overleven tijdens."
+      "0": "Loskomen betekent losraken. Het past niet bij herstel na een schrik.",
+      "2": "Opkomen betekent beginnen of verschijnen, niet herstellen.",
+      "3": "Doorkomen betekent doordringen of passeren, niet bijkomen."
     },
-    "hint": "Hij herstelt van zijn burn-out. Welk werkwoord gebruik je voor herstel na iets ingrijpends?",
+    "hint": "Ze had even rust nodig om te herstellen.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na het gesprek met zijn coach was hij langzaam aan het ______ van zijn burn-out."
+    ],
+    "lesson": {
+      "pattern": "joined",
+      "prefix": "bij",
+      "examples": {
+        "loskomen": "De sticker wil niet *loskomen*.",
+        "opkomen": "Bij warm weer kan er snel onweer *opkomen*.",
+        "doorkomen": "Het signaal kan hier niet goed *doorkomen*."
+      }
+    }
   },
   {
     "sentence": "Ondanks weken onderzoek ______ de politie er niet ______ wie het systeem heeft gehackt.",

@@ -191,3 +191,11 @@ Test all 388 selections, review, retries, history, reduced motion and small scre
 Confirmed 29-12-2026. Extend Los en vast and Van twee kanten to the 346 outstanding motion drafts across 16 themes. The audit found 214 participles, 108 split forms and 24 te forms. Recheck the construction in each sentence. Correct Dutch, replace ambiguous choices or prompts, and keep earlier sentences available for saved replay. Match all 1,038 wrong choices to natural examples by meaning. Check hints, explanations and the exact positions of fixed words.
 
 Test all 1,384 shuffled selections, feedback, review, retries, motion replay, history, reduced motion, narrow screens and offline use. Preserve existing lessons, typed practice and unrelated questions. Publish the tested changes to GitHub Pages and verify the release on the public site.
+
+## Remaining bank · joined infinitives · batch 1a
+
+Confirmed 29-12-2026. Extend Los en vast and Van twee kanten to the 157 audited group 1a questions across 14 themes. Animate the prefix and base verb into one joined word without moving the sentence. Keep the existing design, typed practice, 610 previous lessons and other questions intact.
+
+Use Anthropic Sonnet 5.5 through first-party Claude Code for draft Dutch edits and 471 contrasts. Supply only the selected public question IDs, sentences, options, keys and editorial rubric in small batches. Disable tools and repository access. Review every draft locally for meaning, separability, natural Dutch, one defensible answer, hints and explanations. Preserve earlier sentences for saved replay.
+
+Test all 628 selections, all contrasts, scoring, review, retry, saved replay, motion and reduced motion, narrow screens and offline use. Publish only tested changes to GitHub Pages and verify the live release.
