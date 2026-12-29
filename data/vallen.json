@@ -20,24 +20,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Tijdens de presentatie is ons ______ dat hij erg nerveus was.",
+    "sentence": "Tijdens de presentatie is het ons ___ dat hij steeds naar de klok keek. We hadden dat gedrag niet eerder gezien.",
     "options": [
       "opgevallen",
-      "tegengevallen",
-      "meegevallen",
+      "omgevallen",
+      "samengevallen",
       "uitgevallen"
     ],
     "correct": 0,
-    "explanation": "'Opvallen' = de aandacht trekken of opgemerkt worden. 'Het is ons opgevallen' is een vaste combinatie voor iets dat je hebt gemerkt of waargenomen.",
+    "explanation": "Iets valt je op als het je aandacht trekt.",
     "wrongExplanations": {
-      "1": "'Tegenvallen' = minder goed zijn dan verwacht. Hier gaat het om iets waarnemen, niet om een teleurstelling.",
-      "2": "'Meevallen' = beter zijn dan verwacht. Dat is ook een verwachtingsoordeel, niet een waarneming.",
-      "3": "'Uitvallen' = uitvallen zoals een apparaat of iemand aanvallen. Dat past niet bij iets opmerken."
+      "1": "Iets valt je op als het je aandacht trekt. Vergelijk dat met deze zin: De boom is tijdens de storm omgevallen.",
+      "2": "Iets valt je op als het je aandacht trekt. Vergelijk dat met deze zin: De twee feesten zijn dit jaar samengevallen.",
+      "3": "Iets valt je op als het je aandacht trekt. Vergelijk dat met deze zin: De stroom is plotseling uitgevallen."
     },
-    "hint": "Ze merkten het tijdens de presentatie. 'Het is ons ______ dat...' is een vaste combinatie voor iets waarnemen. Welk prefix past?",
+    "hint": "We merkten iets bijzonders aan zijn gedrag.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Tijdens de presentatie is ons ______ dat hij erg nerveus was."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "omgevallen": "De boom is tijdens de storm *omgevallen*.",
+        "samengevallen": "De twee feesten zijn dit jaar *samengevallen*.",
+        "uitgevallen": "De stroom is plotseling *uitgevallen*."
+      }
+    }
   },
   {
     "sentence": "Ik hoop dat de nieuwe film niet zal ______; de trailer zag er geweldig uit.",
@@ -60,7 +72,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De voorstelling heeft me enorm ______; ik had er veel meer van verwacht.",
+    "sentence": "De voorstelling is me enorm ___. Ik had er veel meer van verwacht.",
     "options": [
       "tegengevallen",
       "meegevallen",
@@ -68,16 +80,28 @@
       "afgevallen"
     ],
     "correct": 0,
-    "explanation": "'Tegenvallen' = minder goed zijn dan verwacht. Als een voorstelling tegenvalt, is die slechter dan je had gehoopt.",
+    "explanation": "Iets valt tegen als het minder goed is dan je had gehoopt.",
     "wrongExplanations": {
-      "1": "'Meevallen' = beter zijn dan verwacht. Hier is de persoon juist teleurgesteld, dus het tegenovergestelde.",
-      "2": "'Opvallen' = de aandacht trekken. Dat past niet bij een verwachtingsoordeel.",
-      "3": "'Afvallen' = gewicht verliezen of ergens af vallen. Dat past niet bij een teleurstellende voorstelling."
+      "1": "Iets valt tegen als het minder goed is dan je had gehoopt. Vergelijk dat met deze zin: Het examen is me meegevallen. Het was makkelijker dan verwacht.",
+      "2": "Iets valt tegen als het minder goed is dan je had gehoopt. Vergelijk dat met deze zin: Zijn rode jas is me meteen opgevallen.",
+      "3": "Iets valt tegen als het minder goed is dan je had gehoopt. Vergelijk dat met deze zin: Ik ben drie kilo afgevallen."
     },
-    "hint": "De verwachting was hoog, maar de werkelijkheid was slechter. Welk prefix past bij 'teleurstellen, minder goed zijn dan gehoopt'?",
+    "hint": "Het resultaat was slechter dan verwacht.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De voorstelling heeft me enorm ______; ik had er veel meer van verwacht."
+    ],
+    "lesson": {
+      "prefix": "tegen",
+      "pattern": "participle",
+      "examples": {
+        "meegevallen": "Het examen is me *meegevallen*. Het was makkelijker dan verwacht.",
+        "opgevallen": "Zijn rode jas is me meteen *opgevallen*.",
+        "afgevallen": "Ik ben drie kilo *afgevallen*."
+      }
+    }
   },
   {
     "sentence": "Ze was erg zenuwachtig voor de tandarts, maar het bleek te ______.",
@@ -100,7 +124,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "We hadden een duur hotel verwacht, maar de kosten zijn erg ______.",
+    "sentence": "We hadden een hoge rekening verwacht, maar het hotel was veel goedkoper. De kosten zijn dus ___.",
     "options": [
       "meegevallen",
       "tegengevallen",
@@ -108,16 +132,28 @@
       "opgevallen"
     ],
     "correct": 0,
-    "explanation": "'Meevallen' = beter of goedkoper zijn dan verwacht. Als kosten meevallen, zijn ze lager dan je had gevreesd.",
+    "explanation": "Iets valt mee als het gunstiger is dan verwacht.",
     "wrongExplanations": {
-      "1": "'Tegenvallen' = slechter of duurder zijn dan verwacht. Hier zijn de kosten juist lager dan gevreesd.",
-      "2": "'Uitvallen' = uitvallen zoals een apparaat of systeem. Kosten vallen niet 'uit'.",
-      "3": "'Opvallen' = de aandacht trekken. Dat past niet bij kosten die meevallen."
+      "1": "Iets valt mee als het gunstiger is dan verwacht. Vergelijk dat met deze zin: Het eten is me tegengevallen. Ik had meer verwacht.",
+      "2": "Iets valt mee als het gunstiger is dan verwacht. Vergelijk dat met deze zin: De stroom is plotseling uitgevallen.",
+      "3": "Iets valt mee als het gunstiger is dan verwacht. Vergelijk dat met deze zin: Zijn rode jas is me meteen opgevallen."
     },
-    "hint": "Je had meer verwacht, maar het viel mee — het was goedkoper dan gedacht. Welk prefix past bij 'beter zijn dan verwacht'?",
+    "hint": "Het was goedkoper dan verwacht.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "We hadden een duur hotel verwacht, maar de kosten zijn erg ______."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "tegengevallen": "Het eten is me *tegengevallen*. Ik had meer verwacht.",
+        "uitgevallen": "De stroom is plotseling *uitgevallen*.",
+        "opgevallen": "Zijn rode jas is me meteen *opgevallen*."
+      }
+    }
   },
   {
     "sentence": "Na maanden gezond eten en sporten wil hij eindelijk ______.",
@@ -140,7 +176,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Tijdens de storm zijn er veel dakpannen van het dak ______.",
+    "sentence": "Door meer te bewegen is ze in een jaar vijf kilo ___.",
     "options": [
       "afgevallen",
       "uitgevallen",
@@ -148,39 +184,63 @@
       "ingevallen"
     ],
     "correct": 0,
-    "explanation": "'Afvallen' = naar beneden vallen van een oppervlak of object. Dakpannen vallen af wanneer ze losraken van het dak.",
+    "explanation": "Afvallen betekent hier gewicht verliezen.",
     "wrongExplanations": {
-      "1": "'Uitvallen' = uitvallen zoals een apparaat of systeem. Dakpannen vallen niet 'uit'.",
-      "2": "'Omvallen' = omver vallen, zoals een boom of vaas. Dakpannen vallen niet om — ze vallen af.",
-      "3": "'Invallen' = instorten, raken of te binnen schieten. Dakpannen vallen niet 'in'."
+      "1": "Afvallen betekent hier gewicht verliezen. Vergelijk dat met deze zin: De stroom is plotseling uitgevallen.",
+      "2": "Afvallen betekent hier gewicht verliezen. Vergelijk dat met deze zin: De boom is tijdens de storm omgevallen.",
+      "3": "Afvallen betekent hier gewicht verliezen. Vergelijk dat met deze zin: Mijn collega is gisteren voor mij ingevallen."
     },
-    "hint": "De dakpannen raakten los en vielen naar beneden. Welk prefix past bij 'ergens af vallen, loslaten van een oppervlak'?",
+    "hint": "Ze weegt nu minder dan een jaar geleden.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Tijdens de storm zijn er veel dakpannen van het dak ______."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "uitgevallen": "De stroom is plotseling *uitgevallen*.",
+        "omgevallen": "De boom is tijdens de storm *omgevallen*.",
+        "ingevallen": "Mijn collega is gisteren voor mij *ingevallen*."
+      }
+    }
   },
   {
-    "sentence": "Toen ze hulp nodig had, hebben al haar vrienden haar ______.",
+    "sentence": "Toen ze steun nodig had, zijn haar vrienden haar ___. Ze kozen openlijk de kant van haar tegenstander.",
     "options": [
       "afgevallen",
-      "tegengevallen",
+      "omgevallen",
       "uitgevallen",
       "opgevallen"
     ],
     "correct": 0,
-    "explanation": "'Afvallen' = iemand niet steunen op het moment dat het nodig is, iemand in de steek laten. 'Iemand afvallen' is een vaste combinatie voor het niet nakomen van loyaliteit.",
+    "explanation": "Iemand afvallen betekent dat je die persoon niet meer steunt.",
     "wrongExplanations": {
-      "1": "'Tegenvallen' = teleurstellen. Dat gaat over een verwachtingsoordeel, niet over actief niet steunen.",
-      "2": "'Uitvallen' = iemand aanvallen of uitschelden. Dat is een andere negatieve actie dan in de steek laten.",
-      "3": "'Opvallen' = de aandacht trekken. Dat past niet bij het niet steunen van iemand."
+      "1": "Iemand afvallen betekent dat je die persoon niet meer steunt. Vergelijk dat met deze zin: De boom is tijdens de storm omgevallen.",
+      "2": "Iemand afvallen betekent dat je die persoon niet meer steunt. Vergelijk dat met deze zin: De stroom is plotseling uitgevallen.",
+      "3": "Iemand afvallen betekent dat je die persoon niet meer steunt. Vergelijk dat met deze zin: Zijn rode jas is me meteen opgevallen."
     },
-    "hint": "Haar vrienden steunden haar niet op het moment dat ze hen nodig had. Welk prefix past bij 'iemand niet steunen, in de steek laten'?",
+    "hint": "Haar vrienden lieten haar in de steek.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Toen ze hulp nodig had, hebben al haar vrienden haar ______."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "omgevallen": "De boom is tijdens de storm *omgevallen*.",
+        "uitgevallen": "De stroom is plotseling *uitgevallen*.",
+        "opgevallen": "Zijn rode jas is me meteen *opgevallen*."
+      }
+    }
   },
   {
-    "sentence": "Midden in de presentatie is de beamer ______.",
+    "sentence": "Midden in de presentatie is de beamer plotseling ___. Het beeld verdween en het apparaat deed niets meer.",
     "options": [
       "uitgevallen",
       "afgevallen",
@@ -188,16 +248,28 @@
       "tegengevallen"
     ],
     "correct": 0,
-    "explanation": "'Uitvallen' = stoppen met werken, niet meer functioneren. Als een apparaat uitvalt, werkt het plotseling niet meer.",
+    "explanation": "Een apparaat valt uit als het plotseling niet meer werkt.",
     "wrongExplanations": {
-      "1": "'Afvallen' = ergens af vallen of gewicht verliezen. Een beamer valt niet 'af'.",
-      "2": "'Invallen' = instorten of te binnen schieten. Een beamer valt niet 'in'.",
-      "3": "'Tegenvallen' = teleurstellen. Dat is een verwachtingsoordeel, geen technisch probleem."
+      "1": "Een apparaat valt uit als het plotseling niet meer werkt. Vergelijk dat met deze zin: Ik ben drie kilo afgevallen.",
+      "2": "Een apparaat valt uit als het plotseling niet meer werkt. Vergelijk dat met deze zin: Mijn collega is gisteren voor mij ingevallen.",
+      "3": "Een apparaat valt uit als het plotseling niet meer werkt. Vergelijk dat met deze zin: Het eten is me tegengevallen. Ik had meer verwacht."
     },
-    "hint": "De beamer stopte plotseling met werken. Welk prefix past bij 'een apparaat dat het niet meer doet'?",
+    "hint": "Het apparaat stopte onverwacht met werken.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Midden in de presentatie is de beamer ______."
+    ],
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "examples": {
+        "afgevallen": "Ik ben drie kilo *afgevallen*.",
+        "ingevallen": "Mijn collega is gisteren voor mij *ingevallen*.",
+        "tegengevallen": "Het eten is me *tegengevallen*. Ik had meer verwacht."
+      }
+    }
   },
   {
     "sentence": "Door veel stress kan je haar ______.",
@@ -300,7 +372,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Gisteravond is de politie bij meerdere adressen ______.",
+    "sentence": "Onze keeper was ziek. Gisteravond is de reservekeeper voor hem ___ en heeft hij de hele wedstrijd gespeeld.",
     "options": [
       "ingevallen",
       "uitgevallen",
@@ -308,19 +380,37 @@
       "tegengevallen"
     ],
     "correct": 0,
-    "explanation": "'Invallen' = binnenvallen voor een razzia of huiszoeking. Als de politie invalt, dringt ze onverwacht een plek binnen voor onderzoek.",
+    "explanation": "Voor iemand invallen betekent dat je iemand tijdelijk vervangt.",
     "wrongExplanations": {
-      "1": "'Uitvallen' = stoppen met werken. De politie valt niet 'uit'.",
-      "2": "'Afvallen' = ergens af vallen of iemand in de steek laten. Dat past niet bij een politieactie.",
-      "3": "'Tegenvallen' = teleurstellen. Dat is een verwachtingsoordeel, geen beschrijving van een politieactie."
+      "1": "Voor iemand invallen betekent dat je iemand tijdelijk vervangt. Vergelijk dat met deze zin: De stroom is plotseling uitgevallen.",
+      "2": "Voor iemand invallen betekent dat je iemand tijdelijk vervangt. Vergelijk dat met deze zin: Ik ben drie kilo afgevallen.",
+      "3": "Voor iemand invallen betekent dat je iemand tijdelijk vervangt. Vergelijk dat met deze zin: Het eten is me tegengevallen. Ik had meer verwacht."
     },
-    "hint": "De politie drong de adressen onverwacht binnen. Welk prefix past bij 'binnenvallen voor een razzia'?",
+    "hint": "De reservekeeper verving de vaste keeper.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Gisteravond is de politie bij meerdere adressen ______."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "voor hem",
+          "at": 54
+        }
+      ],
+      "examples": {
+        "uitgevallen": "De stroom is plotseling *uitgevallen*.",
+        "afgevallen": "Ik ben drie kilo *afgevallen*.",
+        "tegengevallen": "Het eten is me *tegengevallen*. Ik had meer verwacht."
+      }
+    }
   },
   {
-    "sentence": "Het oude plafond van het pand is tijdens de renovatie ______.",
+    "sentence": "Tijdens de renovatie is het plafond ___. De brokstukken lagen op de vloer.",
     "options": [
       "ingevallen",
       "afgevallen",
@@ -328,19 +418,31 @@
       "omgevallen"
     ],
     "correct": 0,
-    "explanation": "'Invallen' = instorten, naar binnen bezwijken. Als een plafond invalt, zakt het naar beneden en stort het in.",
+    "explanation": "Een plafond dat invalt, stort naar binnen of naar beneden.",
     "wrongExplanations": {
-      "1": "'Afvallen' = ergens af vallen. Een plafond valt af van het gebouw, maar 'invallen' is de vaste term voor instorten.",
-      "2": "'Uitvallen' = stoppen met werken. Een plafond werkt niet — het stort in.",
-      "3": "'Omvallen' = omver vallen, zoals een boom of vaas. Een plafond valt niet om — het valt in."
+      "1": "Een plafond dat invalt, stort naar binnen of naar beneden. Vergelijk dat met deze zin: Ik ben drie kilo afgevallen.",
+      "2": "Een plafond dat invalt, stort naar binnen of naar beneden. Vergelijk dat met deze zin: De stroom is plotseling uitgevallen.",
+      "3": "Een plafond dat invalt, stort naar binnen of naar beneden. Vergelijk dat met deze zin: De boom is tijdens de storm omgevallen."
     },
-    "hint": "Het plafond bezweek en stortte naar beneden. Welk prefix past bij 'instorten, naar binnen bezwijken'?",
+    "hint": "Het plafond stortte naar beneden.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het oude plafond van het pand is tijdens de renovatie ______."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "afgevallen": "Ik ben drie kilo *afgevallen*.",
+        "uitgevallen": "De stroom is plotseling *uitgevallen*.",
+        "omgevallen": "De boom is tijdens de storm *omgevallen*."
+      }
+    }
   },
   {
-    "sentence": "Ze zei dat het examen haar erg had ______.",
+    "sentence": "Ze zei dat het examen haar erg was ___. Het was veel moeilijker dan ze had verwacht.",
     "options": [
       "tegengevallen",
       "meegevallen",
@@ -348,16 +450,28 @@
       "uitgevallen"
     ],
     "correct": 0,
-    "explanation": "'Tegenvallen' = minder goed zijn dan verwacht. Als een examen tegenvalt, was het moeilijker of slechter dan de student had gehoopt.",
+    "explanation": "Het examen viel tegen omdat het moeilijker was dan verwacht.",
     "wrongExplanations": {
-      "1": "'Meevallen' = beter zijn dan verwacht. Hier is het juist slechter gegaan dan gehoopt.",
-      "2": "'Opvallen' = de aandacht trekken. Dat past niet bij een oordeel over een examen.",
-      "3": "'Uitvallen' = stoppen met werken of iemand aanvliegen. Dat past niet bij een examenervaring."
+      "1": "Het examen viel tegen omdat het moeilijker was dan verwacht. Vergelijk dat met deze zin: Het examen is me meegevallen. Het was makkelijker dan verwacht.",
+      "2": "Het examen viel tegen omdat het moeilijker was dan verwacht. Vergelijk dat met deze zin: Zijn rode jas is me meteen opgevallen.",
+      "3": "Het examen viel tegen omdat het moeilijker was dan verwacht. Vergelijk dat met deze zin: De stroom is plotseling uitgevallen."
     },
-    "hint": "Het examen was moeilijker dan ze had verwacht. Welk prefix past bij 'slechter zijn dan gehoopt'?",
+    "hint": "Ze had op een makkelijker examen gerekend.",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze zei dat het examen haar erg had ______."
+    ],
+    "lesson": {
+      "prefix": "tegen",
+      "pattern": "participle",
+      "examples": {
+        "meegevallen": "Het examen is me *meegevallen*. Het was makkelijker dan verwacht.",
+        "opgevallen": "Zijn rode jas is me meteen *opgevallen*.",
+        "uitgevallen": "De stroom is plotseling *uitgevallen*."
+      }
+    }
   },
   {
     "sentence": "Om zijn prooi te ___, sluipt de panter ongemerkt dichterbij.",
@@ -820,7 +934,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na de publicatie is de schrijver door critici fel ___.",
+    "sentence": "Na de publicatie is de schrijver in de pers fel ___ vanwege zijn uitspraken. Critici noemden hem een leugenaar.",
     "options": [
       "aangevallen",
       "overvallen",
@@ -828,16 +942,28 @@
       "opgevallen"
     ],
     "correct": 0,
-    "explanation": "'Aanvallen' = fel bekritiseren. De critici hebben de schrijver na de publicatie scherp bekritiseerd.",
+    "explanation": "Iemand aanvallen kan ook betekenen dat je die persoon met woorden hard bekritiseert.",
     "wrongExplanations": {
-      "1": "'Overvallen' = beroven of plotseling treffen. De schrijver is aangevallen (bekritiseerd), niet overvallen.",
-      "2": "'Neervallen' = naar beneden vallen. De schrijver is aangevallen, hij is niet neergevallen.",
-      "3": "'Opvallen' = de aandacht trekken. De schrijver is aangevallen, hij is niet opgevallen."
+      "1": "Iemand aanvallen kan ook betekenen dat je die persoon met woorden hard bekritiseert. Vergelijk dat met deze zin: De winkel is vannacht overvallen.",
+      "2": "Iemand aanvallen kan ook betekenen dat je die persoon met woorden hard bekritiseert. Vergelijk dat met deze zin: De vogel is in het gras neergevallen.",
+      "3": "Iemand aanvallen kan ook betekenen dat je die persoon met woorden hard bekritiseert. Vergelijk dat met deze zin: Zijn rode jas is me meteen opgevallen."
     },
-    "hint": "De critici hebben de schrijver scherp bekritiseerd na de publicatie.",
+    "hint": "De critici uitten harde kritiek op hem.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Na de publicatie is de schrijver door critici fel ___."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "overvallen": "De winkel is vannacht *overvallen*.",
+        "neergevallen": "De vogel is in het gras *neergevallen*.",
+        "opgevallen": "Zijn rode jas is me meteen *opgevallen*."
+      }
+    }
   },
   {
     "sentence": "De inbrekers hebben het juwelierszaakje gisternacht ___.",
@@ -860,7 +986,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De twee evenementen zijn dit jaar op hetzelfde weekend ___.",
+    "sentence": "De twee festivals zijn dit jaar ___. Ze begonnen en eindigden op precies dezelfde dag.",
     "options": [
       "samengevallen",
       "neergevallen",
@@ -868,16 +994,28 @@
       "opgevallen"
     ],
     "correct": 0,
-    "explanation": "'Samenvallen' = gelijktijdig plaatsvinden. De twee evenementen vonden op hetzelfde moment plaats.",
+    "explanation": "Samenvallen betekent hier op hetzelfde moment plaatsvinden.",
     "wrongExplanations": {
-      "1": "'Neervallen' = naar beneden vallen. Ze zijn samengevallen (overlapping), ze zijn niet neergevallen.",
-      "2": "'Vervallen' = ongeldig worden of in verval raken. Ze zijn samengevallen, ze zijn niet vervallen.",
-      "3": "'Opvallen' = de aandacht trekken. Ze zijn samengevallen, ze zijn niet opgevallen."
+      "1": "Samenvallen betekent hier op hetzelfde moment plaatsvinden. Vergelijk dat met deze zin: De vogel is in het gras neergevallen.",
+      "2": "Samenvallen betekent hier op hetzelfde moment plaatsvinden. Vergelijk dat met deze zin: Mijn recht op korting is vervallen.",
+      "3": "Samenvallen betekent hier op hetzelfde moment plaatsvinden. Vergelijk dat met deze zin: Zijn rode jas is me meteen opgevallen."
     },
-    "hint": "De twee evenementen vonden op hetzelfde moment plaats.",
+    "hint": "De evenementen vonden tegelijkertijd plaats.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De twee evenementen zijn dit jaar op hetzelfde weekend ___."
+    ],
+    "lesson": {
+      "prefix": "samen",
+      "pattern": "participle",
+      "examples": {
+        "neergevallen": "De vogel is in het gras *neergevallen*.",
+        "vervallen": "Mijn recht op korting is *vervallen*.",
+        "opgevallen": "Zijn rode jas is me meteen *opgevallen*."
+      }
+    }
   },
   {
     "sentence": "Zijn paspoort was al ___; hij moest snel een nieuw aanvragen.",
@@ -900,7 +1038,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Door de nieuwe wet is een deel van de subsidie ___.",
+    "sentence": "Door de nieuwe wet is een deel van de subsidie ___. We moeten dat bedrag nu zelf betalen.",
     "options": [
       "weggevallen",
       "neergevallen",
@@ -908,16 +1046,28 @@
       "opgevallen"
     ],
     "correct": 0,
-    "explanation": "'Wegvallen' = verdwijnen. Een deel van de subsidie is verdwenen door de nieuwe wet.",
+    "explanation": "Wegvallen betekent hier dat iets verdwijnt.",
     "wrongExplanations": {
-      "1": "'Neervallen' = naar beneden vallen. De subsidie is weggevallen, ze is niet neergevallen.",
-      "2": "'Samenvallen' = gelijktijdig plaatsvinden. De subsidie is weggevallen, ze is niet samengevallen.",
-      "3": "'Opvallen' = de aandacht trekken. De subsidie is weggevallen, ze is niet opgevallen."
+      "1": "Wegvallen betekent hier dat iets verdwijnt. Vergelijk dat met deze zin: De vogel is in het gras neergevallen.",
+      "2": "Wegvallen betekent hier dat iets verdwijnt. Vergelijk dat met deze zin: De twee feesten zijn dit jaar samengevallen.",
+      "3": "Wegvallen betekent hier dat iets verdwijnt. Vergelijk dat met deze zin: Zijn rode jas is me meteen opgevallen."
     },
-    "hint": "Een deel van de subsidie is door de nieuwe wet verdwenen.",
+    "hint": "Een deel van het geld is niet meer beschikbaar.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Door de nieuwe wet is een deel van de subsidie ___."
+    ],
+    "lesson": {
+      "prefix": "weg",
+      "pattern": "participle",
+      "examples": {
+        "neergevallen": "De vogel is in het gras *neergevallen*.",
+        "samengevallen": "De twee feesten zijn dit jaar *samengevallen*.",
+        "opgevallen": "Zijn rode jas is me meteen *opgevallen*."
+      }
+    }
   },
   {
     "sentence": "Het nieuwe kantoor heeft hem erg ___; hij werkt er met plezier.",

@@ -140,7 +140,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze heeft zich al ___ voor het diner.",
+    "sentence": "Ze heeft zich ___ voor het diner. Ze heeft haar jurk al aan en kan vertrekken.",
     "options": [
       "klaargemaakt",
       "aangemaakt",
@@ -148,19 +148,41 @@
       "meegemaakt"
     ],
     "correct": 0,
-    "explanation": "'Klaarmaken' = voorbereiden, gereed maken. 'Zich klaarmaken' is de reflexieve combinatie voor het voorbereiden op vertrek of een afspraak — je bent aangekleed en klaar.",
+    "explanation": "Je klaarmaken voor iets betekent dat je je erop voorbereidt.",
     "wrongExplanations": {
-      "1": "'Aanmaken' = starten of aansteken. 'Zich aanmaken' is geen gebruikelijke combinatie.",
-      "2": "'Schoonmaken' = reinigen. 'Zich schoonmaken' betekent jezelf wassen, niet klaar zijn voor vertrek.",
-      "3": "'Meemaken' = ervaren. 'Zich meemaken' bestaat niet als combinatie."
+      "1": "Je klaarmaken voor iets betekent dat je je erop voorbereidt. Vergelijk dat met deze zin: Ik heb een nieuw account aangemaakt.",
+      "2": "Je klaarmaken voor iets betekent dat je je erop voorbereidt. Vergelijk dat met deze zin: Ik heb de badkamer schoongemaakt.",
+      "3": "Je klaarmaken voor iets betekent dat je je erop voorbereidt. Vergelijk dat met deze zin: Ik heb de opening zelf meegemaakt."
     },
-    "hint": "Ze was al gereed voor de afspraak. Welk prefix past bij 'jezelf voorbereiden voor vertrek'?",
+    "hint": "Ze is gereed om te gaan.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft zich al ___ voor het diner."
+    ],
+    "lesson": {
+      "prefix": "klaar",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "zich",
+          "at": 9
+        },
+        {
+          "text": "voor",
+          "at": 18
+        }
+      ],
+      "examples": {
+        "aangemaakt": "Ik heb een nieuw account *aangemaakt*.",
+        "schoongemaakt": "Ik heb de badkamer *schoongemaakt*.",
+        "meegemaakt": "Ik heb de opening zelf *meegemaakt*."
+      }
+    }
   },
   {
-    "sentence": "Gisteren heeft hij eindelijk de badkamer ___.",
+    "sentence": "Gisteren heeft hij de badkamer grondig ___. Alle kalkvlekken zijn weg.",
     "options": [
       "schoongemaakt",
       "klaargemaakt",
@@ -168,19 +190,31 @@
       "opengemaakt"
     ],
     "correct": 0,
-    "explanation": "'Schoonmaken' = reinigen. 'Schoongemaakt' is de perfectumvorm. De badkamer was vies en is gereinigd.",
+    "explanation": "Schoonmaken betekent vuil verwijderen.",
     "wrongExplanations": {
-      "1": "'Klaarmaken' = voorbereiden of bereiden. De badkamer 'klaarmaken' is geen gebruikelijke combinatie voor reinigen.",
-      "2": "'Aanmaken' = starten of aansteken. De badkamer 'aanmaken' past niet.",
-      "3": "'Openmaken' = openen. Dat past niet bij reinigen."
+      "1": "Schoonmaken betekent vuil verwijderen. Vergelijk dat met deze zin: We hebben het avondeten klaargemaakt.",
+      "2": "Schoonmaken betekent vuil verwijderen. Vergelijk dat met deze zin: Ik heb een nieuw account aangemaakt.",
+      "3": "Schoonmaken betekent vuil verwijderen. Vergelijk dat met deze zin: Ik heb de brief opengemaakt."
     },
-    "hint": "De badkamer was vies — hij reinigde hem gisteren. Welk prefix past bij 'reinigen'?",
+    "hint": "Hij verwijderde het vuil.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Gisteren heeft hij eindelijk de badkamer ___."
+    ],
+    "lesson": {
+      "prefix": "schoon",
+      "pattern": "participle",
+      "examples": {
+        "klaargemaakt": "We hebben het avondeten *klaargemaakt*.",
+        "aangemaakt": "Ik heb een nieuw account *aangemaakt*.",
+        "opengemaakt": "Ik heb de brief *opengemaakt*."
+      }
+    }
   },
   {
-    "sentence": "De assistent heeft de post al ___.",
+    "sentence": "De assistent heeft de post ___. Alle brieven liggen nu naast de lege enveloppen.",
     "options": [
       "opengemaakt",
       "klaargemaakt",
@@ -188,19 +222,31 @@
       "uitgemaakt"
     ],
     "correct": 0,
-    "explanation": "'Openmaken' = openen. 'Post openmaken' is de vaste combinatie voor het openen van brieven of enveloppen.",
+    "explanation": "De post openmaken betekent dat je de enveloppen opent.",
     "wrongExplanations": {
-      "1": "'Klaarmaken' = voorbereiden. Post maak je niet 'klaar' — je opent die.",
-      "2": "'Aanmaken' = starten of aanmaken. Post maak je niet 'aan'.",
-      "3": "'Uitmaken' = van belang zijn of beëindigen. Post maak je niet 'uit'."
+      "1": "De post openmaken betekent dat je de enveloppen opent. Vergelijk dat met deze zin: We hebben het avondeten klaargemaakt.",
+      "2": "De post openmaken betekent dat je de enveloppen opent. Vergelijk dat met deze zin: Ik heb een nieuw account aangemaakt.",
+      "3": "De post openmaken betekent dat je de enveloppen opent. Vergelijk dat met deze zin: Ze heeft het met haar vriend uitgemaakt."
     },
-    "hint": "De assistent opende de brieven. Welk prefix past bij 'openen'?",
+    "hint": "Wat deed de assistent met de enveloppen?",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De assistent heeft de post al ___."
+    ],
+    "lesson": {
+      "prefix": "open",
+      "pattern": "participle",
+      "examples": {
+        "klaargemaakt": "We hebben het avondeten *klaargemaakt*.",
+        "aangemaakt": "Ik heb een nieuw account *aangemaakt*.",
+        "uitgemaakt": "Ze heeft het met haar vriend *uitgemaakt*."
+      }
+    }
   },
   {
-    "sentence": "Ze heeft hem gisteren ___; ze wilde niet verder.",
+    "sentence": "Ze heeft het gisteren met hem ___. Ze wilde niet verder met de relatie.",
     "options": [
       "uitgemaakt",
       "klaargemaakt",
@@ -208,16 +254,34 @@
       "aangemaakt"
     ],
     "correct": 0,
-    "explanation": "'Uitmaken' = een relatie beëindigen. 'Iemand uitmaken' is de spreektaalterm voor het verbreken van een romantische relatie.",
+    "explanation": "Het uitmaken met iemand betekent een einde maken aan de relatie.",
     "wrongExplanations": {
-      "1": "'Klaarmaken' = voorbereiden. Dat past niet bij het beëindigen van een relatie.",
-      "2": "'Meemaken' = ervaren. Dat past niet bij het actief beëindigen van een relatie.",
-      "3": "'Aanmaken' = starten of aansteken. Dat is het tegenovergestelde — een relatie beginnen, niet beëindigen."
+      "1": "Het uitmaken met iemand betekent een einde maken aan de relatie. Vergelijk dat met deze zin: We hebben het avondeten klaargemaakt.",
+      "2": "Het uitmaken met iemand betekent een einde maken aan de relatie. Vergelijk dat met deze zin: Ik heb de opening zelf meegemaakt.",
+      "3": "Het uitmaken met iemand betekent een einde maken aan de relatie. Vergelijk dat met deze zin: Ik heb een nieuw account aangemaakt."
     },
-    "hint": "Ze verbrak de relatie. Welk prefix is de spreektaalterm voor het beëindigen van een romantische relatie?",
+    "hint": "Ze beëindigde hun relatie.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "previousSentences": [
+      "Ze heeft hem gisteren ___; ze wilde niet verder."
+    ],
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "met hem",
+          "at": 22
+        }
+      ],
+      "examples": {
+        "klaargemaakt": "We hebben het avondeten *klaargemaakt*.",
+        "meegemaakt": "Ik heb de opening zelf *meegemaakt*.",
+        "aangemaakt": "Ik heb een nieuw account *aangemaakt*."
+      }
+    }
   },
   {
     "sentence": "Na de aardbeving heeft het dorp veel ellende ___.",
@@ -228,16 +292,25 @@
       "uitgemaakt"
     ],
     "correct": 0,
-    "explanation": "'Meemaken' = iets beleven of ondergaan, vaak iets ingrijpends. 'Ellende meemaken' is de vaste combinatie voor het doormaken van een zware periode.",
+    "explanation": "Iets meemaken betekent dat je het zelf beleeft.",
     "wrongExplanations": {
-      "1": "'Aanmaken' = starten of aansteken. Dat past niet bij het ondergaan van ellende.",
-      "2": "'Klaarmaken' = voorbereiden. Dat past niet bij het beleven van een ingrijpende gebeurtenis.",
-      "3": "'Uitmaken' = van belang zijn of beëindigen. Dat past niet bij het ondergaan van moeilijkheden."
+      "1": "Iets meemaken betekent dat je het zelf beleeft. Vergelijk dat met deze zin: Ik heb een nieuw account aangemaakt.",
+      "2": "Iets meemaken betekent dat je het zelf beleeft. Vergelijk dat met deze zin: We hebben het avondeten klaargemaakt.",
+      "3": "Iets meemaken betekent dat je het zelf beleeft. Vergelijk dat met deze zin: Ze heeft het met haar vriend uitgemaakt."
     },
-    "hint": "Het dorp beleefde veel moeilijkheden na de aardbeving. Welk prefix past bij 'iets ondergaan of beleven'?",
+    "hint": "De bewoners hebben veel nare dingen beleefd.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "aangemaakt": "Ik heb een nieuw account *aangemaakt*.",
+        "klaargemaakt": "We hebben het avondeten *klaargemaakt*.",
+        "uitgemaakt": "Ze heeft het met haar vriend *uitgemaakt*."
+      }
+    }
   },
   {
     "sentence": "De IT-medewerker vroeg of zij zelf een nieuw bestand ___.",
@@ -260,7 +333,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De ouders hebben het kinderfeest helemaal zelf ___.",
+    "sentence": "De ouders hebben zelf de hapjes voor het kinderfeest ___. De broodjes liggen al op een schaal.",
     "options": [
       "klaargemaakt",
       "aangemaakt",
@@ -268,16 +341,28 @@
       "meegemaakt"
     ],
     "correct": 0,
-    "explanation": "'Klaarmaken' = voorbereiden, in orde brengen. 'Een feest klaarmaken' is de vaste combinatie voor het volledig voorbereiden van een evenement.",
+    "explanation": "Eten klaarmaken betekent dat je het bereidt.",
     "wrongExplanations": {
-      "1": "'Aanmaken' = starten of aansteken. Een feest maak je niet 'aan'.",
-      "2": "'Schoonmaken' = reinigen. Dat is wat je daarna doet — niet de voorbereiding.",
-      "3": "'Meemaken' = ervaren. Dat past niet bij het actief organiseren van een feest."
+      "1": "Eten klaarmaken betekent dat je het bereidt. Vergelijk dat met deze zin: Ik heb een nieuw account aangemaakt.",
+      "2": "Eten klaarmaken betekent dat je het bereidt. Vergelijk dat met deze zin: Ik heb de badkamer schoongemaakt.",
+      "3": "Eten klaarmaken betekent dat je het bereidt. Vergelijk dat met deze zin: Ik heb de opening zelf meegemaakt."
     },
-    "hint": "De ouders organiseerden en bereidden alles voor. Welk prefix past bij 'iets volledig voorbereiden'?",
+    "hint": "Ze hebben het eten bereid.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De ouders hebben het kinderfeest helemaal zelf ___."
+    ],
+    "lesson": {
+      "prefix": "klaar",
+      "pattern": "participle",
+      "examples": {
+        "aangemaakt": "Ik heb een nieuw account *aangemaakt*.",
+        "schoongemaakt": "Ik heb de badkamer *schoongemaakt*.",
+        "meegemaakt": "Ik heb de opening zelf *meegemaakt*."
+      }
+    }
   },
   {
     "sentence": "Je mag iemand niet ___ voor rotte vis, ook al ben je boos.",
@@ -480,44 +565,69 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Hij heeft het project bijna ___ — nog één hoofdstuk te gaan.",
+    "sentence": "Hij heeft zijn verslag bijna ___. Alleen de laatste alinea ontbreekt nog.",
     "options": [
       "afgemaakt",
-      "opgemaakt",
+      "meegemaakt",
       "goedgemaakt",
-      "klaargemaakt"
+      "aangemaakt"
     ],
     "correct": 0,
-    "explanation": "'Afmaken' = voltooien, helemaal klaar maken. Hij heeft het project bijna afgerond.",
+    "explanation": "Een verslag afmaken betekent dat je het schrijven voltooit.",
     "wrongExplanations": {
-      "1": "'Opmaken' = opmaken (geld, make-up). Een project maak je af, je maakt het niet op.",
-      "2": "'Goedmaken' = compenseren. Een project maak je af, je maakt het niet goed.",
-      "3": "'Klaarmaken' = voorbereiden. Afmaken = voltooien; klaarmaken = voorbereiden."
+      "1": "Een verslag afmaken betekent dat je het schrijven voltooit. Vergelijk dat met deze zin: Ik heb de opening zelf meegemaakt.",
+      "2": "Een verslag afmaken betekent dat je het schrijven voltooit. Vergelijk dat met deze zin: De buren hebben het na hun ruzie weer goedgemaakt.",
+      "3": "Een verslag afmaken betekent dat je het schrijven voltooit. Vergelijk dat met deze zin: Ik heb een nieuw account aangemaakt."
     },
-    "hint": "Hij heeft het project bijna afgerond.",
+    "hint": "Hij is bijna aan het einde van zijn tekst.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij heeft het project bijna ___ — nog één hoofdstuk te gaan."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "meegemaakt": "Ik heb de opening zelf *meegemaakt*.",
+        "goedgemaakt": "De buren hebben het na hun ruzie weer *goedgemaakt*.",
+        "aangemaakt": "Ik heb een nieuw account *aangemaakt*."
+      }
+    }
   },
   {
-    "sentence": "Wat ze ook begint, ze maakt het nooit ___.",
+    "sentence": "Ze begint vaak aan een verhaal, maar ze maakt het nooit ___. Het einde ontbreekt altijd.",
     "options": [
       "af",
       "op",
       "goed",
-      "klaar"
+      "uit"
     ],
     "correct": 0,
-    "explanation": "'Afmaken' = voltooien. Ze rondt nooit iets af wat ze begint.",
+    "explanation": "Iets afmaken betekent dat je doorgaat tot het klaar is.",
     "wrongExplanations": {
-      "1": "'Opmaken' = opmaken (geld, make-up). Ze maakt dingen niet af (voltooit), ze maakt ze niet op.",
-      "2": "'Goedmaken' = compenseren. Ze maakt dingen niet af, ze maakt ze niet goed.",
-      "3": "'Klaarmaken' = voorbereiden. Ze maakt dingen niet af (voltooit), ze maakt ze niet klaar."
+      "1": "Iets afmaken betekent dat je doorgaat tot het klaar is. Vergelijk dat met deze zin: De notaris maakt een testament op.",
+      "2": "Iets afmaken betekent dat je doorgaat tot het klaar is. Vergelijk dat met deze zin: Ik maak mijn fout goed.",
+      "3": "Iets afmaken betekent dat je doorgaat tot het klaar is. Vergelijk dat met deze zin: Het maakt me niets uit."
     },
-    "hint": "Ze rondt nooit iets af wat ze begint.",
+    "hint": "Ze stopt steeds voordat ze klaar is.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Wat ze ook begint, ze maakt het nooit ___."
+    ],
+    "lesson": {
+      "fixed": "maakt",
+      "prefix": "af",
+      "pattern": "split",
+      "examples": {
+        "op": "De notaris maakt een testament *op*.",
+        "goed": "Ik maak mijn fout *goed*.",
+        "uit": "Het maakt me niets *uit*."
+      }
+    }
   },
   {
     "sentence": "Na de scheiding heeft hij een zware periode moeten ___.",
@@ -540,24 +650,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het bedrijf heeft afgelopen jaar een enorme groei ___.",
+    "sentence": "De jonge onderneming heeft in een jaar een sterke groei ___. Ze heeft nu vier keer zoveel klanten.",
     "options": [
       "doorgemaakt",
-      "meegemaakt",
+      "opengemaakt",
       "goedgemaakt",
       "afgemaakt"
     ],
     "correct": 0,
-    "explanation": "'Doormaken' = ondergaan, meemaken (een ontwikkeling of periode). Het bedrijf heeft een enorme groei ondergaan.",
+    "explanation": "Een groei doormaken betekent dat je groeit en je ontwikkelt.",
     "wrongExplanations": {
-      "1": "'Meemaken' = beleven. Doormaken benadrukt het doorstaan van een ontwikkeling; meemaken is meer neutraal beleven.",
-      "2": "'Goedmaken' = compenseren. Een groei maak je door, je maakt hem niet goed.",
-      "3": "'Afmaken' = voltooien. Een groei maak je door, je maakt hem niet af."
+      "1": "Een groei doormaken betekent dat je groeit en je ontwikkelt. Vergelijk dat met deze zin: Ik heb de brief opengemaakt.",
+      "2": "Een groei doormaken betekent dat je groeit en je ontwikkelt. Vergelijk dat met deze zin: De buren hebben het na hun ruzie weer goedgemaakt.",
+      "3": "Een groei doormaken betekent dat je groeit en je ontwikkelt. Vergelijk dat met deze zin: Ik heb mijn verslag afgemaakt."
     },
-    "hint": "Het bedrijf heeft een enorme groei ondergaan.",
+    "hint": "Het bedrijf is zelf sterk gegroeid.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het bedrijf heeft afgelopen jaar een enorme groei ___."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "opengemaakt": "Ik heb de brief *opengemaakt*.",
+        "goedgemaakt": "De buren hebben het na hun ruzie weer *goedgemaakt*.",
+        "afgemaakt": "Ik heb mijn verslag *afgemaakt*."
+      }
+    }
   },
   {
     "sentence": "Om een taal te leren, moet je een intensief leerproces ___.",
@@ -768,16 +890,26 @@
       "op"
     ],
     "correct": 0,
-    "explanation": "'Uitmaken' = van belang zijn. Het heeft nauwelijks invloed op het resultaat.",
+    "explanation": "Als iets weinig uitmaakt, heeft het weinig invloed op het resultaat.",
     "wrongExplanations": {
-      "1": "'Goedmaken' = compenseren. Het maakt uit (heeft invloed), het maakt niet goed.",
-      "2": "'Afmaken' = voltooien. Het maakt uit (heeft invloed), het maakt niet af.",
-      "3": "'Opmaken' = opmaken. Het maakt uit (heeft invloed), het maakt niet op."
+      "1": "Als iets weinig uitmaakt, heeft het weinig invloed op het resultaat. Vergelijk dat met deze zin: Ik maak mijn fout goed.",
+      "2": "Als iets weinig uitmaakt, heeft het weinig invloed op het resultaat. Vergelijk dat met deze zin: Ze maakt de tekening af.",
+      "3": "Als iets weinig uitmaakt, heeft het weinig invloed op het resultaat. Vergelijk dat met deze zin: De notaris maakt een testament op."
     },
-    "hint": "Het heeft nauwelijks invloed op het resultaat.",
+    "hint": "Het resultaat blijft bijna hetzelfde.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "maakt",
+      "prefix": "uit",
+      "pattern": "split",
+      "examples": {
+        "goed": "Ik maak mijn fout *goed*.",
+        "af": "Ze maakt de tekening *af*.",
+        "op": "De notaris maakt een testament *op*."
+      }
+    }
   },
   {
     "sentence": "Ze hoopt als kind zoveel mogelijk mooie herinneringen te ___.",
@@ -800,24 +932,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Zoiets heb ik nog nooit eerder ___; het was echt uniek.",
+    "sentence": "Gisteren stond ik voor het eerst oog in oog met een walvis. Zoiets bijzonders had ik nog nooit ___.",
     "options": [
       "meegemaakt",
-      "doorgemaakt",
+      "aangemaakt",
       "goedgemaakt",
       "afgemaakt"
     ],
     "correct": 0,
-    "explanation": "'Meemaken' = beleven, ervaren. Zoiets unieks heeft hij nog nooit eerder beleefd.",
+    "explanation": "Iets meemaken betekent dat je een gebeurtenis zelf beleeft.",
     "wrongExplanations": {
-      "1": "'Doormaken' = doorstaan. Hij heeft iets unieks meegemaakt (beleefd), niet doorgemaakt.",
-      "2": "'Goedmaken' = compenseren. Hij heeft iets meegemaakt, niet goedgemaakt.",
-      "3": "'Afmaken' = voltooien. Hij heeft iets meegemaakt, niet afgemaakt."
+      "1": "Iets meemaken betekent dat je een gebeurtenis zelf beleeft. Vergelijk dat met deze zin: Ik heb een nieuw account aangemaakt.",
+      "2": "Iets meemaken betekent dat je een gebeurtenis zelf beleeft. Vergelijk dat met deze zin: De buren hebben het na hun ruzie weer goedgemaakt.",
+      "3": "Iets meemaken betekent dat je een gebeurtenis zelf beleeft. Vergelijk dat met deze zin: Ik heb mijn verslag afgemaakt."
     },
-    "hint": "Zoiets unieks heeft hij nog nooit eerder beleefd.",
+    "hint": "Ik beleefde dit voor het eerst.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Zoiets heb ik nog nooit eerder ___; het was echt uniek."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "aangemaakt": "Ik heb een nieuw account *aangemaakt*.",
+        "goedgemaakt": "De buren hebben het na hun ruzie weer *goedgemaakt*.",
+        "afgemaakt": "Ik heb mijn verslag *afgemaakt*."
+      }
+    }
   },
   {
     "sentence": "Hij heeft zijn fout uiteindelijk ___ met een oprechte verontschuldiging.",
@@ -828,96 +972,159 @@
       "opgemaakt"
     ],
     "correct": 0,
-    "explanation": "'Goedmaken' = compenseren, herstellen. Hij heeft de fout hersteld met een verontschuldiging.",
+    "explanation": "Een fout goedmaken betekent dat je iets doet om de gevolgen te herstellen.",
     "wrongExplanations": {
-      "1": "'Uitmaken' = beëindigen of van belang zijn. De fout is goedgemaakt, niet uitgemaakt.",
-      "2": "'Afmaken' = voltooien. De fout is goedgemaakt, niet afgemaakt.",
-      "3": "'Opmaken' = opmaken. De fout is goedgemaakt, niet opgemaakt."
+      "1": "Een fout goedmaken betekent dat je iets doet om de gevolgen te herstellen. Vergelijk dat met deze zin: Ze heeft het met haar vriend uitgemaakt.",
+      "2": "Een fout goedmaken betekent dat je iets doet om de gevolgen te herstellen. Vergelijk dat met deze zin: Ik heb mijn verslag afgemaakt.",
+      "3": "Een fout goedmaken betekent dat je iets doet om de gevolgen te herstellen. Vergelijk dat met deze zin: De notaris heeft het testament opgemaakt."
     },
-    "hint": "Hij heeft de fout hersteld met een oprechte verontschuldiging.",
+    "hint": "Met zijn excuses herstelde hij de schade aan hun relatie.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "goed",
+      "pattern": "participle",
+      "examples": {
+        "uitgemaakt": "Ze heeft het met haar vriend *uitgemaakt*.",
+        "afgemaakt": "Ik heb mijn verslag *afgemaakt*.",
+        "opgemaakt": "De notaris heeft het testament *opgemaakt*."
+      }
+    }
   },
   {
-    "sentence": "De notaris heeft het testament zorgvuldig ___.",
+    "sentence": "De notaris heeft een officieel testament ___. Daarin staat wie de erfenis krijgt.",
     "options": [
       "opgemaakt",
-      "afgemaakt",
+      "meegemaakt",
       "goedgemaakt",
-      "klaargemaakt"
+      "uitgemaakt"
     ],
     "correct": 0,
-    "explanation": "'Opmaken' = een officieel document opstellen. De notaris heeft het testament opgesteld.",
+    "explanation": "Een testament opmaken betekent dat je het officieel opstelt.",
     "wrongExplanations": {
-      "1": "'Afgemaakt' = voltooid. Een testament maak je op (stel je op), je maakt het niet af.",
-      "2": "'Goedgemaakt' = gecompenseerd. Een testament maak je op, je maakt het niet goed.",
-      "3": "'Klaargemaakt' = voorbereid. Een testament maak je op (stelt op), je maakt het niet klaar."
+      "1": "Een testament opmaken betekent dat je het officieel opstelt. Vergelijk dat met deze zin: Ik heb de opening zelf meegemaakt.",
+      "2": "Een testament opmaken betekent dat je het officieel opstelt. Vergelijk dat met deze zin: De buren hebben het na hun ruzie weer goedgemaakt.",
+      "3": "Een testament opmaken betekent dat je het officieel opstelt. Vergelijk dat met deze zin: Ze heeft het met haar vriend uitgemaakt."
     },
-    "hint": "De notaris heeft het testament opgesteld.",
+    "hint": "De notaris stelde een officieel document op.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De notaris heeft het testament zorgvuldig ___."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "meegemaakt": "Ik heb de opening zelf *meegemaakt*.",
+        "goedgemaakt": "De buren hebben het na hun ruzie weer *goedgemaakt*.",
+        "uitgemaakt": "Ze heeft het met haar vriend *uitgemaakt*."
+      }
+    }
   },
   {
-    "sentence": "Ze heeft haar scriptie eindelijk ___ na drie jaar hard werken.",
+    "sentence": "Ze heeft haar scriptie eindelijk ___. Na drie jaar schreef ze de laatste zin.",
     "options": [
       "afgemaakt",
-      "opgemaakt",
+      "meegemaakt",
       "goedgemaakt",
-      "klaargemaakt"
+      "aangemaakt"
     ],
     "correct": 0,
-    "explanation": "'Afmaken' = voltooien. Ze heeft haar scriptie na drie jaar voltooid.",
+    "explanation": "Een scriptie afmaken betekent dat je die helemaal voltooit.",
     "wrongExplanations": {
-      "1": "'Opgemaakt' = opgemaakt (make-up, document). Een scriptie maak je af (voltooi je), je maakt hem niet op.",
-      "2": "'Goedgemaakt' = gecompenseerd. Een scriptie maak je af, je maakt hem niet goed.",
-      "3": "'Klaargemaakt' = voorbereid. Afmaken = voltooien; klaarmaken = voorbereiden."
+      "1": "Een scriptie afmaken betekent dat je die helemaal voltooit. Vergelijk dat met deze zin: Ik heb de opening zelf meegemaakt.",
+      "2": "Een scriptie afmaken betekent dat je die helemaal voltooit. Vergelijk dat met deze zin: De buren hebben het na hun ruzie weer goedgemaakt.",
+      "3": "Een scriptie afmaken betekent dat je die helemaal voltooit. Vergelijk dat met deze zin: Ik heb een nieuw account aangemaakt."
     },
-    "hint": "Ze heeft haar scriptie na drie jaar voltooid.",
+    "hint": "Ze heeft het schrijven voltooid.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft haar scriptie eindelijk ___ na drie jaar hard werken."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "meegemaakt": "Ik heb de opening zelf *meegemaakt*.",
+        "goedgemaakt": "De buren hebben het na hun ruzie weer *goedgemaakt*.",
+        "aangemaakt": "Ik heb een nieuw account *aangemaakt*."
+      }
+    }
   },
   {
-    "sentence": "Het bedrijf heeft de afgelopen jaren een ware transformatie ___.",
+    "sentence": "De buurt heeft een grote verandering ___. Het oude industrieterrein is nu een park.",
     "options": [
       "doorgemaakt",
-      "meegemaakt",
+      "opengemaakt",
       "goedgemaakt",
       "afgemaakt"
     ],
     "correct": 0,
-    "explanation": "'Doormaken' = ondergaan, meemaken. Het bedrijf heeft een grote transformatie ondergaan.",
+    "explanation": "Een verandering doormaken betekent dat je verandert.",
     "wrongExplanations": {
-      "1": "'Meegemaakt' = beleefd. Doormaken benadrukt het ondergaan van een (moeilijk) proces.",
-      "2": "'Goedgemaakt' = gecompenseerd. Een transformatie maak je door, je maakt hem niet goed.",
-      "3": "'Afgemaakt' = voltooid. Een transformatie maak je door, je maakt hem niet af."
+      "1": "Een verandering doormaken betekent dat je verandert. Vergelijk dat met deze zin: Ik heb de brief opengemaakt.",
+      "2": "Een verandering doormaken betekent dat je verandert. Vergelijk dat met deze zin: De buren hebben het na hun ruzie weer goedgemaakt.",
+      "3": "Een verandering doormaken betekent dat je verandert. Vergelijk dat met deze zin: Ik heb mijn verslag afgemaakt."
     },
-    "hint": "Het bedrijf heeft de afgelopen jaren een grote transformatie ondergaan.",
+    "hint": "De buurt is zelf veranderd.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het bedrijf heeft de afgelopen jaren een ware transformatie ___."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "opengemaakt": "Ik heb de brief *opengemaakt*.",
+        "goedgemaakt": "De buren hebben het na hun ruzie weer *goedgemaakt*.",
+        "afgemaakt": "Ik heb mijn verslag *afgemaakt*."
+      }
+    }
   },
   {
-    "sentence": "De monteur heeft de verstopte pijp ___.",
+    "sentence": "De monteur heeft de twee onderdelen van elkaar ___ zonder ze te beschadigen.",
     "options": [
       "losgemaakt",
-      "vrijgemaakt",
+      "aangemaakt",
       "goedgemaakt",
       "kapotgemaakt"
     ],
     "correct": 0,
-    "explanation": "'Losmaken' = iets dat vastzit los weten te maken. De monteur heeft de pijp losgemaakt.",
+    "explanation": "Iets losmaken betekent dat je het van iets anders scheidt.",
     "wrongExplanations": {
-      "1": "'Vrijgemaakt' = beschikbaar gemaakt. Een pijp maak je los, je maakt hem niet vrij.",
-      "2": "'Goedgemaakt' = gecompenseerd. Een pijp maak je los, je maakt hem niet goed.",
-      "3": "'Kapotgemaakt' = gebroken. De monteur heeft de pijp losgemaakt, niet kapotgemaakt."
+      "1": "Iets losmaken betekent dat je het van iets anders scheidt. Vergelijk dat met deze zin: Ik heb een nieuw account aangemaakt.",
+      "2": "Iets losmaken betekent dat je het van iets anders scheidt. Vergelijk dat met deze zin: Hij heeft zijn fout goedgemaakt.",
+      "3": "Iets losmaken betekent dat je het van iets anders scheidt. Vergelijk dat met deze zin: De storm heeft het hek kapotgemaakt."
     },
-    "hint": "De monteur heeft de verstopte pijp los weten te maken.",
+    "hint": "De onderdelen zaten eerst aan elkaar vast.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De monteur heeft de verstopte pijp ___."
+    ],
+    "lesson": {
+      "prefix": "los",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "van elkaar",
+          "at": 36
+        }
+      ],
+      "examples": {
+        "aangemaakt": "Ik heb een nieuw account *aangemaakt*.",
+        "goedgemaakt": "Hij heeft zijn fout *goedgemaakt*.",
+        "kapotgemaakt": "De storm heeft het hek *kapotgemaakt*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft de hele middag ___ om hem te helpen verhuizen.",
@@ -928,16 +1135,25 @@
       "klaargemaakt"
     ],
     "correct": 0,
-    "explanation": "'Vrijmaken' = tijd beschikbaar stellen. Ze heeft haar middag vrijgehouden om hem te helpen.",
+    "explanation": "Tijd vrijmaken betekent dat je ruimte in je agenda maakt.",
     "wrongExplanations": {
-      "1": "'Losgemaakt' = losgmaakt. Ze heeft tijd vrijgemaakt, niet losgemaakt.",
-      "2": "'Goedgemaakt' = gecompenseerd. Ze heeft tijd vrijgemaakt, niet goedgemaakt.",
-      "3": "'Klaargemaakt' = voorbereid. Ze heeft tijd vrijgemaakt, niet klaargemaakt."
+      "1": "Tijd vrijmaken betekent dat je ruimte in je agenda maakt. Vergelijk dat met deze zin: Ik heb het touw losgemaakt.",
+      "2": "Tijd vrijmaken betekent dat je ruimte in je agenda maakt. Vergelijk dat met deze zin: Hij heeft zijn fout goedgemaakt.",
+      "3": "Tijd vrijmaken betekent dat je ruimte in je agenda maakt. Vergelijk dat met deze zin: We hebben het avondeten klaargemaakt."
     },
-    "hint": "Ze heeft haar middag beschikbaar gesteld om hem te helpen verhuizen.",
+    "hint": "Ze zorgde dat ze de hele middag tijd had.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "vrij",
+      "pattern": "participle",
+      "examples": {
+        "losgemaakt": "Ik heb het touw *losgemaakt*.",
+        "goedgemaakt": "Hij heeft zijn fout *goedgemaakt*.",
+        "klaargemaakt": "We hebben het avondeten *klaargemaakt*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft tijdens de conferentie ___ met veel interessante mensen.",
@@ -948,19 +1164,34 @@
       "uitgemaakt"
     ],
     "correct": 0,
-    "explanation": "'Kennismaken' = voor het eerst iemand ontmoeten. Ze heeft tijdens de conferentie veel mensen leren kennen.",
+    "explanation": "Kennismaken met iemand betekent dat je elkaar voor het eerst ontmoet.",
     "wrongExplanations": {
-      "1": "'Goedgemaakt' = gecompenseerd. Ze heeft kennisgemaakt, niet goedgemaakt.",
-      "2": "'Meegemaakt' = beleefd. Ze heeft kennisgemaakt (mensen ontmoet), niet meegemaakt.",
-      "3": "'Uitgemaakt' = beëindigd of van belang. Ze heeft kennisgemaakt, niet uitgemaakt."
+      "1": "Kennismaken met iemand betekent dat je elkaar voor het eerst ontmoet. Vergelijk dat met deze zin: Hij heeft zijn fout goedgemaakt.",
+      "2": "Kennismaken met iemand betekent dat je elkaar voor het eerst ontmoet. Vergelijk dat met deze zin: Ik heb de opening zelf meegemaakt.",
+      "3": "Kennismaken met iemand betekent dat je elkaar voor het eerst ontmoet. Vergelijk dat met deze zin: Ze heeft het met haar vriend uitgemaakt."
     },
-    "hint": "Ze heeft tijdens de conferentie veel mensen leren kennen.",
+    "hint": "Ze ontmoette deze mensen voor het eerst.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "kennis",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "met",
+          "at": 36
+        }
+      ],
+      "examples": {
+        "goedgemaakt": "Hij heeft zijn fout *goedgemaakt*.",
+        "meegemaakt": "Ik heb de opening zelf *meegemaakt*.",
+        "uitgemaakt": "Ze heeft het met haar vriend *uitgemaakt*."
+      }
+    }
   },
   {
-    "sentence": "De kinderen hebben de nieuwe tablet al ___ op de eerste dag.",
+    "sentence": "De kinderen hebben de tablet al op de eerste dag ___. Het scherm is gebroken en hij werkt niet meer.",
     "options": [
       "kapotgemaakt",
       "losgemaakt",
@@ -968,36 +1199,60 @@
       "goedgemaakt"
     ],
     "correct": 0,
-    "explanation": "'Kapotmaken' = iets breken of beschadigen. De kinderen hebben de tablet al gebroken op de eerste dag.",
+    "explanation": "Iets kapotmaken betekent dat je het beschadigt zodat het niet meer werkt.",
     "wrongExplanations": {
-      "1": "'Losgemaakt' = losgemaakt. De kinderen hebben de tablet kapotgemaakt, niet losgemaakt.",
-      "2": "'Vrijgemaakt' = beschikbaar gemaakt. De tablet is kapotgemaakt, niet vrijgemaakt.",
-      "3": "'Goedgemaakt' = gecompenseerd. De tablet is kapotgemaakt, niet goedgemaakt."
+      "1": "Iets kapotmaken betekent dat je het beschadigt zodat het niet meer werkt. Vergelijk dat met deze zin: Ik heb het touw losgemaakt.",
+      "2": "Iets kapotmaken betekent dat je het beschadigt zodat het niet meer werkt. Vergelijk dat met deze zin: Ik heb een uur vrijgemaakt voor ons gesprek.",
+      "3": "Iets kapotmaken betekent dat je het beschadigt zodat het niet meer werkt. Vergelijk dat met deze zin: Hij heeft zijn fout goedgemaakt."
     },
-    "hint": "De kinderen hebben de nieuwe tablet al op de eerste dag gebroken.",
+    "hint": "De tablet is beschadigd.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De kinderen hebben de nieuwe tablet al ___ op de eerste dag."
+    ],
+    "lesson": {
+      "prefix": "kapot",
+      "pattern": "participle",
+      "examples": {
+        "losgemaakt": "Ik heb het touw *losgemaakt*.",
+        "vrijgemaakt": "Ik heb een uur *vrijgemaakt* voor ons gesprek.",
+        "goedgemaakt": "Hij heeft zijn fout *goedgemaakt*."
+      }
+    }
   },
   {
-    "sentence": "Ze heeft haar oude kamer zelf ___ voor haar baby.",
+    "sentence": "Ze heeft de logeerkamer ___ voor de baby. Het bedje staat er en alles ligt klaar voor de eerste nacht.",
     "options": [
       "klaargemaakt",
-      "afgemaakt",
+      "meegemaakt",
       "opgemaakt",
       "goedgemaakt"
     ],
     "correct": 0,
-    "explanation": "'Klaarmaken' = voorbereiden, in gereedheid brengen. Ze heeft de kamer ingericht en voorbereid voor de baby.",
+    "explanation": "Een kamer klaarmaken betekent dat je die voorbereidt op het gebruik.",
     "wrongExplanations": {
-      "1": "'Afgemaakt' = voltooid. Een kamer maak je klaar (richt je in), je maakt hem niet af.",
-      "2": "'Opgemaakt' = opgemaakt (document, make-up). Een kamer maak je klaar, je maakt hem niet op.",
-      "3": "'Goedgemaakt' = gecompenseerd. Een kamer maak je klaar, je maakt hem niet goed."
+      "1": "Een kamer klaarmaken betekent dat je die voorbereidt op het gebruik. Vergelijk dat met deze zin: Ik heb de opening zelf meegemaakt.",
+      "2": "Een kamer klaarmaken betekent dat je die voorbereidt op het gebruik. Vergelijk dat met deze zin: De notaris heeft het testament opgemaakt.",
+      "3": "Een kamer klaarmaken betekent dat je die voorbereidt op het gebruik. Vergelijk dat met deze zin: Hij heeft zijn fout goedgemaakt."
     },
-    "hint": "Ze heeft de kamer ingericht en voorbereid voor de baby.",
+    "hint": "De kamer is nu gereed voor gebruik.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft haar oude kamer zelf ___ voor haar baby."
+    ],
+    "lesson": {
+      "prefix": "klaar",
+      "pattern": "participle",
+      "examples": {
+        "meegemaakt": "Ik heb de opening zelf *meegemaakt*.",
+        "opgemaakt": "De notaris heeft het testament *opgemaakt*.",
+        "goedgemaakt": "Hij heeft zijn fout *goedgemaakt*."
+      }
+    }
   },
   {
     "sentence": "Hij vroeg hoe ze met zo weinig geld toch hun vakantie ___.",

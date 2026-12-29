@@ -499,7 +499,7 @@
     }
   },
   {
-    "sentence": "Het ongeluk is op de snelweg bij Nieuwegein ______.",
+    "sentence": "Dit soort ongelukken is op dit kruispunt al vaker ___.",
     "options": [
       "voorgekomen",
       "uitgekomen",
@@ -507,36 +507,64 @@
       "meegekomen"
     ],
     "correct": 0,
-    "explanation": "'Voorkomen' = gebeuren, plaatsvinden. Gebruik: ongelukken komen voor, problemen komen voor, fouten komen voor.",
+    "explanation": "Vóórkomen betekent hier gebeuren. Voorkómen betekent zorgen dat iets niet gebeurt.",
     "wrongExplanations": {
-      "1": "'Uitkomen' = openbaar worden of kloppen; een ongeluk wordt niet 'onthuld' — het gebeurt.",
-      "2": "'Bijkomen' = herstellen; een ongeluk herstelt niet — het vindt plaats.",
-      "3": "'Meekomen' = samen bewegen; een ongeluk reist niet mee — het gebeurt op een locatie."
+      "1": "Vóórkomen betekent hier gebeuren. Voorkómen betekent zorgen dat iets niet gebeurt. Vergelijk dat met deze zin: Het geheim is na jaren uitgekomen.",
+      "2": "Vóórkomen betekent hier gebeuren. Voorkómen betekent zorgen dat iets niet gebeurt. Vergelijk dat met deze zin: Ik ben inmiddels van de schrik bijgekomen.",
+      "3": "Vóórkomen betekent hier gebeuren. Voorkómen betekent zorgen dat iets niet gebeurt. Vergelijk dat met deze zin: Mijn broer is met me meegekomen."
     },
-    "hint": "Het ongeluk heeft plaatsgevonden. Welk werkwoord gebruik je als iets ergens gebeurt?",
+    "hint": "Het gaat om iets dat herhaaldelijk gebeurt.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het ongeluk is op de snelweg bij Nieuwegein ______."
+    ],
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "participle",
+      "examples": {
+        "uitgekomen": "Het geheim is na jaren *uitgekomen*.",
+        "bijgekomen": "Ik ben inmiddels van de schrik *bijgekomen*.",
+        "meegekomen": "Mijn broer is met me *meegekomen*."
+      }
+    }
   },
   {
     "sentence": "Dat woord komt me heel bekend ______.",
     "options": [
-      "over",
+      "mee",
       "bij",
       "voor",
       "aan"
     ],
     "correct": 2,
-    "explanation": "'Voorkomen' = de indruk geven voor jezelf, lijken. 'Dat komt me bekend voor' = ik herken dat. Gebruik: bekend voorkomen, vreemd voorkomen.",
+    "explanation": "Iets komt je bekend voor als je denkt dat je het eerder hebt gezien.",
     "wrongExplanations": {
-      "0": "'Overkomen' = een indruk maken op anderen; hier gaat het om jóúw eigen herkenning, niet wat anderen van jou vinden.",
-      "1": "'Bijkomen' = herstellen; je herstelt niet van een bekend woord.",
-      "3": "'Aankomen' = arriveren of zwaarder worden; past niet bij herkenning."
+      "0": "Iets komt je bekend voor als je denkt dat je het eerder hebt gezien. Vergelijk dat met deze zin: Mijn zus komt gezellig mee.",
+      "1": "Iets komt je bekend voor als je denkt dat je het eerder hebt gezien. Vergelijk dat met deze zin: Er komt vanavond nog een gast bij.",
+      "3": "Iets komt je bekend voor als je denkt dat je het eerder hebt gezien. Vergelijk dat met deze zin: De trein komt om acht uur aan."
     },
-    "hint": "Je herkent iets. Welk prefix past bij 'voor jou lijken'?",
+    "hint": "Je herkent het woord, maar weet niet meer waarvan.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "komt",
+      "prefix": "voor",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "bekend",
+          "at": 23
+        }
+      ],
+      "examples": {
+        "mee": "Mijn zus komt gezellig *mee*.",
+        "bij": "Er komt vanavond nog een gast *bij*.",
+        "aan": "De trein komt om acht uur *aan*."
+      }
+    }
   },
   {
     "sentence": "Het ongeluk had ______ kunnen worden als we beter hadden opgelet.",
@@ -579,7 +607,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Hij komt altijd heel aardig ______ bij nieuwe klanten.",
+    "sentence": "Hij komt bij nieuwe klanten heel aardig ___, ook als hij eigenlijk een slechte dag heeft.",
     "options": [
       "voor",
       "aan",
@@ -587,16 +615,35 @@
       "over"
     ],
     "correct": 3,
-    "explanation": "'Overkomen' = de indruk wekken op anderen. Anderen zien hem als aardig. Verschil: 'overkomen' = indruk op anderen; 'voorkomen' = jouw eigen gevoel.",
+    "explanation": "Overkomen gaat hier over de indruk die iemand maakt.",
     "wrongExplanations": {
-      "0": "'Voorkomen' = voor jezelf lijken; hier gaat het om de indruk op klanten, niet jouw eigen gevoel.",
-      "1": "'Aankomen' = arriveren of zwaarder worden; past niet bij een indruk maken.",
-      "2": "'Bijkomen' = herstellen; je herstelt niet van aardig zijn."
+      "0": "Overkomen gaat hier over de indruk die iemand maakt. Vergelijk dat met deze zin: Dat bedrag komt mij erg hoog voor.",
+      "1": "Overkomen gaat hier over de indruk die iemand maakt. Vergelijk dat met deze zin: De trein komt om acht uur aan.",
+      "2": "Overkomen gaat hier over de indruk die iemand maakt. Vergelijk dat met deze zin: Er komt nog een stoel bij."
     },
-    "hint": "Anderen zien hem als aardig. Welk prefix past bij een indruk die op anderen overkomt?",
+    "hint": "Welke indruk maakt hij op zijn klanten?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij komt altijd heel aardig ______ bij nieuwe klanten."
+    ],
+    "lesson": {
+      "fixed": "komt",
+      "prefix": "over",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "bij",
+          "at": 9
+        }
+      ],
+      "examples": {
+        "voor": "Dat bedrag komt mij erg hoog *voor*.",
+        "aan": "De trein komt om acht uur *aan*.",
+        "bij": "Er komt nog een stoel *bij*."
+      }
+    }
   },
   {
     "sentence": "Zijn presentatie is verkeerd ___ bij de directie. Hij wilde grappig zijn, maar de directeur vond hem onbeleefd.",
@@ -637,24 +684,43 @@
     }
   },
   {
-    "sentence": "Hoe komt jouw boodschap ______ bij de klanten?",
+    "sentence": "Je bedoelde het als grap. Hoe komt je boodschap ___ op de lezers?",
     "options": [
-      "aan",
+      "mee",
       "voor",
       "bij",
       "over"
     ],
     "correct": 3,
-    "explanation": "'Overkomen' = de indruk maken op anderen, begrepen worden. Gebruik: 'je boodschap overkomen' = hoe anderen jouw communicatie ervaren.",
+    "explanation": "Je vraagt hoe de lezers je boodschap opvatten. Je zegt ‘overkomen op iemand’.",
     "wrongExplanations": {
-      "0": "'Aankomen' = arriveren of zwaarder worden; 'overkomen' is het specifieke werkwoord voor de indruk die jouw communicatie maakt op anderen.",
-      "1": "'Voorkomen' = voor jezelf lijken; hier gaat het om de indruk op anderen, niet op jouzelf.",
-      "2": "'Bijkomen' = herstellen; klanten herstellen niet van een boodschap."
+      "0": "Je vraagt hoe de lezers je boodschap opvatten. Je zegt ‘overkomen op iemand’. Vergelijk dat met deze zin: Mijn zus komt gezellig mee.",
+      "1": "Je vraagt hoe de lezers je boodschap opvatten. Je zegt ‘overkomen op iemand’. Vergelijk dat met deze zin: Deze uitdrukking komt vooral in België voor.",
+      "2": "Je vraagt hoe de lezers je boodschap opvatten. Je zegt ‘overkomen op iemand’. Vergelijk dat met deze zin: Er komt nog een stoel bij."
     },
-    "hint": "Je vraagt welke indruk jouw communicatie maakt op klanten. Welk prefix past bij 'de indruk die iemand krijgt'?",
+    "hint": "Je wilt weten welke indruk je woorden maken.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hoe komt jouw boodschap ______ bij de klanten?"
+    ],
+    "lesson": {
+      "fixed": "komt",
+      "prefix": "over",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "op",
+          "at": 52
+        }
+      ],
+      "examples": {
+        "mee": "Mijn zus komt gezellig *mee*.",
+        "voor": "Deze uitdrukking komt vooral in België *voor*.",
+        "bij": "Er komt nog een stoel *bij*."
+      }
+    }
   },
   {
     "sentence": "Zoiets kan iedereen ______.",
@@ -903,24 +969,43 @@
     }
   },
   {
-    "sentence": "Ik kom volgende week even ______ om de documenten te tekenen.",
+    "sentence": "Ik kom volgende week even bij je ___ om de documenten te tekenen. Daarna ga ik meteen weer naar huis.",
     "options": [
-      "aan",
+      "op",
       "langs",
       "bij",
       "voor"
     ],
     "correct": 1,
-    "explanation": "'Langskomen' = even op bezoek komen voor een bepaald doel. Gebruik: langskomen voor een handtekening, langskomen om iets af te geven.",
+    "explanation": "Langskomen betekent iemand kort bezoeken.",
     "wrongExplanations": {
-      "0": "'Aankomen' = arriveren op een bestemming; je komt even langs — niet als officieel bezoek met een aankomstpunt.",
-      "2": "'Bijkomen' = herstellen; je herstelt niet van documenten.",
-      "3": "'Voorkomen' = plaatsvinden of voor jezelf lijken; past niet bij een kort bezoek."
+      "0": "Langskomen betekent iemand kort bezoeken. Vergelijk dat met deze zin: De zon komt vroeg op.",
+      "2": "Langskomen betekent iemand kort bezoeken. Vergelijk dat met deze zin: Er komt nog een stoel bij.",
+      "3": "Langskomen betekent iemand kort bezoeken. Vergelijk dat met deze zin: Deze fout komt vaak voor."
     },
-    "hint": "Je gaat even naar kantoor voor de handtekening. Welk prefix past bij 'even op bezoek komen'?",
+    "hint": "Ik breng je een kort bezoek.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik kom volgende week even ______ om de documenten te tekenen."
+    ],
+    "lesson": {
+      "fixed": "kom",
+      "prefix": "langs",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "bij je",
+          "at": 26
+        }
+      ],
+      "examples": {
+        "op": "De zon komt vroeg *op*.",
+        "bij": "Er komt nog een stoel *bij*.",
+        "voor": "Deze fout komt vaak *voor*."
+      }
+    }
   },
   {
     "sentence": "Ik ben Lisa gisteren toevallig in de stad ______.",
@@ -960,16 +1045,26 @@
       "voor"
     ],
     "correct": 2,
-    "explanation": "'Tegenkomen' = stuiten op, ontdekken in de praktijk. Gebruik: problemen tegenkomen, obstakels tegenkomen in het werk.",
+    "explanation": "Problemen tegenkomen betekent dat je er tijdens je werk mee te maken krijgt.",
     "wrongExplanations": {
-      "0": "'Bijkomen' = herstellen of erbij komen; je herstelt niet van problemen.",
-      "1": "'Aankomen' = arriveren; je arriveert niet bij problemen.",
-      "3": "'Voorkomen' = plaatsvinden; 'welke problemen komen voor' gaat over het bestaan ervan — 'tegenkomen' gaat over jouw eigen ervaring ermee."
+      "0": "Problemen tegenkomen betekent dat je er tijdens je werk mee te maken krijgt. Vergelijk dat met deze zin: Er komt nog een stoel bij.",
+      "1": "Problemen tegenkomen betekent dat je er tijdens je werk mee te maken krijgt. Vergelijk dat met deze zin: Hoe laat kom je op kantoor aan?",
+      "3": "Problemen tegenkomen betekent dat je er tijdens je werk mee te maken krijgt. Vergelijk dat met deze zin: Deze fout komt vaak voor."
     },
-    "hint": "Je vraagt welke problemen iemand zelf tegenkomt in zijn werk. Welk prefix past bij 'stuiten op'?",
+    "hint": "Waar loop je in je werk tegenaan?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "kom",
+      "prefix": "tegen",
+      "pattern": "split",
+      "examples": {
+        "bij": "Er komt nog een stoel *bij*.",
+        "aan": "Hoe laat kom je op kantoor *aan*?",
+        "voor": "Deze fout komt vaak *voor*."
+      }
+    }
   },
   {
     "sentence": "Bij het vuurwerkongeval zijn twee mensen ___. Bij de herdenking werden de namen van de twee doden voorgelezen.",
@@ -1079,16 +1174,32 @@
       "mee"
     ],
     "correct": 2,
-    "explanation": "'Terugkomen op' = een onderwerp later opnieuw bespreken. Vaste uitdrukking in vergaderingen en zakelijke context.",
+    "explanation": "Op iets terugkomen betekent dat je er later weer over begint.",
     "wrongExplanations": {
-      "0": "'Afkomen' = naar beneden of ergens naartoe komen; je gaat niet naar beneden op een onderwerp.",
-      "1": "'Bijkomen' = herstellen; je herstelt niet van een vergaderonderwerp.",
-      "3": "'Meekomen' = samen gaan; je gaat niet mee met het onderwerp."
+      "0": "Op iets terugkomen betekent dat je er later weer over begint. Vergelijk dat met deze zin: De hond komt op het geluid af.",
+      "1": "Op iets terugkomen betekent dat je er later weer over begint. Vergelijk dat met deze zin: Er komt nog een stoel bij.",
+      "3": "Op iets terugkomen betekent dat je er later weer over begint. Vergelijk dat met deze zin: Mijn zus komt gezellig mee."
     },
-    "hint": "Je belooft later over dit onderwerp te praten. Welk prefix past bij 'opnieuw bespreken'?",
+    "hint": "We bespreken dit onderwerp later opnieuw.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "kom",
+      "prefix": "terug",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "op",
+          "at": 39
+        }
+      ],
+      "examples": {
+        "af": "De hond komt op het geluid *af*.",
+        "bij": "Er komt nog een stoel *bij*.",
+        "mee": "Mijn zus komt gezellig *mee*."
+      }
+    }
   },
   {
     "sentence": "Kan ik daar in onze volgende meeting later op ______?",
@@ -1196,40 +1307,71 @@
     "options": [
       "bij",
       "aan",
-      "over",
+      "mee",
       "voor"
     ],
     "correct": 3,
-    "explanation": "'Voorkomen' = lijken, de indruk geven voor jezelf. 'Dat komt me vreemd voor' = ik vind dat vreemd. Vergelijk: 'overkomen' = indruk op anderen; 'voorkomen' = jouw eigen gevoel.",
+    "explanation": "‘Het komt me vreemd voor’ betekent dat ik het vreemd vind.",
     "wrongExplanations": {
-      "0": "'Bijkomen' = herstellen; je herstelt niet van iets vreemds.",
-      "1": "'Aankomen' = arriveren of zwaarder worden; past niet bij een oordeel of gevoel.",
-      "2": "'Overkomen' = een indruk maken op anderen; hier gaat het om jóúw eigen ervaring, niet wat anderen van jou vinden."
+      "0": "‘Het komt me vreemd voor’ betekent dat ik het vreemd vind. Vergelijk dat met deze zin: Er komt vanavond nog een gast bij.",
+      "1": "‘Het komt me vreemd voor’ betekent dat ik het vreemd vind. Vergelijk dat met deze zin: De trein komt om acht uur aan.",
+      "2": "‘Het komt me vreemd voor’ betekent dat ik het vreemd vind. Vergelijk dat met deze zin: Mijn zus komt gezellig mee."
     },
-    "hint": "JIJ vindt iets vreemd — het gaat om jouw eigen indruk. Welk prefix past bij 'voor jou lijken'?",
+    "hint": "Het voorstel lijkt me eigenaardig.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "komt",
+      "prefix": "voor",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "vreemd",
+          "at": 21
+        }
+      ],
+      "examples": {
+        "bij": "Er komt vanavond nog een gast *bij*.",
+        "aan": "De trein komt om acht uur *aan*.",
+        "mee": "Mijn zus komt gezellig *mee*."
+      }
+    }
   },
   {
     "sentence": "Hij vindt het moeilijk om ______ van zijn oude gewoonten.",
     "options": [
-      "bij te komen",
+      "terug te komen",
       "los te komen",
       "mee te komen",
       "voor te komen"
     ],
     "correct": 1,
-    "explanation": "'Loskomen van' = je vrijmaken van iets dat je vasthoudt. Figuurlijk gebruik voor gewoonten, herinneringen of mensen.",
+    "explanation": "Loskomen van een gewoonte betekent dat die je gedrag niet langer bepaalt.",
     "wrongExplanations": {
-      "0": "'Bijkomen' = herstellen; je herstelt niet van gewoonten — je laat ze los.",
-      "2": "'Meekomen' = samen gaan; je gaat nergens naartoe.",
-      "3": "'Voorkomen' = verhinderen; je voorkomt de gewoonten niet — je wil er los van komen."
+      "0": "Loskomen van een gewoonte betekent dat die je gedrag niet langer bepaalt. Vergelijk dat met deze zin: Hij belooft op zijn besluit terug te komen.",
+      "2": "Loskomen van een gewoonte betekent dat die je gedrag niet langer bepaalt. Vergelijk dat met deze zin: Ze vroeg me om met haar mee te komen.",
+      "3": "Loskomen van een gewoonte betekent dat die je gedrag niet langer bepaalt. Vergelijk dat met deze zin: Deze fout lijkt vaak voor te komen."
     },
-    "hint": "Hij wil zich bevrijden van iets dat hem vasthoudt. Welk prefix past bij 'vrij worden van'?",
+    "hint": "Hij wil zijn oude gewoonten doorbreken.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "los",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "van",
+          "at": 33
+        }
+      ],
+      "examples": {
+        "terug te komen": "Hij belooft op zijn besluit *terug te komen*.",
+        "mee te komen": "Ze vroeg me om met haar *mee te komen*.",
+        "voor te komen": "Deze fout lijkt vaak *voor te komen*."
+      }
+    }
   },
   {
     "sentence": "Na jaren therapie begon ze eindelijk ______ van haar verleden.",
@@ -1237,19 +1379,34 @@
       "los te komen",
       "mee te komen",
       "voor te komen",
-      "bij te komen"
+      "terug te komen"
     ],
     "correct": 0,
-    "explanation": "'Loskomen van' = je bevrijden van iets dat je heeft vastgehouden — emotioneel of psychologisch. Verschil met 'bijkomen': dat is kort herstel; 'loskomen' is een langdurig bevrijdingsproces.",
+    "explanation": "Loskomen van je verleden betekent dat het minder invloed op je krijgt.",
     "wrongExplanations": {
-      "1": "'Meekomen' = samen gaan; ze gaat nergens naartoe.",
-      "2": "'Voorkomen' = verhinderen; ze voorkomt haar verleden niet — ze laat het los.",
-      "3": "'Bijkomen' = herstellen na een schrik of klap; 'loskomen' is een langdurig proces van bevrijding — dat is iets anders."
+      "1": "Loskomen van je verleden betekent dat het minder invloed op je krijgt. Vergelijk dat met deze zin: Ze vroeg me om met haar mee te komen.",
+      "2": "Loskomen van je verleden betekent dat het minder invloed op je krijgt. Vergelijk dat met deze zin: Deze fout lijkt vaak voor te komen.",
+      "3": "Loskomen van je verleden betekent dat het minder invloed op je krijgt. Vergelijk dat met deze zin: Hij belooft op zijn besluit terug te komen."
     },
-    "hint": "Ze bevrijdt zich langzaam van haar verleden. Welk prefix past bij 'je bevrijden van iets dat je vasthoudt'?",
+    "hint": "Ze wilde niet langer door het verleden worden beheerst.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "los",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "van",
+          "at": 44
+        }
+      ],
+      "examples": {
+        "mee te komen": "Ze vroeg me om met haar *mee te komen*.",
+        "voor te komen": "Deze fout lijkt vaak *voor te komen*.",
+        "terug te komen": "Hij belooft op zijn besluit *terug te komen*."
+      }
+    }
   },
   {
     "sentence": "Kun je mij even bellen? Ik kan niet ______ via e-mail.",
@@ -1375,24 +1532,36 @@
     }
   },
   {
-    "sentence": "Er is helaas iets ______ — ik kan niet naar de presentatie.",
+    "sentence": "De vergadering duurde langer dan gepland. Daardoor ben ik te laat bij de presentatie ___.",
     "options": [
-      "meegekomen",
-      "tussengekomen",
+      "uitgekomen",
+      "aangekomen",
       "bijgekomen",
       "voorgekomen"
     ],
     "correct": 1,
-    "explanation": "'Er komt iets tussen' = er gebeurt iets onverwachts waardoor je plannen veranderen. Gebruik: er is iets tussengekomen, er kwam iets tussen.",
+    "explanation": "Aankomen betekent dat je je bestemming bereikt.",
     "wrongExplanations": {
-      "0": "'Meekomen' = samen gaan; iets gaat niet mee met je plannen.",
-      "2": "'Bijkomen' = herstellen of erbij komen; dit gaat niet over extra dingen — er verandert iets aan je plannen.",
-      "3": "'Voorkomen' = plaatsvinden of verhinderen; 'tussenkomen' is de standaarduitdrukking voor onverwachte planwijzigingen."
+      "0": "Aankomen betekent dat je je bestemming bereikt. Vergelijk dat met deze zin: Mijn voorspelling is precies uitgekomen.",
+      "2": "Aankomen betekent dat je je bestemming bereikt. Vergelijk dat met deze zin: Ik ben inmiddels van de schrik bijgekomen.",
+      "3": "Aankomen betekent dat je je bestemming bereikt. Vergelijk dat met deze zin: Die storing is al eerder voorgekomen."
     },
-    "hint": "Iets onverwachts verstoort je plannen. Welk prefix past bij 'ertussen komen'?",
+    "hint": "Ik bereikte de zaal pas na het begin.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Er is helaas iets ______ — ik kan niet naar de presentatie."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "uitgekomen": "Mijn voorspelling is precies *uitgekomen*.",
+        "bijgekomen": "Ik ben inmiddels van de schrik *bijgekomen*.",
+        "voorgekomen": "Die storing is al eerder *voorgekomen*."
+      }
+    }
   },
   {
     "sentence": "Niemand weet nog wie de cijfers heeft veranderd. Vroeg of laat komt de waarheid ___.",
@@ -1428,7 +1597,7 @@
     }
   },
   {
-    "sentence": "Dit soort softwarebugs komt vaker ______ bij oudere systemen.",
+    "sentence": "Dit soort softwarefouten komt vaker ___ bij oudere systemen.",
     "options": [
       "voor",
       "uit",
@@ -1436,16 +1605,29 @@
       "op"
     ],
     "correct": 0,
-    "explanation": "'Voorkomen' = gebeuren, plaatsvinden. 'Dit komt veel voor' = dit gebeurt regelmatig. Gebruik: fouten komen voor, problemen komen voor.",
+    "explanation": "Vóórkomen betekent hier gebeuren of ergens te vinden zijn.",
     "wrongExplanations": {
-      "1": "'Uitkomen' = openbaar worden; problemen worden niet onthuld — ze doen zich voor.",
-      "2": "'Aankomen' = arriveren; problemen arriveren niet bij software.",
-      "3": "'Opkomen' = verschijnen of een idee krijgen; problemen verschijnen niet als de zon."
+      "1": "Vóórkomen betekent hier gebeuren of ergens te vinden zijn. Vergelijk dat met deze zin: Mijn nieuwe boek komt morgen uit.",
+      "2": "Vóórkomen betekent hier gebeuren of ergens te vinden zijn. Vergelijk dat met deze zin: De trein komt om acht uur aan.",
+      "3": "Vóórkomen betekent hier gebeuren of ergens te vinden zijn. Vergelijk dat met deze zin: De zon komt vroeg op."
     },
-    "hint": "Dit type probleem gebeurt regelmatig. Welk prefix past bij 'plaatsvinden, zich voordoen'?",
+    "hint": "Het gaat om hoe vaak de fout optreedt.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Dit soort softwarebugs komt vaker ______ bij oudere systemen."
+    ],
+    "lesson": {
+      "fixed": "komt",
+      "prefix": "voor",
+      "pattern": "split",
+      "examples": {
+        "uit": "Mijn nieuwe boek komt morgen *uit*.",
+        "aan": "De trein komt om acht uur *aan*.",
+        "op": "De zon komt vroeg *op*."
+      }
+    }
   },
   {
     "sentence": "Kun je niet even aan de telefoon ______? Ik probeer je al een uur te bereiken.",
@@ -1572,7 +1754,7 @@
     }
   },
   {
-    "sentence": "Ze heeft gisteren een oud-klasgenoot ______ op straat.",
+    "sentence": "Ze is gisteren op straat toevallig een oud-klasgenoot ___.",
     "options": [
       "tegengekomen",
       "langsgekomen",
@@ -1580,36 +1762,61 @@
       "meegekomen"
     ],
     "correct": 0,
-    "explanation": "'Tegenkomen' = toevallig ontmoeten. Altijd onverwacht en ongepland. Gebruik: iemand tegenkomen in de supermarkt, een collega tegenkomen.",
+    "explanation": "Je bent iemand tegengekomen als je die persoon toevallig hebt ontmoet.",
     "wrongExplanations": {
-      "1": "'Langskomen' = op bezoek komen; het was toevallig — niet een gepland bezoek.",
-      "2": "'Voorkomen' = plaatsvinden of lijken; een toevallige ontmoeting 'vindt voor' niet — ze vindt toevallig plaats.",
-      "3": "'Meekomen' = samen gaan; de klasgenoot ging niet mee — ze ontmoetten elkaar toevallig."
+      "1": "Je bent iemand tegengekomen als je die persoon toevallig hebt ontmoet. Vergelijk dat met deze zin: Mijn buurman is even langsgekomen.",
+      "2": "Je bent iemand tegengekomen als je die persoon toevallig hebt ontmoet. Vergelijk dat met deze zin: Die storing is al eerder voorgekomen.",
+      "3": "Je bent iemand tegengekomen als je die persoon toevallig hebt ontmoet. Vergelijk dat met deze zin: Mijn broer is met me meegekomen."
     },
-    "hint": "De ontmoeting was niet gepland — het was toeval. Welk prefix past bij 'per ongeluk ontmoeten'?",
+    "hint": "De ontmoeting was niet afgesproken.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft gisteren een oud-klasgenoot ______ op straat."
+    ],
+    "lesson": {
+      "prefix": "tegen",
+      "pattern": "participle",
+      "examples": {
+        "langsgekomen": "Mijn buurman is even *langsgekomen*.",
+        "voorgekomen": "Die storing is al eerder *voorgekomen*.",
+        "meegekomen": "Mijn broer is met me *meegekomen*."
+      }
+    }
   },
   {
-    "sentence": "Na het reorganisatieplan komen er drie werkplekken ______.",
+    "sentence": "Drie collega’s verhuizen naar een andere verdieping. Daardoor komen hun huidige werkplekken ___.",
     "options": [
       "vrij",
       "aan",
-      "bij",
+      "langs",
       "terug"
     ],
     "correct": 0,
-    "explanation": "'Vrijkomen' = beschikbaar worden. Gebruik: een werkplek komt vrij, een huis komt vrij, een positie komt vrij.",
+    "explanation": "Een werkplek komt vrij als niemand die meer bezet.",
     "wrongExplanations": {
-      "1": "'Aankomen' = arriveren; werkplekken arriveren niet — ze worden beschikbaar.",
-      "2": "'Bijkomen' = herstellen of erbij komen; werkplekken herstellen niet — ze komen vrij.",
-      "3": "'Terugkomen' = teruggaan of opnieuw bespreken; de werkplekken komen niet terug — ze worden beschikbaar."
+      "1": "Een werkplek komt vrij als niemand die meer bezet. Vergelijk dat met deze zin: De trein komt om acht uur aan.",
+      "2": "Een werkplek komt vrij als niemand die meer bezet. Vergelijk dat met deze zin: Ik kom straks even langs.",
+      "3": "Een werkplek komt vrij als niemand die meer bezet. Vergelijk dat met deze zin: De vorige huurders komen morgen terug om hun spullen op te halen."
     },
-    "hint": "De werkplekken worden beschikbaar na de reorganisatie. Welk prefix past bij 'beschikbaar worden'?",
+    "hint": "Iemand anders kan de plekken nu gebruiken.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na het reorganisatieplan komen er drie werkplekken ______."
+    ],
+    "lesson": {
+      "fixed": "komen",
+      "prefix": "vrij",
+      "pattern": "split",
+      "examples": {
+        "aan": "De trein komt om acht uur *aan*.",
+        "langs": "Ik kom straks even *langs*.",
+        "terug": "De vorige huurders komen morgen *terug* om hun spullen op te halen."
+      }
+    }
   },
   {
     "sentence": "Ik weet niet hoe laat ik vanavond ______.",
@@ -1632,7 +1839,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Tijdens het gesprek met mijn moeder kwamen er allerlei herinneringen ______.",
+    "sentence": "Bij het zien van de foto kwamen er ineens allerlei vergeten herinneringen ___.",
     "options": [
       "langs",
       "boven",
@@ -1640,16 +1847,29 @@
       "terecht"
     ],
     "correct": 1,
-    "explanation": "'Bovenkomen' = naar boven komen, opduiken (emoties, herinneringen). Vergelijk met 'opkomen': 'opkomen' = een idee verschijnt; 'bovenkomen' = diepere emoties of herinneringen die naar het oppervlak komen.",
+    "explanation": "Herinneringen komen boven als je ineens weer aan vroeger denkt.",
     "wrongExplanations": {
-      "0": "'Langskomen' = op bezoek komen; herinneringen komen niet op bezoek.",
-      "2": "'Meekomen' = samen gaan; herinneringen gaan nergens mee naartoe.",
-      "3": "'Terechtkomen' = ergens belanden; herinneringen belanden niet — ze duiken op."
+      "0": "Herinneringen komen boven als je ineens weer aan vroeger denkt. Vergelijk dat met deze zin: Ik kom straks even langs.",
+      "2": "Herinneringen komen boven als je ineens weer aan vroeger denkt. Vergelijk dat met deze zin: Mijn zus komt gezellig mee.",
+      "3": "Herinneringen komen boven als je ineens weer aan vroeger denkt. Vergelijk dat met deze zin: Hoe kom ik bij het station terecht?"
     },
-    "hint": "Verborgen herinneringen komen naar het oppervlak. Welk prefix past bij 'omhoog naar het bewustzijn'?",
+    "hint": "Ze herinnerde zich dingen waar ze jaren niet aan had gedacht.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Tijdens het gesprek met mijn moeder kwamen er allerlei herinneringen ______."
+    ],
+    "lesson": {
+      "fixed": "kwamen",
+      "prefix": "boven",
+      "pattern": "split",
+      "examples": {
+        "langs": "Ik kom straks even *langs*.",
+        "mee": "Mijn zus komt gezellig *mee*.",
+        "terecht": "Hoe kom ik bij het station *terecht*?"
+      }
+    }
   },
   {
     "sentence": "De koerier bevestigde dat het pakket om tien uur bij de klant was ___. De klant had toen voor ontvangst getekend.",
@@ -1692,36 +1912,59 @@
       "aan"
     ],
     "correct": 2,
-    "explanation": "'Overkomen' = de indruk wekken op anderen. De vergadering ziet haar als professioneel. Vergelijk: 'overkomen' = indruk op anderen; 'voorkomen' = indruk voor jezelf.",
+    "explanation": "Professioneel overkomen betekent dat anderen je professioneel vinden.",
     "wrongExplanations": {
-      "0": "'Voorkomen' = voor jezelf lijken; hier gaat het om de indruk op collega's, niet haar eigen gevoel.",
-      "1": "'Meekomen' = samen gaan; ze gaat niet mee — ze maakt een indruk.",
-      "3": "'Aankomen' = arriveren; dit gaat niet over haar aankomst maar over haar uitstraling."
+      "0": "Professioneel overkomen betekent dat anderen je professioneel vinden. Vergelijk dat met deze zin: Dat bedrag komt mij erg hoog voor.",
+      "1": "Professioneel overkomen betekent dat anderen je professioneel vinden. Vergelijk dat met deze zin: Mijn zus komt gezellig mee.",
+      "3": "Professioneel overkomen betekent dat anderen je professioneel vinden. Vergelijk dat met deze zin: De trein komt om acht uur aan."
     },
-    "hint": "Collega's zien haar als professioneel. Welk prefix past bij de indruk die je op ANDEREN maakt?",
+    "hint": "Wat voor indruk maakt ze?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "komt",
+      "prefix": "over",
+      "pattern": "split",
+      "examples": {
+        "voor": "Dat bedrag komt mij erg hoog *voor*.",
+        "mee": "Mijn zus komt gezellig *mee*.",
+        "aan": "De trein komt om acht uur *aan*."
+      }
+    }
   },
   {
-    "sentence": "De directie en de OR komen morgen ______ om de arbeidsvoorwaarden te bespreken.",
+    "sentence": "De directie en de ondernemingsraad komen morgen op één plek ___ voor hun jaarlijkse overleg.",
     "options": [
       "tegen",
       "samen",
       "bij",
-      "langs"
+      "op"
     ],
     "correct": 1,
-    "explanation": "'Samenkomen' = bij elkaar komen voor een vergadering of bijeenkomst. Gebruik: de commissie komt samen, het bestuur komt samen.",
+    "explanation": "Samenkomen betekent bij elkaar komen voor een bijeenkomst.",
     "wrongExplanations": {
-      "0": "'Tegenkomen' = toevallig ontmoeten; dit is een geplande vergadering — geen toeval.",
-      "2": "'Bijkomen' = herstellen of erbij komen; ze herstellen niet — ze vergaderen.",
-      "3": "'Langskomen' = even op bezoek; dit is geen informeel bezoekje — het is een officiële bijeenkomst."
+      "0": "Samenkomen betekent bij elkaar komen voor een bijeenkomst. Vergelijk dat met deze zin: Ik kom onderweg vaak vrienden tegen.",
+      "2": "Samenkomen betekent bij elkaar komen voor een bijeenkomst. Vergelijk dat met deze zin: Er komt nog een stoel bij.",
+      "3": "Samenkomen betekent bij elkaar komen voor een bijeenkomst. Vergelijk dat met deze zin: De zon komt vroeg op."
     },
-    "hint": "Ze komen bij elkaar voor een vergadering. Welk prefix past bij 'bij elkaar komen'?",
+    "hint": "De twee groepen houden een gezamenlijke bijeenkomst.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De directie en de OR komen morgen ______ om de arbeidsvoorwaarden te bespreken."
+    ],
+    "lesson": {
+      "fixed": "komen",
+      "prefix": "samen",
+      "pattern": "split",
+      "examples": {
+        "tegen": "Ik kom onderweg vaak vrienden *tegen*.",
+        "bij": "Er komt nog een stoel *bij*.",
+        "op": "De zon komt vroeg *op*."
+      }
+    }
   },
   {
     "sentence": "De eerste selectieronde was zwaar. Slechts drie kandidaten zijn die ronde goed ___. Zij mogen verder naar de tweede ronde.",
@@ -1764,16 +2007,32 @@
       "voor"
     ],
     "correct": 1,
-    "explanation": "'Erop neerkomen dat' = samengevat betekenen. Gebruik: het komt erop neer dat we moeten bezuinigen, het komt erop neer dat je meer moet oefenen.",
+    "explanation": "‘Het komt erop neer dat’ leidt een korte samenvatting in.",
     "wrongExplanations": {
-      "0": "'Afkomen' = naar beneden komen of ergens naartoe komen; hier gaat het niet om een richting — het is een samenvatting.",
-      "2": "'Bijkomen' = herstellen of erbij komen; je vat hier iets samen — je herstelt niet.",
-      "3": "'Voorkomen' = plaatsvinden of verhinderen; je vat het probleem samen — het vindt niet 'plaats'."
+      "0": "‘Het komt erop neer dat’ leidt een korte samenvatting in. Vergelijk dat met deze zin: De hond komt op het geluid af.",
+      "2": "‘Het komt erop neer dat’ leidt een korte samenvatting in. Vergelijk dat met deze zin: Er komt nog een stoel bij.",
+      "3": "‘Het komt erop neer dat’ leidt een korte samenvatting in. Vergelijk dat met deze zin: Deze fout komt vaak voor."
     },
-    "hint": "Je vat de kern van het probleem samen. Welk prefix past bij 'waar het op neerkomt'?",
+    "hint": "Wat is de kern van het verhaal?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "komt",
+      "prefix": "neer",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "op",
+          "at": 22
+        }
+      ],
+      "examples": {
+        "af": "De hond komt op het geluid *af*.",
+        "bij": "Er komt nog een stoel *bij*.",
+        "voor": "Deze fout komt vaak *voor*."
+      }
+    }
   },
   {
     "sentence": "Ze is erin geslaagd om de moeilijke eindexamens ______ te komen.",
@@ -1818,22 +2077,32 @@
   {
     "sentence": "Dit komt mij heel oneerlijk ______.",
     "options": [
-      "over",
+      "mee",
       "voor",
       "bij",
       "aan"
     ],
     "correct": 1,
-    "explanation": "'Voorkomen' = de indruk geven voor JEZELF. 'Dat komt mij oneerlijk voor' = ik vind het oneerlijk. Verschil met 'overkomen': 'overkomen' is de indruk op ANDEREN.",
+    "explanation": "‘Dit komt mij oneerlijk voor’ betekent dat ik het oneerlijk vind.",
     "wrongExplanations": {
-      "0": "'Overkomen' = de indruk op anderen; hier gaat het om jóúw gevoel — niet wat anderen vinden.",
-      "2": "'Bijkomen' = herstellen; je herstelt niet van oneerlijkheid.",
-      "3": "'Aankomen' = arriveren; past niet bij een persoonlijk oordeel."
+      "0": "‘Dit komt mij oneerlijk voor’ betekent dat ik het oneerlijk vind. Vergelijk dat met deze zin: Mijn zus komt gezellig mee.",
+      "2": "‘Dit komt mij oneerlijk voor’ betekent dat ik het oneerlijk vind. Vergelijk dat met deze zin: Er komt vanavond nog een gast bij.",
+      "3": "‘Dit komt mij oneerlijk voor’ betekent dat ik het oneerlijk vind. Vergelijk dat met deze zin: De trein komt om acht uur aan."
     },
-    "hint": "JIJ vindt het oneerlijk — het gaat om jouw eigen indruk. Welk prefix past bij 'voor jou lijken'?",
+    "hint": "Het lijkt mij oneerlijk.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "komt",
+      "prefix": "voor",
+      "pattern": "split",
+      "examples": {
+        "mee": "Mijn zus komt gezellig *mee*.",
+        "bij": "Er komt vanavond nog een gast *bij*.",
+        "aan": "De trein komt om acht uur *aan*."
+      }
+    }
   },
   {
     "sentence": "De kat sprong door een open raam en is zo per ongeluk in de schuur van de buren ___.",
@@ -2009,19 +2278,35 @@
       "mee"
     ],
     "correct": 0,
-    "explanation": "Als er een idee bij je opkomt, bedenk je het plotseling. Je kunt ook zeggen dat je met een idee komt.",
+    "explanation": "Een idee komt bij je op als je er ineens aan denkt.",
     "wrongExplanations": {
-      "1": "Als je een idee overbrengt, leg je het aan iemand uit. Hier bedenk je het zelf.",
-      "2": "Iets komt bij je aan als het je raakt. Hier ontstaat een nieuwe gedachte.",
-      "3": "Meekomen betekent dat je samen met iemand ergens naartoe gaat. Het gaat hier om een gedachte."
+      "1": "Een idee komt bij je op als je er ineens aan denkt. Vergelijk dat met deze zin: Je uitleg komt heel duidelijk over.",
+      "2": "Een idee komt bij je op als je er ineens aan denkt. Vergelijk dat met deze zin: De trein komt om acht uur aan.",
+      "3": "Een idee komt bij je op als je er ineens aan denkt. Vergelijk dat met deze zin: Mijn zus komt gezellig mee."
     },
-    "hint": "Je had er niet bewust over nagedacht. De gedachte was er ineens.",
+    "hint": "Het idee ontstond plotseling.",
     "tense": "imperfectum",
     "wordOrder": "inversion",
     "register": "neutraal",
     "previousSentences": [
       "Mijn collega komt altijd met originele ideeën voor de campagne ______."
-    ]
+    ],
+    "lesson": {
+      "fixed": "kwam",
+      "prefix": "op",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "bij me",
+          "at": 49
+        }
+      ],
+      "examples": {
+        "over": "Je uitleg komt heel duidelijk *over*.",
+        "aan": "De trein komt om acht uur *aan*.",
+        "mee": "Mijn zus komt gezellig *mee*."
+      }
+    }
   },
   {
     "sentence": "De nieuwe medewerker ______ er volgende maand bij in ons team.",
@@ -2075,22 +2360,37 @@
   {
     "sentence": "Ze is erin geslaagd ______ van haar negatieve gedachten over het werk.",
     "options": [
-      "bij te komen",
+      "terug te komen",
       "door te komen",
       "los te komen",
       "voor te komen"
     ],
     "correct": 2,
-    "explanation": "'Loskomen van' = je bevrijden van iets dat je vasthoudt. Hier gaat het om negatieve gedachten die haar belemmeren.",
+    "explanation": "Loskomen van negatieve gedachten betekent dat ze minder invloed op je krijgen.",
     "wrongExplanations": {
-      "0": "'Bijkomen' = herstellen na een schrik; hier gaat het om een langdurig bevrijdingsproces, niet een korte herstelperiode.",
-      "1": "'Doorkomen' = overleven of de selectie halen; ze overleeft niet van gedachten — ze laat ze los.",
-      "3": "'Voorkomen' = verhinderen; ze voorkomt de gedachten niet — ze laat ze achter zich."
+      "0": "Loskomen van negatieve gedachten betekent dat ze minder invloed op je krijgen. Vergelijk dat met deze zin: Hij belooft op zijn besluit terug te komen.",
+      "1": "Loskomen van negatieve gedachten betekent dat ze minder invloed op je krijgen. Vergelijk dat met deze zin: We helpen elkaar om de winter door te komen.",
+      "3": "Loskomen van negatieve gedachten betekent dat ze minder invloed op je krijgen. Vergelijk dat met deze zin: Deze fout lijkt vaak voor te komen."
     },
-    "hint": "Ze bevrijdt zich van gedachten die haar vasthouden. Welk prefix past bij 'je losmaken van iets'?",
+    "hint": "De gedachten beheersen haar niet meer.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "los",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "van",
+          "at": 27
+        }
+      ],
+      "examples": {
+        "terug te komen": "Hij belooft op zijn besluit *terug te komen*.",
+        "door te komen": "We helpen elkaar om de winter *door te komen*.",
+        "voor te komen": "Deze fout lijkt vaak *voor te komen*."
+      }
+    }
   },
   {
     "sentence": "De trein naar Utrecht ______ om 8.47 uur op spoor 3 ______.",
@@ -2515,16 +2815,26 @@
       "langs"
     ],
     "correct": 2,
-    "explanation": "'Overeenkomen' = het eens worden, afspreken. 'Ze kwamen overeen dat...' = ze spraken af dat...",
+    "explanation": "Iets overeenkomen betekent dat je er samen een afspraak over maakt.",
     "wrongExplanations": {
-      "0": "'Voorkomen' = plaatsvinden of verhinderen; het gaat hier om een akkoord, niet een gebeurtenis.",
-      "1": "'Samenkomen' = bij elkaar komen; 'samenkomen dat...' is grammaticaal onjuist in deze context.",
-      "3": "'Langskomen' = op bezoek komen; de teams spreken iets af — ze komen niet op bezoek."
+      "0": "Iets overeenkomen betekent dat je er samen een afspraak over maakt. Vergelijk dat met deze zin: Deze fout komt vaak voor.",
+      "1": "Iets overeenkomen betekent dat je er samen een afspraak over maakt. Vergelijk dat met deze zin: Het bestuur komt elke maand samen.",
+      "3": "Iets overeenkomen betekent dat je er samen een afspraak over maakt. Vergelijk dat met deze zin: Ik kom straks even langs."
     },
-    "hint": "De teams zijn het met elkaar eens geworden. Welk prefix past bij 'het eens worden'?",
+    "hint": "Beide teams waren het eens over de nieuwe aanpak.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "kwamen",
+      "prefix": "overeen",
+      "pattern": "split",
+      "examples": {
+        "voor": "Deze fout komt vaak *voor*.",
+        "samen": "Het bestuur komt elke maand *samen*.",
+        "langs": "Ik kom straks even *langs*."
+      }
+    }
   },
   {
     "sentence": "Hij probeerde de fout te verbergen, maar zijn collega's ______ er uiteindelijk toch ______.",
@@ -3040,24 +3350,36 @@
     }
   },
   {
-    "sentence": "Gelukkig is er een bemiddelaar ___ voordat de situatie verder escaleerde.",
+    "sentence": "De twee partijen hebben ruzie over het loon. Na lang overleg zijn ze een bedrag van € 20 per uur ___.",
     "options": [
-      "tussengekomen",
+      "overeengekomen",
       "bijgekomen",
       "nagekomen",
       "overgekomen"
     ],
     "correct": 0,
-    "explanation": "'Tussenkomen' = ingrijpen in een conflict of situatie. De bemiddelaar heeft ingegrepen.",
+    "explanation": "Een bedrag overeenkomen betekent dat je samen afspreekt hoeveel er betaald wordt.",
     "wrongExplanations": {
-      "1": "'Bijkomen' = herstellen. Een bemiddelaar komt tussen, niet bij.",
-      "2": "'Nakomen' = een afspraak vervullen. Een bemiddelaar komt tussen, niet na.",
-      "3": "'Overkomen' = van de ene kant naar de andere. Een bemiddelaar komt tussen, niet over."
+      "1": "Een bedrag overeenkomen betekent dat je samen afspreekt hoeveel er betaald wordt. Vergelijk dat met deze zin: Ik ben inmiddels van de schrik bijgekomen.",
+      "2": "Een bedrag overeenkomen betekent dat je samen afspreekt hoeveel er betaald wordt. Vergelijk dat met deze zin: Hij is zijn belofte nagekomen.",
+      "3": "Een bedrag overeenkomen betekent dat je samen afspreekt hoeveel er betaald wordt. Vergelijk dat met deze zin: Mijn grap is verkeerd overgekomen."
     },
-    "hint": "De bemiddelaar greep in voordat het erger werd.",
+    "hint": "Beide partijen gingen akkoord met hetzelfde bedrag.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Gelukkig is er een bemiddelaar ___ voordat de situatie verder escaleerde."
+    ],
+    "lesson": {
+      "prefix": "overeen",
+      "pattern": "participle",
+      "examples": {
+        "bijgekomen": "Ik ben inmiddels van de schrik *bijgekomen*.",
+        "nagekomen": "Hij is zijn belofte *nagekomen*.",
+        "overgekomen": "Mijn grap is verkeerd *overgekomen*."
+      }
+    }
   },
   {
     "sentence": "Bij de brand zijn drie bewoners ___. De burgemeester heeft hun families gecondoleerd.",

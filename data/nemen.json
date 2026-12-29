@@ -387,19 +387,35 @@
       "af"
     ],
     "correct": 2,
-    "explanation": "'Een standpunt innemen' = een positie kiezen in een discussie of debat. Dit is een vaste combinatie met 'innemen'.",
+    "explanation": "Een standpunt innemen betekent dat je een positie kiest in een discussie.",
     "wrongExplanations": {
-      "0": "Je kunt een standpunt opnemen in een verslag. Hier kiest de minister zelf een positie.",
-      "1": "Je kunt een uitspraak terugnemen als je er spijt van hebt. Hier maakt de minister zijn mening bekend.",
-      "3": "'Afnemen' = verminderen — een standpunt neemt niet af; je zegt bijv. 'de pijn neemt af'."
+      "0": "Een standpunt innemen betekent dat je een positie kiest in een discussie. Vergelijk dat met deze zin: Ik neem het gesprek op met mijn telefoon.",
+      "1": "Een standpunt innemen betekent dat je een positie kiest in een discussie. Vergelijk dat met deze zin: Ik neem mijn woorden terug.",
+      "3": "Een standpunt innemen betekent dat je een positie kiest in een discussie. Vergelijk dat met deze zin: De wind neemt langzaam af."
     },
-    "hint": "De minister kiest een positie in het debat. Welk prefix hoort bij de vaste uitdrukking 'een standpunt ... nemen'?",
+    "hint": "Hij zei duidelijk wat hij van de plannen vond.",
     "tense": "imperfectum",
     "wordOrder": "standard",
     "register": "neutraal",
     "previousSentences": [
       "De minister nam tijdens het debat een duidelijk ______ over de belastingplannen."
-    ]
+    ],
+    "lesson": {
+      "fixed": "nam",
+      "prefix": "in",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "standpunt",
+          "at": 48
+        }
+      ],
+      "examples": {
+        "op": "Ik neem het gesprek *op* met mijn telefoon.",
+        "terug": "Ik neem mijn woorden *terug*.",
+        "af": "De wind neemt langzaam *af*."
+      }
+    }
   },
   {
     "sentence": "De politie heeft de getuige zijn verklaring laten geven, en alles is zorgvuldig ______ in het systeem.",
@@ -1413,24 +1429,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De wetenschapper heeft tijdens het experiment een onverwacht verschijnsel nauwkeurig ______.",
+    "sentence": "Door de telescoop heeft de onderzoeker een zwak lichtpuntje ___ dat met het blote oog onzichtbaar was.",
     "options": [
       "afgenomen",
       "aangenomen",
-      "doorgegaan",
+      "overgenomen",
       "waargenomen"
     ],
     "correct": 3,
-    "explanation": "'Waarnemen' = iets observeren, registreren met je zintuigen of meetapparatuur. De context 'experiment' en 'nauwkeurig' passen bij wetenschappelijke observatie.",
+    "explanation": "Waarnemen betekent hier dat je iets met je ogen opmerkt.",
     "wrongExplanations": {
-      "0": "'Afnemen' = verminderen of wegnemen — de wetenschapper vermindert het verschijnsel niet; hij registreert het.",
-      "1": "'Aannemen' = veronderstellen of accepteren — 'aannemen' gaat over een veronderstelling, niet over directe observatie.",
-      "2": "'Doorgaan' = verdergaan of ergens mee verder gaan — dat heeft niets te maken met observeren in een experiment."
+      "0": "Waarnemen betekent hier dat je iets met je ogen opmerkt. Vergelijk dat met deze zin: De spanning is afgenomen.",
+      "1": "Waarnemen betekent hier dat je iets met je ogen opmerkt. Vergelijk dat met deze zin: De raad heeft het voorstel aangenomen.",
+      "2": "Waarnemen betekent hier dat je iets met je ogen opmerkt. Vergelijk dat met deze zin: Mijn collega heeft mijn dienst overgenomen."
     },
-    "hint": "De wetenschapper ziet en registreert iets nieuws in zijn experiment. Welk prefix past bij 'observeren, met aandacht registreren'?",
+    "hint": "Wat kon de onderzoeker door de telescoop zien?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De wetenschapper heeft tijdens het experiment een onverwacht verschijnsel nauwkeurig ______."
+    ],
+    "lesson": {
+      "prefix": "waar",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De spanning is *afgenomen*.",
+        "aangenomen": "De raad heeft het voorstel *aangenomen*.",
+        "overgenomen": "Mijn collega heeft mijn dienst *overgenomen*."
+      }
+    }
   },
   {
     "sentence": "De Tweede Kamer heeft de nieuwe wet gisteren met een grote meerderheid ______.",
@@ -1679,24 +1707,36 @@
     }
   },
   {
-    "sentence": "De advocaat heeft haar uitspraken later ______ omdat ze juridisch onjuist bleken te zijn.",
+    "sentence": "De advocaat heeft haar woorden later ___ omdat ze inzag dat haar beschuldiging onterecht was.",
     "options": [
-      "teruggegaan",
+      "meegenomen",
       "afgenomen",
       "teruggenomen",
       "opgenomen"
     ],
     "correct": 2,
-    "explanation": "'Terugnemen' = iets intrekken dat je eerder hebt gezegd of gedaan. De context 'juridisch onjuist' geeft een heldere reden voor het intrekken.",
+    "explanation": "Je woorden terugnemen betekent dat je zegt dat je ze niet meer voor je rekening neemt.",
     "wrongExplanations": {
-      "0": "'Teruggaan' = ergens naar teruggaan — 'teruggaan' heeft niets te maken met het intrekken van uitspraken.",
-      "1": "'Afnemen' = verminderen of wegnemen — uitspraken worden niet afgenomen; je zegt bijv. 'de pijn neemt af'.",
-      "3": "'Opnemen' = vastleggen of emotioneel verwerken — de uitspraken worden hier ingetrokken, niet vastgelegd."
+      "0": "Je woorden terugnemen betekent dat je zegt dat je ze niet meer voor je rekening neemt. Vergelijk dat met deze zin: Ik heb mijn laptop meegenomen.",
+      "1": "Je woorden terugnemen betekent dat je zegt dat je ze niet meer voor je rekening neemt. Vergelijk dat met deze zin: De spanning is afgenomen.",
+      "3": "Je woorden terugnemen betekent dat je zegt dat je ze niet meer voor je rekening neemt. Vergelijk dat met deze zin: De journalist heeft het gesprek opgenomen."
     },
-    "hint": "Ze zei iets wat niet klopte en heeft het ingetrokken. Welk prefix past bij 'intrekken wat je eerder hebt gezegd'?",
+    "hint": "Ze trok haar eerdere uitspraak in.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De advocaat heeft haar uitspraken later ______ omdat ze juridisch onjuist bleken te zijn."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "participle",
+      "examples": {
+        "meegenomen": "Ik heb mijn laptop *meegenomen*.",
+        "afgenomen": "De spanning is *afgenomen*.",
+        "opgenomen": "De journalist heeft het gesprek *opgenomen*."
+      }
+    }
   },
   {
     "sentence": "Vorige maand koos één op de tien leerlingen deze app als favoriet. Nu kiest de helft van de leerlingen deze app. De populariteit van de app is sterk ___.",
@@ -2475,24 +2515,36 @@
     }
   },
   {
-    "sentence": "De oud-werknemer heeft zijn beschuldiging uiteindelijk ______ nadat zijn advocaat hem had geadviseerd.",
+    "sentence": "De oud-werknemer gaf toe dat zijn beschuldiging onterecht was. Hij heeft die in het openbaar ___ en zijn excuses aangeboden.",
     "options": [
-      "teruggegeven",
-      "teruggegaan",
+      "afgenomen",
+      "opgenomen",
       "teruggenomen",
-      "teruggebracht"
+      "meegenomen"
     ],
     "correct": 2,
-    "explanation": "'Terugnemen' = iets intrekken dat je eerder hebt gezegd of gedaan. De context 'beschuldiging' en 'nadat zijn advocaat hem had geadviseerd' geeft een duidelijke reden voor het intrekken.",
+    "explanation": "Een beschuldiging terugnemen betekent dat je niet langer beweert dat die klopt.",
     "wrongExplanations": {
-      "0": "'Teruggeven' = iets teruggeven aan iemand — een beschuldiging geef je niet terug; je trekt hem terug.",
-      "1": "'Teruggaan' = ergens naar terugkeren — de oud-werknemer gaat niet ergens naartoe; hij trekt zijn beschuldiging in.",
-      "3": "'Terugbrengen' = iets fysiek terugbrengen — een beschuldiging breng je niet terug; je neemt hem terug."
+      "0": "Een beschuldiging terugnemen betekent dat je niet langer beweert dat die klopt. Vergelijk dat met deze zin: De spanning is afgenomen.",
+      "1": "Een beschuldiging terugnemen betekent dat je niet langer beweert dat die klopt. Vergelijk dat met deze zin: De journalist heeft het gesprek opgenomen.",
+      "3": "Een beschuldiging terugnemen betekent dat je niet langer beweert dat die klopt. Vergelijk dat met deze zin: Ik heb mijn laptop meegenomen."
     },
-    "hint": "Hij zei iets wat hij nu intrekt op advies van zijn advocaat. Welk werkwoord past bij 'een uitspraak intrekken'?",
+    "hint": "Hij trok zijn eerdere bewering in.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De oud-werknemer heeft zijn beschuldiging uiteindelijk ______ nadat zijn advocaat hem had geadviseerd."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De spanning is *afgenomen*.",
+        "opgenomen": "De journalist heeft het gesprek *opgenomen*.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen*."
+      }
+    }
   },
   {
     "sentence": "De leerlingen in deze klas besteden nu gemiddeld twee uur per dag aan sociale media. Vorig jaar was dat één uur. Hun gebruik van sociale media is ___.",
@@ -2977,24 +3029,36 @@
     "register": "formeel"
   },
   {
-    "sentence": "Biologen hebben bij de dieren een opvallende verandering in gedrag ___.",
+    "sentence": "Met het blote oog hebben de biologen een lichte kleurverandering bij de dieren ___.",
     "options": [
       "waargenomen",
-      "opgenomen",
+      "afgenomen",
       "aangenomen",
       "vernomen"
     ],
     "correct": 0,
-    "explanation": "'Waarnemen' = observeren, iets merken of zien. De biologen hebben de gedragsverandering geobserveerd.",
+    "explanation": "Waarnemen betekent hier dat je iets ziet.",
     "wrongExplanations": {
-      "1": "'Opnemen' = vastleggen op film. Je neemt gedrag op met een camera, maar neemt een verandering waar.",
-      "2": "'Aannemen' = accepteren of veronderstellen. Biologen nemen iets waar, niet aan.",
-      "3": "'Vernemen' = iets horen via een bron. Je verneemt nieuws, niet een directe observatie."
+      "1": "Waarnemen betekent hier dat je iets ziet. Vergelijk dat met deze zin: De spanning is afgenomen.",
+      "2": "Waarnemen betekent hier dat je iets ziet. Vergelijk dat met deze zin: De raad heeft het voorstel aangenomen.",
+      "3": "Waarnemen betekent hier dat je iets ziet. Vergelijk dat met deze zin: Ik heb via de buren het nieuws vernomen."
     },
-    "hint": "De biologen hebben de gedragsverandering gezien en genoteerd.",
+    "hint": "Ze merkten het verschil zelf op.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Biologen hebben bij de dieren een opvallende verandering in gedrag ___."
+    ],
+    "lesson": {
+      "prefix": "waar",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De spanning is *afgenomen*.",
+        "aangenomen": "De raad heeft het voorstel *aangenomen*.",
+        "vernomen": "Ik heb via de buren het nieuws *vernomen*."
+      }
+    }
   },
   {
     "sentence": "De advocaat heeft het contract artikel voor artikel met zijn cliënt ___. Bij elk artikel gaf hij uitleg.",

@@ -60,24 +60,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het laken moet van het bed ______.",
+    "sentence": "We hebben gisteren pizza’s bij de pizzeria ___ en die thuis opgegeten.",
     "options": [
-      "weggehaald",
+      "aangehaald",
       "uitgehaald",
-      "opgehaald",
+      "ingehaald",
       "afgehaald"
     ],
     "correct": 3,
-    "explanation": "'Afhalen' heeft twee hoofdbetekenissen: (1) takeaway eten, (2) iets van een oppervlak verwijderen. Hier is het betekenis 2: je haalt het laken van het bed áf.",
+    "explanation": "Eten afhalen betekent dat je het zelf bij het restaurant gaat halen.",
     "wrongExplanations": {
-      "0": "'Weghalen' = verwijderen van een locatie of systeem. Bij een oppervlak gebruik je 'afhalen', niet 'weghalen'. Vergelijk: 'De IT-afdeling heeft de software weggehaald van alle computers.'",
-      "1": "'Uithalen' = streken uithalen of 'het haalt niets uit'. Past niet bij verwijderen van oppervlak. Vergelijk: 'De kinderen hebben kattenkwaad uitgehaald.'",
-      "2": "'Ophalen' = iemand of iets ergens gaan halen. Een laken haal je niet op als een pakket. Vergelijk: 'Ik ga het pakket ophalen bij het postkantoor.'"
+      "0": "Eten afhalen betekent dat je het zelf bij het restaurant gaat halen. Vergelijk dat met deze zin: De spreker heeft een uitspraak van de burgemeester aangehaald.",
+      "1": "Eten afhalen betekent dat je het zelf bij het restaurant gaat halen. Vergelijk dat met deze zin: De kinderen hebben kattenkwaad uitgehaald.",
+      "2": "Eten afhalen betekent dat je het zelf bij het restaurant gaat halen. Vergelijk dat met deze zin: We hebben de gemiste les gisteren ingehaald."
     },
-    "hint": "Het laken wordt van het oppervlak van het bed verwijderd. Welk prefix past bij 'van een oppervlak halen'?",
+    "hint": "De pizzeria bezorgde de bestelling niet.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het laken moet van het bed ______."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "aangehaald": "De spreker heeft een uitspraak van de burgemeester *aangehaald*.",
+        "uitgehaald": "De kinderen hebben kattenkwaad *uitgehaald*.",
+        "ingehaald": "We hebben de gemiste les gisteren *ingehaald*."
+      }
+    }
   },
   {
     "sentence": "Laat me even ______ wat we vorige sprint hebben opgeleverd.",
@@ -172,7 +184,7 @@
     }
   },
   {
-    "sentence": "De auto haalde ons ______ op de snelweg.",
+    "sentence": "De auto reed eerst achter ons, haalde ons links ___ en reed daarna voor ons.",
     "options": [
       "af",
       "op",
@@ -180,16 +192,29 @@
       "in"
     ],
     "correct": 3,
-    "explanation": "'Inhalen' = voorbijgaan, passeren in het verkeer. In de verleden tijd splitst het werkwoord: 'haalde ... in'. Dit is een andere betekenis dan 'achterstand inhalen'.",
+    "explanation": "Een auto inhalen betekent dat je die voorbijrijdt.",
     "wrongExplanations": {
-      "0": "'Afhalen' = takeaway eten of van een oppervlak halen. Een auto haalt niet af op de snelweg. Vergelijk: 'Het laken moet van het bed afgehaald worden.'",
-      "1": "'Ophalen' = iemand ergens gaan halen. De auto haalt ons niet op — hij rijdt ons voorbij. Vergelijk: 'Kun je me ophalen bij het station?'",
-      "2": "'Weghalen' = verwijderen van een plek of systeem. Een auto haalt niet weg op de snelweg. Vergelijk: 'IT heeft de oude tool van alle laptops weggehaald.'"
+      "0": "Een auto inhalen betekent dat je die voorbijrijdt. Vergelijk dat met deze zin: Ik haal mijn bestelling bij het loket af.",
+      "1": "Een auto inhalen betekent dat je die voorbijrijdt. Vergelijk dat met deze zin: Ik haal mijn broer van het station op.",
+      "2": "Een auto inhalen betekent dat je die voorbijrijdt. Vergelijk dat met deze zin: De gemeente haalt het oude hek weg."
     },
-    "hint": "De auto rijdt ons voorbij op de snelweg. Welk prefix past bij 'passeren in het verkeer'? Let op de gesplitste vorm.",
+    "hint": "Wie reed er na de manoeuvre voorop?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De auto haalde ons ______ op de snelweg."
+    ],
+    "lesson": {
+      "fixed": "haalde",
+      "prefix": "in",
+      "pattern": "split",
+      "examples": {
+        "af": "Ik haal mijn bestelling bij het loket *af*.",
+        "op": "Ik haal mijn broer van het station *op*.",
+        "weg": "De gemeente haalt het oude hek *weg*."
+      }
+    }
   },
   {
     "sentence": "Na maanden onderhandelen hebben we de deal eindelijk ______.",
@@ -221,24 +246,36 @@
     }
   },
   {
-    "sentence": "De renner werd vlak voor de finish ______.",
+    "sentence": "De renner lag op kop, maar werd vlak voor de finish ___ door een snellere renner. Hij werd tweede.",
     "options": [
       "opgehaald",
       "ingehaald",
       "binnengehaald",
-      "neergehaald"
+      "doorgehaald"
     ],
     "correct": 1,
-    "explanation": "'Inhalen' = voorbijgaan, passeren. Passieve vorm: 'werd ingehaald' = een andere renner ging hem voorbij.",
+    "explanation": "Wie wordt ingehaald, raakt zijn voorsprong kwijt.",
     "wrongExplanations": {
-      "0": "'Ophalen' = iemand ergens gaan halen. De renner wordt niet opgehaald — hij wordt gepasseerd. Vergelijk: 'De kinderen worden om drie uur opgehaald.'",
-      "2": "'Binnenhalen' = succesvol verkrijgen. De renner wordt niet binnengehaald als een prijs. Vergelijk: 'Het bedrijf heeft een grote klant binnengehaald.'",
-      "3": "'Neerhalen' = afkraken, beschadigen (reputatie). De renner wordt gepasseerd, niet afgekraakt. Vergelijk: 'Stop met jezelf neer te halen.'"
+      "0": "Wie wordt ingehaald, raakt zijn voorsprong kwijt. Vergelijk dat met deze zin: De vuilniswagen heeft het afval opgehaald.",
+      "2": "Wie wordt ingehaald, raakt zijn voorsprong kwijt. Vergelijk dat met deze zin: Ons team heeft een grote opdracht binnengehaald.",
+      "3": "Wie wordt ingehaald, raakt zijn voorsprong kwijt. Vergelijk dat met deze zin: Ik heb de verkeerde datum doorgehaald."
     },
-    "hint": "Een andere renner gaat hem voorbij net voor de finish. Welk prefix past bij 'passeren'?",
+    "hint": "De andere renner kwam hem voorbij.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De renner werd vlak voor de finish ______."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "opgehaald": "De vuilniswagen heeft het afval *opgehaald*.",
+        "binnengehaald": "Ons team heeft een grote opdracht *binnengehaald*.",
+        "doorgehaald": "Ik heb de verkeerde datum *doorgehaald*."
+      }
+    }
   },
   {
     "sentence": "Na een succesvolle campagne mag onze stad het WK organiseren. De stad heeft de organisatie van het toernooi ___.",
@@ -273,24 +310,36 @@
     }
   },
   {
-    "sentence": "Ze dacht dat ze was ontsnapt, maar het verleden heeft haar ______.",
+    "sentence": "De koploper had een minuut voorsprong. Vlak voor de finish heeft het peloton haar toch ___.",
     "options": [
       "ingehaald",
-      "achterhaald",
+      "aangehaald",
       "opgehaald",
-      "teruggehaald"
+      "doorgehaald"
     ],
     "correct": 0,
-    "explanation": "'Het verleden haalt je in' = je kunt niet ontsnappen aan je verleden. Vaste uitdrukking. Figuurlijk gebruik van 'inhalen': iets achtervolgt je en haalt je uiteindelijk bij.",
+    "explanation": "Een renner inhalen betekent dat je de afstand tot die renner goedmaakt.",
     "wrongExplanations": {
-      "1": "'Achterhalen' = opsporen of te weten komen. Het verleden spoort je niet op — het haalt je in. Vergelijk: 'De politie kon de identiteit niet achterhalen.'",
-      "2": "'Ophalen' = iemand ergens halen of herinneringen ophalen. Het verleden haalt je niet op. Vergelijk: 'Zullen we herinneringen ophalen?'",
-      "3": "'Terughalen' = herstellen of doen terugkomen. Het verleden haalt je niet terug — het achtervolgt je. Vergelijk: 'Kun je die e-mail nog terughalen?'"
+      "1": "Een renner inhalen betekent dat je de afstand tot die renner goedmaakt. Vergelijk dat met deze zin: De spreker heeft een uitspraak van de burgemeester aangehaald.",
+      "2": "Een renner inhalen betekent dat je de afstand tot die renner goedmaakt. Vergelijk dat met deze zin: Ze hebben het oude hek bij de buren opgehaald.",
+      "3": "Een renner inhalen betekent dat je de afstand tot die renner goedmaakt. Vergelijk dat met deze zin: Ik heb de verkeerde datum doorgehaald."
     },
-    "hint": "Het verleden achtervolgt haar en haalt haar uiteindelijk bij. Welk prefix past bij dit 'bijhalen'?",
+    "hint": "Het verschil tussen haar en de groep verdween.",
     "tense": "imperfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze dacht dat ze was ontsnapt, maar het verleden heeft haar ______."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "aangehaald": "De spreker heeft een uitspraak van de burgemeester *aangehaald*.",
+        "opgehaald": "Ze hebben het oude hek bij de buren *opgehaald*.",
+        "doorgehaald": "Ik heb de verkeerde datum *doorgehaald*."
+      }
+    }
   },
   {
     "sentence": "De kinderen hebben weer kattenkwaad ______.",
@@ -301,16 +350,31 @@
       "ingehaald"
     ],
     "correct": 0,
-    "explanation": "'Uithalen' = streken uithalen, kattenkwaad doen. Vaste uitdrukking. Andere combinaties: streken uithalen, trucs uithalen.",
+    "explanation": "Kattenkwaad uithalen betekent ondeugende streken spelen.",
     "wrongExplanations": {
-      "1": "'Binnenhalen' = succesvol verkrijgen. Kattenkwaad is geen prijs of contract. Vergelijk: 'We hebben de deal binnengehaald.'",
-      "2": "'Ophalen' = iemand ergens halen of herinneringen ophalen. Kattenkwaad haal je niet op. Vergelijk: 'Zullen we herinneringen ophalen?'",
-      "3": "'Inhalen' = voorbijgaan of achterstand bijwerken. Kattenkwaad haal je niet in. Vergelijk: 'Ze moet de gemiste lessen inhalen.'"
+      "1": "Kattenkwaad uithalen betekent ondeugende streken spelen. Vergelijk dat met deze zin: Ons team heeft een grote opdracht binnengehaald.",
+      "2": "Kattenkwaad uithalen betekent ondeugende streken spelen. Vergelijk dat met deze zin: De vuilniswagen heeft het afval opgehaald.",
+      "3": "Kattenkwaad uithalen betekent ondeugende streken spelen. Vergelijk dat met deze zin: De fietser heeft de bus ingehaald."
     },
-    "hint": "De kinderen doen stoute dingen. Welk prefix past bij 'streken uithalen'?",
+    "hint": "De kinderen hebben iets ondeugends gedaan.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "kattenkwaad",
+          "at": 24
+        }
+      ],
+      "examples": {
+        "binnengehaald": "Ons team heeft een grote opdracht *binnengehaald*.",
+        "opgehaald": "De vuilniswagen heeft het afval *opgehaald*.",
+        "ingehaald": "De fietser heeft de bus *ingehaald*."
+      }
+    }
   },
   {
     "sentence": "De politie heeft de gestolen auto ______.",
@@ -397,16 +461,32 @@
       "uit"
     ],
     "correct": 2,
-    "explanation": "'Schouders ophalen' = het gebaar van 'ik weet het niet' of onverschilligheid. Vaste uitdrukking. De beweging is omhóóg — vandaar 'op'.",
+    "explanation": "Je schouders ophalen is een gebaar waarmee je bijvoorbeeld laat zien dat je iets niet weet.",
     "wrongExplanations": {
-      "0": "'Schouders inhalen' is geen uitdrukking. 'Inhalen' = voorbijgaan of achterstand bijwerken. Vergelijk: 'De auto haalde ons in.'",
-      "1": "'Schouders afhalen' is geen uitdrukking. 'Afhalen' = takeaway of van oppervlak. Vergelijk: 'Het laken moet van het bed afgehaald worden.'",
-      "3": "'Schouders uithalen' is geen uitdrukking. 'Uithalen' = streken uithalen. Vergelijk: 'De kinderen hebben kattenkwaad uitgehaald.'"
+      "0": "Je schouders ophalen is een gebaar waarmee je bijvoorbeeld laat zien dat je iets niet weet. Vergelijk dat met deze zin: De renner haalt zijn tegenstander in.",
+      "1": "Je schouders ophalen is een gebaar waarmee je bijvoorbeeld laat zien dat je iets niet weet. Vergelijk dat met deze zin: Ik haal mijn bestelling bij het loket af.",
+      "3": "Je schouders ophalen is een gebaar waarmee je bijvoorbeeld laat zien dat je iets niet weet. Vergelijk dat met deze zin: Al dat klagen haalt weinig uit."
     },
-    "hint": "Het gebaar van 'ik weet het niet' — de schouders gaan omhoog. Welk prefix past bij die opwaartse beweging?",
+    "hint": "Ze maakte een gebaar om te laten zien dat ze het niet wist.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "haalde",
+      "prefix": "op",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "schouders",
+          "at": 41
+        }
+      ],
+      "examples": {
+        "in": "De renner haalt zijn tegenstander *in*.",
+        "af": "Ik haal mijn bestelling bij het loket *af*.",
+        "uit": "Al dat klagen haalt weinig *uit*."
+      }
+    }
   },
   {
     "sentence": "Het was niet makkelijk om de directie te ______ voor ons voorstel.",
@@ -482,7 +562,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze heeft me ______ om mee te gaan naar het feest.",
+    "sentence": "Ik wilde thuisblijven, maar na veel aandringen heeft ze me ___ om toch naar het feest te gaan.",
     "options": [
       "opgehaald",
       "binnengehaald",
@@ -490,16 +570,34 @@
       "overgehaald"
     ],
     "correct": 3,
-    "explanation": "'Overhalen' = iemand ompraten, overtuigen. Synoniemen: overtuigen, ompraten, zo ver krijgen. Voltooid deelwoord: overgehaald.",
+    "explanation": "Iemand overhalen betekent dat je iemand van gedachten laat veranderen.",
     "wrongExplanations": {
-      "0": "'Ophalen' = iemand ergens gaan halen. Ze haalt me niet op bij het station — ze overtuigt me. Vergelijk: 'Kun je me ophalen bij het station?'",
-      "1": "'Binnenhalen' = succesvol verkrijgen, zoals een klant of contract. Een persoon haal je niet binnen — je overtuigt ze. Vergelijk: 'We hebben een grote klant binnengehaald.'",
-      "2": "'Uithalen' = streken uithalen of 'het haalt niets uit'. Ze haalt geen streken uit — ze overtuigt me. Vergelijk: 'De kinderen hebben kattenkwaad uitgehaald.'"
+      "0": "Iemand overhalen betekent dat je iemand van gedachten laat veranderen. Vergelijk dat met deze zin: Ik heb mijn zus van school opgehaald.",
+      "1": "Iemand overhalen betekent dat je iemand van gedachten laat veranderen. Vergelijk dat met deze zin: Ons team heeft een grote opdracht binnengehaald.",
+      "2": "Iemand overhalen betekent dat je iemand van gedachten laat veranderen. Vergelijk dat met deze zin: De kinderen hebben kattenkwaad uitgehaald."
     },
-    "hint": "Ze heeft je omgepraat om mee te gaan. Welk prefix past bij 'overtuigen of ompraten'?",
+    "hint": "Haar argumenten hebben me overtuigd.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft me ______ om mee te gaan naar het feest."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "om",
+          "at": 63
+        }
+      ],
+      "examples": {
+        "opgehaald": "Ik heb mijn zus van school *opgehaald*.",
+        "binnengehaald": "Ons team heeft een grote opdracht *binnengehaald*.",
+        "uitgehaald": "De kinderen hebben kattenkwaad *uitgehaald*."
+      }
+    }
   },
   {
     "sentence": "Ze haalde haar kind stevig ______.",
@@ -604,7 +702,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het bedrijf probeert de ontslagen medewerker ______ met een beter aanbod.",
+    "sentence": "Het bedrijf probeert de oud-medewerker met een hoger salaris ___ naar zijn oude team.",
     "options": [
       "terug te halen",
       "op te halen",
@@ -612,16 +710,28 @@
       "weg te halen"
     ],
     "correct": 0,
-    "explanation": "'Terughalen' = iemand doen terugkomen, terugwinnen. Let op de splitsing: 'terug te halen' — bij samengestelde werkwoorden met 'te' komt 'te' tussen het prefix en het werkwoord.",
+    "explanation": "Iemand terughalen betekent hier zorgen dat die persoon terugkeert.",
     "wrongExplanations": {
-      "1": "'Ophalen' = iemand ergens gaan halen. De medewerker is al weg — je wilt hem terug, niet ophalen. Vergelijk: 'Kun je me ophalen bij het station?'",
-      "2": "'Inhalen' = voorbijgaan of achterstand bijwerken. De medewerker haal je niet in. Vergelijk: 'De auto haalde ons in op de snelweg.'",
-      "3": "'Weghalen' = verwijderen. Dat is het tegenovergestelde van wat je wilt. Vergelijk: 'IT heeft de oude tool van alle laptops weggehaald.'"
+      "1": "Iemand terughalen betekent hier zorgen dat die persoon terugkeert. Vergelijk dat met deze zin: Ik rijd naar het station om je op te halen.",
+      "2": "Iemand terughalen betekent hier zorgen dat die persoon terugkeert. Vergelijk dat met deze zin: Ik blijf langer om de gemiste lessen in te halen.",
+      "3": "Iemand terughalen betekent hier zorgen dat die persoon terugkeert. Vergelijk dat met deze zin: Hij vraagt me de lege dozen weg te halen."
     },
-    "hint": "Het bedrijf wil de vertrokken medewerker laten terugkomen. Welk prefix past bij 'laten terugkomen'?",
+    "hint": "Ze willen dat hij weer bij hen komt werken.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het bedrijf probeert de ontslagen medewerker ______ met een beter aanbod."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "te",
+      "examples": {
+        "op te halen": "Ik rijd naar het station om je *op te halen*.",
+        "in te halen": "Ik blijf langer om de gemiste lessen *in te halen*.",
+        "weg te halen": "Hij vraagt me de lege dozen *weg te halen*."
+      }
+    }
   },
   {
     "sentence": "Het heeft geen zin om elkaars ideeën te ______ in een brainstorm.",
@@ -644,24 +754,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De leraar heeft het foute antwoord ______.",
+    "sentence": "De leraar heeft het foute antwoord met een pen ___. Onder de rode streep kun je het nog lezen.",
     "options": [
       "opgehaald",
       "doorgehaald",
-      "weggehaald",
+      "aangehaald",
       "ingehaald"
     ],
     "correct": 1,
-    "explanation": "'Doorhalen' = doorstrepen, een streep door iets zetten. Veel voorkomend op school en in documenten.",
+    "explanation": "Een antwoord doorhalen betekent dat je er een streep door zet.",
     "wrongExplanations": {
-      "0": "'Ophalen' = iemand ergens halen of herinneringen ophalen. Een fout antwoord haal je niet op. Vergelijk: 'Laat me even ophalen wat we bespraken.'",
-      "2": "'Weghalen' = verwijderen van een plek of systeem. Dat kan bijna, maar 'doorhalen' is specifieker: je zet er een streep door. Vergelijk: 'IT heeft de tool van alle laptops weggehaald.'",
-      "3": "'Inhalen' = voorbijgaan of achterstand bijwerken. Een antwoord haal je niet in. Vergelijk: 'Ze moet de gemiste lessen inhalen.'"
+      "0": "Een antwoord doorhalen betekent dat je er een streep door zet. Vergelijk dat met deze zin: De vuilniswagen heeft het afval opgehaald.",
+      "2": "Een antwoord doorhalen betekent dat je er een streep door zet. Vergelijk dat met deze zin: De spreker heeft een uitspraak van de burgemeester aangehaald.",
+      "3": "Een antwoord doorhalen betekent dat je er een streep door zet. Vergelijk dat met deze zin: De fietser heeft de bus ingehaald."
     },
-    "hint": "De leraar zet een streep door het foute antwoord. Welk prefix past bij 'doorstrepen'?",
+    "hint": "Het antwoord staat er nog, met een streep erdoor.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De leraar heeft het foute antwoord ______."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "opgehaald": "De vuilniswagen heeft het afval *opgehaald*.",
+        "aangehaald": "De spreker heeft een uitspraak van de burgemeester *aangehaald*.",
+        "ingehaald": "De fietser heeft de bus *ingehaald*."
+      }
+    }
   },
   {
     "sentence": "Zullen we straks even herinneringen ______ bij een kopje koffie?",
@@ -684,7 +806,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De vergadering van morgen is ______.",
+    "sentence": "De vergadering gaat niet door. Ik heb de afspraak met een rode streep in mijn papieren agenda ___.",
     "options": [
       "opgehaald",
       "achterhaald",
@@ -692,16 +814,28 @@
       "neergehaald"
     ],
     "correct": 2,
-    "explanation": "'Doorhalen' = annuleren, schrappen (informeel). In de agenda wordt de vergadering doorgestreept — vandaar 'doorgehaald'. Synoniemen: geannuleerd, geschrapt.",
+    "explanation": "Je haalt een afspraak door als je er in je agenda een streep door zet.",
     "wrongExplanations": {
-      "0": "'Ophalen' = iemand ergens halen. Een vergadering haal je niet op. Vergelijk: 'Kun je me ophalen bij het station?'",
-      "1": "'Achterhalen' = opsporen of te weten komen. Een vergadering achterhaal je niet. Vergelijk: 'De politie heeft de gestolen auto achterhaald.'",
-      "3": "'Neerhalen' = afkraken. Een vergadering kraak je niet af — je annuleert hem. Vergelijk: 'Stop met jezelf neer te halen.'"
+      "0": "Je haalt een afspraak door als je er in je agenda een streep door zet. Vergelijk dat met deze zin: De vuilniswagen heeft het afval opgehaald.",
+      "1": "Je haalt een afspraak door als je er in je agenda een streep door zet. Vergelijk dat met deze zin: De politie heeft zijn identiteit achterhaald.",
+      "3": "Je haalt een afspraak door als je er in je agenda een streep door zet. Vergelijk dat met deze zin: De slopers hebben de muur neergehaald."
     },
-    "hint": "De vergadering gaat niet meer door — hij is geschrapt. Welk prefix past bij 'annuleren of doorstrepen'?",
+    "hint": "Wat deed ik met mijn pen?",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De vergadering van morgen is ______."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "opgehaald": "De vuilniswagen heeft het afval *opgehaald*.",
+        "achterhaald": "De politie heeft zijn identiteit *achterhaald*.",
+        "neergehaald": "De slopers hebben de muur *neergehaald*."
+      }
+    }
   },
   {
     "sentence": "Ik was te laat en kon de bus niet meer ______.",
@@ -764,24 +898,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De kinderen worden elke dag om drie uur van school ______.",
+    "sentence": "De ouders stonden bij het schoolplein. Om drie uur hebben ze hun kinderen ___ en zijn ze samen naar huis gegaan.",
     "options": [
-      "afgehaald",
+      "aangehaald",
       "ingehaald",
       "opgehaald",
-      "meegehaald"
+      "doorgehaald"
     ],
     "correct": 2,
-    "explanation": "'Ophalen' = speciaal ergens naartoe gaan om iemand te halen. Passieve vorm: 'worden opgehaald'. De ouders maken een aparte rit naar school.",
+    "explanation": "Iemand ophalen betekent naar die persoon toe gaan en hem of haar meenemen.",
     "wrongExplanations": {
-      "0": "'Afhalen' = takeaway eten of van een oppervlak halen. Kinderen haal je niet áf — je haalt ze óp. Vergelijk: 'Zullen we vanavond Chinees afhalen?'",
-      "1": "'Inhalen' = voorbijgaan of achterstand bijwerken. Kinderen haal je niet in. Vergelijk: 'De auto haalde ons in op de snelweg.'",
-      "3": "'Meehalen' = iets meenemen terwijl je toch gaat. Hier ga je speciaal voor de kinderen — dat is ophalen. Vergelijk: 'Zal ik iets voor je meehalen?'"
+      "0": "Iemand ophalen betekent naar die persoon toe gaan en hem of haar meenemen. Vergelijk dat met deze zin: De spreker heeft een uitspraak van de burgemeester aangehaald.",
+      "1": "Iemand ophalen betekent naar die persoon toe gaan en hem of haar meenemen. Vergelijk dat met deze zin: We hebben de gemiste les gisteren ingehaald.",
+      "3": "Iemand ophalen betekent naar die persoon toe gaan en hem of haar meenemen. Vergelijk dat met deze zin: Ik heb de verkeerde datum doorgehaald."
     },
-    "hint": "De ouders gaan speciaal naar school voor hun kinderen. Welk prefix past bij 'ergens naartoe gaan om iemand te halen'?",
+    "hint": "De ouders kwamen speciaal naar school om hun kinderen mee te nemen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De kinderen worden elke dag om drie uur van school ______."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "aangehaald": "De spreker heeft een uitspraak van de burgemeester *aangehaald*.",
+        "ingehaald": "We hebben de gemiste les gisteren *ingehaald*.",
+        "doorgehaald": "Ik heb de verkeerde datum *doorgehaald*."
+      }
+    }
   },
   {
     "sentence": "We hebben de achterstand op de concurrentie volledig ______.",
@@ -792,16 +938,31 @@
       "ingehaald"
     ],
     "correct": 3,
-    "explanation": "'Inhalen' = achterstand wegwerken. 'De achterstand inhalen' is een veelgebruikte zakelijke uitdrukking. Je bent nu weer op hetzelfde niveau als de concurrentie.",
+    "explanation": "Een achterstand inhalen betekent dat je het verschil goedmaakt.",
     "wrongExplanations": {
-      "0": "'Binnenhalen' = succesvol verkrijgen. Je haalt een achterstand niet bínnen — je haalt hem ín. Vergelijk: 'We hebben een grote klant binnengehaald.'",
-      "1": "'Ophalen' = iemand ergens halen of herinneringen ophalen. Een achterstand haal je niet op. Vergelijk: 'Zullen we herinneringen ophalen?'",
-      "2": "'Doorhalen' = doorstrepen of annuleren. Een achterstand streep je niet door. Vergelijk: 'De vergadering is doorgehaald.'"
+      "0": "Een achterstand inhalen betekent dat je het verschil goedmaakt. Vergelijk dat met deze zin: Ons team heeft een grote opdracht binnengehaald.",
+      "1": "Een achterstand inhalen betekent dat je het verschil goedmaakt. Vergelijk dat met deze zin: Ik heb mijn zus van school opgehaald.",
+      "2": "Een achterstand inhalen betekent dat je het verschil goedmaakt. Vergelijk dat met deze zin: Ik heb de verkeerde datum doorgehaald."
     },
-    "hint": "De concurrentie had een voorsprong, maar jullie hebben dat verschil weggewerkt. Welk prefix past bij 'achterstand wegwerken'?",
+    "hint": "We liggen nu weer op hetzelfde niveau als de concurrentie.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "achterstand",
+          "at": 13
+        }
+      ],
+      "examples": {
+        "binnengehaald": "Ons team heeft een grote opdracht *binnengehaald*.",
+        "opgehaald": "Ik heb mijn zus van school *opgehaald*.",
+        "doorgehaald": "Ik heb de verkeerde datum *doorgehaald*."
+      }
+    }
   },
   {
     "sentence": "Om haar advies te onderbouwen haalde ze in haar betoog een rapport van het planbureau ___ en citeerde ze daaruit twee cijfers.",
@@ -947,7 +1108,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het hele project is ______ vanwege de bezuinigingen.",
+    "sentence": "Op de begroting heeft de penningmeester het bedrag van € 500 ___ en er € 400 naast geschreven.",
     "options": [
       "ingehaald",
       "achterhaald",
@@ -955,16 +1116,28 @@
       "doorgehaald"
     ],
     "correct": 3,
-    "explanation": "'Doorhalen' = schrappen, annuleren. Het project is geschrapt. Informeel gebruik van doorhalen als synoniem voor annuleren.",
+    "explanation": "Een bedrag doorhalen betekent dat je er een streep door zet.",
     "wrongExplanations": {
-      "0": "'Inhalen' = voorbijgaan of achterstand bijwerken. Een project wordt niet ingehaald. Vergelijk: 'Ze moet de gemiste lessen inhalen.'",
-      "1": "'Achterhalen' = opsporen of te weten komen. Een project achterhaal je niet. Vergelijk: 'De politie heeft de dader achterhaald.'",
-      "2": "'Ophalen' = iemand ergens halen. Een project haal je niet op. Vergelijk: 'Kun je me ophalen bij het station?'"
+      "0": "Een bedrag doorhalen betekent dat je er een streep door zet. Vergelijk dat met deze zin: De fietser heeft de bus ingehaald.",
+      "1": "Een bedrag doorhalen betekent dat je er een streep door zet. Vergelijk dat met deze zin: De politie heeft zijn identiteit achterhaald.",
+      "2": "Een bedrag doorhalen betekent dat je er een streep door zet. Vergelijk dat met deze zin: De vuilniswagen heeft het afval opgehaald."
     },
-    "hint": "Het project gaat niet meer door — het is geschrapt. Welk prefix past bij 'annuleren, doorstrepen'?",
+    "hint": "Het oude bedrag bleef onder de streep zichtbaar.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het hele project is ______ vanwege de bezuinigingen."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "ingehaald": "De fietser heeft de bus *ingehaald*.",
+        "achterhaald": "De politie heeft zijn identiteit *achterhaald*.",
+        "opgehaald": "De vuilniswagen heeft het afval *opgehaald*."
+      }
+    }
   },
   {
     "sentence": "De naam van de vorige bewoner stond nog op de website. Ik heb die helemaal ___ zodat er nu een leeg vak staat.",
@@ -1048,7 +1221,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De recensent heeft het boek volledig ______.",
+    "sentence": "De recensent heeft het boek volledig ___. Volgens haar deugde er geen enkele bladzijde van.",
     "options": [
       "opgehaald",
       "neergehaald",
@@ -1056,16 +1229,28 @@
       "uitgehaald"
     ],
     "correct": 1,
-    "explanation": "'Neerhalen' = afkraken, vernietigen (reputatie, kwaliteit). De recensent heeft het boek hard bekritiseerd.",
+    "explanation": "Een boek neerhalen betekent hier dat je het afkraakt.",
     "wrongExplanations": {
-      "0": "'Ophalen' = iemand halen of herinneringen ophalen. Een boek haal je niet op in een recensie. Vergelijk: 'Zullen we herinneringen ophalen?'",
-      "2": "'Binnenhalen' = succesvol verkrijgen. De recensent wint het boek niet — hij bekritiseert het. Vergelijk: 'We hebben de deal binnengehaald.'",
-      "3": "'Uithalen' = streken uithalen of 'het haalt niets uit'. Het boek haalt geen streken uit. Vergelijk: 'Wat heeft die jongen weer uitgehaald?'"
+      "0": "Een boek neerhalen betekent hier dat je het afkraakt. Vergelijk dat met deze zin: De vuilniswagen heeft het afval opgehaald.",
+      "2": "Een boek neerhalen betekent hier dat je het afkraakt. Vergelijk dat met deze zin: Ons team heeft een grote opdracht binnengehaald.",
+      "3": "Een boek neerhalen betekent hier dat je het afkraakt. Vergelijk dat met deze zin: De kinderen hebben kattenkwaad uitgehaald."
     },
-    "hint": "De recensent heeft het boek hard bekritiseerd. Welk prefix past bij 'afkraken'?",
+    "hint": "De recensent had alleen maar harde kritiek.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De recensent heeft het boek volledig ______."
+    ],
+    "lesson": {
+      "prefix": "neer",
+      "pattern": "participle",
+      "examples": {
+        "opgehaald": "De vuilniswagen heeft het afval *opgehaald*.",
+        "binnengehaald": "Ons team heeft een grote opdracht *binnengehaald*.",
+        "uitgehaald": "De kinderen hebben kattenkwaad *uitgehaald*."
+      }
+    }
   },
   {
     "sentence": "Je moet die zin ______ en opnieuw schrijven.",
@@ -1116,16 +1301,25 @@
       "aangehaald"
     ],
     "correct": 1,
-    "explanation": "'Ophalen' = iets ergens gaan halen dat klaarligt. 'Pakket ophalen', 'bestelling ophalen' bij een balie of afhaalpunt.",
+    "explanation": "Een bestelling ophalen betekent dat je die zelf gaat halen.",
     "wrongExplanations": {
-      "0": "'Inhalen' = voorbijgaan of achterstand bijwerken. Een bestelling haal je niet in. Vergelijk: 'Ze moet de gemiste lessen inhalen.'",
-      "2": "'Binnenhalen' = succesvol verkrijgen. Je bestelling is al van jou — je haalt hem op, niet binnen. Vergelijk: 'We hebben een grote klant binnengehaald.'",
-      "3": "'Aanhalen' = citeren of knuffelen. Een bestelling haal je niet aan. Vergelijk: 'Ze haalde een rapport aan.'"
+      "0": "Een bestelling ophalen betekent dat je die zelf gaat halen. Vergelijk dat met deze zin: De fietser heeft de bus ingehaald.",
+      "2": "Een bestelling ophalen betekent dat je die zelf gaat halen. Vergelijk dat met deze zin: De verkoper heeft een grote order binnengehaald.",
+      "3": "Een bestelling ophalen betekent dat je die zelf gaat halen. Vergelijk dat met deze zin: De spreker heeft een uitspraak van de burgemeester aangehaald."
     },
-    "hint": "Je bestelling ligt klaar en je gaat er speciaal naartoe om hem te halen. Welk prefix past?",
+    "hint": "De bestelling ligt klaar om mee te nemen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "ingehaald": "De fietser heeft de bus *ingehaald*.",
+        "binnengehaald": "De verkoper heeft een grote order *binnengehaald*.",
+        "aangehaald": "De spreker heeft een uitspraak van de burgemeester *aangehaald*."
+      }
+    }
   },
   {
     "sentence": "Ik heb drie keer geklaagd, maar alles is hetzelfde gebleven. Het heeft dus niets ___.",
@@ -1174,16 +1368,31 @@
       "aan te halen"
     ],
     "correct": 0,
-    "explanation": "'Overhalen' = overtuigen, ompraten. De vakbond probeert de werknemers te overtuigen om te gaan staken. Let op split: 'over te halen'.",
+    "explanation": "Iemand overhalen betekent dat je die persoon met argumenten zover krijgt om iets te doen.",
     "wrongExplanations": {
-      "1": "'Ophalen' = iemand ergens gaan halen. De werknemers worden niet opgehaald — ze worden overtuigd. Vergelijk: 'Kun je me op te halen bij het station?'",
-      "2": "'Meehalen' = iets meenemen terwijl je toch gaat. Werknemers zijn geen boodschap. Vergelijk: 'Zal ik koffie mee te halen?'",
-      "3": "'Aanhalen' = citeren of knuffelen. De vakbond citeert de werknemers niet — ze overtuigt ze. Vergelijk: 'Ze haalde een onderzoek aan tijdens de presentatie.'"
+      "1": "Iemand overhalen betekent dat je die persoon met argumenten zover krijgt om iets te doen. Vergelijk dat met deze zin: Ik rijd naar het station om je op te halen.",
+      "2": "Iemand overhalen betekent dat je die persoon met argumenten zover krijgt om iets te doen. Vergelijk dat met deze zin: Ik ga naar de bakker en beloof ook voor jou brood mee te halen.",
+      "3": "Iemand overhalen betekent dat je die persoon met argumenten zover krijgt om iets te doen. Vergelijk dat met deze zin: Ze besluit een voorbeeld uit het rapport aan te halen."
     },
-    "hint": "De vakbond wil de werknemers overtuigen. Welk prefix past bij 'ompraten'? Let op de te-constructie.",
+    "hint": "De vakbond wilde de werknemers overtuigen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "over",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "om",
+          "at": 42
+        }
+      ],
+      "examples": {
+        "op te halen": "Ik rijd naar het station om je *op te halen*.",
+        "mee te halen": "Ik ga naar de bakker en beloof ook voor jou brood *mee te halen*.",
+        "aan te halen": "Ze besluit een voorbeeld uit het rapport *aan te halen*."
+      }
+    }
   },
   {
     "sentence": "De nieuwslezer haalde de woorden van de premier letterlijk ___ en noemde daarna de datum van de toespraak.",
@@ -1291,24 +1500,37 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De vrouw haalde het schilderij van de muur ______.",
+    "sentence": "De ober haalde na het eten de lege borden van tafel ___. Hij stapelde ze op zijn arm.",
     "options": [
       "af",
-      "op",
-      "weg",
-      "neer"
+      "mee",
+      "in",
+      "aan"
     ],
     "correct": 0,
-    "explanation": "'Afhalen' = van een oppervlak verwijderen. Het schilderij hangt aan/op de muur — je haalt het eraf. De muur is het oppervlak.",
+    "explanation": "De borden van tafel afhalen betekent dat je ze eraf neemt.",
     "wrongExplanations": {
-      "1": "'Ophalen' = iemand ergens halen. Een schilderij haal je niet op van de muur. Vergelijk: 'Kun je me ophalen bij het station?'",
-      "2": "'Weghalen' kan bijna, maar bij een oppervlak (muur, bed, tafel) is 'afhalen' preciezer. 'Weghalen' gebruik je voor locaties en systemen. Vergelijk: 'IT heeft de tool van alle laptops weggehaald.'",
-      "3": "'Neerhalen' = afkraken (figuurlijk). 'Neerhalen' gebruik je voor reputaties, niet voor schilderijen van muren. Vergelijk: 'De oppositie probeerde zijn imago neer te halen.'"
+      "1": "De borden van tafel afhalen betekent dat je ze eraf neemt. Vergelijk dat met deze zin: Ik haal voor jou ook een kop koffie mee.",
+      "2": "De borden van tafel afhalen betekent dat je ze eraf neemt. Vergelijk dat met deze zin: De renner haalt zijn tegenstander in.",
+      "3": "De borden van tafel afhalen betekent dat je ze eraf neemt. Vergelijk dat met deze zin: De spreker haalt een gedicht aan."
     },
-    "hint": "Het schilderij hangt op de muur en wordt van dat oppervlak verwijderd. Welk prefix past bij 'van een oppervlak halen'?",
+    "hint": "De borden moesten van de tafel verwijderd worden.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De vrouw haalde het schilderij van de muur ______."
+    ],
+    "lesson": {
+      "fixed": "haalde",
+      "prefix": "af",
+      "pattern": "split",
+      "examples": {
+        "mee": "Ik haal voor jou ook een kop koffie *mee*.",
+        "in": "De renner haalt zijn tegenstander *in*.",
+        "aan": "De spreker haalt een gedicht *aan*."
+      }
+    }
   },
   {
     "sentence": "Ik ga naar de stomerij — zal ik jouw pak ook ______?",
@@ -1391,7 +1613,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De jeugd haalt tegenwoordig van alles ______ op sociale media.",
+    "sentence": "De kinderen halen op school vaak kattenkwaad ___. Gisteren verstopten ze de tas van de meester.",
     "options": [
       "uit",
       "aan",
@@ -1399,16 +1621,35 @@
       "in"
     ],
     "correct": 0,
-    "explanation": "'Uithalen' = streken uithalen, dingen doen die niet mogen. 'Van alles uithalen' = allerlei (ondeugende) dingen doen.",
+    "explanation": "Bij kattenkwaad hoort het werkwoord uithalen.",
     "wrongExplanations": {
-      "1": "'Aanhalen' = citeren of knuffelen. De jeugd citeert niets op sociale media in deze context. Vergelijk: 'Ze haalde een rapport aan.'",
-      "2": "'Ophalen' = iemand halen of herinneringen ophalen. De jeugd haalt niets op. Vergelijk: 'Zullen we herinneringen ophalen?'",
-      "3": "'Inhalen' = voorbijgaan of achterstand bijwerken. De jeugd haalt niets in. Vergelijk: 'De auto haalde ons in.'"
+      "1": "Bij kattenkwaad hoort het werkwoord uithalen. Vergelijk dat met deze zin: De spreker haalt een gedicht aan.",
+      "2": "Bij kattenkwaad hoort het werkwoord uithalen. Vergelijk dat met deze zin: Ik haal mijn broer van het station op.",
+      "3": "Bij kattenkwaad hoort het werkwoord uithalen. Vergelijk dat met deze zin: De renner haalt zijn tegenstander in."
     },
-    "hint": "De jeugd doet allerlei (ondeugende) dingen op sociale media. Welk prefix past bij 'streken uithalen'?",
+    "hint": "Het gaat om een ondeugende streek.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De jeugd haalt tegenwoordig van alles ______ op sociale media."
+    ],
+    "lesson": {
+      "fixed": "halen",
+      "prefix": "uit",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "kattenkwaad",
+          "at": 33
+        }
+      ],
+      "examples": {
+        "aan": "De spreker haalt een gedicht *aan*.",
+        "op": "Ik haal mijn broer van het station *op*.",
+        "in": "De renner haalt zijn tegenstander *in*."
+      }
+    }
   },
   {
     "sentence": "De voordeur kon niet open door een stapel stenen. We hebben de stenen voor de deur ___ en konden weer naar binnen.",
@@ -1443,24 +1684,36 @@
     }
   },
   {
-    "sentence": "Je bestelling kan hier niet worden ______ — je moet naar de hoofdvestiging.",
+    "sentence": "Je bestelling ligt in de hoofdvestiging. Alleen daar kan die worden ___.",
     "options": [
       "opgehaald",
-      "afgehaald",
+      "doorgehaald",
       "ingehaald",
       "binnengehaald"
     ],
     "correct": 0,
-    "explanation": "'Ophalen' = iets ergens gaan halen dat klaarligt. Je bestelling ligt klaar op een specifieke locatie en je gaat er speciaal naartoe om hem te halen.",
+    "explanation": "Een bestelling ophalen betekent dat je die zelf gaat halen.",
     "wrongExplanations": {
-      "1": "'Afhalen' is voor eten (takeaway) of voor iets van een oppervlak verwijderen, niet voor het ophalen van een pakket bij een balie. Vergelijk: 'Zullen we vanavond Thais afhalen?'",
-      "2": "'Inhalen' = voorbijgaan of achterstand bijwerken. Een bestelling haal je niet in. Vergelijk: 'Ze moet de gemiste lessen inhalen.'",
-      "3": "'Binnenhalen' = succesvol verkrijgen. Je bestelling is al van jou — je haalt hem op, niet binnen. Vergelijk: 'We hebben een grote klant binnengehaald.'"
+      "1": "Een bestelling ophalen betekent dat je die zelf gaat halen. Vergelijk dat met deze zin: Ik heb de verkeerde datum doorgehaald.",
+      "2": "Een bestelling ophalen betekent dat je die zelf gaat halen. Vergelijk dat met deze zin: De fietser heeft de bus ingehaald.",
+      "3": "Een bestelling ophalen betekent dat je die zelf gaat halen. Vergelijk dat met deze zin: De verkoper heeft een grote order binnengehaald."
     },
-    "hint": "Je moet naar een specifieke locatie om je bestelling te halen. Welk prefix past bij 'ergens naartoe gaan om iets te halen dat klaarligt'?",
+    "hint": "Je moet er zelf naartoe om de bestelling mee te nemen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Je bestelling kan hier niet worden ______ — je moet naar de hoofdvestiging."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "doorgehaald": "Ik heb de verkeerde datum *doorgehaald*.",
+        "ingehaald": "De fietser heeft de bus *ingehaald*.",
+        "binnengehaald": "De verkoper heeft een grote order *binnengehaald*."
+      }
+    }
   },
   {
     "sentence": "Tijdens het gesprek haalde hij een citaat van Einstein ______.",
@@ -1526,7 +1779,7 @@
     }
   },
   {
-    "sentence": "Ze probeerde me ______ met een argument dat ik al tien keer had gehoord.",
+    "sentence": "Ze probeerde me met een sterk argument ___ om toch voor haar voorstel te stemmen.",
     "options": [
       "op te halen",
       "neer te halen",
@@ -1534,16 +1787,34 @@
       "over te halen"
     ],
     "correct": 3,
-    "explanation": "'Overhalen' = overtuigen, ompraten. Ze probeerde me te overtuigen, maar het argument was niet nieuw.",
+    "explanation": "Je haalt iemand over door die persoon te overtuigen.",
     "wrongExplanations": {
-      "0": "'Ophalen' = iemand ergens gaan halen. Ze haaldt me niet op — ze probeerde me te overtuigen. Vergelijk: 'Kun je me op te halen bij het station?'",
-      "1": "'Neerhalen' = afkraken. Ze probeerde me niet af te kraken — ze probeerde me te overtuigen. Vergelijk: 'De recensent heeft het boek neergehaald.'",
-      "2": "'Aanhalen' = citeren of knuffelen. Ze haalt me niet aan als bewijs — ze probeert me te overtuigen. Vergelijk: 'Hij haalde een citaat aan.'"
+      "0": "Je haalt iemand over door die persoon te overtuigen. Vergelijk dat met deze zin: Ik rijd naar het station om je op te halen.",
+      "1": "Je haalt iemand over door die persoon te overtuigen. Vergelijk dat met deze zin: Hij probeert zijn tegenstander neer te halen met gemene opmerkingen.",
+      "2": "Je haalt iemand over door die persoon te overtuigen. Vergelijk dat met deze zin: Ze besluit een voorbeeld uit het rapport aan te halen."
     },
-    "hint": "Ze probeerde je van mening te laten veranderen. Welk prefix past bij 'overtuigen, ompraten'?",
+    "hint": "Ze wilde me van gedachten laten veranderen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze probeerde me ______ met een argument dat ik al tien keer had gehoord."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "om",
+          "at": 43
+        }
+      ],
+      "examples": {
+        "op te halen": "Ik rijd naar het station om je *op te halen*.",
+        "neer te halen": "Hij probeert zijn tegenstander *neer te halen* met gemene opmerkingen.",
+        "aan te halen": "Ze besluit een voorbeeld uit het rapport *aan te halen*."
+      }
+    }
   },
   {
     "sentence": "De coach haalde altijd het beste ______ zijn spelers.",
@@ -1606,7 +1877,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ik ben blij dat je me hebt ______ voor dit project.",
+    "sentence": "Ik twijfelde lang, maar je hebt me met je argumenten ___ om aan dit project mee te doen.",
     "options": [
       "overgehaald",
       "aangehaald",
@@ -1614,16 +1885,34 @@
       "binnengehaald"
     ],
     "correct": 0,
-    "explanation": "'Overhalen' = overtuigen, ompraten. Iemand overhalen voor een project = iemand zo ver krijgen dat hij of zij meedoet.",
+    "explanation": "Je hebt me overtuigd. Je hebt me overgehaald.",
     "wrongExplanations": {
-      "1": "'Aanhalen' = citeren of knuffelen. Je bent niet geciteerd — je bent overtuigd. Vergelijk: 'Hij haalde een citaat aan tijdens het gesprek.'",
-      "2": "'Ophalen' = iemand ergens gaan halen. Je bent niet opgehaald — je bent overtuigd om mee te doen. Vergelijk: 'Kun je me ophalen bij het station?'",
-      "3": "'Binnenhalen' = succesvol verkrijgen. Dat klinkt bijna goed, maar 'overhalen' is hier de juiste uitdrukking voor het overtuigingsproces. Vergelijk: 'We hebben een grote klant binnengehaald.'"
+      "1": "Je hebt me overtuigd. Je hebt me overgehaald. Vergelijk dat met deze zin: De spreker heeft een uitspraak van de burgemeester aangehaald.",
+      "2": "Je hebt me overtuigd. Je hebt me overgehaald. Vergelijk dat met deze zin: Ik heb mijn zus van school opgehaald.",
+      "3": "Je hebt me overtuigd. Je hebt me overgehaald. Vergelijk dat met deze zin: Ons team heeft een grote opdracht binnengehaald."
     },
-    "hint": "Je bent overtuigd om aan het project mee te doen. Welk prefix past bij 'zo ver krijgen, overtuigen'?",
+    "hint": "Door jouw uitleg besloot ik toch mee te doen.",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik ben blij dat je me hebt ______ voor dit project."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "om",
+          "at": 57
+        }
+      ],
+      "examples": {
+        "aangehaald": "De spreker heeft een uitspraak van de burgemeester *aangehaald*.",
+        "opgehaald": "Ik heb mijn zus van school *opgehaald*.",
+        "binnengehaald": "Ons team heeft een grote opdracht *binnengehaald*."
+      }
+    }
   },
   {
     "sentence": "De sticker zit al weken op het raam en is moeilijk te ______.",
@@ -1666,24 +1955,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze woonde jaren in Australië, maar haar familie heeft haar uiteindelijk ______.",
+    "sentence": "De club had de keeper aan een ander team uitgeleend. Na een maand heeft de club hem ___ naar zijn oude team.",
     "options": [
-      "opgehaald",
+      "aangehaald",
       "teruggehaald",
-      "binnengehaald",
+      "doorgehaald",
       "ingehaald"
     ],
     "correct": 1,
-    "explanation": "'Terughalen' = iemand doen terugkomen. De familie heeft haar overgehaald of geregeld dat ze terugkwam.",
+    "explanation": "De club heeft ervoor gezorgd dat de keeper terugkeerde.",
     "wrongExplanations": {
-      "0": "'Ophalen' = speciaal ergens naartoe gaan om iemand te halen. Dat is een kortere rit, niet jaren wachten. Bovendien gaat het hier om het laten terugkomen — niet alleen ophalen. Vergelijk: 'Kun je me ophalen bij het station?'",
-      "2": "'Binnenhalen' = succesvol verkrijgen. Een familielid haal je niet binnen als een klant. Vergelijk: 'We hebben de deal binnengehaald.'",
-      "3": "'Inhalen' = voorbijgaan of achterstand bijwerken. Ze wordt niet ingehaald. Vergelijk: 'De auto haalde ons in op de snelweg.'"
+      "0": "De club heeft ervoor gezorgd dat de keeper terugkeerde. Vergelijk dat met deze zin: De spreker heeft een uitspraak van de burgemeester aangehaald.",
+      "2": "De club heeft ervoor gezorgd dat de keeper terugkeerde. Vergelijk dat met deze zin: Ik heb de verkeerde datum doorgehaald.",
+      "3": "De club heeft ervoor gezorgd dat de keeper terugkeerde. Vergelijk dat met deze zin: We hebben de gemiste les gisteren ingehaald."
     },
-    "hint": "Ze was weg en de familie heeft ervoor gezorgd dat ze terugkwam. Welk prefix past bij 'doen terugkomen'?",
+    "hint": "De keeper speelde daarna weer voor zijn eigen club.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze woonde jaren in Australië, maar haar familie heeft haar uiteindelijk ______."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "participle",
+      "examples": {
+        "aangehaald": "De spreker heeft een uitspraak van de burgemeester *aangehaald*.",
+        "doorgehaald": "Ik heb de verkeerde datum *doorgehaald*.",
+        "ingehaald": "We hebben de gemiste les gisteren *ingehaald*."
+      }
+    }
   },
   {
     "sentence": "Je neus ______ voor werk dat anderen doen, is niet collegiaal.",
@@ -1784,27 +2085,39 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na het verlies wisten de fans de spelers ______ met een warm onthaal.",
+    "sentence": "De spelers kwamen met de trein. De fans huurden een bus om hen bij het station ___ en naar het stadion te brengen.",
     "options": [
       "op te halen",
       "neer te halen",
-      "mee te halen",
-      "terug te halen"
+      "aan te halen",
+      "in te halen"
     ],
     "correct": 0,
-    "explanation": "'Ophalen' (figuurlijk) = iemand moreel omhoogbrengen, ondersteunen. 'Iemand ophalen' = iemand die het moeilijk heeft, weer opmonteren.",
+    "explanation": "Iemand ophalen betekent dat je die persoon ergens gaat halen.",
     "wrongExplanations": {
-      "1": "'Neerhalen' = afkraken — het tegenovergestelde van ophalen. De fans kraakten de spelers niet af. Vergelijk: 'De recensent heeft het boek neergehaald.'",
-      "2": "'Meehalen' = iets meenemen terwijl je toch gaat. De fans namen de spelers niet toevallig mee. Vergelijk: 'Zal ik koffie meehalen?'",
-      "3": "'Terughalen' = doen terugkomen. De spelers zijn er al — ze worden moreel gesteund. Vergelijk: 'Het bedrijf probeert de medewerker terug te halen.'"
+      "1": "Iemand ophalen betekent dat je die persoon ergens gaat halen. Vergelijk dat met deze zin: Hij probeert zijn tegenstander neer te halen met gemene opmerkingen.",
+      "2": "Iemand ophalen betekent dat je die persoon ergens gaat halen. Vergelijk dat met deze zin: Ze besluit een voorbeeld uit het rapport aan te halen.",
+      "3": "Iemand ophalen betekent dat je die persoon ergens gaat halen. Vergelijk dat met deze zin: Ik blijf langer om de gemiste lessen in te halen."
     },
-    "hint": "De spelers zijn neergeslagen na het verlies. De fans geven ze een morele steun omhóóg. Welk prefix past bij 'iemand moreel omhoogbrengen'?",
+    "hint": "De fans gingen speciaal naar het station om de spelers mee te nemen.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na het verlies wisten de fans de spelers ______ met een warm onthaal."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "te",
+      "examples": {
+        "neer te halen": "Hij probeert zijn tegenstander *neer te halen* met gemene opmerkingen.",
+        "aan te halen": "Ze besluit een voorbeeld uit het rapport *aan te halen*.",
+        "in te halen": "Ik blijf langer om de gemiste lessen *in te halen*."
+      }
+    }
   },
   {
-    "sentence": "Ze haalde de vergadering van maandag ______ omdat iedereen weg was.",
+    "sentence": "Op de papieren gastenlijst haalde ze mijn naam ___ met een dikke streep.",
     "options": [
       "op",
       "door",
@@ -1812,16 +2125,29 @@
       "in"
     ],
     "correct": 1,
-    "explanation": "'Doorhalen' = annuleren, doorstrepen. De vergadering werd geschrapt omdat er niemand was.",
+    "explanation": "Een naam doorhalen betekent dat je er een streep door zet.",
     "wrongExplanations": {
-      "0": "'Ophalen' = iemand halen of herinneringen ophalen. Een vergadering haal je niet op. Vergelijk: 'Kun je me ophalen bij het station?'",
-      "2": "'Neerhalen' = afkraken. Een vergadering kraak je niet af. Vergelijk: 'De oppositie probeerde het imago van de minister neer te halen.'",
-      "3": "'Inhalen' = voorbijgaan of achterstand bijwerken. Een vergadering haal je niet in. Vergelijk: 'Ze moet de gemiste lessen inhalen.'"
+      "0": "Een naam doorhalen betekent dat je er een streep door zet. Vergelijk dat met deze zin: Ik haal mijn broer van het station op.",
+      "2": "Een naam doorhalen betekent dat je er een streep door zet. Vergelijk dat met deze zin: De recensent haalt het boek helemaal neer.",
+      "3": "Een naam doorhalen betekent dat je er een streep door zet. Vergelijk dat met deze zin: De renner haalt zijn tegenstander in."
     },
-    "hint": "De vergadering gaat niet meer door. Welk prefix past bij 'annuleren, schrappen'?",
+    "hint": "Mijn naam bleef onder de streep leesbaar.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze haalde de vergadering van maandag ______ omdat iedereen weg was."
+    ],
+    "lesson": {
+      "fixed": "haalde",
+      "prefix": "door",
+      "pattern": "split",
+      "examples": {
+        "op": "Ik haal mijn broer van het station *op*.",
+        "neer": "De recensent haalt het boek helemaal *neer*.",
+        "in": "De renner haalt zijn tegenstander *in*."
+      }
+    }
   },
   {
     "sentence": "De organisatie heeft een subsidie van de gemeente ______.",
@@ -2074,7 +2400,7 @@
     }
   },
   {
-    "sentence": "Hij haalt zichzelf altijd ______ in gesprekken met zijn baas.",
+    "sentence": "Hij haalt zichzelf altijd ___ door te zeggen dat hij nergens goed in is.",
     "options": [
       "in",
       "mee",
@@ -2082,16 +2408,35 @@
       "weg"
     ],
     "correct": 2,
-    "explanation": "'Neerhalen' = afkraken, ook over jezelf. 'Jezelf neerhalen' = jezelf onderwaarderen of bekritiseren in gesprekken.",
+    "explanation": "Jezelf neerhalen betekent dat je jezelf afkraakt.",
     "wrongExplanations": {
-      "0": "'Inhalen' = voorbijgaan of achterstand bijwerken. Zichzelf inhalen is geen uitdrukking. Vergelijk: 'De auto haalde ons in.'",
-      "1": "'Meehalen' = iets meenemen terwijl je toch gaat. Zichzelf meehalen is geen uitdrukking in deze context. Vergelijk: 'Zal ik koffie meehalen?'",
-      "3": "'Weghalen' = verwijderen. Zichzelf weghalen is geen uitdrukking in deze context. Vergelijk: 'IT heeft de tool weggehaald.'"
+      "0": "Jezelf neerhalen betekent dat je jezelf afkraakt. Vergelijk dat met deze zin: De renner haalt zijn tegenstander in.",
+      "1": "Jezelf neerhalen betekent dat je jezelf afkraakt. Vergelijk dat met deze zin: Ik haal voor jou ook een kop koffie mee.",
+      "3": "Jezelf neerhalen betekent dat je jezelf afkraakt. Vergelijk dat met deze zin: De gemeente haalt het oude hek weg."
     },
-    "hint": "Hij praat zichzelf constant omlaag. Welk prefix past bij 'zichzelf afkraken, onderwaarderen'?",
+    "hint": "Hij praat erg negatief over zichzelf.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij haalt zichzelf altijd ______ in gesprekken met zijn baas."
+    ],
+    "lesson": {
+      "fixed": "haalt",
+      "prefix": "neer",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "zichzelf",
+          "at": 10
+        }
+      ],
+      "examples": {
+        "in": "De renner haalt zijn tegenstander *in*.",
+        "mee": "Ik haal voor jou ook een kop koffie *mee*.",
+        "weg": "De gemeente haalt het oude hek *weg*."
+      }
+    }
   },
   {
     "sentence": "De start-up heeft in één kwartaal drie grote klanten ______.",
@@ -2248,7 +2593,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De baas haalde alle kritiek op het plan ______ tijdens de vergadering.",
+    "sentence": "De recensent haalde de nieuwe film volledig ___. Hij noemde het de slechtste film van het jaar.",
     "options": [
       "in",
       "mee",
@@ -2256,16 +2601,29 @@
       "weg"
     ],
     "correct": 2,
-    "explanation": "'Neerhalen' = afkraken, vernietigen. De baas kraak alle kritiek af — hij nam er niets van over.",
+    "explanation": "Een film neerhalen betekent hier dat je er heel negatief over oordeelt.",
     "wrongExplanations": {
-      "0": "'Inhalen' = voorbijgaan of achterstand bijwerken. Kritiek haal je niet in. Vergelijk: 'De auto haalde ons in op de snelweg.'",
-      "1": "'Meehalen' = iets meenemen terwijl je toch gaat. Kritiek neem je niet mee. Vergelijk: 'Zal ik koffie meehalen?'",
-      "3": "'Weghalen' = verwijderen. Kritiek 'weghalen' is ook mogelijk maar 'neerhalen' is specifiek voor het afkraken of verwerpen. Vergelijk: 'IT heeft de tool weggehaald.'"
+      "0": "Een film neerhalen betekent hier dat je er heel negatief over oordeelt. Vergelijk dat met deze zin: De renner haalt zijn tegenstander in.",
+      "1": "Een film neerhalen betekent hier dat je er heel negatief over oordeelt. Vergelijk dat met deze zin: Ik haal voor jou ook een kop koffie mee.",
+      "3": "Een film neerhalen betekent hier dat je er heel negatief over oordeelt. Vergelijk dat met deze zin: De gemeente haalt het oude hek weg."
     },
-    "hint": "De baas reageerde negatief op alle kritiek en verwierp die volledig. Welk prefix past bij 'afkraken, vernietigen'?",
+    "hint": "Hij had geen goed woord over voor de film.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De baas haalde alle kritiek op het plan ______ tijdens de vergadering."
+    ],
+    "lesson": {
+      "fixed": "haalde",
+      "prefix": "neer",
+      "pattern": "split",
+      "examples": {
+        "in": "De renner haalt zijn tegenstander *in*.",
+        "mee": "Ik haal voor jou ook een kop koffie *mee*.",
+        "weg": "De gemeente haalt het oude hek *weg*."
+      }
+    }
   },
   {
     "sentence": "We zijn er bijna — ik ga even snel naar de bakker, wil jij iets ______?",
@@ -2340,44 +2698,68 @@
     }
   },
   {
-    "sentence": "De vuilniswagen heeft deze week het afval niet ___.",
+    "sentence": "De vuilniswagen is niet langs geweest. Het afval is deze week niet ___.",
     "options": [
       "opgehaald",
-      "afgehaald",
+      "aangehaald",
       "ingehaald",
       "achterhaald"
     ],
     "correct": 0,
-    "explanation": "'Ophalen' = iets komen halen (vuilnis, pakket). De vuilnisdienst is niet langs geweest.",
+    "explanation": "Afval ophalen betekent dat de vuilnisdienst het komt halen.",
     "wrongExplanations": {
-      "1": "'Afhalen' = iemand of iets van een specifieke plek halen. Afval haal je op, niet af.",
-      "2": "'Inhalen' = achterstand goedmaken of voorbijrijden. Afval wordt niet ingehaald.",
-      "3": "'Achterhalen' = iets te weten komen of opsporen. Afval achterhaal je niet."
+      "1": "Afval ophalen betekent dat de vuilnisdienst het komt halen. Vergelijk dat met deze zin: De spreker heeft een uitspraak van de burgemeester aangehaald.",
+      "2": "Afval ophalen betekent dat de vuilnisdienst het komt halen. Vergelijk dat met deze zin: De fietser heeft de bus ingehaald.",
+      "3": "Afval ophalen betekent dat de vuilnisdienst het komt halen. Vergelijk dat met deze zin: De politie heeft zijn identiteit achterhaald."
     },
-    "hint": "De vuilnisdienst is niet langs geweest.",
+    "hint": "De vuilniszakken staan nog aan de straat.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De vuilniswagen heeft deze week het afval niet ___."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "aangehaald": "De spreker heeft een uitspraak van de burgemeester *aangehaald*.",
+        "ingehaald": "De fietser heeft de bus *ingehaald*.",
+        "achterhaald": "De politie heeft zijn identiteit *achterhaald*."
+      }
+    }
   },
   {
-    "sentence": "Heb jij de kinderen al van school ___?",
+    "sentence": "Heb jij de prijskaartjes al van de cadeaus ___? Niemand mag de prijzen zien.",
     "options": [
       "afgehaald",
-      "opgehaald",
+      "aangehaald",
       "ingehaald",
       "achterhaald"
     ],
     "correct": 0,
-    "explanation": "'Afhalen' = iemand van een specifieke plek ophalen (school, station). Kinderen haal je af van school.",
+    "explanation": "De kaartjes afhalen betekent hier dat je ze verwijdert.",
     "wrongExplanations": {
-      "1": "'Ophalen' = iets of iemand halen. Ophalen is minder idiomatisch bij personen van een locatie; afhalen is de vaste combinatie.",
-      "2": "'Inhalen' = voorbijrijden of achterstand bijwerken. Kinderen haal je niet in.",
-      "3": "'Achterhalen' = uitzoeken of opsporen. Kinderen achterhaal je niet van school."
+      "1": "De kaartjes afhalen betekent hier dat je ze verwijdert. Vergelijk dat met deze zin: De spreker heeft een uitspraak van de burgemeester aangehaald.",
+      "2": "De kaartjes afhalen betekent hier dat je ze verwijdert. Vergelijk dat met deze zin: We hebben de gemiste les gisteren ingehaald.",
+      "3": "De kaartjes afhalen betekent hier dat je ze verwijdert. Vergelijk dat met deze zin: De politie heeft zijn identiteit achterhaald."
     },
-    "hint": "Ben je de kinderen bij de school gaan ophalen?",
+    "hint": "De kaartjes zaten vast aan de cadeaus.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Heb jij de kinderen al van school ___?"
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "aangehaald": "De spreker heeft een uitspraak van de burgemeester *aangehaald*.",
+        "ingehaald": "We hebben de gemiste les gisteren *ingehaald*.",
+        "achterhaald": "De politie heeft zijn identiteit *achterhaald*."
+      }
+    }
   },
   {
     "sentence": "Na zijn ziekte heeft hij de gemiste lessen snel ___.",
@@ -2388,16 +2770,25 @@
       "achterhaald"
     ],
     "correct": 0,
-    "explanation": "'Inhalen' = een achterstand goedmaken. Na ziekte haalt een leerling gemiste stof in.",
+    "explanation": "Gemiste lessen inhalen betekent dat je ze later alsnog volgt.",
     "wrongExplanations": {
-      "1": "'Ophalen' = iets komen halen. Lessen worden niet opgehaald.",
-      "2": "'Afhalen' = iemand van een plek ophalen. Lessen haal je niet af.",
-      "3": "'Achterhalen' = iets te weten komen of terugvinden. Lessen achterhaalt men niet."
+      "1": "Gemiste lessen inhalen betekent dat je ze later alsnog volgt. Vergelijk dat met deze zin: Ze hebben het oude hek bij de buren opgehaald.",
+      "2": "Gemiste lessen inhalen betekent dat je ze later alsnog volgt. Vergelijk dat met deze zin: We hebben vanavond pizza afgehaald.",
+      "3": "Gemiste lessen inhalen betekent dat je ze later alsnog volgt. Vergelijk dat met deze zin: De politie heeft zijn identiteit achterhaald."
     },
-    "hint": "Hij werkte de gemiste lesstof bij na zijn ziekte.",
+    "hint": "Hij werkte de achterstand na zijn ziekte weg.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "opgehaald": "Ze hebben het oude hek bij de buren *opgehaald*.",
+        "afgehaald": "We hebben vanavond pizza *afgehaald*.",
+        "achterhaald": "De politie heeft zijn identiteit *achterhaald*."
+      }
+    }
   },
   {
     "sentence": "De politie heeft de identiteit van de dader ___.",
@@ -2420,7 +2811,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze merkte dat de auto achter haar haar net had ___.",
+    "sentence": "In de spiegel zag ze een rode auto naderen. Even later had die auto haar ___ en reed hij voor haar.",
     "options": [
       "ingehaald",
       "opgehaald",
@@ -2428,15 +2819,27 @@
       "achterhaald"
     ],
     "correct": 0,
-    "explanation": "'Inhalen' = voorbijrijden op de weg. De auto achter haar reed haar voorbij.",
+    "explanation": "De auto is haar voorbijgereden. Hij heeft haar ingehaald.",
     "wrongExplanations": {
-      "1": "'Ophalen' = iets komen halen. Inhalen in het verkeer is voorbijrijden.",
-      "2": "'Afhalen' = iemand van een plek ophalen. Dat past niet in de context van rijden.",
-      "3": "'Achterhalen' = iets uitzoeken of opsporen. Een auto achterhaalt je niet in het verkeer."
+      "1": "De auto is haar voorbijgereden. Hij heeft haar ingehaald. Vergelijk dat met deze zin: Ze hebben het oude hek bij de buren opgehaald.",
+      "2": "De auto is haar voorbijgereden. Hij heeft haar ingehaald. Vergelijk dat met deze zin: We hebben vanavond pizza afgehaald.",
+      "3": "De auto is haar voorbijgereden. Hij heeft haar ingehaald. Vergelijk dat met deze zin: De politie heeft zijn identiteit achterhaald."
     },
-    "hint": "Een auto reed haar op de weg voorbij.",
+    "hint": "De rode auto reed eerst achter haar.",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze merkte dat de auto achter haar haar net had ___."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "opgehaald": "Ze hebben het oude hek bij de buren *opgehaald*.",
+        "afgehaald": "We hebben vanavond pizza *afgehaald*.",
+        "achterhaald": "De politie heeft zijn identiteit *achterhaald*."
+      }
+    }
   }
 ]

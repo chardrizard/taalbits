@@ -20,24 +20,37 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De verwarming staat nog ______, daarom is het lokaal zo warm.",
+    "sentence": "De verwarming staat nog ___. De radiatoren zijn heet en het lokaal wordt steeds warmer.",
     "options": [
       "aan",
       "uit",
       "stil",
-      "open"
+      "vast"
     ],
     "correct": 0,
-    "explanation": "'Aanstaan' = ingeschakeld zijn. De verwarming werkt nog, daarom is het warm in het lokaal.",
+    "explanation": "Als de verwarming aanstaat, is die ingeschakeld.",
     "wrongExplanations": {
-      "1": "'Uitstaan' = uitgeschakeld zijn. Als de verwarming uit staat, wordt het lokaal niet zo warm.",
-      "2": "'Stilstaan' = niet bewegen of pauzeren. Een verwarming staat niet 'stil' in deze betekenis.",
-      "3": "'Openstaan' = open zijn of openstaan voor iets. Dat past niet bij een ingeschakelde verwarming."
+      "1": "Als de verwarming aanstaat, is die ingeschakeld. Vergelijk dat met deze zin: De televisie staat uit.",
+      "2": "Als de verwarming aanstaat, is die ingeschakeld. Vergelijk dat met deze zin: De trein staat stil.",
+      "3": "Als de verwarming aanstaat, is die ingeschakeld. Vergelijk dat met deze zin: De datum staat vast."
     },
-    "hint": "De verwarming werkt nog. Welk woord gebruik je voor een apparaat dat ingeschakeld is?",
+    "hint": "De verwarming geeft warmte af.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De verwarming staat nog ______, daarom is het lokaal zo warm."
+    ],
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "aan",
+      "pattern": "split",
+      "examples": {
+        "uit": "De televisie staat *uit*.",
+        "stil": "De trein staat *stil*.",
+        "vast": "De datum staat *vast*."
+      }
+    }
   },
   {
     "sentence": "Morgen sta ik vroeg ______, want mijn trein vertrekt om zes uur.",
@@ -48,19 +61,29 @@
       "stil"
     ],
     "correct": 0,
-    "explanation": "'Opstaan' = uit bed komen. In 'Morgen sta ik vroeg op' staat het prefix los aan het einde van het eerste zinsdeel.",
+    "explanation": "Opstaan betekent hier uit bed komen.",
     "wrongExplanations": {
-      "1": "'Aanstaan' = bevallen of ingeschakeld zijn. Een persoon staat niet 'aan' om een trein te halen.",
-      "2": "'Uitstaan' = uitgeschakeld zijn of iets verdragen. Dat past niet bij vroeg uit bed komen.",
-      "3": "'Stilstaan' = niet bewegen of ergens bij nadenken. De spreker moet juist uit bed komen."
+      "1": "Opstaan betekent hier uit bed komen. Vergelijk dat met deze zin: De lamp staat aan.",
+      "2": "Opstaan betekent hier uit bed komen. Vergelijk dat met deze zin: De televisie staat uit.",
+      "3": "Opstaan betekent hier uit bed komen. Vergelijk dat met deze zin: De trein staat stil."
     },
-    "hint": "De trein vertrekt vroeg, dus hij moet vroeg uit bed. Welk los prefix hoort bij 'uit bed komen'?",
+    "hint": "Ik moet vroeg uit bed.",
     "tense": "present",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "sta",
+      "prefix": "op",
+      "pattern": "split",
+      "examples": {
+        "aan": "De lamp staat *aan*.",
+        "uit": "De televisie staat *uit*.",
+        "stil": "De trein staat *stil*."
+      }
+    }
   },
   {
-    "sentence": "Omdat zij al om vijf uur was ______, was ze voor de lunch al moe.",
+    "sentence": "Omdat zij al om vijf uur was ___ om de trein te halen, was ze voor de lunch al moe.",
     "options": [
       "opgestaan",
       "aangestaan",
@@ -68,16 +91,28 @@
       "klaargestaan"
     ],
     "correct": 0,
-    "explanation": "'Opgestaan' = uit bed gekomen. Ze was al om vijf uur uit bed en werd daardoor vroeg moe.",
+    "explanation": "Opstaan betekent hier uit bed komen.",
     "wrongExplanations": {
-      "1": "'Aangestaan' = bevallen of ingeschakeld geweest. Dat past niet bij een persoon die vroeg uit bed kwam.",
-      "2": "'Stilgestaan' = niet bewogen of ergens bij nagedacht. De zin gaat over wakker worden en uit bed komen.",
-      "3": "'Klaargestaan' = klaar geweest om te helpen of te vertrekken. Dat zegt niet dat ze om vijf uur uit bed kwam."
+      "1": "Opstaan betekent hier uit bed komen. Vergelijk dat met deze zin: De televisie heeft de hele nacht aangestaan.",
+      "2": "Opstaan betekent hier uit bed komen. Vergelijk dat met deze zin: De trein heeft een uur stilgestaan.",
+      "3": "Opstaan betekent hier uit bed komen. Vergelijk dat met deze zin: De taxi heeft een uur klaargestaan."
     },
-    "hint": "Ze kwam heel vroeg uit bed. Welke voltooid deelwoord past daarbij?",
+    "hint": "Hoe laat kwam ze uit bed?",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Omdat zij al om vijf uur was ______, was ze voor de lunch al moe."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "aangestaan": "De televisie heeft de hele nacht *aangestaan*.",
+        "stilgestaan": "De trein heeft een uur *stilgestaan*.",
+        "klaargestaan": "De taxi heeft een uur *klaargestaan*."
+      }
+    }
   },
   {
     "sentence": "De familie wil een deel van de tuin ______ aan de gemeente.",
@@ -100,7 +135,7 @@
     "register": "formeel"
   },
   {
-    "sentence": "De oude eigenaar heeft het pand aan zijn dochter ______.",
+    "sentence": "De eigenaar heeft het pand aan zijn dochter ___. Zij is nu de nieuwe eigenaar.",
     "options": [
       "afgestaan",
       "bijgestaan",
@@ -108,16 +143,34 @@
       "ontstaan"
     ],
     "correct": 0,
-    "explanation": "'Afgestaan' = overgedragen of weggegeven. De eigenaar heeft het pand aan zijn dochter gegeven.",
+    "explanation": "Iets afstaan betekent dat je het aan een ander geeft.",
     "wrongExplanations": {
-      "1": "'Bijgestaan' = geholpen of gesteund. Je staat een persoon bij, geen pand.",
-      "2": "'Toegestaan' = toegestaan of goedgekeurd. Een pand wordt niet 'toegestaan' aan iemand.",
-      "3": "'Ontstaan' = begonnen te bestaan. Het pand bestond al en werd overgedragen."
+      "1": "Iets afstaan betekent dat je het aan een ander geeft. Vergelijk dat met deze zin: Een jurist heeft haar bijgestaan.",
+      "2": "Iets afstaan betekent dat je het aan een ander geeft. Vergelijk dat met deze zin: De school heeft dit toegestaan.",
+      "3": "Iets afstaan betekent dat je het aan een ander geeft. Vergelijk dat met deze zin: Na de botsing is een file ontstaan."
     },
-    "hint": "Het pand ging van de oude eigenaar naar zijn dochter.",
+    "hint": "Het pand is van eigenaar veranderd.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De oude eigenaar heeft het pand aan zijn dochter ______."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 27
+        }
+      ],
+      "examples": {
+        "bijgestaan": "Een jurist heeft haar *bijgestaan*.",
+        "toegestaan": "De school heeft dit *toegestaan*.",
+        "ontstaan": "Na de botsing is een file *ontstaan*."
+      }
+    }
   },
   {
     "sentence": "Tijdens het gesprek zal een advocaat haar ______.",
@@ -140,7 +193,7 @@
     "register": "formeel"
   },
   {
-    "sentence": "De vrijwilliger heeft de bewoners de hele avond ______.",
+    "sentence": "De vrijwilliger heeft de bewoners ___ bij het invullen van hun formulieren.",
     "options": [
       "bijgestaan",
       "afgestaan",
@@ -148,16 +201,34 @@
       "vastgestaan"
     ],
     "correct": 0,
-    "explanation": "'Bijgestaan' = geholpen of ondersteund. De vrijwilliger was er om de bewoners te helpen.",
+    "explanation": "Iemand bijstaan betekent iemand helpen.",
     "wrongExplanations": {
-      "1": "'Afgestaan' = weggegeven of overgedragen. Je staat bewoners niet af.",
-      "2": "'Opengestaan' = open geweest of open hebben gestaan voor iets. Dat beschrijft geen directe hulp aan bewoners.",
-      "3": "'Vastgestaan' = zeker of vast geweest. Dat past niet bij hulp bieden."
+      "1": "Iemand bijstaan betekent iemand helpen. Vergelijk dat met deze zin: Hij heeft een deel van zijn loon afgestaan.",
+      "2": "Iemand bijstaan betekent iemand helpen. Vergelijk dat met deze zin: Het bestuur heeft altijd opengestaan voor kritiek.",
+      "3": "Iemand bijstaan betekent iemand helpen. Vergelijk dat met deze zin: De datum heeft vanaf het begin vastgestaan."
     },
-    "hint": "De vrijwilliger hielp de bewoners actief.",
+    "hint": "Hij hielp de bewoners.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De vrijwilliger heeft de bewoners de hele avond ______."
+    ],
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "bij",
+          "at": 38
+        }
+      ],
+      "examples": {
+        "afgestaan": "Hij heeft een deel van zijn loon *afgestaan*.",
+        "opengestaan": "Het bestuur heeft altijd *opengestaan* voor kritiek.",
+        "vastgestaan": "De datum heeft vanaf het begin *vastgestaan*."
+      }
+    }
   },
   {
     "sentence": "De school wil niet ______ dat leerlingen zonder toestemming naar huis gaan.",
@@ -180,7 +251,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Omdat de vergunning niet was ______, moest het evenement worden uitgesteld.",
+    "sentence": "De school heeft de leerlingen ___ om hun telefoon tijdens de pauze te gebruiken.",
     "options": [
       "toegestaan",
       "bijgestaan",
@@ -188,16 +259,28 @@
       "verstaan"
     ],
     "correct": 0,
-    "explanation": "'Toegestaan' = goedgekeurd of toegestaan. Zonder goedkeuring voor de vergunning kan het evenement niet doorgaan.",
+    "explanation": "Iemand iets toestaan betekent dat je er toestemming voor geeft.",
     "wrongExplanations": {
-      "1": "'Bijgestaan' = geholpen of ondersteund. Een vergunning wordt niet bijgestaan.",
-      "2": "'Afgestaan' = overgedragen. De zin gaat niet over iets weggeven.",
-      "3": "'Verstaan' = begrepen of gehoord. Een vergunning wordt niet verstaan."
+      "1": "Iemand iets toestaan betekent dat je er toestemming voor geeft. Vergelijk dat met deze zin: Een jurist heeft haar bijgestaan.",
+      "2": "Iemand iets toestaan betekent dat je er toestemming voor geeft. Vergelijk dat met deze zin: Hij heeft een deel van zijn loon afgestaan.",
+      "3": "Iemand iets toestaan betekent dat je er toestemming voor geeft. Vergelijk dat met deze zin: Ik heb je niet goed verstaan."
     },
-    "hint": "Er was nog geen officiële goedkeuring.",
+    "hint": "De leerlingen kregen toestemming.",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Omdat de vergunning niet was ______, moest het evenement worden uitgesteld."
+    ],
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "participle",
+      "examples": {
+        "bijgestaan": "Een jurist heeft haar *bijgestaan*.",
+        "afgestaan": "Hij heeft een deel van zijn loon *afgestaan*.",
+        "verstaan": "Ik heb je niet goed *verstaan*."
+      }
+    }
   },
   {
     "sentence": "Deze cursus ______ uit tien korte lessen en een eindopdracht.",
@@ -368,36 +451,64 @@
       "afgestaan"
     ],
     "correct": 0,
-    "explanation": "'Stilgestaan bij' = bewust aandacht besteed aan iets. Tijdens de evaluatie bespraken ze de klachten uitgebreid.",
+    "explanation": "Bij iets stilstaan betekent dat je er aandacht aan besteedt.",
     "wrongExplanations": {
-      "1": "'Opgestaan' = uit bed gekomen of overeind gekomen. Dat past niet bij een evaluatiegesprek.",
-      "2": "'Aangestaan' = bevallen of ingeschakeld geweest. Klachten staan je niet 'aan' in deze context.",
-      "3": "'Afgestaan' = overgedragen of weggegeven. De klachten werden besproken, niet afgestaan."
+      "1": "Bij iets stilstaan betekent dat je er aandacht aan besteedt. Vergelijk dat met deze zin: Ik ben om zes uur opgestaan.",
+      "2": "Bij iets stilstaan betekent dat je er aandacht aan besteedt. Vergelijk dat met deze zin: De televisie heeft de hele nacht aangestaan.",
+      "3": "Bij iets stilstaan betekent dat je er aandacht aan besteedt. Vergelijk dat met deze zin: Hij heeft een deel van zijn loon afgestaan."
     },
-    "hint": "Ze besteedden veel aandacht aan de klachten.",
+    "hint": "We namen de tijd om over de klachten na te denken.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "stil",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "bij de klachten",
+          "at": 39
+        }
+      ],
+      "examples": {
+        "opgestaan": "Ik ben om zes uur *opgestaan*.",
+        "aangestaan": "De televisie heeft de hele nacht *aangestaan*.",
+        "afgestaan": "Hij heeft een deel van zijn loon *afgestaan*."
+      }
+    }
   },
   {
-    "sentence": "Straks staat de taxi al ______ voor de deur.",
+    "sentence": "De taxi staat voor de deur ___ om ons naar het vliegveld te brengen. We kunnen direct vertrekken.",
     "options": [
       "klaar",
       "open",
       "vast",
-      "stil"
+      "tegen"
     ],
     "correct": 0,
-    "explanation": "'Klaarstaan' = klaar zijn om te vertrekken of te helpen. De taxi wacht al bij de deur om te rijden.",
+    "explanation": "Klaarstaan betekent dat je gereed bent om iets te doen.",
     "wrongExplanations": {
-      "1": "'Openstaan' = open zijn of openstaan voor iets. Een taxi kan open zijn, maar de context zegt dat hij klaar is om te vertrekken.",
-      "2": "'Vaststaan' = zeker of vastzitten. De taxi staat niet vast; hij wacht klaar.",
-      "3": "'Stilstaan' = niet bewegen. Dat kan letterlijk waar zijn, maar de zin bedoelt dat de taxi klaar is voor vertrek."
+      "1": "Klaarstaan betekent dat je gereed bent om iets te doen. Vergelijk dat met deze zin: Ik sta open voor een ander voorstel.",
+      "2": "Klaarstaan betekent dat je gereed bent om iets te doen. Vergelijk dat met deze zin: De bus staat vast in het verkeer.",
+      "3": "Klaarstaan betekent dat je gereed bent om iets te doen. Vergelijk dat met deze zin: Die toon staat me tegen."
     },
-    "hint": "De taxi wacht al zodat je meteen kunt vertrekken.",
+    "hint": "De chauffeur is gereed voor vertrek.",
     "tense": "present",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Straks staat de taxi al ______ voor de deur."
+    ],
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "klaar",
+      "pattern": "split",
+      "examples": {
+        "open": "Ik sta *open* voor een ander voorstel.",
+        "vast": "De bus staat *vast* in het verkeer.",
+        "tegen": "Die toon staat me *tegen*."
+      }
+    }
   },
   {
     "sentence": "Ons team staat ______ voor feedback van gebruikers.",
@@ -408,16 +519,32 @@
       "uit"
     ],
     "correct": 0,
-    "explanation": "'Openstaan voor' = bereid zijn om iets te ontvangen of serieus te nemen. Het team wil feedback van gebruikers horen.",
+    "explanation": "Openstaan voor feedback betekent dat je bereid bent die te ontvangen.",
     "wrongExplanations": {
-      "1": "'Vaststaan' = zeker of definitief zijn. Feedback is niet iets waar je 'vast' voor staat.",
-      "2": "'Stilstaan' = niet bewegen of ergens bij nadenken. Dat past niet bij bereid zijn om feedback te ontvangen.",
-      "3": "'Uitstaan' = uitgeschakeld zijn of iets verdragen. Dat past niet bij feedback accepteren."
+      "1": "Openstaan voor feedback betekent dat je bereid bent die te ontvangen. Vergelijk dat met deze zin: De bus staat vast in het verkeer.",
+      "2": "Openstaan voor feedback betekent dat je bereid bent die te ontvangen. Vergelijk dat met deze zin: De trein staat stil.",
+      "3": "Openstaan voor feedback betekent dat je bereid bent die te ontvangen. Vergelijk dat met deze zin: De televisie staat uit."
     },
-    "hint": "Het team is bereid om feedback te ontvangen.",
+    "hint": "We willen graag luisteren naar suggesties.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "open",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "voor",
+          "at": 22
+        }
+      ],
+      "examples": {
+        "vast": "De bus staat *vast* in het verkeer.",
+        "stil": "De trein staat *stil*.",
+        "uit": "De televisie staat *uit*."
+      }
+    }
   },
   {
     "sentence": "Na het onderzoek staat ______ dat de fout in het systeem zat.",
@@ -428,19 +555,29 @@
       "bij"
     ],
     "correct": 0,
-    "explanation": "'Vaststaan' = zeker zijn of bewezen zijn. Het onderzoek maakt duidelijk waar de fout zat.",
+    "explanation": "Als iets vaststaat, is het zeker.",
     "wrongExplanations": {
-      "1": "'Openstaan' = open zijn of bereid zijn. De fout staat niet open; de conclusie is zeker.",
-      "2": "'Tegenstaan' = iemand niet bevallen. Dat past niet bij een bewezen conclusie.",
-      "3": "'Bijstaan' = iemand helpen. Dat past niet bij onderzoek naar een fout."
+      "1": "Als iets vaststaat, is het zeker. Vergelijk dat met deze zin: Ik sta open voor een ander voorstel.",
+      "2": "Als iets vaststaat, is het zeker. Vergelijk dat met deze zin: Die toon staat me tegen.",
+      "3": "Als iets vaststaat, is het zeker. Vergelijk dat met deze zin: De advocaat staat haar bij."
     },
-    "hint": "Na het onderzoek is de conclusie zeker.",
+    "hint": "Er is nu geen twijfel meer.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "vast",
+      "pattern": "split",
+      "examples": {
+        "open": "Ik sta *open* voor een ander voorstel.",
+        "tegen": "Die toon staat me *tegen*.",
+        "bij": "De advocaat staat haar *bij*."
+      }
+    }
   },
   {
-    "sentence": "Die harde toon staat me eerlijk gezegd nogal ______.",
+    "sentence": "Die harde toon staat me erg ___. Ik vind het vreselijk als iemand zo tegen me praat.",
     "options": [
       "tegen",
       "aan",
@@ -448,16 +585,35 @@
       "open"
     ],
     "correct": 0,
-    "explanation": "'Tegenstaan' = onaangenaam zijn of iemand afstoten. De harde toon voelt niet prettig voor de spreker.",
+    "explanation": "Iets staat je tegen als je het vervelend vindt.",
     "wrongExplanations": {
-      "1": "'Aanstaan' = bevallen. Dat is juist positief, terwijl de toon de spreker stoort.",
-      "2": "'Bijstaan' = helpen of steunen. Een toon staat iemand niet bij.",
-      "3": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij een negatieve reactie op toon."
+      "1": "Iets staat je tegen als je het vervelend vindt. Vergelijk dat met deze zin: Die vriendelijke toon staat me wel aan.",
+      "2": "Iets staat je tegen als je het vervelend vindt. Vergelijk dat met deze zin: De advocaat staat haar bij.",
+      "3": "Iets staat je tegen als je het vervelend vindt. Vergelijk dat met deze zin: Ik sta open voor een ander voorstel."
     },
-    "hint": "De toon voelt niet prettig; hij schrikt er juist door af.",
+    "hint": "Ik heb een hekel aan die toon.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "previousSentences": [
+      "Die harde toon staat me eerlijk gezegd nogal ______."
+    ],
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "tegen",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "me",
+          "at": 21
+        }
+      ],
+      "examples": {
+        "aan": "Die vriendelijke toon staat me wel *aan*.",
+        "bij": "De advocaat staat haar *bij*.",
+        "open": "Ik sta *open* voor een ander voorstel."
+      }
+    }
   },
   {
     "sentence": "Het museum wil ______ om zijn rustige sfeer en kleine tentoonstellingen.",
@@ -500,7 +656,7 @@
     "register": "formeel"
   },
   {
-    "sentence": "Die manier van werken heeft me nooit echt ______.",
+    "sentence": "Die manier van werken heeft me altijd ___. Ik vind het prettig om zo te werken.",
     "options": [
       "aangestaan",
       "opgestaan",
@@ -508,56 +664,100 @@
       "bijgestaan"
     ],
     "correct": 0,
-    "explanation": "'Aangestaan' = bevallen. De manier van werken voelde voor de spreker nooit echt prettig.",
+    "explanation": "Iets staat je aan als je het prettig vindt.",
     "wrongExplanations": {
-      "1": "'Opgestaan' = uit bed gekomen of overeind gekomen. Een manier van werken komt niet overeind.",
-      "2": "'Afgestaan' = overgedragen of weggegeven. De spreker geeft de werkwijze niet weg.",
-      "3": "'Bijgestaan' = geholpen of gesteund. Een manier van werken staat iemand niet bij."
+      "1": "Iets staat je aan als je het prettig vindt. Vergelijk dat met deze zin: Ik ben om zes uur opgestaan.",
+      "2": "Iets staat je aan als je het prettig vindt. Vergelijk dat met deze zin: Hij heeft een deel van zijn loon afgestaan.",
+      "3": "Iets staat je aan als je het prettig vindt. Vergelijk dat met deze zin: Een jurist heeft haar bijgestaan."
     },
-    "hint": "De werkwijze voelde niet prettig of passend voor hem.",
+    "hint": "Ik ben er tevreden over.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Die manier van werken heeft me nooit echt ______."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "me",
+          "at": 28
+        }
+      ],
+      "examples": {
+        "opgestaan": "Ik ben om zes uur *opgestaan*.",
+        "afgestaan": "Hij heeft een deel van zijn loon *afgestaan*.",
+        "bijgestaan": "Een jurist heeft haar *bijgestaan*."
+      }
+    }
   },
   {
-    "sentence": "De printer staat al de hele middag ______.",
+    "sentence": "De printer staat al de hele middag ___. De stekker ligt naast het stopcontact.",
     "options": [
       "uit",
       "aan",
-      "open",
+      "bij",
       "klaar"
     ],
     "correct": 0,
-    "explanation": "'Uitstaan' = uitgeschakeld zijn. De printer werkt niet, omdat hij al de hele middag uit staat.",
+    "explanation": "Een apparaat dat uitstaat, is niet ingeschakeld.",
     "wrongExplanations": {
-      "1": "'Aanstaan' = ingeschakeld zijn. Dat is het tegenovergestelde van uitgeschakeld zijn.",
-      "2": "'Openstaan' = open zijn of openstaan voor iets. Dat past niet bij een printer die niet werkt.",
-      "3": "'Klaarstaan' = klaar zijn om te gebruiken of te vertrekken. De printer staat juist uit."
+      "1": "Een apparaat dat uitstaat, is niet ingeschakeld. Vergelijk dat met deze zin: De lamp staat aan.",
+      "2": "Een apparaat dat uitstaat, is niet ingeschakeld. Vergelijk dat met deze zin: De advocaat staat haar bij.",
+      "3": "Een apparaat dat uitstaat, is niet ingeschakeld. Vergelijk dat met deze zin: De koffie staat klaar."
     },
-    "hint": "Het apparaat is niet ingeschakeld.",
+    "hint": "De printer krijgt geen stroom.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De printer staat al de hele middag ______."
+    ],
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "uit",
+      "pattern": "split",
+      "examples": {
+        "aan": "De lamp staat *aan*.",
+        "bij": "De advocaat staat haar *bij*.",
+        "klaar": "De koffie staat *klaar*."
+      }
+    }
   },
   {
-    "sentence": "De gids staat bij de ingang ______ om de groep te ontvangen.",
+    "sentence": "De gids staat bij de ingang ___ om de groep te ontvangen. Alles is voorbereid.",
     "options": [
       "klaar",
       "vast",
-      "stil",
+      "aan",
       "tegen"
     ],
     "correct": 0,
-    "explanation": "'Klaarstaan' = klaar zijn om te helpen of te beginnen. De gids wacht bij de ingang om de groep te ontvangen.",
+    "explanation": "Klaarstaan betekent dat je direct kunt beginnen.",
     "wrongExplanations": {
-      "1": "'Vaststaan' = zeker zijn of vastzitten. De gids zit niet vast; hij is klaar om te helpen.",
-      "2": "'Stilstaan' = niet bewegen of ergens bij nadenken. De zin gaat niet alleen over stilstaan, maar over klaar zijn.",
-      "3": "'Tegenstaan' = onaangenaam zijn. Dat past niet bij een gids die mensen ontvangt."
+      "1": "Klaarstaan betekent dat je direct kunt beginnen. Vergelijk dat met deze zin: De bus staat vast in het verkeer.",
+      "2": "Klaarstaan betekent dat je direct kunt beginnen. Vergelijk dat met deze zin: De lamp staat aan.",
+      "3": "Klaarstaan betekent dat je direct kunt beginnen. Vergelijk dat met deze zin: Die toon staat me tegen."
     },
-    "hint": "De gids wacht al en is klaar om te beginnen.",
+    "hint": "De gids is gereed voor de ontvangst.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De gids staat bij de ingang ______ om de groep te ontvangen."
+    ],
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "klaar",
+      "pattern": "split",
+      "examples": {
+        "vast": "De bus staat *vast* in het verkeer.",
+        "aan": "De lamp staat *aan*.",
+        "tegen": "Die toon staat me *tegen*."
+      }
+    }
   },
   {
     "sentence": "De hele ochtend heeft het team ______ om vragen van bezoekers te beantwoorden.",
@@ -568,16 +768,25 @@
       "stilgestaan"
     ],
     "correct": 0,
-    "explanation": "'Klaargestaan' = klaar geweest om te helpen. Het team was beschikbaar voor vragen van bezoekers.",
+    "explanation": "Voor iemand klaarstaan betekent dat je bereid bent om te helpen.",
     "wrongExplanations": {
-      "1": "'Opengestaan' = open geweest of bereid geweest tot iets. Dat kan dichtbij liggen, maar hier gaat het om actief klaarstaan voor vragen.",
-      "2": "'Vastgestaan' = zeker of vast geweest. Dat past niet bij bezoekers helpen.",
-      "3": "'Stilgestaan' = niet bewogen of aandacht besteed aan iets. Het team was beschikbaar, niet aan het reflecteren."
+      "1": "Voor iemand klaarstaan betekent dat je bereid bent om te helpen. Vergelijk dat met deze zin: Het bestuur heeft altijd opengestaan voor kritiek.",
+      "2": "Voor iemand klaarstaan betekent dat je bereid bent om te helpen. Vergelijk dat met deze zin: De datum heeft vanaf het begin vastgestaan.",
+      "3": "Voor iemand klaarstaan betekent dat je bereid bent om te helpen. Vergelijk dat met deze zin: De trein heeft een uur stilgestaan."
     },
-    "hint": "Het team was beschikbaar om direct te helpen.",
+    "hint": "Het team was de hele ochtend beschikbaar.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "klaar",
+      "pattern": "participle",
+      "examples": {
+        "opengestaan": "Het bestuur heeft altijd *opengestaan* voor kritiek.",
+        "vastgestaan": "De datum heeft vanaf het begin *vastgestaan*.",
+        "stilgestaan": "De trein heeft een uur *stilgestaan*."
+      }
+    }
   },
   {
     "sentence": "We moeten ______ voor andere oplossingen als dit plan niet werkt.",
@@ -608,16 +817,31 @@
       "tegengestaan"
     ],
     "correct": 0,
-    "explanation": "'Opengestaan voor' = bereid geweest om iets te ontvangen of te overwegen. De organisatie nam ideeën van jonge leden serieus.",
+    "explanation": "Openstaan voor ideeën betekent dat je bereid bent ernaar te luisteren.",
     "wrongExplanations": {
-      "1": "'Vastgestaan' = zeker of vast geweest. Dat past niet bij ideeën ontvangen.",
-      "2": "'Klaargestaan' = klaar geweest om te helpen. Dat is actiever dan hier bedoeld; het gaat om bereidheid voor ideeën.",
-      "3": "'Tegengestaan' = onaangenaam geweest of tegengewerkt. Dat is juist negatief."
+      "1": "Openstaan voor ideeën betekent dat je bereid bent ernaar te luisteren. Vergelijk dat met deze zin: De datum heeft vanaf het begin vastgestaan.",
+      "2": "Openstaan voor ideeën betekent dat je bereid bent ernaar te luisteren. Vergelijk dat met deze zin: De taxi heeft een uur klaargestaan.",
+      "3": "Openstaan voor ideeën betekent dat je bereid bent ernaar te luisteren. Vergelijk dat met deze zin: Die houding heeft me altijd tegengestaan."
     },
-    "hint": "De organisatie was bereid om nieuwe ideeën serieus te nemen.",
+    "hint": "Jonge leden konden hun voorstellen altijd delen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "open",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "voor",
+          "at": 38
+        }
+      ],
+      "examples": {
+        "vastgestaan": "De datum heeft vanaf het begin *vastgestaan*.",
+        "klaargestaan": "De taxi heeft een uur *klaargestaan*.",
+        "tegengestaan": "Die houding heeft me altijd *tegengestaan*."
+      }
+    }
   },
   {
     "sentence": "Voor de rechter moet eerst ______ wat er precies is gebeurd.",
@@ -648,16 +872,25 @@
       "bekendgestaan"
     ],
     "correct": 0,
-    "explanation": "'Vastgestaan' = zeker of bewezen geweest. Het bleef onduidelijk wie de beslissing nam.",
+    "explanation": "Als iets vaststaat, bestaat er geen twijfel over.",
     "wrongExplanations": {
-      "1": "'Opengestaan' = open of bereid geweest. Dat past niet bij duidelijkheid over een beslissing.",
-      "2": "'Klaargestaan' = klaar geweest om te helpen. Dat zegt niets over wie de beslissing nam.",
-      "3": "'Bekendgestaan' = een reputatie gehad. Dat past niet bij een feit dat onzeker bleef."
+      "1": "Als iets vaststaat, bestaat er geen twijfel over. Vergelijk dat met deze zin: Het bestuur heeft altijd opengestaan voor kritiek.",
+      "2": "Als iets vaststaat, bestaat er geen twijfel over. Vergelijk dat met deze zin: De taxi heeft een uur klaargestaan.",
+      "3": "Als iets vaststaat, bestaat er geen twijfel over. Vergelijk dat met deze zin: Hij heeft jarenlang bekendgestaan als een goede kok."
     },
-    "hint": "Het was nooit helemaal zeker wie de beslissing nam.",
+    "hint": "Het bleef onzeker wie het besluit nam.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "vast",
+      "pattern": "participle",
+      "examples": {
+        "opengestaan": "Het bestuur heeft altijd *opengestaan* voor kritiek.",
+        "klaargestaan": "De taxi heeft een uur *klaargestaan*.",
+        "bekendgestaan": "Hij heeft jarenlang *bekendgestaan* als een goede kok."
+      }
+    }
   },
   {
     "sentence": "Ik denk dat deze aanpak veel mensen zal ______.",
@@ -680,7 +913,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De koude, zakelijke sfeer heeft haar vanaf het begin ______.",
+    "sentence": "De koude sfeer heeft haar vanaf het begin ___. Ze voelde zich er zo ongemakkelijk dat ze ontslag nam.",
     "options": [
       "tegengestaan",
       "aangestaan",
@@ -688,16 +921,34 @@
       "opengestaan"
     ],
     "correct": 0,
-    "explanation": "'Tegengestaan' = onaangenaam geweest of iemand afgestoten. De koude sfeer voelde vanaf het begin niet prettig voor haar.",
+    "explanation": "Iets staat je tegen als je er een hekel aan hebt.",
     "wrongExplanations": {
-      "1": "'Aangestaan' = bevallen. Dat is het tegenovergestelde van wat de koude sfeer suggereert.",
-      "2": "'Bijgestaan' = geholpen of gesteund. Een sfeer kan haar niet bijstaan.",
-      "3": "'Opengestaan' = open geweest of bereid geweest. Dat past niet bij een onaangename sfeer."
+      "1": "Iets staat je tegen als je er een hekel aan hebt. Vergelijk dat met deze zin: De radio heeft de hele nacht aangestaan.",
+      "2": "Iets staat je tegen als je er een hekel aan hebt. Vergelijk dat met deze zin: Een jurist heeft haar bijgestaan.",
+      "3": "Iets staat je tegen als je er een hekel aan hebt. Vergelijk dat met deze zin: Het bestuur heeft altijd opengestaan voor kritiek."
     },
-    "hint": "De sfeer voelde koud en niet prettig.",
+    "hint": "Ze vond de sfeer onaangenaam.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De koude, zakelijke sfeer heeft haar vanaf het begin ______."
+    ],
+    "lesson": {
+      "prefix": "tegen",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "haar",
+          "at": 21
+        }
+      ],
+      "examples": {
+        "aangestaan": "De radio heeft de hele nacht *aangestaan*.",
+        "bijgestaan": "Een jurist heeft haar *bijgestaan*.",
+        "opengestaan": "Het bestuur heeft altijd *opengestaan* voor kritiek."
+      }
+    }
   },
   {
     "sentence": "De wijk heeft lang ______ als een rustige plek om te wonen.",
@@ -708,16 +959,31 @@
       "klaargestaan"
     ],
     "correct": 0,
-    "explanation": "'Bekendgestaan als' = een bepaalde reputatie gehad. De wijk had lang de reputatie van een rustige woonplek.",
+    "explanation": "Bekendstaan als iets betekent dat anderen je zo kennen.",
     "wrongExplanations": {
-      "1": "'Opengestaan' = open of bereid geweest. Dat past niet bij een reputatie.",
-      "2": "'Vastgestaan' = zeker of bewezen geweest. De zin gaat niet over bewijs, maar over hoe mensen de wijk kenden.",
-      "3": "'Klaargestaan' = klaar geweest om te helpen. Een wijk staat niet klaar als reputatie."
+      "1": "Bekendstaan als iets betekent dat anderen je zo kennen. Vergelijk dat met deze zin: Het bestuur heeft altijd opengestaan voor kritiek.",
+      "2": "Bekendstaan als iets betekent dat anderen je zo kennen. Vergelijk dat met deze zin: De datum heeft vanaf het begin vastgestaan.",
+      "3": "Bekendstaan als iets betekent dat anderen je zo kennen. Vergelijk dat met deze zin: De taxi heeft een uur klaargestaan."
     },
-    "hint": "Het gaat om de reputatie die de wijk lange tijd had.",
+    "hint": "Iedereen kende de wijk als een rustige buurt.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "bekend",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "als",
+          "at": 26
+        }
+      ],
+      "examples": {
+        "opengestaan": "Het bestuur heeft altijd *opengestaan* voor kritiek.",
+        "vastgestaan": "De datum heeft vanaf het begin *vastgestaan*.",
+        "klaargestaan": "De taxi heeft een uur *klaargestaan*."
+      }
+    }
   },
   {
     "sentence": "Kinderen die veel buiten spelen, kunnen vaker aan kou en regen ______.",
@@ -740,7 +1006,7 @@
     "register": "formeel"
   },
   {
-    "sentence": "Tijdens de crisis heeft het personeel maandenlang aan zware druk ______.",
+    "sentence": "Tijdens de crisis heeft het personeel maandenlang aan grote druk ___.",
     "options": [
       "blootgestaan",
       "opengestaan",
@@ -748,16 +1014,34 @@
       "toegestaan"
     ],
     "correct": 0,
-    "explanation": "'Blootgestaan aan' = te maken gehad met iets belastends. Het personeel had maandenlang zware druk te verduren.",
+    "explanation": "Blootstaan aan iets betekent dat je de invloed ervan ondervindt.",
     "wrongExplanations": {
-      "1": "'Opengestaan' = open of bereid geweest. Dat past niet bij druk die mensen ervaren.",
-      "2": "'Bijgestaan' = geholpen of gesteund. Druk wordt niet bijgestaan.",
-      "3": "'Toegestaan' = goedgekeurd. Het personeel keurde de druk niet goed; het stond eraan bloot."
+      "1": "Blootstaan aan iets betekent dat je de invloed ervan ondervindt. Vergelijk dat met deze zin: Het raam heeft de hele dag opengestaan.",
+      "2": "Blootstaan aan iets betekent dat je de invloed ervan ondervindt. Vergelijk dat met deze zin: Een jurist heeft haar bijgestaan.",
+      "3": "Blootstaan aan iets betekent dat je de invloed ervan ondervindt. Vergelijk dat met deze zin: De school heeft dit toegestaan."
     },
-    "hint": "Het personeel kreeg lange tijd zware druk te verduren.",
+    "hint": "De medewerkers kregen langdurig met druk te maken.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Tijdens de crisis heeft het personeel maandenlang aan zware druk ______."
+    ],
+    "lesson": {
+      "prefix": "bloot",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 50
+        }
+      ],
+      "examples": {
+        "opengestaan": "Het raam heeft de hele dag *opengestaan*.",
+        "bijgestaan": "Een jurist heeft haar *bijgestaan*.",
+        "toegestaan": "De school heeft dit *toegestaan*."
+      }
+    }
   },
   {
     "sentence": "De patiënt moest een zware operatie ______.",
@@ -900,7 +1184,7 @@
     "register": "formeel"
   },
   {
-    "sentence": "De cijfers hebben nooit helemaal ______ van de politieke discussie.",
+    "sentence": "De cijfers hebben nooit helemaal ___ van de politieke discussie. Ze hadden er steeds mee te maken.",
     "options": [
       "losgestaan",
       "vastgestaan",
@@ -908,19 +1192,37 @@
       "bekendgestaan"
     ],
     "correct": 0,
-    "explanation": "'Losgestaan van' = apart hebben gestaan van iets anders. De cijfers waren steeds verbonden met de politieke discussie.",
+    "explanation": "Losstaan van iets betekent dat er geen verband mee is. Hier staat ‘nooit helemaal’.",
     "wrongExplanations": {
-      "1": "'Vastgestaan' = zeker of bewezen geweest. Dat zegt niets over de relatie met de politieke discussie.",
-      "2": "'Opengestaan' = open of bereid geweest. Dat past niet bij cijfers en politiek.",
-      "3": "'Bekendgestaan' = bekend geweest om iets. De zin gaat niet over reputatie."
+      "1": "Losstaan van iets betekent dat er geen verband mee is. Hier staat ‘nooit helemaal’. Vergelijk dat met deze zin: De datum heeft vanaf het begin vastgestaan.",
+      "2": "Losstaan van iets betekent dat er geen verband mee is. Hier staat ‘nooit helemaal’. Vergelijk dat met deze zin: Het raam heeft de hele dag opengestaan.",
+      "3": "Losstaan van iets betekent dat er geen verband mee is. Hier staat ‘nooit helemaal’. Vergelijk dat met deze zin: Hij heeft jarenlang bekendgestaan als een goede kok."
     },
-    "hint": "De cijfers waren niet helemaal apart van de politieke discussie.",
+    "hint": "Er was altijd een verband.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De cijfers hebben nooit helemaal ______ van de politieke discussie."
+    ],
+    "lesson": {
+      "prefix": "los",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "van",
+          "at": 37
+        }
+      ],
+      "examples": {
+        "vastgestaan": "De datum heeft vanaf het begin *vastgestaan*.",
+        "opengestaan": "Het raam heeft de hele dag *opengestaan*.",
+        "bekendgestaan": "Hij heeft jarenlang *bekendgestaan* als een goede kok."
+      }
+    }
   },
   {
-    "sentence": "Bij de rust stonden we met twee punten ______.",
+    "sentence": "Bij de rust had de tegenstander twaalf punten en wij tien. We stonden dus twee punten ___.",
     "options": [
       "achter",
       "voor",
@@ -928,19 +1230,32 @@
       "open"
     ],
     "correct": 0,
-    "explanation": "'Achterstaan' = achter liggen in score of ontwikkeling. Met twee punten achter heb je minder punten dan de tegenstander.",
+    "explanation": "Achterstaan betekent dat je minder punten hebt dan je tegenstander.",
     "wrongExplanations": {
-      "1": "'Voorstaan' = voor liggen in score. Dat is het tegenovergestelde van achter liggen.",
-      "2": "'Gelijkstaan' = gelijk zijn of hetzelfde betekenen. Met twee punten verschil sta je niet gelijk.",
-      "3": "'Openstaan' = open zijn of beschikbaar zijn. Dat past niet bij een wedstrijdstand."
+      "1": "Achterstaan betekent dat je minder punten hebt dan je tegenstander. Vergelijk dat met deze zin: Bij de rust stond onze ploeg drie punten voor.",
+      "2": "Achterstaan betekent dat je minder punten hebt dan je tegenstander. Vergelijk dat met deze zin: De teams staan met 2–2 gelijk.",
+      "3": "Achterstaan betekent dat je minder punten hebt dan je tegenstander. Vergelijk dat met deze zin: De deur van de sporthal staat nog open."
     },
-    "hint": "Het team had minder punten dan de tegenstander.",
+    "hint": "Welke ploeg had de laagste score?",
     "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Bij de rust stonden we met twee punten ______."
+    ],
+    "lesson": {
+      "fixed": "stonden",
+      "prefix": "achter",
+      "pattern": "split",
+      "examples": {
+        "voor": "Bij de rust stond onze ploeg drie punten *voor*.",
+        "gelijk": "De teams staan met 2–2 *gelijk*.",
+        "open": "De deur van de sporthal staat nog *open*."
+      }
+    }
   },
   {
-    "sentence": "In dit contract staat te laat betalen ______ aan een boete.",
+    "sentence": "Eén kilometer staat ___ aan duizend meter.",
     "options": [
       "gelijk",
       "achter",
@@ -948,16 +1263,35 @@
       "vast"
     ],
     "correct": 0,
-    "explanation": "'Gelijkstaan aan' = hetzelfde effect of dezelfde betekenis hebben als iets anders. In het contract betekent te laat betalen dat je een boete krijgt.",
+    "explanation": "Gelijkstaan aan iets betekent dat het evenveel is of dezelfde waarde heeft.",
     "wrongExplanations": {
-      "1": "'Achterstaan' = achter liggen. Dat past niet bij de betekenis van een contractregel.",
-      "2": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij een gelijk effect.",
-      "3": "'Vaststaan' = zeker zijn. De zin gaat niet alleen over zekerheid, maar over gelijkwaardigheid."
+      "1": "Gelijkstaan aan iets betekent dat het evenveel is of dezelfde waarde heeft. Vergelijk dat met deze zin: We staan twee punten achter.",
+      "2": "Gelijkstaan aan iets betekent dat het evenveel is of dezelfde waarde heeft. Vergelijk dat met deze zin: De deur van de sporthal staat nog open.",
+      "3": "Gelijkstaan aan iets betekent dat het evenveel is of dezelfde waarde heeft. Vergelijk dat met deze zin: De bus staat vast in het verkeer."
     },
-    "hint": "Te laat betalen heeft hier hetzelfde effect als een boete.",
+    "hint": "Beide afstanden zijn even groot.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "In dit contract staat te laat betalen ______ aan een boete."
+    ],
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "gelijk",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 24
+        }
+      ],
+      "examples": {
+        "achter": "We staan twee punten *achter*.",
+        "open": "De deur van de sporthal staat nog *open*.",
+        "vast": "De bus staat *vast* in het verkeer."
+      }
+    }
   },
   {
     "sentence": "De leverancier moet ______ voor de kwaliteit van het product.",
@@ -1048,16 +1382,26 @@
       "open"
     ],
     "correct": 0,
-    "explanation": "'Toestaan' = toestemming geven. In deze zin staat 'toe' los, omdat het werkwoord in de tegenwoordige tijd wordt gesplitst.",
+    "explanation": "Iets toestaan betekent dat je er toestemming voor geeft.",
     "wrongExplanations": {
-      "1": "'Bijstaan' = helpen of ondersteunen. De leraar helpt het telefoongebruik niet.",
-      "2": "'Afstaan' = iets overdragen of weggeven. Telefoongebruik wordt niet afgestaan.",
-      "3": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij een regel tijdens een toets."
+      "1": "Iets toestaan betekent dat je er toestemming voor geeft. Vergelijk dat met deze zin: De advocaat staat haar bij.",
+      "2": "Iets toestaan betekent dat je er toestemming voor geeft. Vergelijk dat met deze zin: Zij staat haar plek in de trein af.",
+      "3": "Iets toestaan betekent dat je er toestemming voor geeft. Vergelijk dat met deze zin: De deur van de sporthal staat nog open."
     },
-    "hint": "De leraar geeft hier juist geen toestemming.",
+    "hint": "De leerlingen mogen hun telefoon niet gebruiken.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "toe",
+      "pattern": "split",
+      "examples": {
+        "bij": "De advocaat staat haar *bij*.",
+        "af": "Zij staat haar plek in de trein *af*.",
+        "open": "De deur van de sporthal staat nog *open*."
+      }
+    }
   },
   {
     "sentence": "Morgen staan we kort ______ bij de belangrijkste veranderingen.",
@@ -1068,16 +1412,32 @@
       "tegen"
     ],
     "correct": 0,
-    "explanation": "'Stilstaan bij' = bewust aandacht geven aan iets. Het team bespreekt kort de belangrijkste veranderingen.",
+    "explanation": "Stilstaan bij iets betekent dat je er bewust aandacht aan geeft.",
     "wrongExplanations": {
-      "1": "'Openstaan voor' = bereid zijn om iets te ontvangen. Dat past niet bij iets kort bespreken.",
-      "2": "'Vaststaan' = zeker zijn. De veranderingen worden besproken, niet bewezen.",
-      "3": "'Tegenstaan' = onaangenaam zijn. Dat past niet bij aandacht geven aan veranderingen."
+      "1": "Stilstaan bij iets betekent dat je er bewust aandacht aan geeft. Vergelijk dat met deze zin: De deur van de sporthal staat nog open.",
+      "2": "Stilstaan bij iets betekent dat je er bewust aandacht aan geeft. Vergelijk dat met deze zin: De bus staat vast in het verkeer.",
+      "3": "Stilstaan bij iets betekent dat je er bewust aandacht aan geeft. Vergelijk dat met deze zin: Die toon staat me tegen."
     },
-    "hint": "Ze nemen kort tijd om aandacht te geven aan de veranderingen.",
+    "hint": "We besteden kort aandacht aan de veranderingen.",
     "tense": "present",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "staan",
+      "prefix": "stil",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "bij",
+          "at": 28
+        }
+      ],
+      "examples": {
+        "open": "De deur van de sporthal staat nog *open*.",
+        "vast": "De bus staat *vast* in het verkeer.",
+        "tegen": "Die toon staat me *tegen*."
+      }
+    }
   },
   {
     "sentence": "Tijdens de bezwaarprocedure staat een jurist haar ______.",
@@ -1088,16 +1448,26 @@
       "open"
     ],
     "correct": 0,
-    "explanation": "'Bijstaan' = helpen of ondersteunen, vaak in een juridische context. De jurist helpt haar tijdens de bezwaarprocedure.",
+    "explanation": "Iemand bijstaan betekent hulp of advies geven.",
     "wrongExplanations": {
-      "1": "'Afstaan' = iets weggeven of overdragen. De jurist draagt haar niet over.",
-      "2": "'Toestaan' = toestemming geven. De jurist geeft haar niet toestemming; hij helpt haar.",
-      "3": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij juridische ondersteuning."
+      "1": "Iemand bijstaan betekent hulp of advies geven. Vergelijk dat met deze zin: Zij staat haar plek in de trein af.",
+      "2": "Iemand bijstaan betekent hulp of advies geven. Vergelijk dat met deze zin: De school staat dit toe.",
+      "3": "Iemand bijstaan betekent hulp of advies geven. Vergelijk dat met deze zin: De deur van de sporthal staat nog open."
     },
-    "hint": "De jurist helpt haar in een officiële procedure.",
+    "hint": "De jurist helpt haar met haar bezwaar.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "bij",
+      "pattern": "split",
+      "examples": {
+        "af": "Zij staat haar plek in de trein *af*.",
+        "toe": "De school staat dit *toe*.",
+        "open": "De deur van de sporthal staat nog *open*."
+      }
+    }
   },
   {
     "sentence": "Het restaurant staat ______ om zijn eenvoudige kaart en goede service.",
@@ -1108,16 +1478,32 @@
       "klaar"
     ],
     "correct": 0,
-    "explanation": "'Bekendstaan om' = bekend zijn door een eigenschap. Het restaurant heeft een reputatie door zijn eenvoudige kaart en goede service.",
+    "explanation": "Bekendstaan om iets betekent dat mensen je daardoor kennen.",
     "wrongExplanations": {
-      "1": "'Openstaan voor' = bereid zijn om iets te ontvangen. Dat past niet bij reputatie.",
-      "2": "'Vaststaan' = zeker of bewezen zijn. De zin gaat niet over bewijs, maar over waar het restaurant om bekend is.",
-      "3": "'Klaarstaan' = klaar zijn om te helpen of te vertrekken. Dat past niet bij een reputatie."
+      "1": "Bekendstaan om iets betekent dat mensen je daardoor kennen. Vergelijk dat met deze zin: De deur van de sporthal staat nog open.",
+      "2": "Bekendstaan om iets betekent dat mensen je daardoor kennen. Vergelijk dat met deze zin: De bus staat vast in het verkeer.",
+      "3": "Bekendstaan om iets betekent dat mensen je daardoor kennen. Vergelijk dat met deze zin: De koffie staat klaar."
     },
-    "hint": "Het gaat om de reputatie van het restaurant.",
+    "hint": "Mensen kennen het restaurant vooral vanwege de service en de kaart.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "bekend",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "om",
+          "at": 28
+        }
+      ],
+      "examples": {
+        "open": "De deur van de sporthal staat nog *open*.",
+        "vast": "De bus staat *vast* in het verkeer.",
+        "klaar": "De koffie staat *klaar*."
+      }
+    }
   },
   {
     "sentence": "De kinderen moeten om zeven uur ______ voor school.",
@@ -1140,7 +1526,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Toen de bel ging, stond iedereen meteen ______.",
+    "sentence": "Toen de bel ging, stond iedereen ___ uit zijn stoel en liep naar buiten.",
     "options": [
       "op",
       "aan",
@@ -1148,19 +1534,32 @@
       "stil"
     ],
     "correct": 0,
-    "explanation": "'Opstaan' = overeind komen. Iedereen kwam meteen van zijn stoel toen de bel ging.",
+    "explanation": "Opstaan betekent hier dat je van zitten naar staan gaat.",
     "wrongExplanations": {
-      "1": "'Aanstaan' = bevallen of ingeschakeld zijn. Personen staan niet 'aan' in deze betekenis.",
-      "2": "'Uitstaan' = uitgeschakeld zijn of iets verdragen. Dat past niet bij mensen die overeind komen.",
-      "3": "'Stilstaan' = niet bewegen. Hier komt iedereen juist overeind."
+      "1": "Opstaan betekent hier dat je van zitten naar staan gaat. Vergelijk dat met deze zin: De lamp staat aan.",
+      "2": "Opstaan betekent hier dat je van zitten naar staan gaat. Vergelijk dat met deze zin: De televisie staat uit.",
+      "3": "Opstaan betekent hier dat je van zitten naar staan gaat. Vergelijk dat met deze zin: De trein staat stil."
     },
-    "hint": "Iedereen kwam van zijn stoel.",
+    "hint": "Eerst zaten ze op hun stoel.",
     "tense": "imperfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Toen de bel ging, stond iedereen meteen ______."
+    ],
+    "lesson": {
+      "fixed": "stond",
+      "prefix": "op",
+      "pattern": "split",
+      "examples": {
+        "aan": "De lamp staat *aan*.",
+        "uit": "De televisie staat *uit*.",
+        "stil": "De trein staat *stil*."
+      }
+    }
   },
   {
-    "sentence": "Na de operatie is zij voorzichtig uit bed ______.",
+    "sentence": "Na de operatie is zij voor het eerst uit haar stoel ___. Ze bleef even staan en ging toen weer zitten.",
     "options": [
       "opgestaan",
       "aangestaan",
@@ -1168,16 +1567,28 @@
       "stilgestaan"
     ],
     "correct": 0,
-    "explanation": "'Opgestaan' = overeind gekomen of uit bed gekomen. Na de operatie deed ze dat voorzichtig.",
+    "explanation": "Opstaan betekent hier overeind komen.",
     "wrongExplanations": {
-      "1": "'Aangestaan' = bevallen of ingeschakeld geweest. Dat past niet bij uit bed komen.",
-      "2": "'Uitgestaan' = uitgeschakeld geweest of iets verdragen. Dat past niet bij voorzichtig bewegen uit bed.",
-      "3": "'Stilgestaan' = niet bewogen of ergens bij stilgestaan. Ze kwam juist uit bed."
+      "1": "Opstaan betekent hier overeind komen. Vergelijk dat met deze zin: De televisie heeft de hele nacht aangestaan.",
+      "2": "Opstaan betekent hier overeind komen. Vergelijk dat met deze zin: De computer heeft de hele nacht uitgestaan.",
+      "3": "Opstaan betekent hier overeind komen. Vergelijk dat met deze zin: De trein heeft een uur stilgestaan."
     },
-    "hint": "Ze kwam voorzichtig uit bed.",
+    "hint": "Ze kwam vanuit een zittende houding overeind.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na de operatie is zij voorzichtig uit bed ______."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "aangestaan": "De televisie heeft de hele nacht *aangestaan*.",
+        "uitgestaan": "De computer heeft de hele nacht *uitgestaan*.",
+        "stilgestaan": "De trein heeft een uur *stilgestaan*."
+      }
+    }
   },
   {
     "sentence": "Kun je iets langzamer praten? Ik kan je niet goed ______.",
@@ -1368,19 +1779,29 @@
       "open"
     ],
     "correct": 0,
-    "explanation": "'Toestaan' = toestemming geven. De gemeente geeft geen toestemming voor terrassen na middernacht.",
+    "explanation": "Niet toestaan betekent dat je geen toestemming geeft.",
     "wrongExplanations": {
-      "1": "'Bijstaan' = helpen of ondersteunen. De gemeente helpt de terrassen hier niet; ze bepaalt wat mag.",
-      "2": "'Afstaan' = iets overdragen. Terrassen worden niet afgestaan.",
-      "3": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij een regel over openingstijden."
+      "1": "Niet toestaan betekent dat je geen toestemming geeft. Vergelijk dat met deze zin: De advocaat staat haar bij.",
+      "2": "Niet toestaan betekent dat je geen toestemming geeft. Vergelijk dat met deze zin: Zij staat haar plek in de trein af.",
+      "3": "Niet toestaan betekent dat je geen toestemming geeft. Vergelijk dat met deze zin: Het raam staat open."
     },
-    "hint": "De gemeente geeft hier geen toestemming.",
+    "hint": "De terrassen moeten om middernacht sluiten.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "toe",
+      "pattern": "split",
+      "examples": {
+        "bij": "De advocaat staat haar *bij*.",
+        "af": "Zij staat haar plek in de trein *af*.",
+        "open": "Het raam staat *open*."
+      }
+    }
   },
   {
-    "sentence": "Het is niet ______ om hier fietsen in de gang te zetten.",
+    "sentence": "Volgens het bord is het niet ___ om hier fietsen in de gang te zetten.",
     "options": [
       "toegestaan",
       "bijgestaan",
@@ -1388,16 +1809,28 @@
       "verstaan"
     ],
     "correct": 0,
-    "explanation": "'Toegestaan' = goedgekeurd of toegestaan. Fietsen in de gang zetten mag hier niet.",
+    "explanation": "‘Niet toegestaan’ betekent dat iets niet mag.",
     "wrongExplanations": {
-      "1": "'Bijgestaan' = geholpen of ondersteund. Fietsen worden niet bijgestaan.",
-      "2": "'Afgestaan' = overgedragen of weggegeven. De zin gaat niet over eigendom overdragen.",
-      "3": "'Verstaan' = gehoord of begrepen. Dat past niet bij een regel."
+      "1": "‘Niet toegestaan’ betekent dat iets niet mag. Vergelijk dat met deze zin: Een jurist heeft haar bijgestaan.",
+      "2": "‘Niet toegestaan’ betekent dat iets niet mag. Vergelijk dat met deze zin: Hij heeft een deel van zijn loon afgestaan.",
+      "3": "‘Niet toegestaan’ betekent dat iets niet mag. Vergelijk dat met deze zin: Ik heb je niet goed verstaan."
     },
-    "hint": "De zin gaat over wat wel of niet mag.",
+    "hint": "De fietsen mogen hier niet staan.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het is niet ______ om hier fietsen in de gang te zetten."
+    ],
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "participle",
+      "examples": {
+        "bijgestaan": "Een jurist heeft haar *bijgestaan*.",
+        "afgestaan": "Hij heeft een deel van zijn loon *afgestaan*.",
+        "verstaan": "Ik heb je niet goed *verstaan*."
+      }
+    }
   },
   {
     "sentence": "De nieuwe software staat gebruikers ______ om zelf rapporten te maken.",
@@ -1408,19 +1841,29 @@
       "vast"
     ],
     "correct": 0,
-    "explanation": "'Toestaan' = mogelijk maken of toestemming geven. De software maakt het mogelijk dat gebruikers zelf rapporten maken.",
+    "explanation": "Iemand toestaan iets te doen betekent hier dat je het mogelijk maakt.",
     "wrongExplanations": {
-      "1": "'Bijstaan' = helpen of ondersteunen. De software kan helpen, maar 'staat toe' betekent hier dat het mag of mogelijk is.",
-      "2": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij een functie in software.",
-      "3": "'Vaststaan' = zeker zijn. Dat past niet bij iets mogelijk maken."
+      "1": "Iemand toestaan iets te doen betekent hier dat je het mogelijk maakt. Vergelijk dat met deze zin: De advocaat staat haar bij.",
+      "2": "Iemand toestaan iets te doen betekent hier dat je het mogelijk maakt. Vergelijk dat met deze zin: De vacature staat nog open.",
+      "3": "Iemand toestaan iets te doen betekent hier dat je het mogelijk maakt. Vergelijk dat met deze zin: De datum staat vast."
     },
-    "hint": "De software maakt deze actie mogelijk.",
+    "hint": "De gebruikers kunnen dit nu zelf doen.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "toe",
+      "pattern": "split",
+      "examples": {
+        "bij": "De advocaat staat haar *bij*.",
+        "open": "De vacature staat nog *open*.",
+        "vast": "De datum staat *vast*."
+      }
+    }
   },
   {
-    "sentence": "Die rustige uitleg staat me wel ______.",
+    "sentence": "Die rustige manier van uitleggen staat me wel ___. Ik vind het prettig om zo les te krijgen.",
     "options": [
       "aan",
       "tegen",
@@ -1428,19 +1871,38 @@
       "open"
     ],
     "correct": 0,
-    "explanation": "'Aanstaan' = bevallen. De rustige uitleg voelt prettig voor de spreker.",
+    "explanation": "Iets staat je aan als je het prettig vindt.",
     "wrongExplanations": {
-      "1": "'Tegenstaan' = onaangenaam zijn. Dat is het tegenovergestelde van wat 'wel' hier suggereert.",
-      "2": "'Bijstaan' = helpen of ondersteunen. Een uitleg staat iemand niet bij in deze vaste uitdrukking.",
-      "3": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij iets dat je bevalt."
+      "1": "Iets staat je aan als je het prettig vindt. Vergelijk dat met deze zin: Die manier van praten staat me tegen.",
+      "2": "Iets staat je aan als je het prettig vindt. Vergelijk dat met deze zin: De advocaat staat haar bij.",
+      "3": "Iets staat je aan als je het prettig vindt. Vergelijk dat met deze zin: De vacature staat nog open."
     },
-    "hint": "De uitleg bevalt de spreker.",
+    "hint": "Ik ben tevreden met de uitleg.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "previousSentences": [
+      "Die rustige uitleg staat me wel ______."
+    ],
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "aan",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "me",
+          "at": 39
+        }
+      ],
+      "examples": {
+        "tegen": "Die manier van praten staat me *tegen*.",
+        "bij": "De advocaat staat haar *bij*.",
+        "open": "De vacature staat nog *open*."
+      }
+    }
   },
   {
-    "sentence": "Het voorstel stond haar eerst niet ______, maar later veranderde ze van mening.",
+    "sentence": "Het voorstel stond haar eerst niet ___. Ze was er fel tegen, maar later werd ze enthousiast.",
     "options": [
       "aan",
       "tegen",
@@ -1448,19 +1910,38 @@
       "open"
     ],
     "correct": 0,
-    "explanation": "'Aanstaan' = bevallen. Eerst beviel het voorstel haar niet, maar later dacht ze er anders over.",
+    "explanation": "Als iets je niet aanstaat, vind je het niet prettig.",
     "wrongExplanations": {
-      "1": "'Tegenstaan' = tegenvallen of onaangenaam zijn. Dat lijkt dichtbij, maar de vaste positieve uitdrukking is 'iemand aanstaan'.",
-      "2": "'Bijstaan' = helpen of ondersteunen. Een voorstel staat iemand niet bij.",
-      "3": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij een voorstel dat iemand wel of niet bevalt."
+      "1": "Als iets je niet aanstaat, vind je het niet prettig. Vergelijk dat met deze zin: Die manier van praten staat me tegen.",
+      "2": "Als iets je niet aanstaat, vind je het niet prettig. Vergelijk dat met deze zin: De advocaat staat haar bij.",
+      "3": "Als iets je niet aanstaat, vind je het niet prettig. Vergelijk dat met deze zin: De vacature staat nog open."
     },
-    "hint": "Het voorstel beviel haar eerst niet.",
+    "hint": "Ze vond het voorstel eerst geen goed idee.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het voorstel stond haar eerst niet ______, maar later veranderde ze van mening."
+    ],
+    "lesson": {
+      "fixed": "stond",
+      "prefix": "aan",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "haar",
+          "at": 19
+        }
+      ],
+      "examples": {
+        "tegen": "Die manier van praten staat me *tegen*.",
+        "bij": "De advocaat staat haar *bij*.",
+        "open": "De vacature staat nog *open*."
+      }
+    }
   },
   {
-    "sentence": "De toon van het bericht heeft me niet echt ______.",
+    "sentence": "De toon van het bericht heeft me erg ___. Ik waardeerde de vriendelijke woorden.",
     "options": [
       "aangestaan",
       "tegengestaan",
@@ -1468,19 +1949,37 @@
       "opengestaan"
     ],
     "correct": 0,
-    "explanation": "'Aangestaan' = bevallen. De toon van het bericht voelde niet prettig voor de spreker.",
+    "explanation": "De toon stond me aan. Dat betekent dat ik die prettig vond.",
     "wrongExplanations": {
-      "1": "'Tegengestaan' = onaangenaam geweest. Dat kan qua gevoel dichtbij liggen, maar 'niet aangestaan' is de vaste manier om te zeggen dat iets niet beviel.",
-      "2": "'Bijgestaan' = geholpen of ondersteund. Een toon staat iemand niet bij.",
-      "3": "'Opengestaan' = open of bereid geweest. Dat past niet bij de toon van een bericht."
+      "1": "De toon stond me aan. Dat betekent dat ik die prettig vond. Vergelijk dat met deze zin: Zijn botte antwoord heeft me erg tegengestaan.",
+      "2": "De toon stond me aan. Dat betekent dat ik die prettig vond. Vergelijk dat met deze zin: Een jurist heeft haar bijgestaan.",
+      "3": "De toon stond me aan. Dat betekent dat ik die prettig vond. Vergelijk dat met deze zin: Het raam heeft de hele dag opengestaan."
     },
-    "hint": "De toon beviel hem niet.",
+    "hint": "Ik was blij met de toon.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De toon van het bericht heeft me niet echt ______."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "me",
+          "at": 30
+        }
+      ],
+      "examples": {
+        "tegengestaan": "Zijn botte antwoord heeft me erg *tegengestaan*.",
+        "bijgestaan": "Een jurist heeft haar *bijgestaan*.",
+        "opengestaan": "Het raam heeft de hele dag *opengestaan*."
+      }
+    }
   },
   {
-    "sentence": "De koffie staat al ______ op tafel.",
+    "sentence": "De koffie staat al ___ op tafel. Je kunt meteen een kopje pakken.",
     "options": [
       "klaar",
       "open",
@@ -1488,16 +1987,29 @@
       "stil"
     ],
     "correct": 0,
-    "explanation": "'Klaarstaan' = klaar zijn om gebruikt of gepakt te worden. De koffie staat al klaar op tafel.",
+    "explanation": "Als de koffie klaarstaat, kun je die meteen drinken.",
     "wrongExplanations": {
-      "1": "'Openstaan' = open zijn of bereid zijn. Koffie staat niet open in deze betekenis.",
-      "2": "'Vaststaan' = zeker zijn of vastzitten. Dat past niet bij koffie op tafel.",
-      "3": "'Stilstaan' = niet bewegen. Koffie beweegt misschien niet, maar de zin bedoelt dat hij klaar is."
+      "1": "Als de koffie klaarstaat, kun je die meteen drinken. Vergelijk dat met deze zin: De vacature staat nog open.",
+      "2": "Als de koffie klaarstaat, kun je die meteen drinken. Vergelijk dat met deze zin: De datum staat vast.",
+      "3": "Als de koffie klaarstaat, kun je die meteen drinken. Vergelijk dat met deze zin: De trein staat stil."
     },
-    "hint": "De koffie is klaar om te pakken.",
+    "hint": "Alles is gereed om koffie te drinken.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De koffie staat al ______ op tafel."
+    ],
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "klaar",
+      "pattern": "split",
+      "examples": {
+        "open": "De vacature staat nog *open*.",
+        "vast": "De datum staat *vast*.",
+        "stil": "De trein staat *stil*."
+      }
+    }
   },
   {
     "sentence": "Bij de receptie staan medewerkers ______ om vragen te beantwoorden.",
@@ -1508,16 +2020,26 @@
       "tegen"
     ],
     "correct": 0,
-    "explanation": "'Klaarstaan' = beschikbaar zijn om te helpen. De medewerkers zijn klaar om vragen te beantwoorden.",
+    "explanation": "Klaarstaan betekent dat je direct kunt helpen.",
     "wrongExplanations": {
-      "1": "'Openstaan' = bereid zijn om iets te ontvangen. Dat past minder goed dan klaarstaan voor actieve hulp.",
-      "2": "'Vaststaan' = zeker zijn of vastzitten. Medewerkers staan niet vast voor vragen.",
-      "3": "'Tegenstaan' = onaangenaam zijn. Dat past niet bij hulp aan de receptie."
+      "1": "Klaarstaan betekent dat je direct kunt helpen. Vergelijk dat met deze zin: De vacature staat nog open.",
+      "2": "Klaarstaan betekent dat je direct kunt helpen. Vergelijk dat met deze zin: De datum staat vast.",
+      "3": "Klaarstaan betekent dat je direct kunt helpen. Vergelijk dat met deze zin: Die toon staat me tegen."
     },
-    "hint": "De medewerkers zijn beschikbaar om direct te helpen.",
+    "hint": "De medewerkers zijn beschikbaar om te helpen.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "staan",
+      "prefix": "klaar",
+      "pattern": "split",
+      "examples": {
+        "open": "De vacature staat nog *open*.",
+        "vast": "De datum staat *vast*.",
+        "tegen": "Die toon staat me *tegen*."
+      }
+    }
   },
   {
     "sentence": "De lunchpakketten hebben de hele ochtend ______ voor de excursie.",
@@ -1528,16 +2050,25 @@
       "stilgestaan"
     ],
     "correct": 0,
-    "explanation": "'Klaargestaan' = klaar geweest om mee te nemen of te gebruiken. De lunchpakketten waren voorbereid voor de excursie.",
+    "explanation": "Als iets klaarstaat, is het gereed voor gebruik.",
     "wrongExplanations": {
-      "1": "'Opengestaan' = open geweest. Lunchpakketten hoeven niet open te staan.",
-      "2": "'Vastgestaan' = zeker of vast geweest. Dat past niet bij voorbereide lunchpakketten.",
-      "3": "'Stilgestaan' = niet bewogen of ergens bij nagedacht. De zin gaat over klaar zijn."
+      "1": "Als iets klaarstaat, is het gereed voor gebruik. Vergelijk dat met deze zin: Het raam heeft de hele dag opengestaan.",
+      "2": "Als iets klaarstaat, is het gereed voor gebruik. Vergelijk dat met deze zin: De datum heeft vanaf het begin vastgestaan.",
+      "3": "Als iets klaarstaat, is het gereed voor gebruik. Vergelijk dat met deze zin: De trein heeft een uur stilgestaan."
     },
-    "hint": "De lunchpakketten waren voorbereid en klaar om mee te nemen.",
+    "hint": "De pakketten waren al ingepakt en konden meteen mee.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "klaar",
+      "pattern": "participle",
+      "examples": {
+        "opengestaan": "Het raam heeft de hele dag *opengestaan*.",
+        "vastgestaan": "De datum heeft vanaf het begin *vastgestaan*.",
+        "stilgestaan": "De trein heeft een uur *stilgestaan*."
+      }
+    }
   },
   {
     "sentence": "Ik sta ______ voor kritiek, zolang die concreet is.",
@@ -1548,16 +2079,32 @@
       "uit"
     ],
     "correct": 0,
-    "explanation": "'Openstaan voor' = bereid zijn om iets te ontvangen of serieus te nemen. De spreker wil concrete kritiek horen.",
+    "explanation": "Openstaan voor kritiek betekent dat je bereid bent kritiek serieus te nemen.",
     "wrongExplanations": {
-      "1": "'Vaststaan' = zeker zijn. Kritiek staat niet vast voor iemand.",
-      "2": "'Stilstaan bij' = aandacht geven aan iets. De zin gaat eerst om bereid zijn om kritiek te ontvangen.",
-      "3": "'Uitstaan' = uitgeschakeld zijn of iets verdragen. Dat past niet bij concrete kritiek ontvangen."
+      "1": "Openstaan voor kritiek betekent dat je bereid bent kritiek serieus te nemen. Vergelijk dat met deze zin: De datum staat vast.",
+      "2": "Openstaan voor kritiek betekent dat je bereid bent kritiek serieus te nemen. Vergelijk dat met deze zin: De trein staat stil.",
+      "3": "Openstaan voor kritiek betekent dat je bereid bent kritiek serieus te nemen. Vergelijk dat met deze zin: De televisie staat uit."
     },
-    "hint": "De spreker is bereid om kritiek te ontvangen.",
+    "hint": "Ik ben bereid naar opmerkingen te luisteren.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "sta",
+      "prefix": "open",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "voor",
+          "at": 14
+        }
+      ],
+      "examples": {
+        "vast": "De datum staat *vast*.",
+        "stil": "De trein staat *stil*.",
+        "uit": "De televisie staat *uit*."
+      }
+    }
   },
   {
     "sentence": "De vacature staat nog ______, dus je kunt nog reageren.",
@@ -1568,16 +2115,26 @@
       "tegen"
     ],
     "correct": 0,
-    "explanation": "'Openstaan' = beschikbaar of nog niet gesloten zijn. Een openstaande vacature is nog beschikbaar.",
+    "explanation": "Een vacature staat open zolang er nog iemand voor wordt gezocht.",
     "wrongExplanations": {
-      "1": "'Vaststaan' = zeker of definitief zijn. Dat zegt niet dat je nog kunt reageren.",
-      "2": "'Klaarstaan' = klaar zijn om te helpen of te vertrekken. Een vacature staat niet klaar.",
-      "3": "'Tegenstaan' = onaangenaam zijn. Dat past niet bij een beschikbare vacature."
+      "1": "Een vacature staat open zolang er nog iemand voor wordt gezocht. Vergelijk dat met deze zin: De datum staat vast.",
+      "2": "Een vacature staat open zolang er nog iemand voor wordt gezocht. Vergelijk dat met deze zin: De koffie staat klaar.",
+      "3": "Een vacature staat open zolang er nog iemand voor wordt gezocht. Vergelijk dat met deze zin: Die toon staat me tegen."
     },
-    "hint": "Je kunt nog reageren, dus de vacature is nog niet gesloten.",
+    "hint": "De functie is nog niet vervuld.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "open",
+      "pattern": "split",
+      "examples": {
+        "vast": "De datum staat *vast*.",
+        "klaar": "De koffie staat *klaar*.",
+        "tegen": "Die toon staat me *tegen*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft altijd ______ voor advies van ervaren collega's.",
@@ -1588,16 +2145,31 @@
       "tegengestaan"
     ],
     "correct": 0,
-    "explanation": "'Opengestaan voor' = bereid geweest om iets serieus te nemen. Ze was bereid advies van ervaren collega's te ontvangen.",
+    "explanation": "Openstaan voor advies betekent dat je bereid bent het te overwegen.",
     "wrongExplanations": {
-      "1": "'Vastgestaan' = zeker of vast geweest. Dat past niet bij advies ontvangen.",
-      "2": "'Klaargestaan' = klaar geweest om te helpen. Zij ontving advies; ze stond er niet voor klaar om te helpen.",
-      "3": "'Tegengestaan' = onaangenaam geweest. Dat is juist negatief."
+      "1": "Openstaan voor advies betekent dat je bereid bent het te overwegen. Vergelijk dat met deze zin: De datum heeft vanaf het begin vastgestaan.",
+      "2": "Openstaan voor advies betekent dat je bereid bent het te overwegen. Vergelijk dat met deze zin: De taxi heeft een uur klaargestaan.",
+      "3": "Openstaan voor advies betekent dat je bereid bent het te overwegen. Vergelijk dat met deze zin: Die houding heeft me altijd tegengestaan."
     },
-    "hint": "Ze was bereid om advies serieus te nemen.",
+    "hint": "Ze was bereid naar anderen te luisteren.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "open",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "voor",
+          "at": 23
+        }
+      ],
+      "examples": {
+        "vastgestaan": "De datum heeft vanaf het begin *vastgestaan*.",
+        "klaargestaan": "De taxi heeft een uur *klaargestaan*.",
+        "tegengestaan": "Die houding heeft me altijd *tegengestaan*."
+      }
+    }
   },
   {
     "sentence": "In de vergadering staan we even ______ bij de planning.",
@@ -1608,39 +2180,67 @@
       "tegen"
     ],
     "correct": 0,
-    "explanation": "'Stilstaan bij' = bewust aandacht geven aan iets. In de vergadering nemen ze even tijd voor de planning.",
+    "explanation": "Bij iets stilstaan betekent er aandacht aan besteden.",
     "wrongExplanations": {
-      "1": "'Openstaan voor' = bereid zijn om iets te ontvangen. Dat past niet bij een agendapunt bespreken.",
-      "2": "'Vaststaan' = zeker zijn. De planning wordt besproken, niet bewezen.",
-      "3": "'Tegenstaan' = onaangenaam zijn. Dat past niet bij aandacht geven aan de planning."
+      "1": "Bij iets stilstaan betekent er aandacht aan besteden. Vergelijk dat met deze zin: De vacature staat nog open.",
+      "2": "Bij iets stilstaan betekent er aandacht aan besteden. Vergelijk dat met deze zin: De datum staat vast.",
+      "3": "Bij iets stilstaan betekent er aandacht aan besteden. Vergelijk dat met deze zin: Die toon staat me tegen."
     },
-    "hint": "Ze nemen even tijd om de planning te bespreken.",
+    "hint": "We besteden tijdens het overleg tijd aan de planning.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "staan",
+      "prefix": "stil",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "bij",
+          "at": 39
+        }
+      ],
+      "examples": {
+        "open": "De vacature staat nog *open*.",
+        "vast": "De datum staat *vast*.",
+        "tegen": "Die toon staat me *tegen*."
+      }
+    }
   },
   {
-    "sentence": "Door de file heeft het verkeer een uur ______.",
+    "sentence": "Door de file heeft het verkeer een uur lang helemaal ___. Geen enkele auto bewoog.",
     "options": [
       "stilgestaan",
       "opengestaan",
-      "vastgestaan",
+      "bijgestaan",
       "klaargestaan"
     ],
     "correct": 0,
-    "explanation": "'Stilgestaan' = niet bewogen. Door de file reed het verkeer een uur lang niet door.",
+    "explanation": "Stilstaan betekent dat je niet beweegt.",
     "wrongExplanations": {
-      "1": "'Opengestaan' = open geweest. Dat past niet bij verkeer.",
-      "2": "'Vastgestaan' = zeker of vast geweest. Verkeer kan vastzitten, maar de vaste vorm hier is 'stilgestaan'.",
-      "3": "'Klaargestaan' = klaar geweest. Verkeer staat niet klaar door een file."
+      "1": "Stilstaan betekent dat je niet beweegt. Vergelijk dat met deze zin: Het raam heeft de hele dag opengestaan.",
+      "2": "Stilstaan betekent dat je niet beweegt. Vergelijk dat met deze zin: Een jurist heeft haar bijgestaan.",
+      "3": "Stilstaan betekent dat je niet beweegt. Vergelijk dat met deze zin: De taxi heeft een uur klaargestaan."
     },
-    "hint": "Het verkeer bewoog een uur niet.",
+    "hint": "De auto’s reden geen meter.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Door de file heeft het verkeer een uur ______."
+    ],
+    "lesson": {
+      "prefix": "stil",
+      "pattern": "participle",
+      "examples": {
+        "opengestaan": "Het raam heeft de hele dag *opengestaan*.",
+        "bijgestaan": "Een jurist heeft haar *bijgestaan*.",
+        "klaargestaan": "De taxi heeft een uur *klaargestaan*."
+      }
+    }
   },
   {
-    "sentence": "Toen de spreker emotioneel werd, stonden we allemaal even ______.",
+    "sentence": "Tijdens de wandeling stonden we even ___ om naar een vogel te luisteren. Daarna liepen we verder.",
     "options": [
       "stil",
       "open",
@@ -1648,16 +2248,29 @@
       "uit"
     ],
     "correct": 0,
-    "explanation": "'Stilstaan bij' kan ook betekenen dat je bewust pauzeert of geraakt bent door een moment. Iedereen hield even in door de emotie.",
+    "explanation": "Stilstaan betekent hier dat je even niet verder loopt.",
     "wrongExplanations": {
-      "1": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij een emotionele pauze.",
-      "2": "'Vaststaan' = zeker zijn. De zin gaat niet over zekerheid.",
-      "3": "'Uitstaan' = uitgeschakeld zijn of iets verdragen. Dat past niet bij een emotioneel moment."
+      "1": "Stilstaan betekent hier dat je even niet verder loopt. Vergelijk dat met deze zin: De vacature staat nog open.",
+      "2": "Stilstaan betekent hier dat je even niet verder loopt. Vergelijk dat met deze zin: De datum staat vast.",
+      "3": "Stilstaan betekent hier dat je even niet verder loopt. Vergelijk dat met deze zin: De televisie staat uit."
     },
-    "hint": "Iedereen hield even in door het emotionele moment.",
+    "hint": "We stopten even met lopen.",
     "tense": "imperfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Toen de spreker emotioneel werd, stonden we allemaal even ______."
+    ],
+    "lesson": {
+      "fixed": "stonden",
+      "prefix": "stil",
+      "pattern": "split",
+      "examples": {
+        "open": "De vacature staat nog *open*.",
+        "vast": "De datum staat *vast*.",
+        "uit": "De televisie staat *uit*."
+      }
+    }
   },
   {
     "sentence": "De lamp staat nog ______; kun je hem aandoen?",
@@ -1668,16 +2281,26 @@
       "klaar"
     ],
     "correct": 0,
-    "explanation": "'Uitstaan' = uitgeschakeld zijn. De lamp geeft geen licht, daarom vraagt iemand om hem aan te doen.",
+    "explanation": "Een lamp die uitstaat, geeft geen licht.",
     "wrongExplanations": {
-      "1": "'Aanstaan' = ingeschakeld zijn. Als de lamp aan staat, hoef je hem niet aan te doen.",
-      "2": "'Openstaan' = open zijn of bereid zijn. Dat past niet bij een lamp.",
-      "3": "'Klaarstaan' = klaar zijn om te gebruiken. De lamp staat uit, niet klaar."
+      "1": "Een lamp die uitstaat, geeft geen licht. Vergelijk dat met deze zin: De lamp staat aan.",
+      "2": "Een lamp die uitstaat, geeft geen licht. Vergelijk dat met deze zin: De vacature staat nog open.",
+      "3": "Een lamp die uitstaat, geeft geen licht. Vergelijk dat met deze zin: De koffie staat klaar."
     },
-    "hint": "De lamp geeft nog geen licht.",
+    "hint": "Er brandt nog geen licht.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "uit",
+      "pattern": "split",
+      "examples": {
+        "aan": "De lamp staat *aan*.",
+        "open": "De vacature staat nog *open*.",
+        "klaar": "De koffie staat *klaar*."
+      }
+    }
   },
   {
     "sentence": "Ik kan die geur in de keuken echt niet ______.",
@@ -1700,7 +2323,7 @@
     "register": "spreektaal"
   },
   {
-    "sentence": "Heeft de computer de hele nacht ______?",
+    "sentence": "De computer was gisteravond uit en is pas vanmorgen weer aangezet. Hij heeft de hele nacht ___.",
     "options": [
       "uitgestaan",
       "aangestaan",
@@ -1708,19 +2331,31 @@
       "klaargestaan"
     ],
     "correct": 0,
-    "explanation": "'Uitgestaan' = uitgeschakeld geweest. De vraag is of de computer de hele nacht uit stond.",
+    "explanation": "Een computer die uitstaat, is uitgeschakeld.",
     "wrongExplanations": {
-      "1": "'Aangestaan' = ingeschakeld geweest. Dat is het tegenovergestelde van uitgestaan.",
-      "2": "'Opengestaan' = open geweest of open hebben gestaan. Dat past niet bij een uitgeschakelde computer.",
-      "3": "'Klaargestaan' = klaar geweest om te gebruiken. De vraag gaat om uitgeschakeld zijn."
+      "1": "Een computer die uitstaat, is uitgeschakeld. Vergelijk dat met deze zin: De radio heeft de hele nacht aangestaan.",
+      "2": "Een computer die uitstaat, is uitgeschakeld. Vergelijk dat met deze zin: Het raam heeft de hele dag opengestaan.",
+      "3": "Een computer die uitstaat, is uitgeschakeld. Vergelijk dat met deze zin: De taxi heeft een uur klaargestaan."
     },
-    "hint": "De vraag is of de computer uitgeschakeld was.",
+    "hint": "Het apparaat was de hele nacht uitgeschakeld.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Heeft de computer de hele nacht ______?"
+    ],
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "examples": {
+        "aangestaan": "De radio heeft de hele nacht *aangestaan*.",
+        "opengestaan": "Het raam heeft de hele dag *opengestaan*.",
+        "klaargestaan": "De taxi heeft een uur *klaargestaan*."
+      }
+    }
   },
   {
-    "sentence": "De datum voor het examen staat nu eindelijk ______.",
+    "sentence": "De datum voor het examen staat nu ___. Hij kan niet meer veranderen.",
     "options": [
       "vast",
       "open",
@@ -1728,16 +2363,29 @@
       "tegen"
     ],
     "correct": 0,
-    "explanation": "'Vaststaan' = definitief of zeker zijn. De examendatum is nu eindelijk bepaald.",
+    "explanation": "Als een datum vaststaat, is die definitief bepaald.",
     "wrongExplanations": {
-      "1": "'Openstaan' = open of beschikbaar zijn. Een datum die openstaat is juist nog niet definitief.",
-      "2": "'Klaarstaan' = klaar zijn om te helpen of te vertrekken. Een datum staat niet klaar.",
-      "3": "'Tegenstaan' = onaangenaam zijn. Dat past niet bij een definitieve datum."
+      "1": "Als een datum vaststaat, is die definitief bepaald. Vergelijk dat met deze zin: De vacature staat nog open.",
+      "2": "Als een datum vaststaat, is die definitief bepaald. Vergelijk dat met deze zin: De koffie staat klaar.",
+      "3": "Als een datum vaststaat, is die definitief bepaald. Vergelijk dat met deze zin: Die toon staat me tegen."
     },
-    "hint": "De datum is eindelijk definitief.",
+    "hint": "De datum is definitief.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De datum voor het examen staat nu eindelijk ______."
+    ],
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "vast",
+      "pattern": "split",
+      "examples": {
+        "open": "De vacature staat nog *open*.",
+        "klaar": "De koffie staat *klaar*.",
+        "tegen": "Die toon staat me *tegen*."
+      }
+    }
   },
   {
     "sentence": "Het stond al ______ dat hij de nieuwe teamleider zou worden.",
@@ -1748,16 +2396,26 @@
       "bij"
     ],
     "correct": 0,
-    "explanation": "'Vaststaan' = zeker zijn. Het was al duidelijk dat hij de nieuwe teamleider zou worden.",
+    "explanation": "Als iets vaststaat, is het zeker.",
     "wrongExplanations": {
-      "1": "'Openstaan' = open zijn of beschikbaar zijn. De beslissing was juist niet open.",
-      "2": "'Tegenstaan' = onaangenaam zijn. Dat past niet bij een zekere beslissing.",
-      "3": "'Bijstaan' = iemand helpen. Dat past niet bij een beslissing die zeker is."
+      "1": "Als iets vaststaat, is het zeker. Vergelijk dat met deze zin: De vacature staat nog open.",
+      "2": "Als iets vaststaat, is het zeker. Vergelijk dat met deze zin: Die toon staat me tegen.",
+      "3": "Als iets vaststaat, is het zeker. Vergelijk dat met deze zin: De advocaat staat haar bij."
     },
-    "hint": "Het was al zeker.",
+    "hint": "Er was geen twijfel meer over de keuze.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "stond",
+      "prefix": "vast",
+      "pattern": "split",
+      "examples": {
+        "open": "De vacature staat nog *open*.",
+        "tegen": "Die toon staat me *tegen*.",
+        "bij": "De advocaat staat haar *bij*."
+      }
+    }
   },
   {
     "sentence": "Zodra de afspraken ______, sturen we iedereen een bevestiging.",
@@ -1808,16 +2466,31 @@
       "ontstaan"
     ],
     "correct": 0,
-    "explanation": "'Afgestaan' = overgedragen of weggegeven. De stichting gaf een deel van haar budget aan lokale scholen.",
+    "explanation": "Iets afstaan aan iemand betekent dat je het aan die persoon geeft.",
     "wrongExplanations": {
-      "1": "'Bijgestaan' = geholpen of ondersteund. Een budget wordt niet bijgestaan.",
-      "2": "'Toegestaan' = goedgekeurd. De stichting keurde het budget niet goed; ze droeg geld over.",
-      "3": "'Ontstaan' = begonnen te bestaan. Het budget ontstond niet; een deel werd weggegeven."
+      "1": "Iets afstaan aan iemand betekent dat je het aan die persoon geeft. Vergelijk dat met deze zin: Een jurist heeft haar bijgestaan.",
+      "2": "Iets afstaan aan iemand betekent dat je het aan die persoon geeft. Vergelijk dat met deze zin: De school heeft dit toegestaan.",
+      "3": "Iets afstaan aan iemand betekent dat je het aan die persoon geeft. Vergelijk dat met deze zin: Na de botsing is een file ontstaan."
     },
-    "hint": "Een deel van het budget ging naar lokale scholen.",
+    "hint": "Een deel van het geld ging naar de scholen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 51
+        }
+      ],
+      "examples": {
+        "bijgestaan": "Een jurist heeft haar *bijgestaan*.",
+        "toegestaan": "De school heeft dit *toegestaan*.",
+        "ontstaan": "Na de botsing is een file *ontstaan*."
+      }
+    }
   },
   {
     "sentence": "De universiteit staat internationaal ______ om haar onderzoek naar waterbeheer.",
@@ -1828,16 +2501,32 @@
       "klaar"
     ],
     "correct": 0,
-    "explanation": "'Bekendstaan om' = bekend zijn door een eigenschap of prestatie. De universiteit heeft internationaal een reputatie door dit onderzoek.",
+    "explanation": "Bekendstaan om iets betekent dat mensen je daardoor kennen.",
     "wrongExplanations": {
-      "1": "'Openstaan voor' = bereid zijn om iets te ontvangen. Dat past niet bij internationale reputatie.",
-      "2": "'Vaststaan' = zeker of bewezen zijn. De zin gaat over bekendheid, niet alleen zekerheid.",
-      "3": "'Klaarstaan' = klaar zijn om te helpen. Dat past niet bij onderzoek als reputatie."
+      "1": "Bekendstaan om iets betekent dat mensen je daardoor kennen. Vergelijk dat met deze zin: De vacature staat nog open.",
+      "2": "Bekendstaan om iets betekent dat mensen je daardoor kennen. Vergelijk dat met deze zin: De datum staat vast.",
+      "3": "Bekendstaan om iets betekent dat mensen je daardoor kennen. Vergelijk dat met deze zin: De koffie staat klaar."
     },
-    "hint": "Het gaat om de internationale reputatie van de universiteit.",
+    "hint": "Mensen in andere landen kennen de universiteit vanwege haar onderzoek.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "fixed": "staat",
+      "prefix": "bekend",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "om",
+          "at": 44
+        }
+      ],
+      "examples": {
+        "open": "De vacature staat nog *open*.",
+        "vast": "De datum staat *vast*.",
+        "klaar": "De koffie staat *klaar*."
+      }
+    }
   },
   {
     "sentence": "De marathonloper heeft de hitte verrassend goed ______.",
@@ -1860,7 +2549,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Deze huizen staan direct ______ aan geluid van de snelweg.",
+    "sentence": "Zonder geluidsscherm staan de bewoners dagelijks ___ aan het lawaai van de snelweg.",
     "options": [
       "bloot",
       "open",
@@ -1868,15 +2557,34 @@
       "klaar"
     ],
     "correct": 0,
-    "explanation": "'Blootstaan aan' = te maken krijgen met iets belastends. De huizen krijgen direct geluid van de snelweg te verduren.",
+    "explanation": "Blootstaan aan lawaai betekent dat je er de invloed van ondervindt.",
     "wrongExplanations": {
-      "1": "'Openstaan voor' = bereid zijn om iets te ontvangen. Huizen zijn niet bereid om geluid te ontvangen.",
-      "2": "'Vaststaan' = zeker of vast zijn. Dat past niet bij geluidsoverlast.",
-      "3": "'Klaarstaan' = klaar zijn om te helpen of te vertrekken. Dat past niet bij huizen en geluid."
+      "1": "Blootstaan aan lawaai betekent dat je er de invloed van ondervindt. Vergelijk dat met deze zin: De vacature staat nog open.",
+      "2": "Blootstaan aan lawaai betekent dat je er de invloed van ondervindt. Vergelijk dat met deze zin: De datum staat vast.",
+      "3": "Blootstaan aan lawaai betekent dat je er de invloed van ondervindt. Vergelijk dat met deze zin: De koffie staat klaar."
     },
-    "hint": "De huizen krijgen direct geluidsoverlast te verduren.",
+    "hint": "De bewoners krijgen elke dag met het lawaai te maken.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Deze huizen staan direct ______ aan geluid van de snelweg."
+    ],
+    "lesson": {
+      "fixed": "staan",
+      "prefix": "bloot",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 53
+        }
+      ],
+      "examples": {
+        "open": "De vacature staat nog *open*.",
+        "vast": "De datum staat *vast*.",
+        "klaar": "De koffie staat *klaar*."
+      }
+    }
   }
 ]

@@ -1185,24 +1185,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na de fout probeerde hij alles ______ door hard te werken.",
+    "sentence": "Ik had de verkeerde prijs genoemd. Ik belde de klant meteen om mijn vergissing ___.",
     "options": [
-      "neergezet",
-      "overzetten",
-      "doorzetten",
+      "neer te zetten",
+      "op te zetten",
+      "door te zetten",
       "recht te zetten"
     ],
     "correct": 3,
-    "explanation": "'Rechtzetten' = corrigeren, iets wat fout ging herstellen. Gebruik: 'een fout rechtzetten', 'de situatie rechtzetten'. Let op: 'recht te zetten' — bij infinitieven met 'te' komt 'te' tussen het prefix en het werkwoord.",
+    "explanation": "Een vergissing rechtzetten betekent dat je die corrigeert.",
     "wrongExplanations": {
-      "0": "'Neerzetten' = plaatsen. Je plaatst de fout niet — je corrigeert hem.",
-      "1": "'Overzetten' = verplaatsen naar ander apparaat of locatie. Fouten zet je niet over.",
-      "2": "'Doorzetten' = volhouden. Hij houdt niet vol — hij corrigeert iets."
+      "0": "Een vergissing rechtzetten betekent dat je die corrigeert. Vergelijk dat met deze zin: Ik vraag je de doos hier neer te zetten.",
+      "1": "Een vergissing rechtzetten betekent dat je die corrigeert. Vergelijk dat met deze zin: We proberen een eigen bedrijf op te zetten.",
+      "2": "Een vergissing rechtzetten betekent dat je die corrigeert. Vergelijk dat met deze zin: De coach moedigt ons aan om door te zetten."
     },
-    "hint": "Hij wil de schade van zijn fout herstellen. Welk werkwoord past bij 'corrigeren, herstellen'?",
+    "hint": "Ik wilde mijn fout herstellen.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na de fout probeerde hij alles ______ door hard te werken."
+    ],
+    "lesson": {
+      "prefix": "recht",
+      "pattern": "te",
+      "examples": {
+        "neer te zetten": "Ik vraag je de doos hier *neer te zetten*.",
+        "op te zetten": "We proberen een eigen bedrijf *op te zetten*.",
+        "door te zetten": "De coach moedigt ons aan om *door te zetten*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft zich volledig ______ om de klant te helpen.",
@@ -1457,7 +1469,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na het gesprek probeerde ze de negatieve gedachten ______.",
+    "sentence": "Na het eten vroeg ik hem de schone borden in de kast ___. Dan was het aanrecht weer leeg.",
     "options": [
       "door te zetten",
       "weg te zetten",
@@ -1465,16 +1477,28 @@
       "op te zetten"
     ],
     "correct": 1,
-    "explanation": "'Wegzetten' = mentaal loslaten, niet meer aan denken. Let op: 'weg te zetten' — bij samengestelde werkwoorden met 'te' komt 'te' tussen het prefix en het werkwoord.",
+    "explanation": "Iets wegzetten betekent dat je het opbergt.",
     "wrongExplanations": {
-      "0": "'Doorzetten' = volhouden. Ze wil de gedachten juist stoppen — niet eraan vasthouden.",
-      "2": "'Inzetten' = gebruiken voor een doel. Negatieve gedachten zet je niet in.",
-      "3": "'Opzetten' = oprichten of manipuleren. Gedachten richt je niet op."
+      "0": "Iets wegzetten betekent dat je het opbergt. Vergelijk dat met deze zin: De coach moedigt ons aan om door te zetten.",
+      "2": "Iets wegzetten betekent dat je het opbergt. Vergelijk dat met deze zin: De trainer besluit een extra speler in te zetten.",
+      "3": "Iets wegzetten betekent dat je het opbergt. Vergelijk dat met deze zin: We proberen een eigen bedrijf op te zetten."
     },
-    "hint": "Ze wil stoppen met nadenken over het gesprek. Welk prefix past bij 'mentaal loslaten'?",
+    "hint": "De borden moesten terug naar hun vaste plek.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na het gesprek probeerde ze de negatieve gedachten ______."
+    ],
+    "lesson": {
+      "prefix": "weg",
+      "pattern": "te",
+      "examples": {
+        "door te zetten": "De coach moedigt ons aan om *door te zetten*.",
+        "in te zetten": "De trainer besluit een extra speler *in te zetten*.",
+        "op te zetten": "We proberen een eigen bedrijf *op te zetten*."
+      }
+    }
   },
   {
     "sentence": "In haar presentatie heeft ze zichzelf ___ als een ervaren onderhandelaar. Zo wilde ze ook overkomen.",
@@ -1663,24 +1687,36 @@
     }
   },
   {
-    "sentence": "Vergeet niet de deur goed ______ als je weggaat.",
+    "sentence": "Er komt koude lucht door het open raam. Vergeet niet het raam helemaal ___ als je vertrekt.",
     "options": [
       "open te zetten",
-      "vast te zetten",
+      "door te zetten",
       "neer te zetten",
       "dicht te zetten"
     ],
     "correct": 3,
-    "explanation": "'Dichtzetten' = sluiten, dichtdoen. Tegenovergestelde van 'openzetten'. Gebruik: de deur dichtzetten, de kraan dichtzetten, het raam dichtzetten.",
+    "explanation": "Het raam dichtzetten betekent dat je het sluit.",
     "wrongExplanations": {
-      "0": "'Openzetten' = openen. Het tegenovergestelde van wat je wilt — je gaat weg, dus de deur moet dicht.",
-      "1": "'Vastzetten' = vergrendelen of fixeren. Je vergrendelt de deur — maar de standaarduitdrukking is 'dichtzetten' als je hem wilt sluiten.",
-      "2": "'Neerzetten' = plaatsen. Je plaatst de deur niet — je sluit hem."
+      "0": "Het raam dichtzetten betekent dat je het sluit. Vergelijk dat met deze zin: Ik vraag je om het raam open te zetten.",
+      "1": "Het raam dichtzetten betekent dat je het sluit. Vergelijk dat met deze zin: De coach moedigt ons aan om door te zetten.",
+      "2": "Het raam dichtzetten betekent dat je het sluit. Vergelijk dat met deze zin: Ik vraag je de doos hier neer te zetten."
     },
-    "hint": "De deur moet gesloten worden als je vertrekt. Welk prefix is het tegenovergestelde van 'open'?",
+    "hint": "Er mag geen koude lucht meer door de opening komen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Vergeet niet de deur goed ______ als je weggaat."
+    ],
+    "lesson": {
+      "prefix": "dicht",
+      "pattern": "te",
+      "examples": {
+        "open te zetten": "Ik vraag je om het raam *open te zetten*.",
+        "door te zetten": "De coach moedigt ons aan om *door te zetten*.",
+        "neer te zetten": "Ik vraag je de doos hier *neer te zetten*."
+      }
+    }
   },
   {
     "sentence": "Het team wil de oude aanpak ______ en een nieuwe strategie proberen.",
@@ -1743,7 +1779,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na het overleg heeft de directeur de beslissing ______.",
+    "sentence": "Ondanks alle tegenslagen heeft de ploeg ___. Niemand gaf op.",
     "options": [
       "opgezet",
       "voortgezet",
@@ -1751,16 +1787,28 @@
       "vastgezet"
     ],
     "correct": 2,
-    "explanation": "'Doorzetten' = doorvoeren, niet terugdraaien ondanks mogelijke tegenstand. Verschil: 'doorzetten' (een beslissing doorvoeren) vs. 'vastzetten' (definitief vastleggen).",
+    "explanation": "Doorzetten betekent dat je doorgaat als het moeilijk wordt.",
     "wrongExplanations": {
-      "0": "'Opzetten' = oprichten. Een beslissing richt je niet op — je voert hem door.",
-      "1": "'Voortzetten' = doorgaan. De beslissing gaat niet 'door' — hij wordt doorgevoerd.",
-      "3": "'Vastzetten' = fixeren of vastleggen. 'Doorzetten' benadrukt het doorvoeren ondanks weerstand — dat is hier de intentie."
+      "0": "Doorzetten betekent dat je doorgaat als het moeilijk wordt. Vergelijk dat met deze zin: De buren hebben een actie opgezet.",
+      "1": "Doorzetten betekent dat je doorgaat als het moeilijk wordt. Vergelijk dat met deze zin: Na de pauze hebben we de vergadering voortgezet.",
+      "3": "Doorzetten betekent dat je doorgaat als het moeilijk wordt. Vergelijk dat met deze zin: Ik heb de plank met schroeven vastgezet."
     },
-    "hint": "De directeur heeft de beslissing doorgevoerd, ook al was er misschien weerstand. Welk prefix past bij 'doorvoeren'?",
+    "hint": "Het team bleef proberen.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na het overleg heeft de directeur de beslissing ______."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "opgezet": "De buren hebben een actie *opgezet*.",
+        "voortgezet": "Na de pauze hebben we de vergadering *voortgezet*.",
+        "vastgezet": "Ik heb de plank met schroeven *vastgezet*."
+      }
+    }
   },
   {
     "sentence": "We moeten onze persoonlijke meningsverschillen ______ en samenwerken.",
@@ -1803,7 +1851,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De overheid probeert jongeren ______ tot meer bewegen.",
+    "sentence": "De overheid probeert jongeren ___ tot meer beweging.",
     "options": [
       "in te zetten",
       "aan te zetten",
@@ -1811,16 +1859,34 @@
       "door te zetten"
     ],
     "correct": 1,
-    "explanation": "'Aanzetten tot' = aansporen, motiveren om iets te doen. Gebruik: aanzetten tot nadenken, aanzetten tot actie, aanzetten tot meer beweging.",
+    "explanation": "Iemand aanzetten tot iets betekent iemand aansporen om iets te doen.",
     "wrongExplanations": {
-      "0": "'Inzetten' = beschikbaar stellen. Jongeren worden niet als middel ingezet — ze worden aangespoord.",
-      "2": "'Opzetten' = oprichten of manipuleren. De overheid richt jongeren niet op.",
-      "3": "'Doorzetten' = volhouden. De overheid houdt niet vol — ze stimuleert."
+      "0": "Iemand aanzetten tot iets betekent iemand aansporen om iets te doen. Vergelijk dat met deze zin: De trainer besluit een extra speler in te zetten.",
+      "2": "Iemand aanzetten tot iets betekent iemand aansporen om iets te doen. Vergelijk dat met deze zin: We proberen een eigen bedrijf op te zetten.",
+      "3": "Iemand aanzetten tot iets betekent iemand aansporen om iets te doen. Vergelijk dat met deze zin: De coach moedigt ons aan om door te zetten."
     },
-    "hint": "De overheid wil jongeren motiveren. Welk prefix past bij 'iemand aansporen'?",
+    "hint": "De overheid wil jongeren stimuleren om te bewegen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De overheid probeert jongeren ______ tot meer bewegen."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "tot",
+          "at": 34
+        }
+      ],
+      "examples": {
+        "in te zetten": "De trainer besluit een extra speler *in te zetten*.",
+        "op te zetten": "We proberen een eigen bedrijf *op te zetten*.",
+        "door te zetten": "De coach moedigt ons aan om *door te zetten*."
+      }
+    }
   },
   {
     "sentence": "Na het verlies moest de coach de teleurstelling ______ en vooruitkijken.",
@@ -2226,7 +2292,7 @@
     }
   },
   {
-    "sentence": "Hij heeft de verwarming al ___.",
+    "sentence": "Het was koud in huis. Hij heeft de verwarming ___ en nu worden de radiatoren warm.",
     "options": [
       "aangezet",
       "doorgezet",
@@ -2234,16 +2300,28 @@
       "uitgezet"
     ],
     "correct": 0,
-    "explanation": "'Aanzetten' = iets inschakelen (verwarming, TV). Hij heeft de verwarming ingeschakeld.",
+    "explanation": "De verwarming aanzetten betekent dat je die inschakelt.",
     "wrongExplanations": {
-      "1": "'Doorzetten' = volhouden, doorgaan. Je zet de verwarming niet door.",
-      "2": "'Opzetten' = opstarten of opbouwen. De verwarming wordt aangezet, niet opgezet.",
-      "3": "'Uitzetten' = uitschakelen. Uitzetten is het tegenovergestelde — hij zette hem aan, niet uit."
+      "1": "De verwarming aanzetten betekent dat je die inschakelt. Vergelijk dat met deze zin: Ondanks de pijn heeft ze doorgezet.",
+      "2": "De verwarming aanzetten betekent dat je die inschakelt. Vergelijk dat met deze zin: De buren hebben een actie opgezet.",
+      "3": "De verwarming aanzetten betekent dat je die inschakelt. Vergelijk dat met deze zin: Ik heb de verwarming uitgezet."
     },
-    "hint": "Hij heeft de verwarming ingeschakeld.",
+    "hint": "De verwarming was eerst uit.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij heeft de verwarming al ___."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "doorgezet": "Ondanks de pijn heeft ze *doorgezet*.",
+        "opgezet": "De buren hebben een actie *opgezet*.",
+        "uitgezet": "Ik heb de verwarming *uitgezet*."
+      }
+    }
   },
   {
     "sentence": "Ondanks alle tegenslagen heeft hij ___.",

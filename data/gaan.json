@@ -48,16 +48,25 @@
       "weggegaan"
     ],
     "correct": 0,
-    "explanation": "'Uitgaan' = ophouden met branden of stralen, zoals een lamp of kaars. Als een licht uitgaat, stopt het met geven van licht.",
+    "explanation": "Het licht gaat uit als de lamp niet meer brandt.",
     "wrongExplanations": {
-      "1": "'Doorgaan' = verdergaan of plaatsvinden. Een licht gaat niet 'door'.",
-      "2": "'Overgaan' = overstappen of een overgang maken. Een licht gaat niet 'over'.",
-      "3": "'Weggaan' = vertrekken. Een licht vertrekt niet — het gaat uit."
+      "1": "Het licht gaat uit als de lamp niet meer brandt. Vergelijk dat met deze zin: Na de pauze zijn we met de les doorgegaan.",
+      "2": "Het licht gaat uit als de lamp niet meer brandt. Vergelijk dat met deze zin: We zijn overgegaan op een ander systeem.",
+      "3": "Het licht gaat uit als de lamp niet meer brandt. Vergelijk dat met deze zin: Mijn gasten zijn vroeg weggegaan."
     },
-    "hint": "Na dit moment is er geen licht meer. Het licht stopt met branden. Welk prefix past bij 'ophouden met stralen'?",
+    "hint": "Het was ineens donker.",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "examples": {
+        "doorgegaan": "Na de pauze zijn we met de les *doorgegaan*.",
+        "overgegaan": "We zijn *overgegaan* op een ander systeem.",
+        "weggegaan": "Mijn gasten zijn vroeg *weggegaan*."
+      }
+    }
   },
   {
     "sentence": "De vergadering begint over vijf minuten. Je moet nu ______.",
@@ -80,24 +89,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na de ruzie is zij direct ______.",
+    "sentence": "Na de ruzie heeft zij haar spullen gepakt en is ze meteen ___. Ze liet ons alleen achter.",
     "options": [
       "weggegaan",
-      "uitgegaan",
+      "ingegaan",
       "doorgegaan",
       "overgegaan"
     ],
     "correct": 0,
-    "explanation": "'Weggaan' = vertrekken, de plek verlaten. Na een ruzie kun je direct vertrekken zonder verdere uitleg.",
+    "explanation": "Weggaan betekent dat je een plek verlaat.",
     "wrongExplanations": {
-      "1": "'Uitgaan' = voor vermaak de deur uitgaan. Dat past niet bij een emotionele situatie na een ruzie.",
-      "2": "'Doorgaan' = verdergaan. Na een ruzie ga je niet 'door' — je vertrekt.",
-      "3": "'Overgaan' = een overgang maken of rinkelen. Dat past niet bij iemand die vertrekt."
+      "1": "Weggaan betekent dat je een plek verlaat. Vergelijk dat met deze zin: De nieuwe regels zijn gisteren ingegaan.",
+      "2": "Weggaan betekent dat je een plek verlaat. Vergelijk dat met deze zin: Na de pauze zijn we met de les doorgegaan.",
+      "3": "Weggaan betekent dat je een plek verlaat. Vergelijk dat met deze zin: We zijn overgegaan op een ander systeem."
     },
-    "hint": "Ze verliet de plek meteen na het conflict. Welk prefix past bij 'de plek verlaten'?",
+    "hint": "Ze verliet de kamer.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na de ruzie is zij direct ______."
+    ],
+    "lesson": {
+      "prefix": "weg",
+      "pattern": "participle",
+      "examples": {
+        "ingegaan": "De nieuwe regels zijn gisteren *ingegaan*.",
+        "doorgegaan": "Na de pauze zijn we met de les *doorgegaan*.",
+        "overgegaan": "We zijn *overgegaan* op een ander systeem."
+      }
+    }
   },
   {
     "sentence": "Toch moet je ______; opgeven is geen optie.",
@@ -128,16 +149,25 @@
       "weggegaan"
     ],
     "correct": 0,
-    "explanation": "'Doorgaan' = toch plaatsvinden, niet afgelast worden. Als een evenement doorgaat, vindt het gewoon plaats ondanks obstakels.",
+    "explanation": "Een evenement gaat door als het volgens plan plaatsvindt.",
     "wrongExplanations": {
-      "1": "'Uitgaan' = voor vermaak uitgaan of een licht dat stopt. Een festival gaat niet 'uit'.",
-      "2": "'Overgaan' = overstappen naar iets anders. Hier gaat het om of het festival plaatsvindt, niet om een overgang.",
-      "3": "'Weggaan' = vertrekken. Een festival gaat niet weg — het vindt al dan niet plaats."
+      "1": "Een evenement gaat door als het volgens plan plaatsvindt. Vergelijk dat met deze zin: Het licht is uitgegaan.",
+      "2": "Een evenement gaat door als het volgens plan plaatsvindt. Vergelijk dat met deze zin: We zijn overgegaan op een ander systeem.",
+      "3": "Een evenement gaat door als het volgens plan plaatsvindt. Vergelijk dat met deze zin: Mijn gasten zijn vroeg weggegaan."
     },
-    "hint": "Het festival werd niet afgelast — het vond toch plaats. Welk prefix past bij 'toch plaatsvinden ondanks obstakels'?",
+    "hint": "Het festival werd niet afgelast.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "uitgegaan": "Het licht is *uitgegaan*.",
+        "overgegaan": "We zijn *overgegaan* op een ander systeem.",
+        "weggegaan": "Mijn gasten zijn vroeg *weggegaan*."
+      }
+    }
   },
   {
     "sentence": "De twee bedrijven willen volgende maand een samenwerking ______.",
@@ -220,7 +250,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na tien jaar als zelfstandige is zij in loondienst ______.",
+    "sentence": "Na tien jaar werken met papieren dossiers is de praktijk ___ op een digitaal systeem.",
     "options": [
       "overgegaan",
       "doorgegaan",
@@ -228,19 +258,37 @@
       "uitgegaan"
     ],
     "correct": 0,
-    "explanation": "'Overgaan' = overstappen naar iets anders, een overgang maken. 'Overgaan naar loondienst' betekent dat je van werkvorm verandert.",
+    "explanation": "Overgaan op iets betekent dat je van werkwijze of situatie verandert.",
     "wrongExplanations": {
-      "1": "'Doorgaan' = verdergaan. Als je 'doorgaat' ga je juist verder als zelfstandige, niet naar loondienst.",
-      "2": "'Weggaan' = vertrekken. Dat beschrijft een vertrek, niet een overgang naar een andere werkvorm.",
-      "3": "'Uitgaan' = voor vermaak uitgaan of een licht dat stopt. Dat past niet bij een carrièreverandering."
+      "1": "Overgaan op iets betekent dat je van werkwijze of situatie verandert. Vergelijk dat met deze zin: Na de pauze zijn we met de les doorgegaan.",
+      "2": "Overgaan op iets betekent dat je van werkwijze of situatie verandert. Vergelijk dat met deze zin: Mijn gasten zijn vroeg weggegaan.",
+      "3": "Overgaan op iets betekent dat je van werkwijze of situatie verandert. Vergelijk dat met deze zin: Het licht is uitgegaan."
     },
-    "hint": "Ze stapte over van de ene werkvorm naar de andere. Welk prefix past bij 'een overgang maken naar iets nieuws'?",
+    "hint": "De praktijk gebruikt nu een andere werkwijze.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na tien jaar als zelfstandige is zij in loondienst ______."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "op",
+          "at": 61
+        }
+      ],
+      "examples": {
+        "doorgegaan": "Na de pauze zijn we met de les *doorgegaan*.",
+        "weggegaan": "Mijn gasten zijn vroeg *weggegaan*.",
+        "uitgegaan": "Het licht is *uitgegaan*."
+      }
+    }
   },
   {
-    "sentence": "De pijn in mijn been is na een paar dagen vanzelf ______.",
+    "sentence": "Toen de bel ging, is de klas van de theorie ___ op de praktijk. De leerlingen gingen zelf aan de slag.",
     "options": [
       "overgegaan",
       "doorgegaan",
@@ -248,16 +296,34 @@
       "weggegaan"
     ],
     "correct": 0,
-    "explanation": "'Overgaan' = ophouden, niet meer aanwezig zijn. Als pijn overgaat, stopt die vanzelf. Dit is de vaste combinatie voor pijn of klachten die verdwijnen.",
+    "explanation": "Overgaan op iets betekent dat je met iets anders begint.",
     "wrongExplanations": {
-      "1": "'Doorgaan' = verdergaan. Dat is het tegenovergestelde — de pijn zou dan juist aanhouden.",
-      "2": "'Voorbijgaan' = passeren of iets laten passeren. Voor pijn die stopt is 'overgaan' de meest natuurlijke en vaste keuze.",
-      "3": "'Weggaan' = vertrekken. Pijn 'gaat weg' klinkt begrijpelijk, maar 'overgaan' is de vaste uitdrukking voor het verdwijnen van pijn of klachten."
+      "1": "Overgaan op iets betekent dat je met iets anders begint. Vergelijk dat met deze zin: Na de pauze zijn we met de les doorgegaan.",
+      "2": "Overgaan op iets betekent dat je met iets anders begint. Vergelijk dat met deze zin: De zomer is snel voorbijgegaan.",
+      "3": "Overgaan op iets betekent dat je met iets anders begint. Vergelijk dat met deze zin: Mijn gasten zijn vroeg weggegaan."
     },
-    "hint": "De pijn stopt na een paar dagen. Welk prefix gebruik je als pijn of klachten vanzelf verdwijnen?",
+    "hint": "De ene activiteit maakte plaats voor de andere.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De pijn in mijn been is na een paar dagen vanzelf ______."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "op",
+          "at": 48
+        }
+      ],
+      "examples": {
+        "doorgegaan": "Na de pauze zijn we met de les *doorgegaan*.",
+        "voorbijgegaan": "De zomer is snel *voorbijgegaan*.",
+        "weggegaan": "Mijn gasten zijn vroeg *weggegaan*."
+      }
+    }
   },
   {
     "sentence": "Je kunt die kans niet laten ______; dit is je enige keer.",
@@ -288,16 +354,31 @@
       "weggegaan"
     ],
     "correct": 0,
-    "explanation": "'Voorbijgaan aan' = negeren of niet ingaan op iets. Als iemand aan bezwaren voorbijgaat, worden die bezwaren genegeerd of niet behandeld.",
+    "explanation": "Aan iets voorbijgaan betekent hier dat je er geen rekening mee houdt.",
     "wrongExplanations": {
-      "1": "'Doorgaan' = verdergaan. 'Doorgaan aan' is geen vaste combinatie in dit betekenisveld.",
-      "2": "'Overgaan' = overstappen of pijn die verdwijnt. 'Overgaan aan' past niet bij het negeren van bezwaren.",
-      "3": "'Weggaan' = vertrekken. 'Weggaan aan' is geen gebruikelijke combinatie."
+      "1": "Aan iets voorbijgaan betekent hier dat je er geen rekening mee houdt. Vergelijk dat met deze zin: Na de pauze zijn we met de les doorgegaan.",
+      "2": "Aan iets voorbijgaan betekent hier dat je er geen rekening mee houdt. Vergelijk dat met deze zin: We zijn overgegaan op een ander systeem.",
+      "3": "Aan iets voorbijgaan betekent hier dat je er geen rekening mee houdt. Vergelijk dat met deze zin: Mijn gasten zijn vroeg weggegaan."
     },
-    "hint": "De rechter negeerde de bezwaren volledig. Welk prefix hoort bij 'ergens aan voorbijgaan' als vaste combinatie voor negeren?",
+    "hint": "De rechter besteedde geen aandacht aan de bezwaren.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "prefix": "voorbij",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 30
+        }
+      ],
+      "examples": {
+        "doorgegaan": "Na de pauze zijn we met de les *doorgegaan*.",
+        "overgegaan": "We zijn *overgegaan* op een ander systeem.",
+        "weggegaan": "Mijn gasten zijn vroeg *weggegaan*."
+      }
+    }
   },
   {
     "sentence": "De zomervakantie is dit jaar heel snel ______.",
@@ -308,16 +389,25 @@
       "uitgegaan"
     ],
     "correct": 0,
-    "explanation": "'Voorbijgaan' = passeren, eindigen. Als tijd voorbijgaat, verstrijkt die en is die periode afgelopen.",
+    "explanation": "Als een vakantie voorbijgaat, verstrijkt de tijd tot het einde van de vakantie.",
     "wrongExplanations": {
-      "1": "'Doorgaan' = plaatsvinden of verdergaan. 'Doorgegaan' over een vakantie suggereert dat die toch plaatsvond, niet dat die snel verstreek.",
-      "2": "'Overgaan' = overstappen of pijn die verdwijnt. Dat past niet bij een vakantie die voorbij is.",
-      "3": "'Uitgaan' = voor vermaak uitgaan of een licht dat stopt. Dat past niet bij een vakantie die verstreek."
+      "1": "Als een vakantie voorbijgaat, verstrijkt de tijd tot het einde van de vakantie. Vergelijk dat met deze zin: Na de pauze zijn we met de les doorgegaan.",
+      "2": "Als een vakantie voorbijgaat, verstrijkt de tijd tot het einde van de vakantie. Vergelijk dat met deze zin: We zijn overgegaan op een ander systeem.",
+      "3": "Als een vakantie voorbijgaat, verstrijkt de tijd tot het einde van de vakantie. Vergelijk dat met deze zin: Het licht is uitgegaan."
     },
-    "hint": "De vakantie is snel verstreken — de tijd vloog voorbij. Welk prefix past bij 'een periode die voorbij is'?",
+    "hint": "De tijd leek snel te gaan.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "voorbij",
+      "pattern": "participle",
+      "examples": {
+        "doorgegaan": "Na de pauze zijn we met de les *doorgegaan*.",
+        "overgegaan": "We zijn *overgegaan* op een ander systeem.",
+        "uitgegaan": "Het licht is *uitgegaan*."
+      }
+    }
   },
   {
     "sentence": "De patiënt moet morgen een zware operatie ______.",
@@ -428,16 +518,31 @@
       "over te gaan"
     ],
     "correct": 0,
-    "explanation": "'Opgaan aan' = volledig verbruikt worden door iets. Al zijn spaargeld wordt gebruikt voor de reparaties.",
+    "explanation": "Geld dat opgaat aan iets, wordt er helemaal aan besteed.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen of lang meegaan. Geld gaat op aan iets, het gaat niet mee.",
-      "2": "'Ingaan' = van kracht worden of ingaan op. Geld gaat op, het gaat niet in.",
-      "3": "'Overgaan' = overstappen of overgaan naar. Geld gaat op, het gaat niet over."
+      "1": "Geld dat opgaat aan iets, wordt er helemaal aan besteed. Vergelijk dat met deze zin: Mijn zus vraagt me om mee te gaan.",
+      "2": "Geld dat opgaat aan iets, wordt er helemaal aan besteed. Vergelijk dat met deze zin: Ik heb geen tijd om op elke vraag in te gaan.",
+      "3": "Geld dat opgaat aan iets, wordt er helemaal aan besteed. Vergelijk dat met deze zin: We besluiten over te gaan op een nieuw systeem."
     },
-    "hint": "Al zijn spaargeld wordt verbruikt door de reparaties.",
+    "hint": "Er blijft straks misschien niets van het spaargeld over.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 29
+        }
+      ],
+      "examples": {
+        "mee te gaan": "Mijn zus vraagt me om *mee te gaan*.",
+        "in te gaan": "Ik heb geen tijd om op elke vraag *in te gaan*.",
+        "over te gaan": "We besluiten *over te gaan* op een nieuw systeem."
+      }
+    }
   },
   {
     "sentence": "Hij wilde tijdens het optreden absoluut niet ___.",
@@ -580,7 +685,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De nieuwe cao gaat pas volgend jaar januari ___.",
+    "sentence": "De nieuwe cao gaat pas op 1 januari ___ en geldt vanaf die dag voor alle medewerkers.",
     "options": [
       "in",
       "mee",
@@ -588,16 +693,29 @@
       "af"
     ],
     "correct": 0,
-    "explanation": "'Ingaan' = van kracht worden, in werking treden. De cao wordt pas volgend jaar januari van kracht.",
+    "explanation": "Een cao gaat in op de datum waarop de afspraken geldig worden.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen of meegaan. Een cao gaat in (wordt van kracht), hij gaat niet mee.",
-      "2": "'Opgaan' = van toepassing zijn of verbruikt worden. Een cao gaat in, hij gaat niet op.",
-      "3": "'Afgaan' = voor schut staan of klinken. Een cao gaat in, hij gaat niet af."
+      "1": "Een cao gaat in op de datum waarop de afspraken geldig worden. Vergelijk dat met deze zin: Mijn broer gaat gezellig mee.",
+      "2": "Een cao gaat in op de datum waarop de afspraken geldig worden. Vergelijk dat met deze zin: De zon gaat vroeg op.",
+      "3": "Een cao gaat in op de datum waarop de afspraken geldig worden. Vergelijk dat met deze zin: De wekker gaat om zeven uur af."
     },
-    "hint": "De cao wordt pas volgend jaar januari van kracht.",
+    "hint": "Vanaf welke dag gelden de nieuwe afspraken?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De nieuwe cao gaat pas volgend jaar januari ___."
+    ],
+    "lesson": {
+      "fixed": "gaat",
+      "prefix": "in",
+      "pattern": "split",
+      "examples": {
+        "mee": "Mijn broer gaat gezellig *mee*.",
+        "op": "De zon gaat vroeg *op*.",
+        "af": "De wekker gaat om zeven uur *af*."
+      }
+    }
   },
   {
     "sentence": "Het heeft geen zin om ___ op elke kritische opmerking.",
@@ -605,22 +723,37 @@
       "in te gaan",
       "mee te gaan",
       "op te gaan",
-      "af te gaan"
+      "over te gaan"
     ],
     "correct": 0,
-    "explanation": "'Ingaan op' = reageren op iets. Het heeft geen zin om op elke kritische opmerking te reageren.",
+    "explanation": "Op iets ingaan betekent hier dat je het bespreekt of erop reageert.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen of akkoord gaan. Je gaat in op een opmerking, je gaat niet mee.",
-      "2": "'Opgaan op' = niet gangbaar in deze context. Je gaat in op opmerkingen, niet op.",
-      "3": "'Afgaan op' = vertrouwen op zonder te controleren. Je gaat in op een opmerking (reageert), je gaat er niet op af."
+      "1": "Op iets ingaan betekent hier dat je het bespreekt of erop reageert. Vergelijk dat met deze zin: Mijn zus vraagt me om mee te gaan.",
+      "2": "Op iets ingaan betekent hier dat je het bespreekt of erop reageert. Vergelijk dat met deze zin: Al mijn geld dreigt op te gaan aan de huur.",
+      "3": "Op iets ingaan betekent hier dat je het bespreekt of erop reageert. Vergelijk dat met deze zin: We besluiten over te gaan op een nieuw systeem."
     },
-    "hint": "Het heeft geen zin om op elke kritische opmerking te reageren.",
+    "hint": "Je hoeft niet op elke opmerking te reageren.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "op",
+          "at": 26
+        }
+      ],
+      "examples": {
+        "mee te gaan": "Mijn zus vraagt me om *mee te gaan*.",
+        "op te gaan": "Al mijn geld dreigt *op te gaan* aan de huur.",
+        "over te gaan": "We besluiten *over te gaan* op een nieuw systeem."
+      }
+    }
   },
   {
-    "sentence": "Hij weigerde ___ tegen de beslissing van zijn baas.",
+    "sentence": "Hij weigerde ___ tegen de wens van zijn baas. Daarom deed hij precies wat hem gevraagd werd.",
     "options": [
       "in te gaan",
       "mee te gaan",
@@ -628,16 +761,34 @@
       "af te gaan"
     ],
     "correct": 0,
-    "explanation": "'Ingaan tegen' = zich verzetten tegen. Hij weigerde zich te verzetten tegen de beslissing.",
+    "explanation": "Tegen iets ingaan betekent dat je je ertegen verzet.",
     "wrongExplanations": {
-      "1": "'Meegaan met' = akkoord gaan met. In te gaan tegen = verzetten; mee te gaan met = akkoord gaan.",
-      "2": "'Opgaan' = van toepassing zijn. Je gaat in tegen iets, je gaat er niet op.",
-      "3": "'Afgaan op' = vertrouwen op. Je gaat in tegen een beslissing, je gaat er niet op af."
+      "1": "Tegen iets ingaan betekent dat je je ertegen verzet. Vergelijk dat met deze zin: Mijn zus vraagt me om mee te gaan.",
+      "2": "Tegen iets ingaan betekent dat je je ertegen verzet. Vergelijk dat met deze zin: Al mijn geld dreigt op te gaan aan de huur.",
+      "3": "Tegen iets ingaan betekent dat je je ertegen verzet. Vergelijk dat met deze zin: Ik probeer niet alleen op mijn eerste indruk af te gaan."
     },
-    "hint": "Hij weigerde zich te verzetten tegen zijn baas.",
+    "hint": "Hij wilde zich niet verzetten.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij weigerde ___ tegen de beslissing van zijn baas."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "tegen",
+          "at": 17
+        }
+      ],
+      "examples": {
+        "mee te gaan": "Mijn zus vraagt me om *mee te gaan*.",
+        "op te gaan": "Al mijn geld dreigt *op te gaan* aan de huur.",
+        "af te gaan": "Ik probeer niet alleen op mijn eerste indruk *af te gaan*."
+      }
+    }
   },
   {
     "sentence": "Je moet leren goed ___ met teleurstelling.",
@@ -648,16 +799,31 @@
       "af te gaan"
     ],
     "correct": 0,
-    "explanation": "'Omgaan met' = hanteren, in de omgang met iets kunnen. Het is een vaardigheid om goed met teleurstelling te kunnen omgaan.",
+    "explanation": "Omgaan met teleurstelling betekent dat je leert hoe je erop kunt reageren.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. Je gaat om met teleurstelling, je gaat er niet mee.",
-      "2": "'Ingaan op' = reageren op. Je gaat om met teleurstelling, je gaat er niet op in.",
-      "3": "'Afgaan op' = vertrouwen op. Je gaat om met teleurstelling, je gaat er niet op af."
+      "1": "Omgaan met teleurstelling betekent dat je leert hoe je erop kunt reageren. Vergelijk dat met deze zin: Mijn zus vraagt me om mee te gaan.",
+      "2": "Omgaan met teleurstelling betekent dat je leert hoe je erop kunt reageren. Vergelijk dat met deze zin: Ik heb geen tijd om op elke vraag in te gaan.",
+      "3": "Omgaan met teleurstelling betekent dat je leert hoe je erop kunt reageren. Vergelijk dat met deze zin: Ik probeer niet alleen op mijn eerste indruk af te gaan."
     },
-    "hint": "Het is een vaardigheid om teleurstelling goed te hanteren.",
+    "hint": "Je moet leren wat je kunt doen als iets tegenvalt.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "om",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "met",
+          "at": 23
+        }
+      ],
+      "examples": {
+        "mee te gaan": "Mijn zus vraagt me om *mee te gaan*.",
+        "in te gaan": "Ik heb geen tijd om op elke vraag *in te gaan*.",
+        "af te gaan": "Ik probeer niet alleen op mijn eerste indruk *af te gaan*."
+      }
+    }
   },
   {
     "sentence": "Ze zijn al jaren bevriend — ze weten hoe ze met elkaar moeten ___.",
@@ -688,16 +854,31 @@
       "af te gaan"
     ],
     "correct": 0,
-    "explanation": "'Langsgaan' = even bezoeken, even aanlopen. Ze beloofde ons even te bezoeken.",
+    "explanation": "Bij iemand langsgaan betekent dat je die persoon even bezoekt.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. Ze gaat langs (bezoekt ons), ze gaat niet mee.",
-      "2": "'Ingaan' = van kracht worden of reageren op. Ze gaat langs, ze gaat niet in.",
-      "3": "'Afgaan' = voor schut staan of afgaan op. Ze gaat langs, ze gaat niet af."
+      "1": "Bij iemand langsgaan betekent dat je die persoon even bezoekt. Vergelijk dat met deze zin: Mijn zus vraagt me om mee te gaan.",
+      "2": "Bij iemand langsgaan betekent dat je die persoon even bezoekt. Vergelijk dat met deze zin: Ik heb geen tijd om op elke vraag in te gaan.",
+      "3": "Bij iemand langsgaan betekent dat je die persoon even bezoekt. Vergelijk dat met deze zin: Ik probeer niet alleen op mijn eerste indruk af te gaan."
     },
-    "hint": "Ze beloofde ons even te bezoeken.",
+    "hint": "Ze zou ons een kort bezoek brengen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "langs",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "bij ons",
+          "at": 27
+        }
+      ],
+      "examples": {
+        "mee te gaan": "Mijn zus vraagt me om *mee te gaan*.",
+        "in te gaan": "Ik heb geen tijd om op elke vraag *in te gaan*.",
+        "af te gaan": "Ik probeer niet alleen op mijn eerste indruk *af te gaan*."
+      }
+    }
   },
   {
     "sentence": "Als je toch in de buurt bent, kun je even bij het postkantoor ___.",
@@ -820,7 +1001,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze heeft zijn uitnodiging aanvaard en is naar het gala ___.",
+    "sentence": "Ik wilde niet alleen naar het gala. Mijn zus is daarom met me ___. We liepen samen naar binnen.",
     "options": [
       "meegegaan",
       "weggegaan",
@@ -828,36 +1009,66 @@
       "ingegaan"
     ],
     "correct": 0,
-    "explanation": "'Meegaan' = met iemand meekomen. Ze is met hem meegegaan naar het gala.",
+    "explanation": "Met iemand meegaan betekent dat je samen met die persoon ergens naartoe gaat.",
     "wrongExplanations": {
-      "1": "'Weggaan' = vertrekken. Ze is meegegaan, niet weggegaan.",
-      "2": "'Doorgaan' = verdergaan. Ze is meegegaan, niet doorgegaan.",
-      "3": "'Ingaan' = naar binnen gaan of van kracht worden. Ze is meegegaan, niet ingegaan."
+      "1": "Met iemand meegaan betekent dat je samen met die persoon ergens naartoe gaat. Vergelijk dat met deze zin: Mijn gasten zijn vroeg weggegaan.",
+      "2": "Met iemand meegaan betekent dat je samen met die persoon ergens naartoe gaat. Vergelijk dat met deze zin: Het concert is ondanks de regen doorgegaan.",
+      "3": "Met iemand meegaan betekent dat je samen met die persoon ergens naartoe gaat. Vergelijk dat met deze zin: De nieuwe regels zijn gisteren ingegaan."
     },
-    "hint": "Ze heeft de uitnodiging aanvaard en is met hem mee.",
+    "hint": "Ze vergezelde me.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft zijn uitnodiging aanvaard en is naar het gala ___."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "met me",
+          "at": 55
+        }
+      ],
+      "examples": {
+        "weggegaan": "Mijn gasten zijn vroeg *weggegaan*.",
+        "doorgegaan": "Het concert is ondanks de regen *doorgegaan*.",
+        "ingegaan": "De nieuwe regels zijn gisteren *ingegaan*."
+      }
+    }
   },
   {
-    "sentence": "Na tien jaar in het buitenland is hij vorig jaar naar Nederland ___.",
+    "sentence": "Hij groeide op in Nederland en woonde tien jaar in Canada. Vorig jaar is hij in zijn eentje ___ naar zijn geboorteland.",
     "options": [
       "teruggegaan",
       "doorgegaan",
-      "meegegaan",
+      "afgegaan",
       "ingegaan"
     ],
     "correct": 0,
-    "explanation": "'Teruggaan' = terugkeren naar een eerdere plek. Na tien jaar is hij naar Nederland teruggekeerd.",
+    "explanation": "Teruggaan betekent dat je weer naar een eerdere plek gaat.",
     "wrongExplanations": {
-      "1": "'Doorgaan' = verdergaan. Hij is teruggegaan, niet doorgegaan.",
-      "2": "'Meegaan' = meekomen. Hij is teruggegaan naar Nederland, niet meegegaan.",
-      "3": "'Ingaan' = naar binnen gaan. Hij is teruggegaan naar Nederland, niet ingegaan."
+      "1": "Teruggaan betekent dat je weer naar een eerdere plek gaat. Vergelijk dat met deze zin: Het concert is ondanks de regen doorgegaan.",
+      "2": "Teruggaan betekent dat je weer naar een eerdere plek gaat. Vergelijk dat met deze zin: Het alarm is vannacht afgegaan.",
+      "3": "Teruggaan betekent dat je weer naar een eerdere plek gaat. Vergelijk dat met deze zin: De nieuwe regels zijn gisteren ingegaan."
     },
-    "hint": "Na tien jaar in het buitenland is hij naar Nederland teruggekeerd.",
+    "hint": "Hij keerde terug naar het land waar hij vandaan kwam.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na tien jaar in het buitenland is hij vorig jaar naar Nederland ___."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "participle",
+      "examples": {
+        "doorgegaan": "Het concert is ondanks de regen *doorgegaan*.",
+        "afgegaan": "Het alarm is vannacht *afgegaan*.",
+        "ingegaan": "De nieuwe regels zijn gisteren *ingegaan*."
+      }
+    }
   },
   {
     "sentence": "De nieuwe huurprijzen zijn per 1 juli officieel ___.",
@@ -868,19 +1079,28 @@
       "opgegaan"
     ],
     "correct": 0,
-    "explanation": "'Ingaan' = van kracht worden. De nieuwe huurprijzen zijn per 1 juli van kracht geworden.",
+    "explanation": "Een nieuwe prijs gaat in op de dag waarop die geldig wordt.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. De prijzen zijn ingegaan, ze zijn niet meegegaan.",
-      "2": "'Doorgaan' = verdergaan. De prijzen zijn ingegaan, ze zijn niet doorgegaan.",
-      "3": "'Opgaan' = verbruikt worden. De prijzen zijn ingegaan, ze zijn niet opgegaan."
+      "1": "Een nieuwe prijs gaat in op de dag waarop die geldig wordt. Vergelijk dat met deze zin: Mijn broer is naar de markt meegegaan.",
+      "2": "Een nieuwe prijs gaat in op de dag waarop die geldig wordt. Vergelijk dat met deze zin: Het concert is ondanks de regen doorgegaan.",
+      "3": "Een nieuwe prijs gaat in op de dag waarop die geldig wordt. Vergelijk dat met deze zin: De zon is net opgegaan."
     },
-    "hint": "De nieuwe huurprijzen zijn per 1 juli van kracht geworden.",
+    "hint": "Vanaf die datum gelden de nieuwe prijzen.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "meegegaan": "Mijn broer is naar de markt *meegegaan*.",
+        "doorgegaan": "Het concert is ondanks de regen *doorgegaan*.",
+        "opgegaan": "De zon is net *opgegaan*."
+      }
+    }
   },
   {
-    "sentence": "Hij heeft de afgelopen jaren heel anders ___ met zijn stress.",
+    "sentence": "Hij is de afgelopen jaren anders ___ met stress. Tegenwoordig neemt hij op tijd pauze.",
     "options": [
       "omgegaan",
       "meegegaan",
@@ -888,19 +1108,37 @@
       "ingegaan"
     ],
     "correct": 0,
-    "explanation": "'Omgaan met' = hanteren. Hij heeft de stress de afgelopen jaren anders gehanteerd.",
+    "explanation": "Omgaan met stress betekent dat je bepaalt hoe je op spanning reageert.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. Hij is omgegaan met stress, hij is niet meegegaan.",
-      "2": "'Doorgaan' = verdergaan. Hij is omgegaan met stress, hij is niet doorgegaan.",
-      "3": "'Ingaan' = van kracht worden of reageren. Hij is omgegaan met stress, hij is niet ingegaan."
+      "1": "Omgaan met stress betekent dat je bepaalt hoe je op spanning reageert. Vergelijk dat met deze zin: Mijn broer is naar de markt meegegaan.",
+      "2": "Omgaan met stress betekent dat je bepaalt hoe je op spanning reageert. Vergelijk dat met deze zin: Het concert is ondanks de regen doorgegaan.",
+      "3": "Omgaan met stress betekent dat je bepaalt hoe je op spanning reageert. Vergelijk dat met deze zin: De nieuwe regels zijn gisteren ingegaan."
     },
-    "hint": "Hij heeft zijn stress de afgelopen jaren anders gehanteerd.",
+    "hint": "Zijn manier van reageren is veranderd.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij heeft de afgelopen jaren heel anders ___ met zijn stress."
+    ],
+    "lesson": {
+      "prefix": "om",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "met",
+          "at": 37
+        }
+      ],
+      "examples": {
+        "meegegaan": "Mijn broer is naar de markt *meegegaan*.",
+        "doorgegaan": "Het concert is ondanks de regen *doorgegaan*.",
+        "ingegaan": "De nieuwe regels zijn gisteren *ingegaan*."
+      }
+    }
   },
   {
-    "sentence": "De twee kleine partijen zijn na de verkiezingen ___.",
+    "sentence": "De twee kleine partijen zijn na de verkiezingen ___ en vormen nu één partij.",
     "options": [
       "samengegaan",
       "meegegaan",
@@ -908,19 +1146,31 @@
       "ingegaan"
     ],
     "correct": 0,
-    "explanation": "'Samengaan' = fuseren, samenkomen. De twee partijen zijn gefuseerd na de verkiezingen.",
+    "explanation": "Samengaan betekent hier dat twee organisaties één geheel worden.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. Ze zijn samengegaan (gefuseerd), ze zijn niet meegegaan.",
-      "2": "'Doorgaan' = verdergaan. Ze zijn samengegaan, ze zijn niet doorgegaan.",
-      "3": "'Ingaan' = van kracht worden. Ze zijn samengegaan, ze zijn niet ingegaan."
+      "1": "Samengaan betekent hier dat twee organisaties één geheel worden. Vergelijk dat met deze zin: Mijn broer is naar de markt meegegaan.",
+      "2": "Samengaan betekent hier dat twee organisaties één geheel worden. Vergelijk dat met deze zin: Het concert is ondanks de regen doorgegaan.",
+      "3": "Samengaan betekent hier dat twee organisaties één geheel worden. Vergelijk dat met deze zin: De nieuwe regels zijn gisteren ingegaan."
     },
-    "hint": "De twee partijen zijn na de verkiezingen gefuseerd.",
+    "hint": "De twee organisaties zijn gefuseerd.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De twee kleine partijen zijn na de verkiezingen ___."
+    ],
+    "lesson": {
+      "prefix": "samen",
+      "pattern": "participle",
+      "examples": {
+        "meegegaan": "Mijn broer is naar de markt *meegegaan*.",
+        "doorgegaan": "Het concert is ondanks de regen *doorgegaan*.",
+        "ingegaan": "De nieuwe regels zijn gisteren *ingegaan*."
+      }
+    }
   },
   {
-    "sentence": "Het brandalarm is om drie uur 's nachts ___.",
+    "sentence": "Het brandalarm is om drie uur ’s nachts ___. De sirene maakte iedereen wakker.",
     "options": [
       "afgegaan",
       "meegegaan",
@@ -928,16 +1178,28 @@
       "ingegaan"
     ],
     "correct": 0,
-    "explanation": "'Afgaan' = klinken, in werking treden (alarm). Het alarm is om drie uur 's nachts afgegaan.",
+    "explanation": "Een alarm gaat af als het een signaal geeft.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. Het alarm is afgegaan, het is niet meegegaan.",
-      "2": "'Doorgaan' = verdergaan. Het alarm is afgegaan, het is niet doorgegaan.",
-      "3": "'Ingaan' = van kracht worden. Het alarm is afgegaan, het is niet ingegaan."
+      "1": "Een alarm gaat af als het een signaal geeft. Vergelijk dat met deze zin: Mijn broer is naar de markt meegegaan.",
+      "2": "Een alarm gaat af als het een signaal geeft. Vergelijk dat met deze zin: Het concert is ondanks de regen doorgegaan.",
+      "3": "Een alarm gaat af als het een signaal geeft. Vergelijk dat met deze zin: De nieuwe regels zijn gisteren ingegaan."
     },
-    "hint": "Het alarm heeft om drie uur 's nachts geklonken.",
+    "hint": "Iedereen hoorde het waarschuwingssignaal.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het brandalarm is om drie uur 's nachts ___."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "meegegaan": "Mijn broer is naar de markt *meegegaan*.",
+        "doorgegaan": "Het concert is ondanks de regen *doorgegaan*.",
+        "ingegaan": "De nieuwe regels zijn gisteren *ingegaan*."
+      }
+    }
   },
   {
     "sentence": "Al zijn vakantiegeld is ___ aan de reparatie van zijn auto.",
@@ -948,16 +1210,31 @@
       "ingegaan"
     ],
     "correct": 0,
-    "explanation": "'Opgaan aan' = volledig verbruikt worden door iets. Al zijn vakantiegeld is besteed aan de reparatie.",
+    "explanation": "Geld dat opgaat aan een reparatie, wordt er helemaal aan besteed.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen. Het geld is opgegaan, het is niet meegegaan.",
-      "2": "'Doorgaan' = verdergaan. Het geld is opgegaan, het is niet doorgegaan.",
-      "3": "'Ingaan' = van kracht worden. Het geld is opgegaan, het is niet ingegaan."
+      "1": "Geld dat opgaat aan een reparatie, wordt er helemaal aan besteed. Vergelijk dat met deze zin: Mijn broer is naar de markt meegegaan.",
+      "2": "Geld dat opgaat aan een reparatie, wordt er helemaal aan besteed. Vergelijk dat met deze zin: Het concert is ondanks de regen doorgegaan.",
+      "3": "Geld dat opgaat aan een reparatie, wordt er helemaal aan besteed. Vergelijk dat met deze zin: De nieuwe regels zijn gisteren ingegaan."
     },
-    "hint": "Al zijn vakantiegeld is gebruikt voor de reparatie.",
+    "hint": "Na de reparatie was er geen vakantiegeld meer over.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 28
+        }
+      ],
+      "examples": {
+        "meegegaan": "Mijn broer is naar de markt *meegegaan*.",
+        "doorgegaan": "Het concert is ondanks de regen *doorgegaan*.",
+        "ingegaan": "De nieuwe regels zijn gisteren *ingegaan*."
+      }
+    }
   },
   {
     "sentence": "Ze had geen zin, maar ___ uiteindelijk toch mee op het teamuitje.",

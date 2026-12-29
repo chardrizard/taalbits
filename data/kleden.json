@@ -1,7 +1,12 @@
 [
   {
     "sentence": "Kun je de kinderen ______ terwijl ik het ontbijt maak?",
-    "options": ["aankleden", "uitkleden", "omkleden", "verkleden"],
+    "options": [
+      "aankleden",
+      "uitkleden",
+      "omkleden",
+      "verkleden"
+    ],
     "correct": 0,
     "explanation": "'Aankleden' = kleren aantrekken, bij jezelf of bij iemand anders. De kinderen moeten 's ochtends hun kleren aan voor de dag begint.",
     "wrongExplanations": {
@@ -15,38 +20,90 @@
     "register": "neutraal"
   },
   {
-    "sentence": "'s Ochtends kleed ik me eerst ______ en daarna pas drink ik koffie.",
-    "options": ["aan", "om", "uit", "in"],
+    "sentence": "Na het douchen droog ik me af en kleed ik me ___. Eerst trek ik mijn ondergoed aan.",
+    "options": [
+      "aan",
+      "af",
+      "uit",
+      "in"
+    ],
     "correct": 0,
-    "explanation": "'Zich aankleden' = je kleren aantrekken. In de hoofdzin staat het prefix los: 'ik kleed me aan'.",
+    "explanation": "Je aankleden betekent dat je je kleren aantrekt.",
     "wrongExplanations": {
-      "1": "'Zich omkleden' = andere kleren aantrekken. 's Ochtends trek je je eerste kleren van de dag aan; er is nog niets om te wisselen.",
-      "2": "'Zich uitkleden' = je kleren uittrekken. Dat doe je 's avonds, niet aan het begin van de dag.",
-      "3": "'Inkleden' = een boodschap op een bepaalde manier formuleren. Dat heeft niets met kleren aantrekken te maken."
+      "1": "Je aankleden betekent dat je je kleren aantrekt. Vergelijk dat met deze zin: Die donkere broek kleedt af.",
+      "2": "Je aankleden betekent dat je je kleren aantrekt. Vergelijk dat met deze zin: Ik kleed me uit voor het douchen.",
+      "3": "Je aankleden betekent dat je je kleren aantrekt. Vergelijk dat met deze zin: Ik kleed mijn kritiek voorzichtig in."
     },
-    "hint": "Het is het begin van de dag: van pyjama naar kleren. Welk los prefix hoort bij 'kleren aantrekken'?",
+    "hint": "Ik heb nog geen kleren aan.",
     "tense": "present",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "'s Ochtends kleed ik me eerst ______ en daarna pas drink ik koffie."
+    ],
+    "lesson": {
+      "fixed": "kleed",
+      "prefix": "aan",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "me",
+          "at": 42
+        }
+      ],
+      "examples": {
+        "af": "Die donkere broek kleedt *af*.",
+        "uit": "Ik kleed me *uit* voor het douchen.",
+        "in": "Ik kleed mijn kritiek voorzichtig *in*."
+      }
+    }
   },
   {
-    "sentence": "We hebben de kale vergaderruimte ______ met planten en posters.",
-    "options": ["aangekleed", "bekleed", "ingekleed", "verkleed"],
+    "sentence": "We hebben de kale vergaderruimte feestelijk ___ met slingers en bloemen.",
+    "options": [
+      "aangekleed",
+      "bekleed",
+      "ingekleed",
+      "verkleed"
+    ],
     "correct": 0,
-    "explanation": "'Aankleden' betekent ook figuurlijk: een ruimte gezelliger of voller maken met decoratie. Een kale ruimte 'kleed je aan' met planten en posters.",
+    "explanation": "Een ruimte aankleden betekent dat je die inricht of versiert.",
     "wrongExplanations": {
-      "1": "'Bekleden' = een oppervlak bedekken met materiaal, zoals een stoel met stof. Planten en posters bedekken de ruimte niet; ze versieren haar.",
-      "2": "'Inkleden' = een boodschap of verzoek op een bepaalde manier formuleren. Het gaat hier om een ruimte, niet om woorden.",
-      "3": "'Verkleden' = een kostuum aantrekken. Een ruimte kan zich niet verkleden."
+      "1": "Een ruimte aankleden betekent dat je die inricht of versiert. Vergelijk dat met deze zin: De stoel is met leer bekleed.",
+      "2": "Een ruimte aankleden betekent dat je die inricht of versiert. Vergelijk dat met deze zin: Ze heeft haar kritiek als een vraag ingekleed.",
+      "3": "Een ruimte aankleden betekent dat je die inricht of versiert. Vergelijk dat met deze zin: Hij heeft zich als piraat verkleed."
     },
-    "hint": "De ruimte was kaal en wordt nu gezelliger gemaakt. Welk werkwoord gebruik je figuurlijk voor 'versieren'?",
+    "hint": "We maakten de ruimte gezelliger.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "We hebben de kale vergaderruimte ______ met planten en posters."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "met",
+          "at": 48
+        }
+      ],
+      "examples": {
+        "bekleed": "De stoel is met leer *bekleed*.",
+        "ingekleed": "Ze heeft haar kritiek als een vraag *ingekleed*.",
+        "verkleed": "Hij heeft zich als piraat *verkleed*."
+      }
+    }
   },
   {
     "sentence": "Hij is pas vier, maar hij kan zich al helemaal zelf ______.",
-    "options": ["aankleden", "omkleden", "verkleden", "uitkleden"],
+    "options": [
+      "aankleden",
+      "omkleden",
+      "verkleden",
+      "uitkleden"
+    ],
     "correct": 0,
     "explanation": "'Zich aankleden' = je kleren aantrekken. Voor een kind van vier is zelfstandig aankleden een mijlpaal.",
     "wrongExplanations": {
@@ -61,52 +118,113 @@
   },
   {
     "sentence": "Ze kleedde haar dochtertje extra warm ______, want het vroor buiten.",
-    "options": ["aan", "om", "uit", "in"],
+    "options": [
+      "aan",
+      "af",
+      "uit",
+      "in"
+    ],
     "correct": 0,
-    "explanation": "'Iemand aankleden' = iemand kleren aantrekken. 'Warm aankleden' is een vaste combinatie bij koud weer.",
+    "explanation": "Iemand aankleden betekent dat je die persoon kleren aantrekt.",
     "wrongExplanations": {
-      "1": "'Omkleden' = van kleding wisselen. Hier worden de kleren voor het naar buiten gaan aangetrokken, niet gewisseld.",
-      "2": "'Uitkleden' = kleren uittrekken. Bij vorst trek je juist kleren aan.",
-      "3": "'Inkleden' = een boodschap formuleren. Dat past niet bij een kind kleren aandoen."
+      "1": "Iemand aankleden betekent dat je die persoon kleren aantrekt. Vergelijk dat met deze zin: Die donkere broek kleedt af.",
+      "2": "Iemand aankleden betekent dat je die persoon kleren aantrekt. Vergelijk dat met deze zin: Ik kleed me uit voor het douchen.",
+      "3": "Iemand aankleden betekent dat je die persoon kleren aantrekt. Vergelijk dat met deze zin: Ik kleed mijn kritiek voorzichtig in."
     },
-    "hint": "Het vriest, dus het kind krijgt dikke kleren aan. Welk los prefix hoort bij 'aantrekken'?",
+    "hint": "Ze trok haar dochter warme kleding aan.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "kleedde",
+      "prefix": "aan",
+      "pattern": "split",
+      "examples": {
+        "af": "Die donkere broek kleedt *af*.",
+        "uit": "Ik kleed me *uit* voor het douchen.",
+        "in": "Ik kleed mijn kritiek voorzichtig *in*."
+      }
+    }
   },
   {
-    "sentence": "Je loopt nog in je pyjama! Kleed je snel ______, we moeten naar school.",
-    "options": ["aan", "om", "uit", "in"],
+    "sentence": "Je staat nog in je blootje na het douchen. Kleed je snel ___, we moeten naar school!",
+    "options": [
+      "aan",
+      "af",
+      "uit",
+      "in"
+    ],
     "correct": 0,
-    "explanation": "'Je aankleden' = van pyjama naar gewone kleren: je trekt je kleren voor de dag aan. In de gebiedende wijs staat het prefix los achteraan.",
+    "explanation": "Je aankleden betekent je kleren aantrekken.",
     "wrongExplanations": {
-      "1": "'Je omkleden' zeg je als iemand al gewone kleren draagt en iets anders aantrekt. Een pyjama telt niet als aangekleed zijn.",
-      "2": "'Je uitkleden' = kleren uittrekken. Dan komt het kind in zijn ondergoed op school - niet handig.",
-      "3": "'Inkleden' gaat over hoe je iets zegt, niet over kleding."
+      "1": "Je aankleden betekent je kleren aantrekken. Vergelijk dat met deze zin: Die donkere broek kleedt af.",
+      "2": "Je aankleden betekent je kleren aantrekken. Vergelijk dat met deze zin: Ik kleed me uit voor het douchen.",
+      "3": "Je aankleden betekent je kleren aantrekken. Vergelijk dat met deze zin: Ik kleed mijn kritiek voorzichtig in."
     },
-    "hint": "Van pyjama naar schoolkleren, voor het eerst die dag. Welk prefix hoort bij 'kleren aantrekken'?",
+    "hint": "Je hebt nog geen kleding aan.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "previousSentences": [
+      "Je loopt nog in je pyjama! Kleed je snel ______, we moeten naar school."
+    ],
+    "lesson": {
+      "fixed": "Kleed",
+      "prefix": "aan",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "je",
+          "at": 49
+        }
+      ],
+      "examples": {
+        "af": "Die donkere broek kleedt *af*.",
+        "uit": "Ik kleed me *uit* voor het douchen.",
+        "in": "Ik kleed mijn kritiek voorzichtig *in*."
+      }
+    }
   },
   {
-    "sentence": "De kinderen lopen nog in hun pyjama; we kunnen pas weg als ze ______ zijn.",
-    "options": ["aangekleed", "omgekleed", "verkleed", "uitgekleed"],
+    "sentence": "Na het bad heeft hun vader de kinderen afgedroogd en ___. Nu dragen ze allebei een warme trui en een broek.",
+    "options": [
+      "aangekleed",
+      "ingekleed",
+      "verkleed",
+      "uitgekleed"
+    ],
     "correct": 0,
-    "explanation": "'Aangekleed zijn' = je kleren aanhebben, klaar voor de dag. Van pyjama naar kleren = aankleden, en als scheidbaar werkwoord krijgt het 'ge' tussen prefix en stam: aan-ge-kleed.",
+    "explanation": "Iemand aankleden betekent dat je die persoon kleding aantrekt.",
     "wrongExplanations": {
-      "1": "'Omgekleed' = van de ene kleding naar de andere gewisseld. Een pyjama uitdoen en dagkleren aandoen noem je aankleden, niet omkleden.",
-      "2": "'Verkleed' = in een kostuum. De kinderen gaan niet als piraat de deur uit.",
-      "3": "'Uitgekleed' = zonder kleren. Dan kunnen ze zeker niet weg."
+      "1": "Iemand aankleden betekent dat je die persoon kleding aantrekt. Vergelijk dat met deze zin: Ze heeft haar kritiek als een vraag ingekleed.",
+      "2": "Iemand aankleden betekent dat je die persoon kleding aantrekt. Vergelijk dat met deze zin: De kinderen hebben zich voor carnaval verkleed.",
+      "3": "Iemand aankleden betekent dat je die persoon kleding aantrekt. Vergelijk dat met deze zin: Ik heb me voor het bad uitgekleed."
     },
-    "hint": "De kinderen moeten van pyjama naar gewone kleren. Welk voltooid deelwoord hoort bij 'kleren aantrekken'?",
+    "hint": "Ze droegen nog niets toen ze uit bad kwamen.",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De kinderen lopen nog in hun pyjama; we kunnen pas weg als ze ______ zijn."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "ingekleed": "Ze heeft haar kritiek als een vraag *ingekleed*.",
+        "verkleed": "De kinderen hebben zich voor carnaval *verkleed*.",
+        "uitgekleed": "Ik heb me voor het bad *uitgekleed*."
+      }
+    }
   },
   {
     "sentence": "Terwijl hij zich 's ochtends ______, luisterde hij naar het nieuws op de radio.",
-    "options": ["aankleedde", "verkleedde", "omkleedde", "uitkleedde"],
+    "options": [
+      "aankleedde",
+      "verkleedde",
+      "omkleedde",
+      "uitkleedde"
+    ],
     "correct": 0,
     "explanation": "'Zich aankleden' = je kleren aantrekken aan het begin van de dag. In de bijzin met 'terwijl' blijft het scheidbare werkwoord bij elkaar: 'zich aankleedde'.",
     "wrongExplanations": {
@@ -120,23 +238,45 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ben je nóg niet ______? De taxi staat er al en jij loopt nog in je badjas!",
-    "options": ["aangekleed", "omgekleed", "verkleed", "uitgekleed"],
+    "sentence": "De baby lag zonder kleren op de handdoek. Ik heb hem ___ en nu draagt hij een schoon pakje.",
+    "options": [
+      "aangekleed",
+      "ingekleed",
+      "verkleed",
+      "uitgekleed"
+    ],
     "correct": 0,
-    "explanation": "'Aangekleed zijn' = je kleren aanhebben. Wie nog in zijn badjas loopt, is niet aangekleed.",
+    "explanation": "Je kleedt een baby aan door hem kleding aan te trekken.",
     "wrongExplanations": {
-      "1": "'Omgekleed' = van de ene outfit naar de andere gewisseld. Een badjas is geen outfit; hier gaat het om überhaupt kleren aandoen.",
-      "2": "'Verkleed' = in een kostuum. Niemand verwacht een kostuum in de taxi.",
-      "3": "'Uitgekleed' = zonder kleren. De persoon is al te weinig gekleed, niet te veel."
+      "1": "Je kleedt een baby aan door hem kleding aan te trekken. Vergelijk dat met deze zin: Ze heeft haar kritiek als een vraag ingekleed.",
+      "2": "Je kleedt een baby aan door hem kleding aan te trekken. Vergelijk dat met deze zin: De kinderen hebben zich voor carnaval verkleed.",
+      "3": "Je kleedt een baby aan door hem kleding aan te trekken. Vergelijk dat met deze zin: Ik heb me voor het bad uitgekleed."
     },
-    "hint": "Badjas uit, kleren aan - dat moet nog gebeuren. Welk voltooid deelwoord hoort bij 'kleren aantrekken'?",
+    "hint": "De baby droeg eerst nog niets.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "previousSentences": [
+      "Ben je nóg niet ______? De taxi staat er al en jij loopt nog in je badjas!"
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "ingekleed": "Ze heeft haar kritiek als een vraag *ingekleed*.",
+        "verkleed": "De kinderen hebben zich voor carnaval *verkleed*.",
+        "uitgekleed": "Ik heb me voor het bad *uitgekleed*."
+      }
+    }
   },
   {
     "sentence": "Zonder hulp kan mijn opa zich niet meer ______.",
-    "options": ["aankleden", "bekleden", "omkleden", "inkleden"],
+    "options": [
+      "aankleden",
+      "bekleden",
+      "omkleden",
+      "inkleden"
+    ],
     "correct": 0,
     "explanation": "'Zich aankleden' = je kleren aantrekken. Bij ouderen gaat het vaak om deze dagelijkse basishandeling waar hulp bij nodig is.",
     "wrongExplanations": {
@@ -151,7 +291,12 @@
   },
   {
     "sentence": "De gemeente wil het kale plein ______ met bomen en bankjes.",
-    "options": ["aankleden", "bekleden", "verkleden", "uitkleden"],
+    "options": [
+      "aankleden",
+      "bekleden",
+      "verkleden",
+      "uitkleden"
+    ],
     "correct": 0,
     "explanation": "'Aankleden' = figuurlijk: een kale plek aantrekkelijker maken met extra elementen. Net als bij een ruimte kun je ook een plein 'aankleden'.",
     "wrongExplanations": {
@@ -166,7 +311,12 @@
   },
   {
     "sentence": "Je presentatie is goed, maar je kunt hem nog wat ______ met voorbeelden en beelden.",
-    "options": ["aankleden", "inkleden", "bekleden", "omkleden"],
+    "options": [
+      "aankleden",
+      "inkleden",
+      "bekleden",
+      "omkleden"
+    ],
     "correct": 0,
     "explanation": "'Aankleden' = figuurlijk: iets aantrekkelijker of levendiger maken door er dingen aan toe te voegen. Een presentatie kleed je aan met voorbeelden en beelden.",
     "wrongExplanations": {
@@ -180,23 +330,52 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na het sporten kleed ik me altijd ______ in de kleedkamer.",
-    "options": ["om", "aan", "uit", "in"],
+    "sentence": "Na het sporten kleed ik me altijd ___ in de kleedkamer. Ik verruil mijn sportkleren voor gewone kleren.",
+    "options": [
+      "om",
+      "af",
+      "aan",
+      "in"
+    ],
     "correct": 0,
-    "explanation": "'Zich omkleden' = je sportkleren uitdoen en andere kleren aandoen: je wisselt van kleding. Precies wat je na het sporten doet.",
+    "explanation": "Je omkleden betekent dat je andere kleren aantrekt.",
     "wrongExplanations": {
-      "1": "'Zich aankleden' = kleren aantrekken terwijl je nog niets (of pyjama) draagt. Na het sporten draag je al kleren; je wisselt ze.",
-      "2": "'Zich uitkleden' is maar de helft van het verhaal: je trekt ook weer iets anders aan. Voor de hele wissel gebruik je omkleden.",
-      "3": "'Inkleden' gaat over het formuleren van een boodschap, niet over kleding."
+      "1": "Je omkleden betekent dat je andere kleren aantrekt. Vergelijk dat met deze zin: Die donkere broek kleedt af.",
+      "2": "Je omkleden betekent dat je andere kleren aantrekt. Vergelijk dat met deze zin: Na het douchen kleed ik me aan.",
+      "3": "Je omkleden betekent dat je andere kleren aantrekt. Vergelijk dat met deze zin: Ik kleed mijn kritiek voorzichtig in."
     },
-    "hint": "Sportkleren uit, gewone kleren aan: een wissel. Welk prefix hoort bij 'van kleding wisselen'?",
+    "hint": "Ik verwissel de ene outfit voor de andere.",
     "tense": "present",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na het sporten kleed ik me altijd ______ in de kleedkamer."
+    ],
+    "lesson": {
+      "fixed": "kleed",
+      "prefix": "om",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "me",
+          "at": 24
+        }
+      ],
+      "examples": {
+        "af": "Die donkere broek kleedt *af*.",
+        "aan": "Na het douchen kleed ik me *aan*.",
+        "in": "Ik kleed mijn kritiek voorzichtig *in*."
+      }
+    }
   },
   {
     "sentence": "Ik ben doorweekt van de regen. Ik ga me even ______.",
-    "options": ["omkleden", "uitkleden", "verkleden", "aankleden"],
+    "options": [
+      "omkleden",
+      "uitkleden",
+      "verkleden",
+      "aankleden"
+    ],
     "correct": 0,
     "explanation": "'Zich omkleden' = natte of vieze kleren uitdoen en droge, schone kleren aandoen. Bij een kledingwissel gebruik je omkleden.",
     "wrongExplanations": {
@@ -210,23 +389,52 @@
     "register": "spreektaal"
   },
   {
-    "sentence": "Voor het diner kleedde ze zich snel ______.",
-    "options": ["om", "aan", "uit", "in"],
+    "sentence": "Voor het diner kleedde ze zich snel ___. Ze verruilde haar spijkerbroek en trui voor een jurk.",
+    "options": [
+      "om",
+      "af",
+      "aan",
+      "in"
+    ],
     "correct": 0,
-    "explanation": "'Zich omkleden' = andere kleren aantrekken voor een gelegenheid. Ze draagt al kleren en wisselt naar iets netters voor het diner.",
+    "explanation": "Je omkleden betekent van kleding wisselen.",
     "wrongExplanations": {
-      "1": "'Zich aankleden' gebruik je als iemand nog geen kleren draagt. Voor een diner wissel je van outfit; dat is omkleden.",
-      "2": "'Zich uitkleden' = kleren uittrekken zonder iets nieuws aan te doen. Zo kun je niet aan tafel verschijnen.",
-      "3": "'Inkleden' = een boodschap formuleren. Dat doe je niet met kleding."
+      "1": "Je omkleden betekent van kleding wisselen. Vergelijk dat met deze zin: Die donkere broek kleedt af.",
+      "2": "Je omkleden betekent van kleding wisselen. Vergelijk dat met deze zin: Na het douchen kleed ik me aan.",
+      "3": "Je omkleden betekent van kleding wisselen. Vergelijk dat met deze zin: Ik kleed mijn kritiek voorzichtig in."
     },
-    "hint": "Van dagkleding naar nettere kleding: een wissel voor een gelegenheid. Welk los prefix hoort daarbij?",
+    "hint": "Ze had al kleren aan en koos iets anders.",
     "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Voor het diner kleedde ze zich snel ______."
+    ],
+    "lesson": {
+      "fixed": "kleedde",
+      "prefix": "om",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "zich",
+          "at": 26
+        }
+      ],
+      "examples": {
+        "af": "Die donkere broek kleedt *af*.",
+        "aan": "Na het douchen kleed ik me *aan*.",
+        "in": "Ik kleed mijn kritiek voorzichtig *in*."
+      }
+    }
   },
   {
     "sentence": "Het besluit van de rechter moet met redenen ______ zijn.",
-    "options": ["omkleed", "bekleed", "ingekleed", "aangekleed"],
+    "options": [
+      "omkleed",
+      "bekleed",
+      "ingekleed",
+      "aangekleed"
+    ],
     "correct": 0,
     "explanation": "'Met redenen omkleed' = voorzien van een duidelijke motivering. Vaste juridische uitdrukking. Hier is 'omkleden' onscheidbaar (omkléden), dus het deelwoord krijgt geen 'ge': omkleed, niet omgekleed.",
     "wrongExplanations": {
@@ -240,23 +448,51 @@
     "register": "formeel"
   },
   {
-    "sentence": "Hij heeft zich na het werk ______ voordat hij naar het feest ging.",
-    "options": ["omgekleed", "omkleed", "verkleed", "aangekleed"],
+    "sentence": "Hij heeft zich na het werk ___ voor het feest. Hij verruilde zijn werkkleding voor een net pak.",
+    "options": [
+      "omgekleed",
+      "omkleed",
+      "bekleed",
+      "ingekleed"
+    ],
     "correct": 0,
-    "explanation": "'Zich omkleden' = werkkleren uit, feestkleren aan. In de kledingbetekenis is omkleden scheidbaar, dus het deelwoord krijgt 'ge' in het midden: om-ge-kleed.",
+    "explanation": "Je omkleden betekent dat je van kleding wisselt.",
     "wrongExplanations": {
-      "1": "'Omkleed' zonder 'ge' is het deelwoord van het onscheidbare omkléden, dat alleen voorkomt in formele uitdrukkingen zoals 'met redenen omkleed'. Voor kleding is het omgekleed.",
-      "2": "'Verkleed' = in een kostuum. Naar een gewoon feest ga je in nette kleren, niet in een kostuum.",
-      "3": "'Aangekleed' = kleren aangetrokken terwijl je nog niets droeg. Na het werk droeg hij al kleren; hij wisselde ze."
+      "1": "Je omkleden betekent dat je van kleding wisselt. Vergelijk dat met deze zin: De rechter heeft zijn besluit met redenen omkleed.",
+      "2": "Je omkleden betekent dat je van kleding wisselt. Vergelijk dat met deze zin: De stoel is met leer bekleed.",
+      "3": "Je omkleden betekent dat je van kleding wisselt. Vergelijk dat met deze zin: Ze heeft haar kritiek als een vraag ingekleed."
     },
-    "hint": "Werkkleren uit, feestkleren aan. Is dit werkwoord in de kledingbetekenis scheidbaar of onscheidbaar - en wat doet dat met 'ge'?",
+    "hint": "Hij veranderde van kleding zonder zich als iemand anders voor te doen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij heeft zich na het werk ______ voordat hij naar het feest ging."
+    ],
+    "lesson": {
+      "prefix": "om",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "zich",
+          "at": 10
+        }
+      ],
+      "examples": {
+        "omkleed": "De rechter heeft zijn besluit met redenen *omkleed*.",
+        "bekleed": "De stoel is met leer *bekleed*.",
+        "ingekleed": "Ze heeft haar kritiek als een vraag *ingekleed*."
+      }
+    }
   },
   {
     "sentence": "Neem je sportkleren mee; je kunt je op school ______.",
-    "options": ["omkleden", "verkleden", "aankleden", "uitkleden"],
+    "options": [
+      "omkleden",
+      "verkleden",
+      "aankleden",
+      "uitkleden"
+    ],
     "correct": 0,
     "explanation": "'Zich omkleden' = je gewone kleren wisselen voor je sportkleren. Voor de gymles kleed je je om.",
     "wrongExplanations": {
@@ -271,7 +507,12 @@
   },
   {
     "sentence": "De actrice moest zich tussen twee scènes razendsnel ______.",
-    "options": ["omkleden", "verkleden", "aankleden", "bekleden"],
+    "options": [
+      "omkleden",
+      "verkleden",
+      "aankleden",
+      "bekleden"
+    ],
     "correct": 0,
     "explanation": "'Zich omkleden' = van het ene kostuum naar het andere wisselen. Ook bij kostuums gebruik je omkleden als het om de praktische wissel gaat.",
     "wrongExplanations": {
@@ -286,7 +527,12 @@
   },
   {
     "sentence": "Ze zei dat ze zich nog even wilde ______ voordat de gasten kwamen.",
-    "options": ["omkleden", "verkleden", "uitkleden", "bekleden"],
+    "options": [
+      "omkleden",
+      "verkleden",
+      "uitkleden",
+      "bekleden"
+    ],
     "correct": 0,
     "explanation": "'Zich omkleden' = iets anders aantrekken, bijvoorbeeld nettere kleren voor bezoek. Een gewone kledingwissel voor een gelegenheid.",
     "wrongExplanations": {
@@ -301,7 +547,12 @@
   },
   {
     "sentence": "Ik ga me even ______, dit pak zit veel te warm.",
-    "options": ["omkleden", "uitkleden", "verkleden", "aankleden"],
+    "options": [
+      "omkleden",
+      "uitkleden",
+      "verkleden",
+      "aankleden"
+    ],
     "correct": 0,
     "explanation": "'Zich omkleden' = iets anders aantrekken. Het warme pak gaat uit en er komt iets luchtigers voor in de plaats.",
     "wrongExplanations": {
@@ -316,7 +567,12 @@
   },
   {
     "sentence": "Er is geen kleedkamer, dus de spelers moeten zich in de auto ______.",
-    "options": ["omkleden", "verkleden", "aankleden", "bekleden"],
+    "options": [
+      "omkleden",
+      "verkleden",
+      "aankleden",
+      "bekleden"
+    ],
     "correct": 0,
     "explanation": "'Zich omkleden' = van gewone kleren naar sportkleren wisselen. Zonder kleedkamer gebeurt dat dan maar in de auto.",
     "wrongExplanations": {
@@ -331,7 +587,12 @@
   },
   {
     "sentence": "Met carnaval mogen de kinderen zich ______ als piraat of prinses.",
-    "options": ["verkleden", "omkleden", "aankleden", "uitkleden"],
+    "options": [
+      "verkleden",
+      "omkleden",
+      "aankleden",
+      "uitkleden"
+    ],
     "correct": 0,
     "explanation": "'Zich verkleden' = je aankleden als iets of iemand anders, met een kostuum. Hét werkwoord voor carnaval, Halloween en verkleedfeestjes.",
     "wrongExplanations": {
@@ -346,7 +607,12 @@
   },
   {
     "sentence": "Hij had zich ______ als kerstman, dus niemand herkende hem.",
-    "options": ["verkleed", "omgekleed", "aangekleed", "uitgekleed"],
+    "options": [
+      "verkleed",
+      "omgekleed",
+      "aangekleed",
+      "uitgekleed"
+    ],
     "correct": 0,
     "explanation": "'Zich verkleden als' = een kostuum aantrekken om iemand anders te lijken. 'Verkleden' begint met het onbeklemtoonde 'ver-', dus het deelwoord krijgt geen 'ge': verkleed.",
     "wrongExplanations": {
@@ -361,7 +627,12 @@
   },
   {
     "sentence": "Waarom loop jij als cowboy rond? — Het is een themafeest, iedereen moest zich ______.",
-    "options": ["verkleden", "omkleden", "aankleden", "inkleden"],
+    "options": [
+      "verkleden",
+      "omkleden",
+      "aankleden",
+      "inkleden"
+    ],
     "correct": 0,
     "explanation": "'Zich verkleden' = een kostuum aantrekken. Op een themafeest komt iedereen verkleed, bijvoorbeeld als cowboy.",
     "wrongExplanations": {
@@ -376,7 +647,12 @@
   },
   {
     "sentence": "Voor Halloween wil ze zich dit jaar ______ als heks.",
-    "options": ["verkleden", "omkleden", "bekleden", "aankleden"],
+    "options": [
+      "verkleden",
+      "omkleden",
+      "bekleden",
+      "aankleden"
+    ],
     "correct": 0,
     "explanation": "'Zich verkleden als' = een kostuum aantrekken om eruit te zien als iets of iemand anders. Vaste combinatie: je verkleedt je áls heks, piraat, prinses.",
     "wrongExplanations": {
@@ -391,7 +667,12 @@
   },
   {
     "sentence": "De juf zei dat alle kinderen zich morgen als hun lievelingsdier mogen ______.",
-    "options": ["verkleden", "omkleden", "aankleden", "bekleden"],
+    "options": [
+      "verkleden",
+      "omkleden",
+      "aankleden",
+      "bekleden"
+    ],
     "correct": 0,
     "explanation": "'Zich verkleden als' = een kostuum aantrekken. Een verkleeddag op school: de kinderen komen als hun lievelingsdier.",
     "wrongExplanations": {
@@ -406,7 +687,12 @@
   },
   {
     "sentence": "Elk jaar ______ mijn oom zich als Sinterklaas voor de kinderen uit de buurt.",
-    "options": ["verkleedt", "bekleedt", "omkleedt", "inkleedt"],
+    "options": [
+      "verkleedt",
+      "bekleedt",
+      "omkleedt",
+      "inkleedt"
+    ],
     "correct": 0,
     "explanation": "'Zich verkleden als' = een kostuum aantrekken. 'Verkleden' is onscheidbaar, dus de vorm blijft in één woord: hij verkleedt zich.",
     "wrongExplanations": {
@@ -421,7 +707,12 @@
   },
   {
     "sentence": "Wat ben jij nou? — Ik ben ______ als zombie, zie je dat niet?",
-    "options": ["verkleed", "omgekleed", "aangekleed", "bekleed"],
+    "options": [
+      "verkleed",
+      "omgekleed",
+      "aangekleed",
+      "bekleed"
+    ],
     "correct": 0,
     "explanation": "'Verkleed zijn als' = een kostuum dragen. Het deelwoord van 'verkleden' krijgt geen 'ge', want 'ver-' is een onbeklemtoond voorvoegsel.",
     "wrongExplanations": {
@@ -436,7 +727,12 @@
   },
   {
     "sentence": "Voor de schoolmusical werden alle leerlingen ______ als dieren uit de jungle.",
-    "options": ["verkleed", "omgekleed", "aangekleed", "bekleed"],
+    "options": [
+      "verkleed",
+      "omgekleed",
+      "aangekleed",
+      "bekleed"
+    ],
     "correct": 0,
     "explanation": "'Iemand verkleden als' = iemand een kostuum aantrekken. Voor een musical worden de leerlingen verkleed als dieren.",
     "wrongExplanations": {
@@ -451,7 +747,12 @@
   },
   {
     "sentence": "Moet ik me ______ voor je feestje? — Nee joh, kom gewoon zoals je bent.",
-    "options": ["verkleden", "omkleden", "aankleden", "uitkleden"],
+    "options": [
+      "verkleden",
+      "omkleden",
+      "aankleden",
+      "uitkleden"
+    ],
     "correct": 0,
     "explanation": "'Zich verkleden' = een kostuum aantrekken. De vraag is of het een verkleedfeest is; het antwoord 'kom zoals je bent' maakt duidelijk van niet.",
     "wrongExplanations": {
@@ -466,7 +767,12 @@
   },
   {
     "sentence": "De dokter vroeg of ik me tot op mijn ondergoed wilde ______.",
-    "options": ["uitkleden", "omkleden", "aankleden", "verkleden"],
+    "options": [
+      "uitkleden",
+      "omkleden",
+      "aankleden",
+      "verkleden"
+    ],
     "correct": 0,
     "explanation": "'Zich uitkleden' = je kleren uittrekken. Bij een lichamelijk onderzoek vraagt de dokter je om je (gedeeltelijk) uit te kleden.",
     "wrongExplanations": {
@@ -480,23 +786,46 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Kleed de baby maar ______, dan kan hij zo in bad.",
-    "options": ["uit", "aan", "om", "in"],
+    "sentence": "Kleed de baby maar helemaal ___ voordat je hem in bad doet. Ook zijn sokjes moeten uit.",
+    "options": [
+      "uit",
+      "aan",
+      "om",
+      "in"
+    ],
     "correct": 0,
-    "explanation": "'Iemand uitkleden' = iemands kleren uittrekken. Voor het bad gaan de kleertjes uit. In de gebiedende wijs staat het prefix los achteraan.",
+    "explanation": "Iemand uitkleden betekent dat je zijn of haar kleren uittrekt.",
     "wrongExplanations": {
-      "1": "'Aankleden' = kleren aantrekken. Dat doe je pas weer ná het bad.",
-      "2": "'Omkleden' = andere kleren aantrekken. In bad draag je helemaal niets, dus de kleren gaan alleen uit.",
-      "3": "'Inkleden' = een boodschap formuleren. Dat past niet bij een baby in bad."
+      "1": "Iemand uitkleden betekent dat je zijn of haar kleren uittrekt. Vergelijk dat met deze zin: Ik kleed de baby na het bad aan.",
+      "2": "Iemand uitkleden betekent dat je zijn of haar kleren uittrekt. Vergelijk dat met deze zin: Ik kleed me na de training om.",
+      "3": "Iemand uitkleden betekent dat je zijn of haar kleren uittrekt. Vergelijk dat met deze zin: Ik kleed mijn kritiek voorzichtig in."
     },
-    "hint": "Voor het bad moeten alle kleertjes uit. Welk los prefix hoort bij 'uittrekken'?",
+    "hint": "De baby moet zonder kleren in bad.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Kleed de baby maar ______, dan kan hij zo in bad."
+    ],
+    "lesson": {
+      "fixed": "Kleed",
+      "prefix": "uit",
+      "pattern": "split",
+      "examples": {
+        "aan": "Ik kleed de baby na het bad *aan*.",
+        "om": "Ik kleed me na de training *om*.",
+        "in": "Ik kleed mijn kritiek voorzichtig *in*."
+      }
+    }
   },
   {
     "sentence": "Hij was zo moe dat hij zich niet eens meer ______ en in zijn kleren in slaap viel.",
-    "options": ["uitkleedde", "aankleedde", "omkleedde", "verkleedde"],
+    "options": [
+      "uitkleedde",
+      "aankleedde",
+      "omkleedde",
+      "verkleedde"
+    ],
     "correct": 0,
     "explanation": "'Zich uitkleden' = je kleren uittrekken, normaal gesproken vóór het slapen. Hij sliep in zijn kleren, dus dat is precies wat hij oversloeg.",
     "wrongExplanations": {
@@ -511,37 +840,74 @@
   },
   {
     "sentence": "De nieuwe directie heeft de regeling zo ver ______ dat er bijna niets van overblijft.",
-    "options": ["uitgekleed", "aangekleed", "omgekleed", "ingekleed"],
+    "options": [
+      "uitgekleed",
+      "aangekleed",
+      "omgekleed",
+      "ingekleed"
+    ],
     "correct": 0,
-    "explanation": "'Uitkleden' = figuurlijk: iets steeds verder versoberen, er onderdelen van afhalen tot er weinig overblijft. Vaak gebruikt voor regelingen, budgetten en voorzieningen.",
+    "explanation": "Een regeling uitkleden betekent dat je er veel onderdelen uit schrapt.",
     "wrongExplanations": {
-      "1": "'Aangekleed' = figuurlijk juist het tegenovergestelde: verrijkt met extra's.",
-      "2": "'Omgekleed' = van kleding gewisseld. Een regeling kan zich niet omkleden.",
-      "3": "'Ingekleed' = op een bepaalde manier geformuleerd. Hier verdwijnt de inhoud zelf; het gaat niet om de formulering."
+      "1": "Een regeling uitkleden betekent dat je er veel onderdelen uit schrapt. Vergelijk dat met deze zin: We hebben de zaal met bloemen aangekleed.",
+      "2": "Een regeling uitkleden betekent dat je er veel onderdelen uit schrapt. Vergelijk dat met deze zin: Ik heb me na het sporten omgekleed.",
+      "3": "Een regeling uitkleden betekent dat je er veel onderdelen uit schrapt. Vergelijk dat met deze zin: Ze heeft haar kritiek als een vraag ingekleed."
     },
-    "hint": "Er wordt steeds meer van de regeling afgehaald tot er bijna niets overblijft. Welk werkwoord betekent figuurlijk 'kaal maken'?",
+    "hint": "Er bleef bijna niets van de regeling over.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "examples": {
+        "aangekleed": "We hebben de zaal met bloemen *aangekleed*.",
+        "omgekleed": "Ik heb me na het sporten *omgekleed*.",
+        "ingekleed": "Ze heeft haar kritiek als een vraag *ingekleed*."
+      }
+    }
   },
   {
-    "sentence": "Na het zwemmen kleedden we de kinderen ______ en spoelden we het zand eraf.",
-    "options": ["uit", "aan", "om", "in"],
+    "sentence": "Na het spelen op het strand kleedden we de kinderen helemaal ___ om ze onder de douche af te spoelen.",
+    "options": [
+      "uit",
+      "aan",
+      "om",
+      "in"
+    ],
     "correct": 0,
-    "explanation": "'Iemand uitkleden' = iemands kleren (hier: natte zwemkleren) uittrekken. Eerst alles uit, dan afspoelen.",
+    "explanation": "Iemand uitkleden betekent dat je de kleding van die persoon uittrekt.",
     "wrongExplanations": {
-      "1": "'Aankleden' = kleren aantrekken. Dat komt pas na het afspoelen.",
-      "2": "'Omkleden' = andere kleren aantrekken. Tijdens het afspoelen dragen ze niets; eerst gaat alles alleen uit.",
-      "3": "'Inkleden' = een boodschap formuleren. Dat past niet bij kinderen afspoelen."
+      "1": "Iemand uitkleden betekent dat je de kleding van die persoon uittrekt. Vergelijk dat met deze zin: Ik kleed de baby na het bad aan.",
+      "2": "Iemand uitkleden betekent dat je de kleding van die persoon uittrekt. Vergelijk dat met deze zin: Ik kleed me na de training om.",
+      "3": "Iemand uitkleden betekent dat je de kleding van die persoon uittrekt. Vergelijk dat met deze zin: Ik kleed mijn kritiek voorzichtig in."
     },
-    "hint": "Eerst moeten de natte zwemspullen uit, daarna pas afspoelen. Welk los prefix hoort bij 'uittrekken'?",
+    "hint": "Ze moesten zonder kleren onder de douche.",
     "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na het zwemmen kleedden we de kinderen ______ en spoelden we het zand eraf."
+    ],
+    "lesson": {
+      "fixed": "kleedden",
+      "prefix": "uit",
+      "pattern": "split",
+      "examples": {
+        "aan": "Ik kleed de baby na het bad *aan*.",
+        "om": "Ik kleed me na de training *om*.",
+        "in": "Ik kleed mijn kritiek voorzichtig *in*."
+      }
+    }
   },
   {
     "sentence": "In de sauna is het normaal dat iedereen zich helemaal ______.",
-    "options": ["uitkleedt", "aankleedt", "omkleedt", "verkleedt"],
+    "options": [
+      "uitkleedt",
+      "aankleedt",
+      "omkleedt",
+      "verkleedt"
+    ],
     "correct": 0,
     "explanation": "'Zich uitkleden' = al je kleren uittrekken. In de bijzin blijft het scheidbare werkwoord in één woord staan: 'zich uitkleedt'.",
     "wrongExplanations": {
@@ -556,37 +922,79 @@
   },
   {
     "sentence": "Met zulke hoge servicekosten word je als huurder gewoon ______.",
-    "options": ["uitgekleed", "aangekleed", "omgekleed", "bekleed"],
+    "options": [
+      "uitgekleed",
+      "aangekleed",
+      "omgekleed",
+      "bekleed"
+    ],
     "correct": 0,
-    "explanation": "'Iemand uitkleden' = figuurlijk: iemand veel te veel laten betalen, iemand financieel kaalplukken. Informele uitdrukking voor oneerlijk hoge kosten.",
+    "explanation": "Iemand uitkleden betekent hier dat je iemand veel te veel laat betalen.",
     "wrongExplanations": {
-      "1": "'Aangekleed' = figuurlijk: verrijkt met extra's. De huurder krijgt hier niets extra's; hij raakt juist geld kwijt.",
-      "2": "'Omgekleed' = van kleding gewisseld. Dat heeft niets met hoge kosten te maken.",
-      "3": "'Bekleed' hoort bij meubels of functies. 'Als huurder bekleed worden' bestaat niet."
+      "1": "Iemand uitkleden betekent hier dat je iemand veel te veel laat betalen. Vergelijk dat met deze zin: We hebben de zaal met bloemen aangekleed.",
+      "2": "Iemand uitkleden betekent hier dat je iemand veel te veel laat betalen. Vergelijk dat met deze zin: Ik heb me na het sporten omgekleed.",
+      "3": "Iemand uitkleden betekent hier dat je iemand veel te veel laat betalen. Vergelijk dat met deze zin: De stoel is met leer bekleed."
     },
-    "hint": "De huurder betaalt veel te veel en houdt bijna niets over. Welk werkwoord betekent figuurlijk 'financieel kaalplukken'?",
+    "hint": "De huurder moet veel te veel betalen.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "examples": {
+        "aangekleed": "We hebben de zaal met bloemen *aangekleed*.",
+        "omgekleed": "Ik heb me na het sporten *omgekleed*.",
+        "bekleed": "De stoel is met leer *bekleed*."
+      }
+    }
   },
   {
-    "sentence": "Heb je je al ______? Het bad staat klaar.",
-    "options": ["uitgekleed", "aangekleed", "omgekleed", "verkleed"],
+    "sentence": "Heb je je al helemaal ___? Je moet zonder kleren in bad.",
+    "options": [
+      "uitgekleed",
+      "aangekleed",
+      "ingekleed",
+      "verkleed"
+    ],
     "correct": 0,
-    "explanation": "'Zich uitkleden' = je kleren uittrekken. Voor het bad gaan de kleren uit; het deelwoord van dit scheidbare werkwoord is uit-ge-kleed.",
+    "explanation": "Je uitkleden betekent dat je je kleding uittrekt.",
     "wrongExplanations": {
-      "1": "'Aangekleed' = kleren aangetrokken. Met kleren aan stap je niet in bad.",
-      "2": "'Omgekleed' = andere kleren aangetrokken. In bad draag je niets, dus wisselen is niet nodig.",
-      "3": "'Verkleed' = in een kostuum. Ook dat is geen badkleding."
+      "1": "Je uitkleden betekent dat je je kleding uittrekt. Vergelijk dat met deze zin: Ik heb de baby aangekleed.",
+      "2": "Je uitkleden betekent dat je je kleding uittrekt. Vergelijk dat met deze zin: Ze heeft haar kritiek als een vraag ingekleed.",
+      "3": "Je uitkleden betekent dat je je kleding uittrekt. Vergelijk dat met deze zin: De kinderen hebben zich voor carnaval verkleed."
     },
-    "hint": "Het bad staat klaar, dus de kleren moeten uit. Welk voltooid deelwoord hoort bij 'uittrekken'?",
+    "hint": "Je moet al je kleding uittrekken.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "previousSentences": [
+      "Heb je je al ______? Het bad staat klaar."
+    ],
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "je",
+          "at": 7
+        }
+      ],
+      "examples": {
+        "aangekleed": "Ik heb de baby *aangekleed*.",
+        "ingekleed": "Ze heeft haar kritiek als een vraag *ingekleed*.",
+        "verkleed": "De kinderen hebben zich voor carnaval *verkleed*."
+      }
+    }
   },
   {
     "sentence": "De stoelen in de wachtkamer zijn ______ met blauwe stof.",
-    "options": ["bekleed", "aangekleed", "omkleed", "verkleed"],
+    "options": [
+      "bekleed",
+      "aangekleed",
+      "omkleed",
+      "verkleed"
+    ],
     "correct": 0,
     "explanation": "'Bekleden' = een oppervlak bedekken met een laag materiaal, zoals stof of leer. Vaste combinatie bij meubels: 'bekleed met stof'. Het deelwoord krijgt geen 'ge', want 'be-' is onbeklemtoond.",
     "wrongExplanations": {
@@ -601,7 +1009,12 @@
   },
   {
     "sentence": "Hij heeft jarenlang de functie van voorzitter ______.",
-    "options": ["bekleed", "ingekleed", "omkleed", "aangekleed"],
+    "options": [
+      "bekleed",
+      "ingekleed",
+      "omkleed",
+      "aangekleed"
+    ],
     "correct": 0,
     "explanation": "'Een functie bekleden' = een (belangrijke) positie hebben of vervullen. Formele vaste combinatie, veel gebruikt in nieuws en officiële teksten.",
     "wrongExplanations": {
@@ -616,7 +1029,12 @@
   },
   {
     "sentence": "Welke functie ______ zij precies bij de gemeente?",
-    "options": ["bekleedt", "verkleedt", "inkleedt", "omkleedt"],
+    "options": [
+      "bekleedt",
+      "verkleedt",
+      "inkleedt",
+      "omkleedt"
+    ],
     "correct": 0,
     "explanation": "'Een functie bekleden' = een positie vervullen. 'Bekleden' is onscheidbaar, dus de persoonsvorm blijft één woord: zij bekleedt.",
     "wrongExplanations": {
@@ -631,7 +1049,12 @@
   },
   {
     "sentence": "We laten de oude bank opnieuw ______, want de stof is helemaal versleten.",
-    "options": ["bekleden", "aankleden", "omkleden", "uitkleden"],
+    "options": [
+      "bekleden",
+      "aankleden",
+      "omkleden",
+      "uitkleden"
+    ],
     "correct": 0,
     "explanation": "'Bekleden' = een meubel bedekken met nieuw materiaal. Een versleten bank laat je opnieuw bekleden met nieuwe stof.",
     "wrongExplanations": {
@@ -646,7 +1069,12 @@
   },
   {
     "sentence": "De muren van de studio zijn met geluidsisolerend materiaal ______.",
-    "options": ["bekleed", "omkleed", "aangekleed", "ingekleed"],
+    "options": [
+      "bekleed",
+      "omkleed",
+      "aangekleed",
+      "ingekleed"
+    ],
     "correct": 0,
     "explanation": "'Bekleden' = een oppervlak bedekken met een laag materiaal. Niet alleen meubels, ook muren en wanden kun je bekleden.",
     "wrongExplanations": {
@@ -661,7 +1089,12 @@
   },
   {
     "sentence": "Het bestuur wil dat deze rol voortaan door een vrouw wordt ______.",
-    "options": ["bekleed", "verkleed", "aangekleed", "ingekleed"],
+    "options": [
+      "bekleed",
+      "verkleed",
+      "aangekleed",
+      "ingekleed"
+    ],
     "correct": 0,
     "explanation": "'Een rol of functie bekleden' = een positie vervullen. Formele vaste combinatie: een rol wordt door iemand bekleed.",
     "wrongExplanations": {
@@ -676,7 +1109,12 @@
   },
   {
     "sentence": "De binnenkant van de vioolkist is ______ met zacht fluweel.",
-    "options": ["bekleed", "aangekleed", "verkleed", "omkleed"],
+    "options": [
+      "bekleed",
+      "aangekleed",
+      "verkleed",
+      "omkleed"
+    ],
     "correct": 0,
     "explanation": "'Bekleden met' = een oppervlak bedekken met een laag materiaal. De binnenkant van een kist of doos kan bekleed zijn met fluweel.",
     "wrongExplanations": {
@@ -691,22 +1129,42 @@
   },
   {
     "sentence": "Ze kleedde haar kritiek zo voorzichtig ______ dat niemand zich aangevallen voelde.",
-    "options": ["in", "aan", "om", "uit"],
+    "options": [
+      "in",
+      "aan",
+      "om",
+      "uit"
+    ],
     "correct": 0,
-    "explanation": "'Iets inkleden' = een boodschap op een bepaalde manier formuleren of verpakken, vooral bij gevoelige onderwerpen. Kritiek voorzichtig inkleden = haar vriendelijk verpakken.",
+    "explanation": "Kritiek inkleden betekent dat je kiest hoe je die onder woorden brengt.",
     "wrongExplanations": {
-      "1": "'Aankleden' = figuurlijk: verrijken met extra's, zoals voorbeelden. Hier gaat het om de toon van de boodschap, niet om extra's.",
-      "2": "'Omkleden' past alleen in de formele uitdrukking 'met redenen omkleed'. Voor de toon van een boodschap gebruik je inkleden.",
-      "3": "'Uitkleden' = figuurlijk: iets versoberen of kaal maken. De kritiek wordt juist zorgvuldig verpakt."
+      "1": "Kritiek inkleden betekent dat je kiest hoe je die onder woorden brengt. Vergelijk dat met deze zin: Ik kleed me na het douchen aan.",
+      "2": "Kritiek inkleden betekent dat je kiest hoe je die onder woorden brengt. Vergelijk dat met deze zin: Ik kleed me na de training om.",
+      "3": "Kritiek inkleden betekent dat je kiest hoe je die onder woorden brengt. Vergelijk dat met deze zin: Ik kleed me uit voor het douchen."
     },
-    "hint": "Het gaat om hóé ze de kritiek verwoordt: voorzichtig verpakt. Welk prefix hoort bij 'formuleren'?",
+    "hint": "Ze koos haar woorden met zorg.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "kleedde",
+      "prefix": "in",
+      "pattern": "split",
+      "examples": {
+        "aan": "Ik kleed me na het douchen *aan*.",
+        "om": "Ik kleed me na de training *om*.",
+        "uit": "Ik kleed me *uit* voor het douchen."
+      }
+    }
   },
   {
     "sentence": "Denk goed na over hoe je zo'n gevoelig verzoek ______; de toon maakt veel uit.",
-    "options": ["inkleedt", "aankleedt", "uitkleedt", "bekleedt"],
+    "options": [
+      "inkleedt",
+      "aankleedt",
+      "uitkleedt",
+      "bekleedt"
+    ],
     "correct": 0,
     "explanation": "'Een verzoek inkleden' = kiezen hoe je het formuleert en verpakt. Bij gevoelige verzoeken bepaalt de inkleding hoe de boodschap aankomt.",
     "wrongExplanations": {
@@ -720,23 +1178,51 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Hij heeft het slechte nieuws slim ______, zodat het minder hard aankwam.",
-    "options": ["ingekleed", "aangekleed", "bekleed", "omkleed"],
+    "sentence": "Hij heeft zijn kritiek als een vraag ___. Daardoor klonk het minder hard.",
+    "options": [
+      "ingekleed",
+      "aangekleed",
+      "bekleed",
+      "omkleed"
+    ],
     "correct": 0,
-    "explanation": "'Iets inkleden' = een boodschap zo formuleren en verpakken dat ze goed aankomt. Slecht nieuws slim inkleden verzacht de klap.",
+    "explanation": "Iets inkleden betekent hier dat je het op een bepaalde manier verwoordt.",
     "wrongExplanations": {
-      "1": "'Aangekleed' = figuurlijk verrijkt met extra's. Het nieuws krijgt geen extra's; het wordt anders verpakt.",
-      "2": "'Bekleed' hoort bij functies en meubels. Nieuws bekleed je niet.",
-      "3": "'Omkleed' hoort bij de formele uitdrukking 'met redenen omkleed'. Hier gaat het om de verpakking van de boodschap."
+      "1": "Iets inkleden betekent hier dat je het op een bepaalde manier verwoordt. Vergelijk dat met deze zin: We hebben de zaal met bloemen aangekleed.",
+      "2": "Iets inkleden betekent hier dat je het op een bepaalde manier verwoordt. Vergelijk dat met deze zin: De stoel is met leer bekleed.",
+      "3": "Iets inkleden betekent hier dat je het op een bepaalde manier verwoordt. Vergelijk dat met deze zin: De rechter heeft zijn besluit met redenen omkleed."
     },
-    "hint": "De boodschap zelf blijft slecht, maar de verpakking verzacht hem. Welk werkwoord gaat over het verpakken van een boodschap?",
+    "hint": "Hij koos een andere vorm voor zijn boodschap.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij heeft het slechte nieuws slim ______, zodat het minder hard aankwam."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "als een vraag",
+          "at": 23
+        }
+      ],
+      "examples": {
+        "aangekleed": "We hebben de zaal met bloemen *aangekleed*.",
+        "bekleed": "De stoel is met leer *bekleed*.",
+        "omkleed": "De rechter heeft zijn besluit met redenen *omkleed*."
+      }
+    }
   },
   {
     "sentence": "Hoe je een afwijzing ______, bepaalt hoe die bij de ander overkomt.",
-    "options": ["inkleedt", "aankleedt", "omkleedt", "verkleedt"],
+    "options": [
+      "inkleedt",
+      "aankleedt",
+      "omkleedt",
+      "verkleedt"
+    ],
     "correct": 0,
     "explanation": "'Een afwijzing inkleden' = kiezen met welke woorden en toon je haar brengt. De inkleding bepaalt hoe de boodschap overkomt.",
     "wrongExplanations": {
@@ -751,7 +1237,12 @@
   },
   {
     "sentence": "Voor een sollicitatiegesprek moet je netjes ______ zijn.",
-    "options": ["gekleed", "aangekleed", "verkleed", "omgekleed"],
+    "options": [
+      "gekleed",
+      "aangekleed",
+      "verkleed",
+      "omgekleed"
+    ],
     "correct": 0,
     "explanation": "'Netjes gekleed zijn' = nette kleding dragen. Bij hoe iemand erbij loopt gebruik je het kale 'gekleed': goed gekleed, netjes gekleed, sportief gekleed.",
     "wrongExplanations": {
@@ -766,7 +1257,12 @@
   },
   {
     "sentence": "Ze gaat altijd ______ in het zwart, zelfs in de zomer.",
-    "options": ["gekleed", "aangekleed", "verkleed", "bekleed"],
+    "options": [
+      "gekleed",
+      "aangekleed",
+      "verkleed",
+      "bekleed"
+    ],
     "correct": 0,
     "explanation": "'Gekleed gaan in' = bepaalde kleding dragen als stijl. Vaste combinatie: gekleed gaan in het zwart, in pak, in vintage kleren.",
     "wrongExplanations": {
@@ -781,7 +1277,12 @@
   },
   {
     "sentence": "Trek een dikke jas aan; je moet goed ______ zijn op die kou.",
-    "options": ["gekleed", "aangekleed", "omgekleed", "uitgekleed"],
+    "options": [
+      "gekleed",
+      "aangekleed",
+      "omgekleed",
+      "uitgekleed"
+    ],
     "correct": 0,
     "explanation": "'Gekleed zijn op' = kleding dragen die past bij de situatie of het weer. Vaste combinatie: gekleed op de kou, op het weer, op de gelegenheid.",
     "wrongExplanations": {
@@ -796,7 +1297,12 @@
   },
   {
     "sentence": "Iedereen liep in pak en ik voelde me veel te casual ______ voor die bruiloft.",
-    "options": ["gekleed", "aangekleed", "verkleed", "omgekleed"],
+    "options": [
+      "gekleed",
+      "aangekleed",
+      "verkleed",
+      "omgekleed"
+    ],
     "correct": 0,
     "explanation": "'Te casual gekleed' = kleding dragen die te informeel is voor de gelegenheid. Bij stijl en gepastheid gebruik je het kale 'gekleed'.",
     "wrongExplanations": {
@@ -811,7 +1317,12 @@
   },
   {
     "sentence": "De wandelaars gingen warm ______ op pad, want er stond een ijzige wind.",
-    "options": ["gekleed", "aangekleed", "bekleed", "omgekleed"],
+    "options": [
+      "gekleed",
+      "aangekleed",
+      "bekleed",
+      "omgekleed"
+    ],
     "correct": 0,
     "explanation": "'Warm gekleed' = warme kleding dragen. Vaste combinatie: warm gekleed op pad gaan, warm gekleed naar buiten.",
     "wrongExplanations": {
@@ -826,7 +1337,12 @@
   },
   {
     "sentence": "Veel mensen dragen graag zwart, omdat die kleur ______.",
-    "options": ["afkleedt", "aankleedt", "uitkleedt", "verkleedt"],
+    "options": [
+      "afkleedt",
+      "aankleedt",
+      "uitkleedt",
+      "verkleedt"
+    ],
     "correct": 0,
     "explanation": "'Afkleden' = je slanker laten lijken. Vast idioom over kleding en kleuren: zwart kleedt af. Let op: hier is de kléúr het onderwerp, niet de persoon.",
     "wrongExplanations": {
@@ -840,53 +1356,123 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Die donkere jurk kleedt lekker ______, vind je niet?",
-    "options": ["af", "aan", "om", "uit"],
+    "sentence": "Die donkere jurk kleedt mooi ___. Ik lijk er slanker in.",
+    "options": [
+      "af",
+      "aan",
+      "om",
+      "uit"
+    ],
     "correct": 0,
-    "explanation": "'Afkleden' = je slanker laten lijken. Het kledingstuk of de kleur is het onderwerp: die jurk kleedt af. In de hoofdzin staat het prefix los.",
+    "explanation": "Een kledingstuk kleedt af als je er slanker in lijkt.",
     "wrongExplanations": {
-      "1": "'Aankleden' = kleren aantrekken of versieren. Een jurk die 'aankleedt' bestaat niet als uitdrukking.",
-      "2": "'Omkleden' = van kleding wisselen. Een jurk wisselt zelf niet van kleding.",
-      "3": "'Uitkleden' = kleren uittrekken of versoberen. De jurk doet het tegenovergestelde: ze flatteert."
+      "1": "Een kledingstuk kleedt af als je er slanker in lijkt. Vergelijk dat met deze zin: Ik kleed me na het douchen aan.",
+      "2": "Een kledingstuk kleedt af als je er slanker in lijkt. Vergelijk dat met deze zin: Ik kleed me na de training om.",
+      "3": "Een kledingstuk kleedt af als je er slanker in lijkt. Vergelijk dat met deze zin: Ik kleed me uit voor het douchen."
     },
-    "hint": "Donkere kleding flatteert: je lijkt er slanker door. Welk los prefix hoort bij dat idioom?",
+    "hint": "Het gaat om het effect van de jurk op je figuur.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "previousSentences": [
+      "Die donkere jurk kleedt lekker ______, vind je niet?"
+    ],
+    "lesson": {
+      "fixed": "kleedt",
+      "prefix": "af",
+      "pattern": "split",
+      "examples": {
+        "aan": "Ik kleed me na het douchen *aan*.",
+        "om": "Ik kleed me na de training *om*.",
+        "uit": "Ik kleed me *uit* voor het douchen."
+      }
+    }
   },
   {
-    "sentence": "Hij kwam zo laat thuis dat hij zich niet meer had ______ voor het feest; hij droeg nog zijn werkkleren.",
-    "options": ["omgekleed", "verkleed", "aangekleed", "omkleed"],
+    "sentence": "Hij had zich voor het feest niet meer ___. Hij droeg nog steeds zijn werkkleren.",
+    "options": [
+      "omgekleed",
+      "bekleed",
+      "ingekleed",
+      "omkleed"
+    ],
     "correct": 0,
-    "explanation": "'Zich omkleden' = werkkleren wisselen voor nettere kleren. In de kledingbetekenis is het scheidbaar, dus het deelwoord is om-ge-kleed — ook in een bijzin: 'dat hij zich niet meer had omgekleed'.",
+    "explanation": "Je omkleden betekent andere kleren aantrekken.",
     "wrongExplanations": {
-      "1": "'Verkleed' = in een kostuum. Naar een gewoon feest ga je in nette kleren, niet in een kostuum.",
-      "2": "'Aangekleed' = kleren aangetrokken. Hij had al kleren aan (zijn werkkleren); hij had ze alleen niet gewisseld.",
-      "3": "'Omkleed' zonder 'ge' is het onscheidbare deelwoord uit formele uitdrukkingen zoals 'met redenen omkleed'. Voor kleding is het omgekleed."
+      "1": "Je omkleden betekent andere kleren aantrekken. Vergelijk dat met deze zin: De stoel is met leer bekleed.",
+      "2": "Je omkleden betekent andere kleren aantrekken. Vergelijk dat met deze zin: Ze heeft haar kritiek als een vraag ingekleed.",
+      "3": "Je omkleden betekent andere kleren aantrekken. Vergelijk dat met deze zin: De rechter heeft zijn besluit met redenen omkleed."
     },
-    "hint": "Hij droeg nog zijn werkkleren: de wissel is niet gebeurd. Scheidbaar of onscheidbaar - en wat betekent dat voor 'ge'?",
+    "hint": "Er was geen tijd om van kleding te wisselen.",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij kwam zo laat thuis dat hij zich niet meer had ______ voor het feest; hij droeg nog zijn werkkleren."
+    ],
+    "lesson": {
+      "prefix": "om",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "zich",
+          "at": 8
+        }
+      ],
+      "examples": {
+        "bekleed": "De stoel is met leer *bekleed*.",
+        "ingekleed": "Ze heeft haar kritiek als een vraag *ingekleed*.",
+        "omkleed": "De rechter heeft zijn besluit met redenen *omkleed*."
+      }
+    }
   },
   {
-    "sentence": "Je kunt toch niet in je sportkleren naar de bruiloft? Kleed je even ______!",
-    "options": ["om", "aan", "uit", "in"],
+    "sentence": "Je draagt je sportkleren nog. Kleed je even ___ voor de bruiloft. Je nette pak ligt klaar.",
+    "options": [
+      "om",
+      "af",
+      "aan",
+      "in"
+    ],
     "correct": 0,
-    "explanation": "'Je omkleden' = je sportkleren wisselen voor nette kleren. In de gebiedende wijs staat het prefix los achteraan: kleed je om!",
+    "explanation": "Je omkleden betekent dat je van kleding wisselt.",
     "wrongExplanations": {
-      "1": "'Je aankleden' = kleren aantrekken als je nog niets draagt. Hij draagt al kleren; ze zijn alleen niet geschikt.",
-      "2": "'Je uitkleden' = kleren uittrekken. Halfnaakt naar een bruiloft is geen verbetering.",
-      "3": "'Inkleden' = een boodschap formuleren. Dat helpt niet tegen sportkleren."
+      "1": "Je omkleden betekent dat je van kleding wisselt. Vergelijk dat met deze zin: Die donkere broek kleedt af.",
+      "2": "Je omkleden betekent dat je van kleding wisselt. Vergelijk dat met deze zin: Na het douchen kleed ik me aan.",
+      "3": "Je omkleden betekent dat je van kleding wisselt. Vergelijk dat met deze zin: Ik kleed mijn kritiek voorzichtig in."
     },
-    "hint": "Sportkleren uit, nette kleren aan: een wissel, als bevel. Welk los prefix hoort daarbij?",
+    "hint": "Je verwisselt je sportkleren voor iets anders.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "previousSentences": [
+      "Je kunt toch niet in je sportkleren naar de bruiloft? Kleed je even ______!"
+    ],
+    "lesson": {
+      "fixed": "Kleed",
+      "prefix": "om",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "je",
+          "at": 36
+        }
+      ],
+      "examples": {
+        "af": "Die donkere broek kleedt *af*.",
+        "aan": "Na het douchen kleed ik me *aan*.",
+        "in": "Ik kleed mijn kritiek voorzichtig *in*."
+      }
+    }
   },
   {
     "sentence": "De kinderen mochten hun gewone kleren weer aantrekken nadat ze zich voor de foto als kabouter hadden ______.",
-    "options": ["verkleed", "omgekleed", "aangekleed", "uitgekleed"],
+    "options": [
+      "verkleed",
+      "omgekleed",
+      "aangekleed",
+      "uitgekleed"
+    ],
     "correct": 0,
     "explanation": "'Zich verkleden als' = een kostuum aantrekken. Kabouterpakjes voor een foto zijn kostuums, dus verkleden — ook al wisselen de kinderen daarna gewoon weer terug.",
     "wrongExplanations": {
@@ -901,7 +1487,12 @@
   },
   {
     "sentence": "Ga je nou maar snel ______ als clown, de voorstelling begint zo!",
-    "options": ["verkleden", "omkleden", "aankleden", "bekleden"],
+    "options": [
+      "verkleden",
+      "omkleden",
+      "aankleden",
+      "bekleden"
+    ],
     "correct": 0,
     "explanation": "'Zich verkleden als' = een kostuum aantrekken. Een clownspak is een kostuum, dus verkleden — niet omkleden.",
     "wrongExplanations": {
@@ -916,7 +1507,12 @@
   },
   {
     "sentence": "Volgens het verslag moest de verdachte zich bij de fouillering gedeeltelijk ______.",
-    "options": ["ontkleden", "omkleden", "verkleden", "bekleden"],
+    "options": [
+      "ontkleden",
+      "omkleden",
+      "verkleden",
+      "bekleden"
+    ],
     "correct": 0,
     "explanation": "'Zich ontkleden' = formele variant van 'zich uitkleden'. Komt voor in officiële en geschreven taal: politieverslagen, medische teksten, reglementen.",
     "wrongExplanations": {
@@ -931,7 +1527,12 @@
   },
   {
     "sentence": "De patiënt werd gevraagd zich tot het middel te ______ voor het onderzoek.",
-    "options": ["ontkleden", "omkleden", "aankleden", "verkleden"],
+    "options": [
+      "ontkleden",
+      "omkleden",
+      "aankleden",
+      "verkleden"
+    ],
     "correct": 0,
     "explanation": "'Zich ontkleden' = formeel voor 'zich uitkleden'. Typisch medische schrijftaal: 'zich tot het middel ontkleden' = je bovenlichaam ontbloten. Het deelwoord krijgt geen 'ge': ontkleed.",
     "wrongExplanations": {
@@ -946,7 +1547,12 @@
   },
   {
     "sentence": "Zijn rompertje is helemaal nat geworden. Wil jij hem even ______?",
-    "options": ["omkleden", "verkleden", "aankleden", "inkleden"],
+    "options": [
+      "omkleden",
+      "verkleden",
+      "aankleden",
+      "inkleden"
+    ],
     "correct": 0,
     "explanation": "'Iemand omkleden' = iemand schone, droge kleren aandoen in plaats van de natte. Bij baby's hoor je dit dagelijks: even omkleden.",
     "wrongExplanations": {
@@ -961,7 +1567,12 @@
   },
   {
     "sentence": "Wat een kale kamer, zeg. Die mag je nog wel wat ______.",
-    "options": ["aankleden", "bekleden", "omkleden", "verkleden"],
+    "options": [
+      "aankleden",
+      "bekleden",
+      "omkleden",
+      "verkleden"
+    ],
     "correct": 0,
     "explanation": "'Een kamer aankleden' = figuurlijk: gezelliger maken met planten, kussens, posters. Een kale ruimte kleed je aan.",
     "wrongExplanations": {
@@ -975,23 +1586,52 @@
     "register": "spreektaal"
   },
   {
-    "sentence": "Je hoeft je voor ons echt niet ______ te kleden, kom gewoon zoals je bent.",
-    "options": ["om", "aan", "uit", "in"],
+    "sentence": "Je draagt al een prima outfit. Je hoeft je voor ons echt niet ___ te kleden. Hou gewoon je werkkleren aan.",
+    "options": [
+      "om",
+      "af",
+      "aan",
+      "in"
+    ],
     "correct": 0,
-    "explanation": "'Zich omkleden' = iets anders aantrekken. Bij een infinitief met 'te' schuift 'te' tussen prefix en werkwoord: om te kleden.",
+    "explanation": "Je omkleden betekent dat je van kleding wisselt. Hier staat ‘te’ tussen ‘om’ en ‘kleden’.",
     "wrongExplanations": {
-      "1": "'Aan te kleden' zou betekenen dat de gast anders zonder kleren komt. De boodschap is: je hoeft niets ánders aan te trekken.",
-      "2": "'Uit te kleden' = kleren uittrekken. Dat vraag je een gast sowieso niet.",
-      "3": "'In te kleden' = een boodschap formuleren. Dat past hier niet."
+      "1": "Je omkleden betekent dat je van kleding wisselt. Hier staat ‘te’ tussen ‘om’ en ‘kleden’. Vergelijk dat met deze zin: Die donkere broek kleedt af.",
+      "2": "Je omkleden betekent dat je van kleding wisselt. Hier staat ‘te’ tussen ‘om’ en ‘kleden’. Vergelijk dat met deze zin: Na het douchen kleed ik me aan.",
+      "3": "Je omkleden betekent dat je van kleding wisselt. Hier staat ‘te’ tussen ‘om’ en ‘kleden’. Vergelijk dat met deze zin: Ik kleed mijn kritiek voorzichtig in."
     },
-    "hint": "De gast hoeft geen andere kleren aan te trekken. Welk prefix komt vóór 'te kleden' bij een kledingwissel?",
+    "hint": "Je hoeft geen andere kleding te kiezen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "previousSentences": [
+      "Je hoeft je voor ons echt niet ______ te kleden, kom gewoon zoals je bent."
+    ],
+    "lesson": {
+      "fixed": "kleden",
+      "prefix": "om",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "te",
+          "at": 66
+        }
+      ],
+      "examples": {
+        "af": "Die donkere broek kleedt *af*.",
+        "aan": "Na het douchen kleed ik me *aan*.",
+        "in": "Ik kleed mijn kritiek voorzichtig *in*."
+      }
+    }
   },
   {
     "sentence": "Jarenlang ______ zij het ambt van burgemeester in een kleine gemeente.",
-    "options": ["bekleedde", "verkleedde", "omkleedde", "ontkleedde"],
+    "options": [
+      "bekleedde",
+      "verkleedde",
+      "omkleedde",
+      "ontkleedde"
+    ],
     "correct": 0,
     "explanation": "'Een ambt bekleden' = een officiële positie vervullen. Net als 'een functie bekleden' een vaste formele combinatie; in de verleden tijd: bekleedde.",
     "wrongExplanations": {
@@ -1006,7 +1646,12 @@
   },
   {
     "sentence": "De nieuwe procedure is met extra waarborgen ______.",
-    "options": ["omkleed", "bekleed", "ingekleed", "aangekleed"],
+    "options": [
+      "omkleed",
+      "bekleed",
+      "ingekleed",
+      "aangekleed"
+    ],
     "correct": 0,
     "explanation": "'Met waarborgen omkleed' = voorzien van garanties en zekerheden. Net als 'met redenen omkleed' een formele uitdrukking met het onscheidbare omkléden, dus zonder 'ge'.",
     "wrongExplanations": {
@@ -1021,7 +1666,12 @@
   },
   {
     "sentence": "Voor de verrassing ______ opa zich stiekem als clown op zolder.",
-    "options": ["verkleedde", "bekleedde", "ontkleedde", "inkleedde"],
+    "options": [
+      "verkleedde",
+      "bekleedde",
+      "ontkleedde",
+      "inkleedde"
+    ],
     "correct": 0,
     "explanation": "'Zich verkleden als' = een kostuum aantrekken. 'Verkleden' is onscheidbaar, dus de verleden tijd blijft één woord: hij verkleedde zich.",
     "wrongExplanations": {
@@ -1035,18 +1685,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze kleedde haar pop eerst ______ en trok haar daarna een pyjamaatje aan.",
-    "options": ["uit", "om", "in", "af"],
+    "sentence": "Ze kleedde haar pop helemaal ___ en legde alle kleertjes apart. De pop had niets meer aan.",
+    "options": [
+      "uit",
+      "om",
+      "in",
+      "af"
+    ],
     "correct": 0,
-    "explanation": "'Iemand uitkleden' = de kleren uittrekken. Eerst gaan de kleertjes van de pop uit, daarna komt de pyjama aan.",
+    "explanation": "Iemand uitkleden betekent dat je de kleding van die persoon uittrekt.",
     "wrongExplanations": {
-      "1": "'Omkleden' = de hele wissel in één keer. Hier worden de twee stappen apart genoemd: eerst uit, daarna de pyjama aan.",
-      "2": "'Inkleden' = een boodschap formuleren. Dat doe je niet met een pop.",
-      "3": "'Afkleden' = slanker doen lijken: 'zwart kleedt af'. Een pop kleed je niet af."
+      "1": "Iemand uitkleden betekent dat je de kleding van die persoon uittrekt. Vergelijk dat met deze zin: Ik kleed me na de training om.",
+      "2": "Iemand uitkleden betekent dat je de kleding van die persoon uittrekt. Vergelijk dat met deze zin: Ik kleed mijn kritiek voorzichtig in.",
+      "3": "Iemand uitkleden betekent dat je de kleding van die persoon uittrekt. Vergelijk dat met deze zin: Die donkere broek kleedt af."
     },
-    "hint": "Twee stappen: eerst de kleertjes ______, daarna de pyjama aan. Welk los prefix hoort bij 'uittrekken'?",
+    "hint": "Ze trok de pop alle kleren uit.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze kleedde haar pop eerst ______ en trok haar daarna een pyjamaatje aan."
+    ],
+    "lesson": {
+      "fixed": "kleedde",
+      "prefix": "uit",
+      "pattern": "split",
+      "examples": {
+        "om": "Ik kleed me na de training *om*.",
+        "in": "Ik kleed mijn kritiek voorzichtig *in*.",
+        "af": "Die donkere broek kleedt *af*."
+      }
+    }
   }
 ]

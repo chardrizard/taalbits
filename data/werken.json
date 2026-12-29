@@ -88,16 +88,31 @@
       "uitgewerkt"
     ],
     "correct": 0,
-    "explanation": "'Zich inwerken' = wennen aan een nieuwe baan en leren hoe alles werkt. De collega vond snel zijn weg.",
+    "explanation": "Je inwerken betekent dat je vertrouwd raakt met je nieuwe werk.",
     "wrongExplanations": {
-      "1": "'Bewerken' = grond, tekst, foto of video aanpassen. Een collega bewerkt zichzelf hier niet.",
-      "2": "'Overwerken' = langer werken dan normaal. Dat zegt niets over wennen aan de baan.",
-      "3": "'Uitwerken' = een idee verder maken of ophouden met werken. Dat past niet bij een nieuwe baan leren."
+      "1": "Je inwerken betekent dat je vertrouwd raakt met je nieuwe werk. Vergelijk dat met deze zin: Ik heb de foto op mijn laptop bewerkt.",
+      "2": "Je inwerken betekent dat je vertrouwd raakt met je nieuwe werk. Vergelijk dat met deze zin: Gisteren heb ik twee uur overgewerkt.",
+      "3": "Je inwerken betekent dat je vertrouwd raakt met je nieuwe werk. Vergelijk dat met deze zin: We hebben het voorstel in detail uitgewerkt."
     },
-    "hint": "De collega leert snel hoe het werk en het team functioneren.",
+    "hint": "De nieuwe collega leerde snel hoe alles werkte.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "zich",
+          "at": 26
+        }
+      ],
+      "examples": {
+        "bewerkt": "Ik heb de foto op mijn laptop *bewerkt*.",
+        "overgewerkt": "Gisteren heb ik twee uur *overgewerkt*.",
+        "uitgewerkt": "We hebben het voorstel in detail *uitgewerkt*."
+      }
+    }
   },
   {
     "sentence": "Voordat ze zelfstandig mocht werken, werd ze eerst goed ______.",
@@ -108,16 +123,25 @@
       "zwartgewerkt"
     ],
     "correct": 0,
-    "explanation": "'Inwerken' = iemand trainen voor een nieuwe functie. Ze mocht pas zelfstandig werken nadat ze goed was begeleid.",
+    "explanation": "Iemand inwerken betekent dat je die persoon leert hoe het werk gaat.",
     "wrongExplanations": {
-      "1": "'Verwerken' = verdriet, informatie of materiaal verwerken. Een nieuwe medewerker wordt niet 'verwerkt'.",
-      "2": "'Doorwerken' = doorgaan met werken. Hier krijgt iemand training.",
-      "3": "'Zwartwerken' = illegaal werken zonder belasting te betalen. Dat past niet bij begeleiding."
+      "1": "Iemand inwerken betekent dat je die persoon leert hoe het werk gaat. Vergelijk dat met deze zin: Ik heb de reacties in het verslag verwerkt.",
+      "2": "Iemand inwerken betekent dat je die persoon leert hoe het werk gaat. Vergelijk dat met deze zin: Ze heeft zonder pauze doorgewerkt.",
+      "3": "Iemand inwerken betekent dat je die persoon leert hoe het werk gaat. Vergelijk dat met deze zin: Hij heeft jarenlang zwartgewerkt en zijn loon nooit opgegeven."
     },
-    "hint": "Iemand leert eerst hoe de functie werkt.",
+    "hint": "Een collega leerde haar alle taken.",
     "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "verwerkt": "Ik heb de reacties in het verslag *verwerkt*.",
+        "doorgewerkt": "Ze heeft zonder pauze *doorgewerkt*.",
+        "zwartgewerkt": "Hij heeft jarenlang *zwartgewerkt* en zijn loon nooit opgegeven."
+      }
+    }
   },
   {
     "sentence": "Kun jij de stagiair deze week ______?",
@@ -140,7 +164,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na twee weken was hij eindelijk goed ______ in het nieuwe systeem.",
+    "sentence": "Na twee weken was hij goed ___. Hij kon alle taken zonder hulp uitvoeren.",
     "options": [
       "ingewerkt",
       "meegewerkt",
@@ -148,19 +172,31 @@
       "uitgewerkt"
     ],
     "correct": 0,
-    "explanation": "'Ingewerkt zijn' = genoeg gewend zijn aan een taak, functie of systeem. Hij begrijpt nu hoe het nieuwe systeem werkt.",
+    "explanation": "Wie is ingewerkt, weet hoe het werk gaat.",
     "wrongExplanations": {
-      "1": "'Meewerken' = helpen of functioneren zonder problemen. Hier gaat het om leren omgaan met een systeem.",
-      "2": "'Samenwerken' = met anderen werken. Een persoon werkt niet 'in een systeem samen' in deze betekenis.",
-      "3": "'Uitwerken' = een effect verliezen of iets verder uitwerken. Dat past hier niet."
+      "1": "Wie is ingewerkt, weet hoe het werk gaat. Vergelijk dat met deze zin: Ik heb aan het onderzoek meegewerkt.",
+      "2": "Wie is ingewerkt, weet hoe het werk gaat. Vergelijk dat met deze zin: De twee teams hebben goed samengewerkt.",
+      "3": "Wie is ingewerkt, weet hoe het werk gaat. Vergelijk dat met deze zin: We hebben het voorstel in detail uitgewerkt."
     },
-    "hint": "Hij is gewend geraakt aan het nieuwe systeem.",
+    "hint": "Hij kende de werkwijze nu goed.",
     "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na twee weken was hij eindelijk goed ______ in het nieuwe systeem."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "meegewerkt": "Ik heb aan het onderzoek *meegewerkt*.",
+        "samengewerkt": "De twee teams hebben goed *samengewerkt*.",
+        "uitgewerkt": "We hebben het voorstel in detail *uitgewerkt*."
+      }
+    }
   },
   {
-    "sentence": "Ik ben nog niet klaar, daarom werk ik nog even ______.",
+    "sentence": "Het is pas tien uur in de ochtend. Ik neem nog geen pauze en werk in mijn eentje even ___.",
     "options": [
       "door",
       "over",
@@ -168,19 +204,32 @@
       "samen"
     ],
     "correct": 0,
-    "explanation": "'Doorwerken' = blijven werken en nog niet stoppen. Je bent nog niet klaar, dus je werkt nog even door.",
+    "explanation": "Doorwerken betekent hier dat je geen pauze neemt.",
     "wrongExplanations": {
-      "1": "'Overwerken' = langer werken dan je normale werktijd. Dat kan soms lijken, maar hier ligt de nadruk op doorgaan tot je klaar bent.",
-      "2": "'Meewerken' = helpen of samenwerken. Niemand vraagt hier om hulp.",
-      "3": "'Samenwerken' = met iemand anders werken. De zin noemt geen andere persoon."
+      "1": "Doorwerken betekent hier dat je geen pauze neemt. Vergelijk dat met deze zin: Mijn dienst zit erop, maar ik werk vanavond over.",
+      "2": "Doorwerken betekent hier dat je geen pauze neemt. Vergelijk dat met deze zin: Hij werkt mee aan het project.",
+      "3": "Doorwerken betekent hier dat je geen pauze neemt. Vergelijk dat met deze zin: We werken nauw samen."
     },
-    "hint": "Je stopt nog niet, je gaat verder.",
+    "hint": "Ik ga zonder onderbreking verder tijdens mijn gewone werktijd.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik ben nog niet klaar, daarom werk ik nog even ______."
+    ],
+    "lesson": {
+      "fixed": "werk",
+      "prefix": "door",
+      "pattern": "split",
+      "examples": {
+        "over": "Mijn dienst zit erop, maar ik werk vanavond *over*.",
+        "mee": "Hij werkt *mee* aan het project.",
+        "samen": "We werken nauw *samen*."
+      }
+    }
   },
   {
-    "sentence": "Hoewel ik moe was, heb ik tot laat ______.",
+    "sentence": "Hoewel ik moe was, heb ik zonder pauze ___ tot de klus klaar was.",
     "options": [
       "doorgewerkt",
       "samengewerkt",
@@ -188,16 +237,28 @@
       "verwerkt"
     ],
     "correct": 0,
-    "explanation": "'Doorwerken' = blijven werken, ook als het zwaar is of laat wordt. Je gaat door ondanks vermoeidheid.",
+    "explanation": "Doorwerken betekent dat je verdergaat met je werk.",
     "wrongExplanations": {
-      "1": "'Samenwerken' = met anderen werken. De zin zegt niets over samen met iemand werken.",
-      "2": "'Inwerken' = wennen aan een nieuwe baan of iemand trainen. Dat past niet bij moe doorgaan.",
-      "3": "'Verwerken' = mentaal verwerken of materiaal gebruiken. Hier gaat het om blijven werken."
+      "1": "Doorwerken betekent dat je verdergaat met je werk. Vergelijk dat met deze zin: De twee teams hebben goed samengewerkt.",
+      "2": "Doorwerken betekent dat je verdergaat met je werk. Vergelijk dat met deze zin: Mijn collega heeft me in een week ingewerkt.",
+      "3": "Doorwerken betekent dat je verdergaat met je werk. Vergelijk dat met deze zin: Ik heb de reacties in het verslag verwerkt."
     },
-    "hint": "Je bent moe, maar je stopt niet.",
+    "hint": "Ik onderbrak het werk niet.",
     "tense": "imperfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hoewel ik moe was, heb ik tot laat ______."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "samengewerkt": "De twee teams hebben goed *samengewerkt*.",
+        "ingewerkt": "Mijn collega heeft me in een week *ingewerkt*.",
+        "verwerkt": "Ik heb de reacties in het verslag *verwerkt*."
+      }
+    }
   },
   {
     "sentence": "Als we nu even ______, zijn we voor vijf uur klaar.",
@@ -240,27 +301,46 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Hij werkt nooit ______ als zijn collega iets voorstelt.",
+    "sentence": "De onderzoeker vraagt hem om hulp, maar hij werkt niet ___ aan het onderzoek.",
     "options": [
       "mee",
-      "samen",
+      "bij",
       "over",
       "zwart"
     ],
     "correct": 0,
-    "explanation": "'Meewerken' = helpen of bereid zijn om samen iets mogelijk te maken. Hij weigert telkens mee te gaan in voorstellen.",
+    "explanation": "Meewerken aan een onderzoek betekent dat je daarbij helpt.",
     "wrongExplanations": {
-      "1": "'Samenwerken' = samen aan iets werken. Dat ligt dichtbij, maar 'meewerken aan een voorstel' betekent vooral bereid zijn te helpen.",
-      "2": "'Overwerken' = langer werken dan normaal. Dat past niet bij een voorstel.",
-      "3": "'Zwartwerken' = illegaal werken zonder belasting te betalen. Dat past niet bij collegiale hulp."
+      "1": "Meewerken aan een onderzoek betekent dat je daarbij helpt. Vergelijk dat met deze zin: Ik werk mijn agenda elke dag bij.",
+      "2": "Meewerken aan een onderzoek betekent dat je daarbij helpt. Vergelijk dat met deze zin: Mijn collega werkt vandaag een uur over.",
+      "3": "Meewerken aan een onderzoek betekent dat je daarbij helpt. Vergelijk dat met deze zin: Hij werkt zwart en geeft zijn loon niet op."
     },
-    "hint": "Het gaat om wel of niet helpen bij het voorstel van een ander.",
+    "hint": "Hij weigert een bijdrage te leveren.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij werkt nooit ______ als zijn collega iets voorstelt."
+    ],
+    "lesson": {
+      "fixed": "werkt",
+      "prefix": "mee",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 59
+        }
+      ],
+      "examples": {
+        "bij": "Ik werk mijn agenda elke dag *bij*.",
+        "over": "Mijn collega werkt vandaag een uur *over*.",
+        "zwart": "Hij werkt *zwart* en geeft zijn loon niet op."
+      }
+    }
   },
   {
-    "sentence": "Het oude computersysteem werkte de hele middag niet ______.",
+    "sentence": "Ik wilde de factuur versturen, maar het systeem werkte niet ___. Ik kreeg steeds een foutmelding.",
     "options": [
       "mee",
       "samen",
@@ -268,16 +348,29 @@
       "over"
     ],
     "correct": 0,
-    "explanation": "'Meewerken' kan betekenen dat iets goed functioneert of helpt. Het systeem werkte niet mee, dus het maakte het werk moeilijk.",
+    "explanation": "Als een systeem niet meewerkt, doet het niet wat je nodig hebt.",
     "wrongExplanations": {
-      "1": "'Samenwerken' = met anderen samenwerken. Een systeem kan figuurlijk meewerken, maar niet echt samenwerken.",
-      "2": "'Doorwerken' = blijven werken. Hier gaat het om een systeem dat niet helpt of niet goed functioneert.",
-      "3": "'Overwerken' = langer werken dan normaal. Een systeem werkt niet over."
+      "1": "Als een systeem niet meewerkt, doet het niet wat je nodig hebt. Vergelijk dat met deze zin: We werken nauw samen.",
+      "2": "Als een systeem niet meewerkt, doet het niet wat je nodig hebt. Vergelijk dat met deze zin: We werken tot de pauze door.",
+      "3": "Als een systeem niet meewerkt, doet het niet wat je nodig hebt. Vergelijk dat met deze zin: Mijn dienst zit erop, maar ik werk vanavond over."
     },
-    "hint": "Een apparaat of systeem kan 'niet meewerken' als het problemen geeft.",
+    "hint": "Het systeem maakte mijn taak moeilijker.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het oude computersysteem werkte de hele middag niet ______."
+    ],
+    "lesson": {
+      "fixed": "werkte",
+      "prefix": "mee",
+      "pattern": "split",
+      "examples": {
+        "samen": "We werken nauw *samen*.",
+        "door": "We werken tot de pauze *door*.",
+        "over": "Mijn dienst zit erop, maar ik werk vanavond *over*."
+      }
+    }
   },
   {
     "sentence": "Zonder jullie hulp kunnen we dit plan niet ______.",
@@ -340,24 +433,42 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De twee bedrijven hebben jarenlang succesvol ______.",
+    "sentence": "De twee bedrijven hebben jarenlang nauw met elkaar ___. Ze ontwikkelden samen één product.",
     "options": [
       "samengewerkt",
-      "meegewerkt",
+      "verwerkt",
       "doorgewerkt",
       "zwartgewerkt"
     ],
     "correct": 0,
-    "explanation": "'Samenwerken' = samen aan doelen of projecten werken. Bedrijven kunnen jarenlang succesvol samenwerken.",
+    "explanation": "Samenwerken betekent dat je met anderen aan hetzelfde doel werkt.",
     "wrongExplanations": {
-      "1": "'Meewerken' = helpen of bijdragen aan iets. Hier gaat het om een wederzijdse samenwerking tussen twee bedrijven.",
-      "2": "'Doorwerken' = blijven werken. Dat zegt niets over hun relatie.",
-      "3": "'Zwartwerken' = illegaal werken zonder belasting te betalen. Dat past niet bij succesvolle samenwerking."
+      "1": "Samenwerken betekent dat je met anderen aan hetzelfde doel werkt. Vergelijk dat met deze zin: Ik heb de reacties in het verslag verwerkt.",
+      "2": "Samenwerken betekent dat je met anderen aan hetzelfde doel werkt. Vergelijk dat met deze zin: Ze heeft zonder pauze doorgewerkt.",
+      "3": "Samenwerken betekent dat je met anderen aan hetzelfde doel werkt. Vergelijk dat met deze zin: Hij heeft jarenlang zwartgewerkt en zijn loon nooit opgegeven."
     },
-    "hint": "Twee organisaties werken met elkaar.",
+    "hint": "De bedrijven vormden een team.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De twee bedrijven hebben jarenlang succesvol ______."
+    ],
+    "lesson": {
+      "prefix": "samen",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "met elkaar",
+          "at": 40
+        }
+      ],
+      "examples": {
+        "verwerkt": "Ik heb de reacties in het verslag *verwerkt*.",
+        "doorgewerkt": "Ze heeft zonder pauze *doorgewerkt*.",
+        "zwartgewerkt": "Hij heeft jarenlang *zwartgewerkt* en zijn loon nooit opgegeven."
+      }
+    }
   },
   {
     "sentence": "Tijdens dit project moeten design en development nauw ______.",
@@ -380,24 +491,42 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze vindt het lastig om met dominante mensen ______.",
+    "sentence": "Ze vindt het lastig om in één team met dominante mensen ___. Ze wil dat iedereen evenveel te zeggen heeft.",
     "options": [
       "samen te werken",
-      "mee te werken",
+      "uit te werken",
       "door te werken",
       "zwart te werken"
     ],
     "correct": 0,
-    "explanation": "'Samenwerken met' = met iemand werken. Dominante mensen maken het voor haar moeilijk om goed samen te werken.",
+    "explanation": "Samenwerken betekent dat je als team aan een gemeenschappelijk doel werkt.",
     "wrongExplanations": {
-      "1": "'Meewerken' = helpen of bijdragen. Hier gaat het om werken met een bepaald type persoon.",
-      "2": "'Doorwerken' = blijven werken. Dat zegt niets over de mensen met wie ze werkt.",
-      "3": "'Zwartwerken' = illegaal werken. Dat past niet bij dominante mensen."
+      "1": "Samenwerken betekent dat je als team aan een gemeenschappelijk doel werkt. Vergelijk dat met deze zin: Ze vraagt me het plan verder uit te werken.",
+      "2": "Samenwerken betekent dat je als team aan een gemeenschappelijk doel werkt. Vergelijk dat met deze zin: Ik besluit na de lunch door te werken.",
+      "3": "Samenwerken betekent dat je als team aan een gemeenschappelijk doel werkt. Vergelijk dat met deze zin: Ze weigerde zwart te werken en vroeg om een contract."
     },
-    "hint": "De vaste combinatie is: samenwerken met iemand.",
+    "hint": "Het gaat om de manier waarop mensen als team werken.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze vindt het lastig om met dominante mensen ______."
+    ],
+    "lesson": {
+      "prefix": "samen",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "met",
+          "at": 35
+        }
+      ],
+      "examples": {
+        "uit te werken": "Ze vraagt me het plan verder *uit te werken*.",
+        "door te werken": "Ik besluit na de lunch *door te werken*.",
+        "zwart te werken": "Ze weigerde *zwart te werken* en vroeg om een contract."
+      }
+    }
   },
   {
     "sentence": "Vanwege al het werk moet iedereen vanavond ______.",
@@ -420,7 +549,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze heeft vorige week elke avond ______.",
+    "sentence": "Haar dienst eindigde om vijf uur, maar ze bleef elke avond tot acht uur. Ze heeft de hele week ___.",
     "options": [
       "overgewerkt",
       "samengewerkt",
@@ -428,16 +557,28 @@
       "bewerkt"
     ],
     "correct": 0,
-    "explanation": "'Overwerken' = extra uren maken buiten je normale werktijd. Elke avond extra werken maakt iemand uitgeput.",
+    "explanation": "Overwerken betekent langer werken dan je gewone werktijd.",
     "wrongExplanations": {
-      "1": "'Samenwerken' = met anderen werken. De zin benadrukt avonden en extra werk, niet samenwerking.",
-      "2": "'Inwerken' = wennen aan een baan of iemand trainen. Dat past niet bij elke avond extra uren maken.",
-      "3": "'Bewerken' = iets aanpassen of land cultiveren. Dat past niet bij werktijd."
+      "1": "Overwerken betekent langer werken dan je gewone werktijd. Vergelijk dat met deze zin: De twee teams hebben goed samengewerkt.",
+      "2": "Overwerken betekent langer werken dan je gewone werktijd. Vergelijk dat met deze zin: Mijn collega heeft me in een week ingewerkt.",
+      "3": "Overwerken betekent langer werken dan je gewone werktijd. Vergelijk dat met deze zin: Ik heb de foto op mijn laptop bewerkt."
     },
-    "hint": "Elke avond extra werken buiten normale tijd.",
+    "hint": "Vergelijk de gewerkte uren met haar normale werktijd.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft vorige week elke avond ______."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "samengewerkt": "De twee teams hebben goed *samengewerkt*.",
+        "ingewerkt": "Mijn collega heeft me in een week *ingewerkt*.",
+        "bewerkt": "Ik heb de foto op mijn laptop *bewerkt*."
+      }
+    }
   },
   {
     "sentence": "Als de deadline morgen is, moeten we waarschijnlijk ______.",
@@ -480,7 +621,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Helaas is de pijnstiller al ______.",
+    "sentence": "Helaas is de pijnstiller al ___. Ik voel de pijn weer.",
     "options": [
       "uitgewerkt",
       "verwerkt",
@@ -488,16 +629,28 @@
       "bewerkt"
     ],
     "correct": 0,
-    "explanation": "'Uitwerken' = ophouden met effect hebben. De pijnstiller helpt niet meer.",
+    "explanation": "Een medicijn is uitgewerkt als het geen effect meer heeft.",
     "wrongExplanations": {
-      "1": "'Verwerken' = iets mentaal verwerken of in het lichaam verwerken. Bij medicijn dat geen effect meer heeft zeg je 'uitgewerkt'.",
-      "2": "'Doorwerken' = blijven werken. De pijnstiller werkt juist niet meer door.",
-      "3": "'Bewerken' = aanpassen of behandelen. De pijnstiller is niet bewerkt."
+      "1": "Een medicijn is uitgewerkt als het geen effect meer heeft. Vergelijk dat met deze zin: Ik heb de reacties in het verslag verwerkt.",
+      "2": "Een medicijn is uitgewerkt als het geen effect meer heeft. Vergelijk dat met deze zin: Ze heeft zonder pauze doorgewerkt.",
+      "3": "Een medicijn is uitgewerkt als het geen effect meer heeft. Vergelijk dat met deze zin: Ik heb de foto op mijn laptop bewerkt."
     },
-    "hint": "Het medicijn had effect, maar nu niet meer.",
+    "hint": "Het medicijn helpt niet meer.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Helaas is de pijnstiller al ______."
+    ],
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "examples": {
+        "verwerkt": "Ik heb de reacties in het verslag *verwerkt*.",
+        "doorgewerkt": "Ze heeft zonder pauze *doorgewerkt*.",
+        "bewerkt": "Ik heb de foto op mijn laptop *bewerkt*."
+      }
+    }
   },
   {
     "sentence": "Toen de verdoving was ______, begon de patiënt pijn te voelen.",
@@ -508,16 +661,25 @@
       "overgewerkt"
     ],
     "correct": 0,
-    "explanation": "'Uitwerken' = zijn effect verliezen. Als verdoving is uitgewerkt, voel je weer pijn.",
+    "explanation": "Als de verdoving is uitgewerkt, kun je weer pijn voelen.",
     "wrongExplanations": {
-      "1": "'Inwerken' = wennen aan werk of iemand trainen. Verdoving wordt niet ingewerkt.",
-      "2": "'Samenwerken' = met anderen werken. Verdoving werkt niet samen.",
-      "3": "'Overwerken' = extra uren maken. Verdoving maakt geen overuren."
+      "1": "Als de verdoving is uitgewerkt, kun je weer pijn voelen. Vergelijk dat met deze zin: Mijn collega heeft me in een week ingewerkt.",
+      "2": "Als de verdoving is uitgewerkt, kun je weer pijn voelen. Vergelijk dat met deze zin: De twee teams hebben goed samengewerkt.",
+      "3": "Als de verdoving is uitgewerkt, kun je weer pijn voelen. Vergelijk dat met deze zin: Gisteren heb ik twee uur overgewerkt."
     },
-    "hint": "Het effect van de verdoving stopt.",
+    "hint": "De verdoving had geen effect meer.",
     "tense": "imperfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "examples": {
+        "ingewerkt": "Mijn collega heeft me in een week *ingewerkt*.",
+        "samengewerkt": "De twee teams hebben goed *samengewerkt*.",
+        "overgewerkt": "Gisteren heb ik twee uur *overgewerkt*."
+      }
+    }
   },
   {
     "sentence": "Kun je dit idee verder ______ voor de presentatie?",
@@ -548,16 +710,25 @@
       "zwartgewerkt"
     ],
     "correct": 0,
-    "explanation": "'Uitwerken' = details verder invullen en concreet maken. Het plan is er, maar de details ontbreken nog.",
+    "explanation": "Een plan uitwerken betekent dat je het in detail beschrijft.",
     "wrongExplanations": {
-      "1": "'Meewerken' = helpen of goed functioneren. Details werken niet mee.",
-      "2": "'Doorwerken' = blijven werken. Details kunnen niet doorwerken in deze betekenis.",
-      "3": "'Zwartwerken' = illegaal werken. Dat past niet bij plandetails."
+      "1": "Een plan uitwerken betekent dat je het in detail beschrijft. Vergelijk dat met deze zin: Ik heb aan het onderzoek meegewerkt.",
+      "2": "Een plan uitwerken betekent dat je het in detail beschrijft. Vergelijk dat met deze zin: Ze heeft zonder pauze doorgewerkt.",
+      "3": "Een plan uitwerken betekent dat je het in detail beschrijft. Vergelijk dat met deze zin: Hij heeft jarenlang zwartgewerkt en zijn loon nooit opgegeven."
     },
-    "hint": "De details moeten nog concreet gemaakt worden.",
+    "hint": "De grote lijnen zijn er al. Wat ontbreekt er nog?",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "examples": {
+        "meegewerkt": "Ik heb aan het onderzoek *meegewerkt*.",
+        "doorgewerkt": "Ze heeft zonder pauze *doorgewerkt*.",
+        "zwartgewerkt": "Hij heeft jarenlang *zwartgewerkt* en zijn loon nooit opgegeven."
+      }
+    }
   },
   {
     "sentence": "Het duurde lang voordat ze hun verdriet hadden ______.",
@@ -640,7 +811,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Zij werkte jarenlang ______ als schoonmaakster.",
+    "sentence": "Zij werkte jarenlang ___ als schoonmaakster. Ze gaf haar inkomsten niet op bij de Belastingdienst.",
     "options": [
       "zwart",
       "over",
@@ -648,19 +819,32 @@
       "mee"
     ],
     "correct": 0,
-    "explanation": "'Zwartwerken' = werken zonder officiële registratie en zonder belasting te betalen. Zij werkte zwart als schoonmaakster.",
+    "explanation": "Zwartwerken betekent dat je betaald werk doet zonder de inkomsten op te geven.",
     "wrongExplanations": {
-      "1": "'Overwerken' = extra uren maken. De zin gaat niet over lange werktijd, maar over illegaal/onofficieel werk.",
-      "2": "'Doorwerken' = blijven werken. Dat zegt niets over belasting of registratie.",
-      "3": "'Meewerken' = helpen of bijdragen. Dat past niet bij illegaal betaald werk."
+      "1": "Zwartwerken betekent dat je betaald werk doet zonder de inkomsten op te geven. Vergelijk dat met deze zin: Mijn dienst zit erop, maar ik werk vanavond over.",
+      "2": "Zwartwerken betekent dat je betaald werk doet zonder de inkomsten op te geven. Vergelijk dat met deze zin: We werken tot de pauze door.",
+      "3": "Zwartwerken betekent dat je betaald werk doet zonder de inkomsten op te geven. Vergelijk dat met deze zin: Hij werkt mee aan het project."
     },
-    "hint": "Het gaat om werk dat niet officieel wordt opgegeven.",
+    "hint": "Het inkomen werd verzwegen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Zij werkte jarenlang ______ als schoonmaakster."
+    ],
+    "lesson": {
+      "fixed": "werkte",
+      "prefix": "zwart",
+      "pattern": "split",
+      "examples": {
+        "over": "Mijn dienst zit erop, maar ik werk vanavond *over*.",
+        "door": "We werken tot de pauze *door*.",
+        "mee": "Hij werkt *mee* aan het project."
+      }
+    }
   },
   {
-    "sentence": "Bij de controle bleek dat meerdere medewerkers hadden ______.",
+    "sentence": "Bij de controle bleek dat medewerkers hadden ___. Ze kregen contant betaald en verzwegen hun inkomsten.",
     "options": [
       "zwartgewerkt",
       "overgewerkt",
@@ -668,19 +852,31 @@
       "doorgewerkt"
     ],
     "correct": 0,
-    "explanation": "'Zwartwerken' = illegaal of niet-officieel werken zonder belasting te betalen. Een inspectie kan dat ontdekken.",
+    "explanation": "Zwartwerken betekent dat je je inkomsten uit werk niet opgeeft.",
     "wrongExplanations": {
-      "1": "'Overwerken' = extra uren maken. Dat is niet automatisch illegaal.",
-      "2": "'Samenwerken' = met anderen werken. Een controle gaat hier over onofficieel werk.",
-      "3": "'Doorwerken' = blijven werken. Dat zegt niets over registratie of belasting."
+      "1": "Zwartwerken betekent dat je je inkomsten uit werk niet opgeeft. Vergelijk dat met deze zin: Gisteren heb ik twee uur overgewerkt.",
+      "2": "Zwartwerken betekent dat je je inkomsten uit werk niet opgeeft. Vergelijk dat met deze zin: De twee teams hebben goed samengewerkt.",
+      "3": "Zwartwerken betekent dat je je inkomsten uit werk niet opgeeft. Vergelijk dat met deze zin: Ze heeft zonder pauze doorgewerkt."
     },
-    "hint": "Een inspectiedienst ontdekt werk dat niet officieel is.",
+    "hint": "Het loon stond nergens geregistreerd.",
     "tense": "imperfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Bij de controle bleek dat meerdere medewerkers hadden ______."
+    ],
+    "lesson": {
+      "prefix": "zwart",
+      "pattern": "participle",
+      "examples": {
+        "overgewerkt": "Gisteren heb ik twee uur *overgewerkt*.",
+        "samengewerkt": "De twee teams hebben goed *samengewerkt*.",
+        "doorgewerkt": "Ze heeft zonder pauze *doorgewerkt*."
+      }
+    }
   },
   {
-    "sentence": "Hij kreeg een boete omdat hij maandenlang had ______.",
+    "sentence": "Hij kreeg een boete omdat hij maandenlang had ___ zonder zijn inkomsten op te geven.",
     "options": [
       "zwartgewerkt",
       "meegewerkt",
@@ -688,16 +884,28 @@
       "uitgewerkt"
     ],
     "correct": 0,
-    "explanation": "'Zwartwerken' = werken buiten de officiële regels, meestal zonder belasting te betalen. Daarom kreeg hij een boete.",
+    "explanation": "Wie zwartwerkt, geeft de inkomsten uit dat werk niet op.",
     "wrongExplanations": {
-      "1": "'Meewerken' = helpen of bijdragen. Meewerken geeft normaal geen boete.",
-      "2": "'Inwerken' = wennen aan een baan of iemand trainen. Dat is niet verboden.",
-      "3": "'Uitwerken' = effect verliezen of een plan concreet maken. Dat past niet bij een boete voor werk."
+      "1": "Wie zwartwerkt, geeft de inkomsten uit dat werk niet op. Vergelijk dat met deze zin: Ik heb aan het onderzoek meegewerkt.",
+      "2": "Wie zwartwerkt, geeft de inkomsten uit dat werk niet op. Vergelijk dat met deze zin: Mijn collega heeft me in een week ingewerkt.",
+      "3": "Wie zwartwerkt, geeft de inkomsten uit dat werk niet op. Vergelijk dat met deze zin: We hebben het voorstel in detail uitgewerkt."
     },
-    "hint": "De boete wijst op illegaal of niet-officieel werk.",
+    "hint": "Het ging om verzwegen loon.",
     "tense": "imperfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij kreeg een boete omdat hij maandenlang had ______."
+    ],
+    "lesson": {
+      "prefix": "zwart",
+      "pattern": "participle",
+      "examples": {
+        "meegewerkt": "Ik heb aan het onderzoek *meegewerkt*.",
+        "ingewerkt": "Mijn collega heeft me in een week *ingewerkt*.",
+        "uitgewerkt": "We hebben het voorstel in detail *uitgewerkt*."
+      }
+    }
   },
   {
     "sentence": "Zwart ______ lijkt makkelijk geld, maar het kan grote problemen geven.",
@@ -760,7 +968,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De regen werkte ons plan voor de picknick flink ______.",
+    "sentence": "We probeerden de tent op te zetten, maar de harde wind werkte ons flink ___. Telkens waaide het doek weg.",
     "options": [
       "tegen",
       "mee",
@@ -768,19 +976,32 @@
       "over"
     ],
     "correct": 0,
-    "explanation": "'Tegenwerken' = het moeilijker maken. De regen maakt het picknickplan lastig.",
+    "explanation": "Iemand tegenwerken betekent dat je het die persoon moeilijk maakt.",
     "wrongExplanations": {
-      "1": "'Meewerken' = helpen of gunstig zijn. De regen helpt juist niet.",
-      "2": "'Doorwerken' = blijven werken of effect hebben. Hier werkt iets tegen het plan.",
-      "3": "'Overwerken' = extra uren maken. Regen werkt niet over."
+      "1": "Iemand tegenwerken betekent dat je het die persoon moeilijk maakt. Vergelijk dat met deze zin: Hij werkt mee aan het project.",
+      "2": "Iemand tegenwerken betekent dat je het die persoon moeilijk maakt. Vergelijk dat met deze zin: We werken tot de pauze door.",
+      "3": "Iemand tegenwerken betekent dat je het die persoon moeilijk maakt. Vergelijk dat met deze zin: Mijn dienst zit erop, maar ik werk vanavond over."
     },
-    "hint": "Iets maakt je plan moeilijker.",
+    "hint": "De wind maakte de klus moeilijker.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De regen werkte ons plan voor de picknick flink ______."
+    ],
+    "lesson": {
+      "fixed": "werkte",
+      "prefix": "tegen",
+      "pattern": "split",
+      "examples": {
+        "mee": "Hij werkt *mee* aan het project.",
+        "door": "We werken tot de pauze *door*.",
+        "over": "Mijn dienst zit erop, maar ik werk vanavond *over*."
+      }
+    }
   },
   {
-    "sentence": "Het systeem werkte eindelijk ______ na de update.",
+    "sentence": "Na de update werkte het systeem eindelijk ___ en kon ik zonder problemen inloggen.",
     "options": [
       "mee",
       "tegen",
@@ -788,59 +1009,104 @@
       "over"
     ],
     "correct": 0,
-    "explanation": "'Meewerken' kan betekenen dat iets goed functioneert en helpt. Na de update gaf het systeem geen problemen meer.",
+    "explanation": "Meewerken betekent hier dat alles gaat zoals je wilt.",
     "wrongExplanations": {
-      "1": "'Tegenwerken' = problemen veroorzaken. Na de update werkt het systeem juist goed.",
-      "2": "'Zwartwerken' = illegaal werken. Een systeem werkt niet zwart.",
-      "3": "'Overwerken' = extra uren maken. Een systeem maakt geen overuren in deze betekenis."
+      "1": "Meewerken betekent hier dat alles gaat zoals je wilt. Vergelijk dat met deze zin: De harde wind werkt ons tegen.",
+      "2": "Meewerken betekent hier dat alles gaat zoals je wilt. Vergelijk dat met deze zin: Hij werkt zwart en geeft zijn loon niet op.",
+      "3": "Meewerken betekent hier dat alles gaat zoals je wilt. Vergelijk dat met deze zin: Mijn dienst zit erop, maar ik werk vanavond over."
     },
-    "hint": "Het systeem helpt nu in plaats van problemen te geven.",
+    "hint": "Het systeem hielp nu in plaats van te hinderen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het systeem werkte eindelijk ______ na de update."
+    ],
+    "lesson": {
+      "fixed": "werkte",
+      "prefix": "mee",
+      "pattern": "split",
+      "examples": {
+        "tegen": "De harde wind werkt ons *tegen*.",
+        "zwart": "Hij werkt *zwart* en geeft zijn loon niet op.",
+        "over": "Mijn dienst zit erop, maar ik werk vanavond *over*."
+      }
+    }
   },
   {
-    "sentence": "De medicijnen werken pas na een half uur ______.",
+    "sentence": "Laat de crème tien minuten zitten. De werkzame stoffen werken dan ___ op de huid.",
     "options": [
       "in",
       "uit",
-      "door",
+      "bij",
       "tegen"
     ],
     "correct": 0,
-    "explanation": "'Inwerken' = beginnen effect te hebben. Medicijnen hebben vaak tijd nodig voordat ze inwerken.",
+    "explanation": "Inwerken op iets betekent dat je er invloed op hebt.",
     "wrongExplanations": {
-      "1": "'Uitwerken' = ophouden met effect hebben. Hier begint het effect juist.",
-      "2": "'Doorwerken' = blijven werken of effect houden. Eerst moet het medicijn beginnen.",
-      "3": "'Tegenwerken' = hinderen. Medicijnen werken niet tegen in deze zin."
+      "1": "Inwerken op iets betekent dat je er invloed op hebt. Vergelijk dat met deze zin: Ik werk de details morgen uit.",
+      "2": "Inwerken op iets betekent dat je er invloed op hebt. Vergelijk dat met deze zin: Ik werk mijn agenda elke dag bij.",
+      "3": "Inwerken op iets betekent dat je er invloed op hebt. Vergelijk dat met deze zin: De harde wind werkt ons tegen."
     },
-    "hint": "Het effect begint pas later.",
+    "hint": "De stoffen moeten de tijd krijgen om effect te hebben.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De medicijnen werken pas na een half uur ______."
+    ],
+    "lesson": {
+      "fixed": "werken",
+      "prefix": "in",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "op",
+          "at": 70
+        }
+      ],
+      "examples": {
+        "uit": "Ik werk de details morgen *uit*.",
+        "bij": "Ik werk mijn agenda elke dag *bij*.",
+        "tegen": "De harde wind werkt ons *tegen*."
+      }
+    }
   },
   {
-    "sentence": "De pijnstiller werkte langer ______ dan ik had verwacht.",
+    "sentence": "Zelfs uren na de laatste dosis werkte de pijnstiller nog ___. Ik voelde nog steeds geen pijn.",
     "options": [
       "door",
-      "in",
+      "over",
       "tegen",
       "bij"
     ],
     "correct": 0,
-    "explanation": "'Doorwerken' = blijven werken of effect blijven hebben. De pijnstiller bleef langer effect houden.",
+    "explanation": "Doorwerken betekent hier dat het effect aanhoudt.",
     "wrongExplanations": {
-      "1": "'Inwerken' = beginnen effect te hebben. Hier gaat het om blijven werken.",
-      "2": "'Tegenwerken' = hinderen. Een pijnstiller werkt niet tegen in deze zin.",
-      "3": "'Bijwerken' = updaten of achterstand inhalen. Dat past niet bij medicijn."
+      "1": "Doorwerken betekent hier dat het effect aanhoudt. Vergelijk dat met deze zin: Mijn dienst zit erop, maar ik werk vanavond over.",
+      "2": "Doorwerken betekent hier dat het effect aanhoudt. Vergelijk dat met deze zin: De harde wind werkt ons tegen.",
+      "3": "Doorwerken betekent hier dat het effect aanhoudt. Vergelijk dat met deze zin: Ik werk mijn agenda elke dag bij."
     },
-    "hint": "Het effect blijft langer doorgaan.",
+    "hint": "Het effect bleef langer merkbaar.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De pijnstiller werkte langer ______ dan ik had verwacht."
+    ],
+    "lesson": {
+      "fixed": "werkte",
+      "prefix": "door",
+      "pattern": "split",
+      "examples": {
+        "over": "Mijn dienst zit erop, maar ik werk vanavond *over*.",
+        "tegen": "De harde wind werkt ons *tegen*.",
+        "bij": "Ik werk mijn agenda elke dag *bij*."
+      }
+    }
   },
   {
-    "sentence": "De nieuwe regels werken vooral ______ op kleine ondernemers.",
+    "sentence": "De stijging van de energieprijzen werkt ___ in de prijs van brood. De bakker moet meer betalen voor de oven.",
     "options": [
       "door",
       "mee",
@@ -848,16 +1114,35 @@
       "zwart"
     ],
     "correct": 0,
-    "explanation": "'Doorwerken op' = effect hebben op iets anders. De regels hebben gevolgen voor kleine ondernemers.",
+    "explanation": "Doorwerken in iets betekent dat het effect ook daar merkbaar is.",
     "wrongExplanations": {
-      "1": "'Meewerken' = helpen. De zin gaat niet per se over hulp, maar over effect.",
-      "2": "'Overwerken' = extra uren maken. Regels werken niet over.",
-      "3": "'Zwartwerken' = illegaal werken. Dat past niet bij regels."
+      "1": "Doorwerken in iets betekent dat het effect ook daar merkbaar is. Vergelijk dat met deze zin: Hij werkt mee aan het project.",
+      "2": "Doorwerken in iets betekent dat het effect ook daar merkbaar is. Vergelijk dat met deze zin: Mijn dienst zit erop, maar ik werk vanavond over.",
+      "3": "Doorwerken in iets betekent dat het effect ook daar merkbaar is. Vergelijk dat met deze zin: Hij werkt zwart en geeft zijn loon niet op."
     },
-    "hint": "Regels hebben gevolgen voor een groep.",
+    "hint": "De ene prijsstijging heeft gevolgen voor de andere.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De nieuwe regels werken vooral ______ op kleine ondernemers."
+    ],
+    "lesson": {
+      "fixed": "werkt",
+      "prefix": "door",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "in de prijs",
+          "at": 44
+        }
+      ],
+      "examples": {
+        "mee": "Hij werkt *mee* aan het project.",
+        "over": "Mijn dienst zit erop, maar ik werk vanavond *over*.",
+        "zwart": "Hij werkt *zwart* en geeft zijn loon niet op."
+      }
+    }
   },
   {
     "sentence": "We moeten alle openstaande tickets deze week ______.",
@@ -960,7 +1245,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De stagiair is nog niet helemaal ______ in onze werkwijze.",
+    "sentence": "De stagiair is nog niet helemaal ___. Hij heeft nog hulp nodig bij zijn dagelijkse taken.",
     "options": [
       "ingewerkt",
       "uitgewerkt",
@@ -968,16 +1253,28 @@
       "tegengewerkt"
     ],
     "correct": 0,
-    "explanation": "'Ingewerkt zijn' = genoeg geleerd hebben om goed mee te draaien. De stagiair moet de werkwijze nog leren.",
+    "explanation": "Wie is ingewerkt, kan de gebruikelijke taken zelfstandig uitvoeren.",
     "wrongExplanations": {
-      "1": "'Uitgewerkt' = verder uitgewerkt of zonder effect. Dat past niet bij leren werken.",
-      "2": "'Bewerkt' = aangepast. Een stagiair wordt niet bewerkt.",
-      "3": "'Tegengewerkt' = gehinderd. De zin gaat over training, niet hinderen."
+      "1": "Wie is ingewerkt, kan de gebruikelijke taken zelfstandig uitvoeren. Vergelijk dat met deze zin: We hebben het voorstel in detail uitgewerkt.",
+      "2": "Wie is ingewerkt, kan de gebruikelijke taken zelfstandig uitvoeren. Vergelijk dat met deze zin: Ik heb de foto op mijn laptop bewerkt.",
+      "3": "Wie is ingewerkt, kan de gebruikelijke taken zelfstandig uitvoeren. Vergelijk dat met deze zin: Zijn leidinggevende heeft hem steeds tegengewerkt."
     },
-    "hint": "Hij moet nog leren hoe het team werkt.",
+    "hint": "Hij leert nog hoe alles op de afdeling gaat.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De stagiair is nog niet helemaal ______ in onze werkwijze."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "examples": {
+        "uitgewerkt": "We hebben het voorstel in detail *uitgewerkt*.",
+        "bewerkt": "Ik heb de foto op mijn laptop *bewerkt*.",
+        "tegengewerkt": "Zijn leidinggevende heeft hem steeds *tegengewerkt*."
+      }
+    }
   },
   {
     "sentence": "Kun jij het concept voor vrijdag verder ______?",
@@ -1000,7 +1297,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het voorstel is goed ______, maar de begroting ontbreekt nog.",
+    "sentence": "Het voorstel is tot in detail ___. Per stap staat beschreven wie wat gaat doen.",
     "options": [
       "uitgewerkt",
       "doorgewerkt",
@@ -1008,16 +1305,28 @@
       "overgewerkt"
     ],
     "correct": 0,
-    "explanation": "'Uitwerken' = een plan of voorstel concreet maken. Het voorstel heeft al veel details.",
+    "explanation": "Een voorstel uitwerken betekent dat je het verder invult.",
     "wrongExplanations": {
-      "1": "'Doorwerken' = blijven werken of effect hebben. Een voorstel wordt niet doorgewerkt in deze betekenis.",
-      "2": "'Samenwerken' = met anderen werken. Dat zegt niets over de details van het voorstel.",
-      "3": "'Overwerken' = extra uren maken. Een voorstel werkt niet over."
+      "1": "Een voorstel uitwerken betekent dat je het verder invult. Vergelijk dat met deze zin: Ze heeft zonder pauze doorgewerkt.",
+      "2": "Een voorstel uitwerken betekent dat je het verder invult. Vergelijk dat met deze zin: De twee teams hebben goed samengewerkt.",
+      "3": "Een voorstel uitwerken betekent dat je het verder invult. Vergelijk dat met deze zin: Gisteren heb ik twee uur overgewerkt."
     },
-    "hint": "Het voorstel is concreet gemaakt.",
+    "hint": "De grote lijnen zijn heel concreet gemaakt.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het voorstel is goed ______, maar de begroting ontbreekt nog."
+    ],
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "examples": {
+        "doorgewerkt": "Ze heeft zonder pauze *doorgewerkt*.",
+        "samengewerkt": "De twee teams hebben goed *samengewerkt*.",
+        "overgewerkt": "Gisteren heb ik twee uur *overgewerkt*."
+      }
+    }
   },
   {
     "sentence": "De afdelingen moeten beter ______ om dubbele taken te voorkomen.",
@@ -1060,7 +1369,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De vertraging werkte de hele planning ______.",
+    "sentence": "De leidinggevende wilde het plan stoppen. Hij werkte ons bij elke stap ___ door toestemming te weigeren.",
     "options": [
       "tegen",
       "bij",
@@ -1068,16 +1377,29 @@
       "samen"
     ],
     "correct": 0,
-    "explanation": "'Tegenwerken' = hinderen of moeilijker maken. De vertraging maakt de planning moeilijk.",
+    "explanation": "Iemand tegenwerken betekent dat je die persoon hindert.",
     "wrongExplanations": {
-      "1": "'Bijwerken' = updaten. De vertraging update de planning niet.",
-      "2": "'Inwerken' = beginnen effect te hebben of iemand trainen. Dat past niet bij hinderen.",
-      "3": "'Samenwerken' = met iemand werken. Een vertraging werkt niet samen."
+      "1": "Iemand tegenwerken betekent dat je die persoon hindert. Vergelijk dat met deze zin: Ik werk mijn agenda elke dag bij.",
+      "2": "Iemand tegenwerken betekent dat je die persoon hindert. Vergelijk dat met deze zin: Ik werk de nieuwe collega in.",
+      "3": "Iemand tegenwerken betekent dat je die persoon hindert. Vergelijk dat met deze zin: We werken nauw samen."
     },
-    "hint": "Iets maakt het plan moeilijker.",
+    "hint": "Hij maakte ons werk bewust moeilijker.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De vertraging werkte de hele planning ______."
+    ],
+    "lesson": {
+      "fixed": "werkte",
+      "prefix": "tegen",
+      "pattern": "split",
+      "examples": {
+        "bij": "Ik werk mijn agenda elke dag *bij*.",
+        "in": "Ik werk de nieuwe collega *in*.",
+        "samen": "We werken nauw *samen*."
+      }
+    }
   },
   {
     "sentence": "De nieuwe collega werkt graag ______ aan verbeteringen in het proces.",
@@ -1088,16 +1410,32 @@
       "over"
     ],
     "correct": 0,
-    "explanation": "'Meewerken aan' = bijdragen aan iets. De collega helpt graag bij verbeteringen.",
+    "explanation": "Meewerken aan iets betekent dat je helpt om het te bereiken.",
     "wrongExplanations": {
-      "1": "'Tegenwerken' = hinderen. Hij helpt juist graag.",
-      "2": "'Zwartwerken' = illegaal werken. Dat past niet bij procesverbetering.",
-      "3": "'Overwerken' = extra uren maken. De zin gaat om bijdragen, niet om werktijd."
+      "1": "Meewerken aan iets betekent dat je helpt om het te bereiken. Vergelijk dat met deze zin: De harde wind werkt ons tegen.",
+      "2": "Meewerken aan iets betekent dat je helpt om het te bereiken. Vergelijk dat met deze zin: Hij werkt zwart en geeft zijn loon niet op.",
+      "3": "Meewerken aan iets betekent dat je helpt om het te bereiken. Vergelijk dat met deze zin: Mijn collega werkt vandaag een uur over."
     },
-    "hint": "Hij draagt positief bij.",
+    "hint": "Hij wil bijdragen aan de verbeteringen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "werkt",
+      "prefix": "mee",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 37
+        }
+      ],
+      "examples": {
+        "tegen": "De harde wind werkt ons *tegen*.",
+        "zwart": "Hij werkt *zwart* en geeft zijn loon niet op.",
+        "over": "Mijn collega werkt vandaag een uur *over*."
+      }
+    }
   },
   {
     "sentence": "Na het nieuws moest ze even alleen zijn om alles te ______.",
@@ -1120,7 +1458,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De medewerker heeft de klantgegevens direct ______ in het systeem.",
+    "sentence": "De klant is verhuisd. De medewerker heeft de adresgegevens in het systeem meteen ___.",
     "options": [
       "bijgewerkt",
       "tegengewerkt",
@@ -1128,16 +1466,28 @@
       "zwartgewerkt"
     ],
     "correct": 0,
-    "explanation": "'Bijwerken' = gegevens aanpassen zodat ze actueel zijn. Klantgegevens kun je in een systeem bijwerken.",
+    "explanation": "Gegevens bijwerken betekent dat je ze weer actueel maakt.",
     "wrongExplanations": {
-      "1": "'Tegenwerken' = hinderen. Gegevens worden niet tegengewerkt.",
-      "2": "'Samenwerken' = met anderen werken. Gegevens werken niet samen.",
-      "3": "'Zwartwerken' = illegaal werken. Dat past niet bij klantgegevens."
+      "1": "Gegevens bijwerken betekent dat je ze weer actueel maakt. Vergelijk dat met deze zin: Zijn leidinggevende heeft hem steeds tegengewerkt.",
+      "2": "Gegevens bijwerken betekent dat je ze weer actueel maakt. Vergelijk dat met deze zin: De twee teams hebben goed samengewerkt.",
+      "3": "Gegevens bijwerken betekent dat je ze weer actueel maakt. Vergelijk dat met deze zin: Hij heeft jarenlang zwartgewerkt en zijn loon nooit opgegeven."
     },
-    "hint": "Gegevens worden geüpdatet.",
+    "hint": "Het oude adres is vervangen door het nieuwe.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De medewerker heeft de klantgegevens direct ______ in het systeem."
+    ],
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "examples": {
+        "tegengewerkt": "Zijn leidinggevende heeft hem steeds *tegengewerkt*.",
+        "samengewerkt": "De twee teams hebben goed *samengewerkt*.",
+        "zwartgewerkt": "Hij heeft jarenlang *zwartgewerkt* en zijn loon nooit opgegeven."
+      }
+    }
   },
   {
     "sentence": "Ook na zijn pensioen bleef hij als vrijwilliger ______.",
@@ -1180,7 +1530,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De trainingen werken langzaam ______ naar het eindniveau.",
+    "sentence": "We oefenen elke week een moeilijker stuk. Zo werken we langzaam ___ naar het eindconcert.",
     "options": [
       "toe",
       "tegen",
@@ -1188,35 +1538,76 @@
       "zwart"
     ],
     "correct": 0,
-    "explanation": "'Toewerken naar' = geleidelijk richting een doel gaan. De trainingen bouwen op naar het eindniveau.",
+    "explanation": "Naar iets toewerken betekent dat je je er stap voor stap op voorbereidt.",
     "wrongExplanations": {
-      "1": "'Tegenwerken' = hinderen. De trainingen helpen juist richting het doel.",
-      "2": "'Bijwerken' = updaten. Dat past niet bij opbouwen naar een niveau.",
-      "3": "'Zwartwerken' = illegaal werken. Dat past niet bij trainingen."
+      "1": "Naar iets toewerken betekent dat je je er stap voor stap op voorbereidt. Vergelijk dat met deze zin: De harde wind werkt ons tegen.",
+      "2": "Naar iets toewerken betekent dat je je er stap voor stap op voorbereidt. Vergelijk dat met deze zin: Ik werk mijn agenda elke dag bij.",
+      "3": "Naar iets toewerken betekent dat je je er stap voor stap op voorbereidt. Vergelijk dat met deze zin: Hij werkt zwart en geeft zijn loon niet op."
     },
-    "hint": "De trainingen bouwen richting een doel op.",
+    "hint": "Het concert is het doel van alle repetities.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De trainingen werken langzaam ______ naar het eindniveau."
+    ],
+    "lesson": {
+      "fixed": "werken",
+      "prefix": "toe",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "naar",
+          "at": 68
+        }
+      ],
+      "examples": {
+        "tegen": "De harde wind werkt ons *tegen*.",
+        "bij": "Ik werk mijn agenda elke dag *bij*.",
+        "zwart": "Hij werkt *zwart* en geeft zijn loon niet op."
+      }
+    }
   },
   {
-    "sentence": "Na de vergadering heeft ze de notulen meteen ___.",
-    "options": ["bijgewerkt", "verwerkt", "uitgewerkt", "meegewerkt"],
+    "sentence": "Het verslag was al af. Na een adreswijziging heeft ze alleen de contactlijst ___ met het nieuwe adres.",
+    "options": [
+      "bijgewerkt",
+      "doorgewerkt",
+      "samengewerkt",
+      "meegewerkt"
+    ],
     "correct": 0,
-    "explanation": "'Bijwerken' = iets actualiseren of up-to-date maken. Ze heeft de notulen direct bijgewerkt.",
+    "explanation": "Een lijst bijwerken betekent dat je verouderde gegevens aanpast.",
     "wrongExplanations": {
-      "1": "'Verwerken' = iets opnemen of emotioneel verwerken. Notulen verwerk je niet.",
-      "2": "'Uitwerken' = iets volledig uitschrijven of verder ontwikkelen. Bijwerken is actualiseren, uitwerken is verder ontwikkelen.",
-      "3": "'Meewerken' = samenwerken. Ze werkte de notulen bij — ze werkte niet mee."
+      "1": "Een lijst bijwerken betekent dat je verouderde gegevens aanpast. Vergelijk dat met deze zin: Ze heeft zonder pauze doorgewerkt.",
+      "2": "Een lijst bijwerken betekent dat je verouderde gegevens aanpast. Vergelijk dat met deze zin: De twee teams hebben goed samengewerkt.",
+      "3": "Een lijst bijwerken betekent dat je verouderde gegevens aanpast. Vergelijk dat met deze zin: Ik heb aan het onderzoek meegewerkt."
     },
-    "hint": "Ze actualiseerde de notulen direct na de vergadering.",
+    "hint": "De bestaande lijst moest weer kloppen.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na de vergadering heeft ze de notulen meteen ___."
+    ],
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "examples": {
+        "doorgewerkt": "Ze heeft zonder pauze *doorgewerkt*.",
+        "samengewerkt": "De twee teams hebben goed *samengewerkt*.",
+        "meegewerkt": "Ik heb aan het onderzoek *meegewerkt*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft het slechte nieuws langzaam ___.",
-    "options": ["verwerkt", "bijgewerkt", "uitgewerkt", "weggewerkt"],
+    "options": [
+      "verwerkt",
+      "bijgewerkt",
+      "uitgewerkt",
+      "weggewerkt"
+    ],
     "correct": 0,
     "explanation": "'Verwerken' = emotioneel of mentaal iets een plek geven. Ze heeft het slechte nieuws een plek gegeven.",
     "wrongExplanations": {
@@ -1231,47 +1622,107 @@
   },
   {
     "sentence": "De man zei dat hij niet had ___ aan het fraudeonderzoek.",
-    "options": ["meegewerkt", "bijgewerkt", "verwerkt", "uitgewerkt"],
+    "options": [
+      "meegewerkt",
+      "bijgewerkt",
+      "verwerkt",
+      "uitgewerkt"
+    ],
     "correct": 0,
-    "explanation": "'Meewerken' = samenwerken of medewerking verlenen. De man ontkende medewerking aan het onderzoek.",
+    "explanation": "Meewerken aan een onderzoek betekent dat je eraan bijdraagt.",
     "wrongExplanations": {
-      "1": "'Bijwerken' = actualiseren. Je werkt niet bij aan een onderzoek.",
-      "2": "'Verwerken' = emotioneel verwerken of data verwerken. Aan een onderzoek verwerk je niet.",
-      "3": "'Uitwerken' = verder uitschrijven. Je werkt niet uit aan een fraudeonderzoek."
+      "1": "Meewerken aan een onderzoek betekent dat je eraan bijdraagt. Vergelijk dat met deze zin: Ik heb de adressenlijst bijgewerkt.",
+      "2": "Meewerken aan een onderzoek betekent dat je eraan bijdraagt. Vergelijk dat met deze zin: Ik heb de reacties in het verslag verwerkt.",
+      "3": "Meewerken aan een onderzoek betekent dat je eraan bijdraagt. Vergelijk dat met deze zin: We hebben het voorstel in detail uitgewerkt."
     },
-    "hint": "Hij ontkende medewerking aan het onderzoek.",
+    "hint": "Hij zei dat hij geen hulp had gegeven.",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 32
+        }
+      ],
+      "examples": {
+        "bijgewerkt": "Ik heb de adressenlijst *bijgewerkt*.",
+        "verwerkt": "Ik heb de reacties in het verslag *verwerkt*.",
+        "uitgewerkt": "We hebben het voorstel in detail *uitgewerkt*."
+      }
+    }
   },
   {
-    "sentence": "In twee uur heeft hij de hele achterstand ___.",
-    "options": ["weggewerkt", "bijgewerkt", "verwerkt", "uitgewerkt"],
+    "sentence": "Eerst lagen er honderd aanvragen te wachten. Nu is de hele achterstand ___ en is alles weer op schema.",
+    "options": [
+      "weggewerkt",
+      "tegengewerkt",
+      "overgewerkt",
+      "uitgewerkt"
+    ],
     "correct": 0,
-    "explanation": "'Wegwerken' = een achterstand of stapel werk afhandelen. Hij haalde de achterstand in twee uur in.",
+    "explanation": "Een achterstand wegwerken betekent dat je al het achterstallige werk doet.",
     "wrongExplanations": {
-      "1": "'Bijwerken' = actualiseren. Achterstanden werk je weg, niet bij.",
-      "2": "'Verwerken' = emotioneel een plek geven of data verwerken. Achterstanden verwerk je niet.",
-      "3": "'Uitwerken' = verder uitschrijven. Achterstanden werk je weg."
+      "1": "Een achterstand wegwerken betekent dat je al het achterstallige werk doet. Vergelijk dat met deze zin: Zijn leidinggevende heeft hem steeds tegengewerkt.",
+      "2": "Een achterstand wegwerken betekent dat je al het achterstallige werk doet. Vergelijk dat met deze zin: Gisteren heb ik twee uur overgewerkt.",
+      "3": "Een achterstand wegwerken betekent dat je al het achterstallige werk doet. Vergelijk dat met deze zin: We hebben het voorstel in detail uitgewerkt."
     },
-    "hint": "Hij haalde in twee uur alle achterstand in.",
+    "hint": "Er ligt geen werk meer te wachten.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "In twee uur heeft hij de hele achterstand ___."
+    ],
+    "lesson": {
+      "prefix": "weg",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "achterstand",
+          "at": 59
+        }
+      ],
+      "examples": {
+        "tegengewerkt": "Zijn leidinggevende heeft hem steeds *tegengewerkt*.",
+        "overgewerkt": "Gisteren heb ik twee uur *overgewerkt*.",
+        "uitgewerkt": "We hebben het voorstel in detail *uitgewerkt*."
+      }
+    }
   },
   {
-    "sentence": "Ze klaagde dat de pijnstiller al snel was ___.",
-    "options": ["uitgewerkt", "bijgewerkt", "verwerkt", "weggewerkt"],
+    "sentence": "Ze klaagde dat de pijnstiller al na een uur was ___. De pijn was terug.",
+    "options": [
+      "uitgewerkt",
+      "bijgewerkt",
+      "verwerkt",
+      "weggewerkt"
+    ],
     "correct": 0,
-    "explanation": "'Uitwerken' = (van medicijnen) niet meer effectief zijn. De pijnstiller had al snel geen effect meer.",
+    "explanation": "Een pijnstiller is uitgewerkt als die niet meer helpt.",
     "wrongExplanations": {
-      "1": "'Bijwerken' = actualiseren. Een pijnstiller werkt niet bij.",
-      "2": "'Verwerken' = een plek geven. Een pijnstiller verwerkt niet.",
-      "3": "'Wegwerken' = wegstoppen of afwerken. Een pijnstiller werkt niet weg."
+      "1": "Een pijnstiller is uitgewerkt als die niet meer helpt. Vergelijk dat met deze zin: Ik heb de adressenlijst bijgewerkt.",
+      "2": "Een pijnstiller is uitgewerkt als die niet meer helpt. Vergelijk dat met deze zin: Ik heb de reacties in het verslag verwerkt.",
+      "3": "Een pijnstiller is uitgewerkt als die niet meer helpt. Vergelijk dat met deze zin: We hebben de hele achterstand weggewerkt."
     },
-    "hint": "De pijnstiller had snel geen effect meer.",
+    "hint": "Het effect verdween snel.",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze klaagde dat de pijnstiller al snel was ___."
+    ],
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "examples": {
+        "bijgewerkt": "Ik heb de adressenlijst *bijgewerkt*.",
+        "verwerkt": "Ik heb de reacties in het verslag *verwerkt*.",
+        "weggewerkt": "We hebben de hele achterstand *weggewerkt*."
+      }
+    }
   }
 ]

@@ -80,24 +80,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Tijdens de toets heeft hij bij zijn buurman ______.",
+    "sentence": "Tijdens de toets heeft hij stiekem de antwoorden van zijn buurman ___. Hij schreef zelfs dezelfde fouten op.",
     "options": [
       "afgekeken",
-      "nagekeken",
-      "meegekeken",
+      "rondgekeken",
+      "omgekeken",
       "toegekeken"
     ],
     "correct": 0,
-    "explanation": "'Afkijken' = spieken of antwoorden van iemand anders overnemen. Bij een toets is dat niet toegestaan.",
+    "explanation": "Afkijken betekent hier dat je de antwoorden van een ander overneemt.",
     "wrongExplanations": {
-      "1": "'Nakijken' = controleren of corrigeren, bijvoorbeeld huiswerk of examens. Een leerling kijkt de toets niet na tijdens het maken.",
-      "2": "'Meekijken' = samen meekijken om te helpen of te volgen. Bij een toets is het overnemen van antwoorden 'afkijken'.",
-      "3": "'Toekijken' = alleen kijken hoe iets gebeurt. Hier neemt hij antwoorden over."
+      "1": "Afkijken betekent hier dat je de antwoorden van een ander overneemt. Vergelijk dat met deze zin: We hebben in de winkel rondgekeken.",
+      "2": "Afkijken betekent hier dat je de antwoorden van een ander overneemt. Vergelijk dat met deze zin: Ik hoorde mijn naam en heb even omgekeken.",
+      "3": "Afkijken betekent hier dat je de antwoorden van een ander overneemt. Vergelijk dat met deze zin: De trainer heeft vanaf de zijlijn toegekeken."
     },
-    "hint": "Bij een toets betekent kijken naar de antwoorden van iemand anders: spieken.",
+    "hint": "Hij kopieerde de antwoorden zonder toestemming.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Tijdens de toets heeft hij bij zijn buurman ______."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "rondgekeken": "We hebben in de winkel *rondgekeken*.",
+        "omgekeken": "Ik hoorde mijn naam en heb even *omgekeken*.",
+        "toegekeken": "De trainer heeft vanaf de zijlijn *toegekeken*."
+      }
+    }
   },
   {
     "sentence": "Je mag tijdens het examen niet ______ van je buurvrouw.",
@@ -120,7 +132,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Hij had de oplossing van internet ______ en deed alsof hij die zelf had bedacht.",
+    "sentence": "Hij had het trucje van zijn broer ___ en deed alsof hij het zelf had bedacht.",
     "options": [
       "afgekeken",
       "bekeken",
@@ -128,16 +140,28 @@
       "doorgekeken"
     ],
     "correct": 0,
-    "explanation": "'Afkijken' = iets van iemand anders overnemen. Hier gebruikt hij de oplossing van internet alsof die van hem is.",
+    "explanation": "Iets van iemand afkijken betekent dat je leert hoe het moet door goed te kijken.",
     "wrongExplanations": {
-      "1": "'Bekijken' = ergens naar kijken. Alleen bekijken betekent nog niet dat je het overneemt.",
-      "2": "'Nakijken' = controleren. Hij controleert de oplossing niet, hij neemt die over.",
-      "3": "'Doorkijken' = snel doorlezen. Hier gaat het om kopiëren of overnemen."
+      "1": "Iets van iemand afkijken betekent dat je leert hoe het moet door goed te kijken. Vergelijk dat met deze zin: Ik heb de foto’s bekeken.",
+      "2": "Iets van iemand afkijken betekent dat je leert hoe het moet door goed te kijken. Vergelijk dat met deze zin: Ik heb de rekening op fouten nagekeken.",
+      "3": "Iets van iemand afkijken betekent dat je leert hoe het moet door goed te kijken. Vergelijk dat met deze zin: Ze heeft het verslag vluchtig doorgekeken."
     },
-    "hint": "Hij neemt iets over en doet alsof het van hemzelf is.",
+    "hint": "Hij leerde het trucje door zijn broer te observeren.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij had de oplossing van internet ______ en deed alsof hij die zelf had bedacht."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "bekeken": "Ik heb de foto’s *bekeken*.",
+        "nagekeken": "Ik heb de rekening op fouten *nagekeken*.",
+        "doorgekeken": "Ze heeft het verslag vluchtig *doorgekeken*."
+      }
+    }
   },
   {
     "sentence": "De docent zag meteen dat drie leerlingen van elkaar hadden ______.",
@@ -148,16 +172,31 @@
       "teruggekeken"
     ],
     "correct": 0,
-    "explanation": "'Afkijken' = spieken of antwoorden van anderen overnemen. Drie dezelfde fouten zijn vaak een teken van afkijken.",
+    "explanation": "Bij een toets betekent afkijken dat je antwoorden van een ander kopieert.",
     "wrongExplanations": {
-      "1": "'Meekijken' = samen kijken. Dat kan helpen of volgen betekenen, maar hier gaat het om spieken.",
-      "2": "'Rondkijken' = om je heen kijken. Dat zegt niet dat je antwoorden overneemt.",
-      "3": "'Terugkijken' = opnieuw kijken of terugdenken. Dat past niet bij spieken tijdens een toets."
+      "1": "Bij een toets betekent afkijken dat je antwoorden van een ander kopieert. Vergelijk dat met deze zin: Mijn collega heeft op mijn scherm meegekeken.",
+      "2": "Bij een toets betekent afkijken dat je antwoorden van een ander kopieert. Vergelijk dat met deze zin: We hebben in de winkel rondgekeken.",
+      "3": "Bij een toets betekent afkijken dat je antwoorden van een ander kopieert. Vergelijk dat met deze zin: Ik heb de wedstrijd thuis teruggekeken."
     },
-    "hint": "De docent ontdekt verboden overnemen van antwoorden.",
+    "hint": "De leerlingen namen stiekem elkaars antwoorden over.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "van elkaar",
+          "at": 41
+        }
+      ],
+      "examples": {
+        "meegekeken": "Mijn collega heeft op mijn scherm *meegekeken*.",
+        "rondgekeken": "We hebben in de winkel *rondgekeken*.",
+        "teruggekeken": "Ik heb de wedstrijd thuis *teruggekeken*."
+      }
+    }
   },
   {
     "sentence": "Morgen ga ik mijn nieuwe appartement ______.",
@@ -260,24 +299,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Voor de vergadering heb ik de agenda snel ______.",
+    "sentence": "Voor de vergadering heb ik de agenda van begin tot eind vluchtig ___.",
     "options": [
       "doorgekeken",
-      "ingekeken",
+      "afgekeken",
       "toegekeken",
       "omgekeken"
     ],
     "correct": 0,
-    "explanation": "'Doorkijken' = iets snel van begin tot eind lezen. Een agenda kun je voor een vergadering even doorkijken.",
+    "explanation": "Een agenda doorkijken betekent dat je de punten kort bekijkt.",
     "wrongExplanations": {
-      "1": "'Inkijken' = kort in een boek of dossier kijken, vaak om toegang of eerste indruk. Bij een agenda past 'doorkijken' beter.",
-      "2": "'Toekijken' = kijken hoe iemand iets doet. Een agenda doet niets.",
-      "3": "'Omkijken' = achterom kijken of aandacht besteden aan iemand. Dat past niet bij een agenda."
+      "1": "Een agenda doorkijken betekent dat je de punten kort bekijkt. Vergelijk dat met deze zin: Hij heeft tijdens de toets bij zijn buurman afgekeken.",
+      "2": "Een agenda doorkijken betekent dat je de punten kort bekijkt. Vergelijk dat met deze zin: De trainer heeft vanaf de zijlijn toegekeken.",
+      "3": "Een agenda doorkijken betekent dat je de punten kort bekijkt. Vergelijk dat met deze zin: Ik hoorde mijn naam en heb even omgekeken."
     },
-    "hint": "Je leest de agenda snel om voorbereid te zijn.",
+    "hint": "Ik bekeek snel alle punten.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Voor de vergadering heb ik de agenda snel ______."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "afgekeken": "Hij heeft tijdens de toets bij zijn buurman *afgekeken*.",
+        "toegekeken": "De trainer heeft vanaf de zijlijn *toegekeken*.",
+        "omgekeken": "Ik hoorde mijn naam en heb even *omgekeken*."
+      }
+    }
   },
   {
     "sentence": "Kun jij mijn presentatie nog even ______ op rare fouten?",
@@ -305,19 +356,28 @@
       "doorgekeken",
       "teruggekeken",
       "meegekeken",
-      "neergekeken op"
+      "omgekeken"
     ],
     "correct": 0,
-    "explanation": "'Doorkijken' = iets globaal lezen. Je kent de grote lijnen, maar hebt het rapport nog niet volledig gelezen.",
+    "explanation": "Een rapport doorkijken betekent dat je het snel bekijkt zonder alles grondig te lezen.",
     "wrongExplanations": {
-      "1": "'Terugkijken' = opnieuw kijken of terugdenken. Een rapport globaal lezen is niet terugkijken.",
-      "2": "'Meekijken' = samen met iemand anders kijken. Hier lees je zelf.",
-      "3": "'Neerkijken op' = je beter voelen dan iemand anders. Dat past niet bij een rapport."
+      "1": "Een rapport doorkijken betekent dat je het snel bekijkt zonder alles grondig te lezen. Vergelijk dat met deze zin: Ik heb de wedstrijd thuis teruggekeken.",
+      "2": "Een rapport doorkijken betekent dat je het snel bekijkt zonder alles grondig te lezen. Vergelijk dat met deze zin: Mijn collega heeft op mijn scherm meegekeken.",
+      "3": "Een rapport doorkijken betekent dat je het snel bekijkt zonder alles grondig te lezen. Vergelijk dat met deze zin: Ik hoorde mijn naam en heb even omgekeken."
     },
-    "hint": "Je hebt het rapport globaal gelezen, niet diep bestudeerd.",
+    "hint": "Ik heb alle pagina’s vluchtig bekeken.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "teruggekeken": "Ik heb de wedstrijd thuis *teruggekeken*.",
+        "meegekeken": "Mijn collega heeft op mijn scherm *meegekeken*.",
+        "omgekeken": "Ik hoorde mijn naam en heb even *omgekeken*."
+      }
+    }
   },
   {
     "sentence": "Mag ik het boek even ______ voordat ik het koop?",
@@ -468,16 +528,31 @@
       "rondgekeken"
     ],
     "correct": 0,
-    "explanation": "'Opkijken van' = verbaasd zijn over iets. Een plotseling besluit kan mensen verrassen.",
+    "explanation": "Van iets opkijken betekent dat je er verbaasd over bent.",
     "wrongExplanations": {
-      "1": "'Aankijken' = iemand aankijken of een situatie afwachten. Je kijkt niet 'van' een besluit aan.",
-      "2": "'Nakijken' = controleren. Een besluit controleer je niet met 'van'.",
-      "3": "'Rondkijken' = om je heen kijken. Dat past niet bij verbazing over een besluit."
+      "1": "Van iets opkijken betekent dat je er verbaasd over bent. Vergelijk dat met deze zin: Ze heeft me recht in de ogen aangekeken.",
+      "2": "Van iets opkijken betekent dat je er verbaasd over bent. Vergelijk dat met deze zin: Ik heb de rekening op fouten nagekeken.",
+      "3": "Van iets opkijken betekent dat je er verbaasd over bent. Vergelijk dat met deze zin: We hebben in de winkel rondgekeken."
     },
-    "hint": "Het besluit kwam onverwacht. Welk werkwoord betekent 'verbaasd zijn'?",
+    "hint": "Het besluit verraste ons.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "van",
+          "at": 26
+        }
+      ],
+      "examples": {
+        "aangekeken": "Ze heeft me recht in de ogen *aangekeken*.",
+        "nagekeken": "Ik heb de rekening op fouten *nagekeken*.",
+        "rondgekeken": "We hebben in de winkel *rondgekeken*."
+      }
+    }
   },
   {
     "sentence": "Ik weet niet of ik dit goed doe. Wil je even ______?",
@@ -580,24 +655,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De docent heeft alle examens gisteren ______.",
+    "sentence": "De docent heeft alle examens ___ en voor elk antwoord punten gegeven.",
     "options": [
       "nagekeken",
       "afgekeken",
-      "ingekeken",
+      "toegekeken",
       "omgekeken"
     ],
     "correct": 0,
-    "explanation": "'Nakijken' = werk van leerlingen controleren en beoordelen. Docenten kijken examens na.",
+    "explanation": "Examens nakijken betekent dat je de antwoorden controleert en beoordeelt.",
     "wrongExplanations": {
-      "1": "'Afkijken' = spieken. Een docent spiekt niet bij examens; hij beoordeelt ze.",
-      "2": "'Inkijken' = kort inzien of toegang hebben tot een document. Examens beoordelen is 'nakijken'.",
-      "3": "'Omkijken' = achterom kijken of aandacht besteden aan iemand. Dat past niet bij examens beoordelen."
+      "1": "Examens nakijken betekent dat je de antwoorden controleert en beoordeelt. Vergelijk dat met deze zin: Hij heeft tijdens de toets bij zijn buurman afgekeken.",
+      "2": "Examens nakijken betekent dat je de antwoorden controleert en beoordeelt. Vergelijk dat met deze zin: De trainer heeft vanaf de zijlijn toegekeken.",
+      "3": "Examens nakijken betekent dat je de antwoorden controleert en beoordeelt. Vergelijk dat met deze zin: Ik hoorde mijn naam en heb even omgekeken."
     },
-    "hint": "Wat doet een docent met gemaakte examens?",
+    "hint": "Hij controleerde welke antwoorden goed waren.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De docent heeft alle examens gisteren ______."
+    ],
+    "lesson": {
+      "prefix": "na",
+      "pattern": "participle",
+      "examples": {
+        "afgekeken": "Hij heeft tijdens de toets bij zijn buurman *afgekeken*.",
+        "toegekeken": "De trainer heeft vanaf de zijlijn *toegekeken*.",
+        "omgekeken": "Ik hoorde mijn naam en heb even *omgekeken*."
+      }
+    }
   },
   {
     "sentence": "Ik moet nog even ______ of de factuur klopt.",
@@ -788,16 +875,31 @@
       "rondgekeken"
     ],
     "correct": 0,
-    "explanation": "'Naar iemand omkijken' = aandacht of zorg geven aan iemand. Hij heeft bijna geen contact meer met zijn oude buren.",
+    "explanation": "Naar iemand omkijken betekent dat je belangstelling toont of voor die persoon zorgt.",
     "wrongExplanations": {
-      "1": "'Opkijken' = omhoog kijken of verbaasd zijn. Dat past niet bij contact houden met buren.",
-      "2": "'Meekijken' = samen kijken. Hier gaat het om aandacht geven na een verhuizing.",
-      "3": "'Rondkijken' = om je heen kijken. Dat past niet bij zorg of contact met buren."
+      "1": "Naar iemand omkijken betekent dat je belangstelling toont of voor die persoon zorgt. Vergelijk dat met deze zin: Ik heb van dat nieuws opgekeken.",
+      "2": "Naar iemand omkijken betekent dat je belangstelling toont of voor die persoon zorgt. Vergelijk dat met deze zin: Mijn collega heeft op mijn scherm meegekeken.",
+      "3": "Naar iemand omkijken betekent dat je belangstelling toont of voor die persoon zorgt. Vergelijk dat met deze zin: We hebben in de winkel rondgekeken."
     },
-    "hint": "Denk aan aandacht blijven geven aan mensen.",
+    "hint": "Hij besteedt bijna geen aandacht meer aan zijn oude buren.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "om",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "naar",
+          "at": 48
+        }
+      ],
+      "examples": {
+        "opgekeken": "Ik heb van dat nieuws *opgekeken*.",
+        "meegekeken": "Mijn collega heeft op mijn scherm *meegekeken*.",
+        "rondgekeken": "We hebben in de winkel *rondgekeken*."
+      }
+    }
   },
   {
     "sentence": "Mag ik hier even ______?",
@@ -820,7 +922,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "We hebben de hele middag in het museum ______.",
+    "sentence": "We hebben de hele middag in het museum ___. We liepen van zaal naar zaal.",
     "options": [
       "rondgekeken",
       "doorgekeken",
@@ -828,16 +930,28 @@
       "afgekeken"
     ],
     "correct": 0,
-    "explanation": "'Rondkijken' = op een plek om je heen kijken en dingen bekijken. In een museum loop je rond en kijkt naar kunst of objecten.",
+    "explanation": "Rondkijken betekent dat je op je gemak bekijkt wat er te zien is.",
     "wrongExplanations": {
-      "1": "'Doorkijken' = een tekst of informatie snel lezen. Een museum lees je niet door.",
-      "2": "'Aankijken' = iemand aankijken of een situatie afwachten. Dat past niet bij een museumbezoek.",
-      "3": "'Afkijken' = spieken of overnemen. Dat past niet bij kunst bekijken."
+      "1": "Rondkijken betekent dat je op je gemak bekijkt wat er te zien is. Vergelijk dat met deze zin: Ze heeft het verslag vluchtig doorgekeken.",
+      "2": "Rondkijken betekent dat je op je gemak bekijkt wat er te zien is. Vergelijk dat met deze zin: Ze heeft me recht in de ogen aangekeken.",
+      "3": "Rondkijken betekent dat je op je gemak bekijkt wat er te zien is. Vergelijk dat met deze zin: Hij heeft tijdens de toets bij zijn buurman afgekeken."
     },
-    "hint": "Je loopt door een plek en kijkt naar wat er te zien is.",
+    "hint": "We keken op allerlei plekken om ons heen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "We hebben de hele middag in het museum ______."
+    ],
+    "lesson": {
+      "prefix": "rond",
+      "pattern": "participle",
+      "examples": {
+        "doorgekeken": "Ze heeft het verslag vluchtig *doorgekeken*.",
+        "aangekeken": "Ze heeft me recht in de ogen *aangekeken*.",
+        "afgekeken": "Hij heeft tijdens de toets bij zijn buurman *afgekeken*."
+      }
+    }
   },
   {
     "sentence": "Ik ben net verhuisd en wil morgen in de buurt ______.",
@@ -980,24 +1094,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De rest werkte hard, maar hij stond alleen maar ______.",
+    "sentence": "De rest sjouwde met dozen. Hij hielp niet en stond met zijn handen in zijn zakken ___ hoe wij alles verhuisden.",
     "options": [
       "toe te kijken",
-      "mee te kijken",
+      "terug te kijken",
       "na te kijken",
       "rond te kijken"
     ],
     "correct": 0,
-    "explanation": "'Toekijken' = kijken zonder zelf iets te doen. De zin contrasteert hard werken met alleen kijken.",
+    "explanation": "Toekijken betekent dat je ziet wat anderen doen zonder zelf mee te doen.",
     "wrongExplanations": {
-      "1": "'Meekijken' = samen kijken of helpen volgen. Hier helpt hij niet mee.",
-      "2": "'Nakijken' = controleren. Hij controleert niets; hij doet gewoon niet mee.",
-      "3": "'Rondkijken' = om je heen kijken. De nadruk ligt op passief kijken terwijl anderen werken."
+      "1": "Toekijken betekent dat je ziet wat anderen doen zonder zelf mee te doen. Vergelijk dat met deze zin: Ik vind het leuk om op die reis terug te kijken.",
+      "2": "Toekijken betekent dat je ziet wat anderen doen zonder zelf mee te doen. Vergelijk dat met deze zin: De docent heeft nog tien toetsen na te kijken.",
+      "3": "Toekijken betekent dat je ziet wat anderen doen zonder zelf mee te doen. Vergelijk dat met deze zin: Ik ga de winkel in om even rond te kijken."
     },
-    "hint": "Hij doet niet mee, hij kijkt alleen.",
+    "hint": "Hij bleef staan en deed zelf niets.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De rest werkte hard, maar hij stond alleen maar ______."
+    ],
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "te",
+      "examples": {
+        "terug te kijken": "Ik vind het leuk om op die reis *terug te kijken*.",
+        "na te kijken": "De docent heeft nog tien toetsen *na te kijken*.",
+        "rond te kijken": "Ik ga de winkel in om even *rond te kijken*."
+      }
+    }
   },
   {
     "sentence": "We konden niet anders dan ______ terwijl het water langzaam steeg.",
@@ -1120,24 +1246,42 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De docent heeft alle werkstukken zorgvuldig ___.",
+    "sentence": "De docent heeft alle werkstukken op spelfouten ___ en elke fout rood gemarkeerd.",
     "options": [
       "nagekeken",
-      "bekeken",
+      "aangekeken",
       "meegekeken",
       "teruggekeken"
     ],
     "correct": 0,
-    "explanation": "'Nakijken' = iets controleren of corrigeren (werkstukken, toetsen). De docent heeft de werkstukken beoordeeld.",
+    "explanation": "Een tekst nakijken betekent dat je controleert of er fouten in staan.",
     "wrongExplanations": {
-      "1": "'Bekijken' = iets bestuderen of bekijken. Bekijken is minder specifiek; nakijken impliceert beoordelen.",
-      "2": "'Meekijken' = samen met iemand kijken. De docent corrigeerde zelfstandig.",
-      "3": "'Terugkijken' = iets opnieuw bekijken of reflecteren. Werkstukken worden niet teruggekeken."
+      "1": "Een tekst nakijken betekent dat je controleert of er fouten in staan. Vergelijk dat met deze zin: Ze heeft me recht in de ogen aangekeken.",
+      "2": "Een tekst nakijken betekent dat je controleert of er fouten in staan. Vergelijk dat met deze zin: Mijn collega heeft op mijn scherm meegekeken.",
+      "3": "Een tekst nakijken betekent dat je controleert of er fouten in staan. Vergelijk dat met deze zin: Ik heb de wedstrijd thuis teruggekeken."
     },
-    "hint": "De docent corrigeerde en beoordeelde de werkstukken.",
+    "hint": "Hij controleerde de spelling.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De docent heeft alle werkstukken zorgvuldig ___."
+    ],
+    "lesson": {
+      "prefix": "na",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "op spelfouten",
+          "at": 33
+        }
+      ],
+      "examples": {
+        "aangekeken": "Ze heeft me recht in de ogen *aangekeken*.",
+        "meegekeken": "Mijn collega heeft op mijn scherm *meegekeken*.",
+        "teruggekeken": "Ik heb de wedstrijd thuis *teruggekeken*."
+      }
+    }
   },
   {
     "sentence": "Ze zei dat ze de nieuwe serie al had ___.",
@@ -1168,39 +1312,66 @@
       "meegekeken"
     ],
     "correct": 0,
-    "explanation": "'Opkijken van' = verbaasd zijn over iets. Iedereen was verrast door zijn beslissing.",
+    "explanation": "Van een beslissing opkijken betekent dat je die niet had verwacht.",
     "wrongExplanations": {
-      "1": "'Terugkijken' = reflecteren of iets opnieuw bekijken. Je kijkt niet terug van een beslissing.",
-      "2": "'Nakijken' = controleren. Beslissingen worden niet nagekeken.",
-      "3": "'Meekijken' = samen kijken. Dat past niet bij verrast zijn."
+      "1": "Van een beslissing opkijken betekent dat je die niet had verwacht. Vergelijk dat met deze zin: Ik heb de wedstrijd thuis teruggekeken.",
+      "2": "Van een beslissing opkijken betekent dat je die niet had verwacht. Vergelijk dat met deze zin: Ik heb de rekening op fouten nagekeken.",
+      "3": "Van een beslissing opkijken betekent dat je die niet had verwacht. Vergelijk dat met deze zin: Mijn collega heeft op mijn scherm meegekeken."
     },
-    "hint": "Zijn beslissing verraste iedereen.",
+    "hint": "Zijn besluit verraste iedereen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "van",
+          "at": 15
+        }
+      ],
+      "examples": {
+        "teruggekeken": "Ik heb de wedstrijd thuis *teruggekeken*.",
+        "nagekeken": "Ik heb de rekening op fouten *nagekeken*.",
+        "meegekeken": "Mijn collega heeft op mijn scherm *meegekeken*."
+      }
+    }
   },
   {
-    "sentence": "We hebben de wedstrijd na afloop ___.",
+    "sentence": "We hadden de wedstrijd live gezien en hebben hem thuis nog eens ___ om het doelpunt opnieuw te zien.",
     "options": [
       "teruggekeken",
       "nagekeken",
-      "bekeken",
+      "aangekeken",
       "meegekeken"
     ],
     "correct": 0,
-    "explanation": "'Terugkijken' = een opname opnieuw bekijken. Ze hebben de wedstrijd bekeken nadat het voorbij was.",
+    "explanation": "Een wedstrijd terugkijken betekent dat je de opname later bekijkt.",
     "wrongExplanations": {
-      "1": "'Nakijken' = controleren of corrigeren. Een wedstrijd kijk je niet na.",
-      "2": "'Bekijken' = iets bekijken. Bekijken suggereert live kijken; terugkijken benadrukt dat het ná afloop was.",
-      "3": "'Meekijken' = samen live kijken. De wedstrijd was al voorbij — het was een herhaling."
+      "1": "Een wedstrijd terugkijken betekent dat je de opname later bekijkt. Vergelijk dat met deze zin: Ik heb de rekening op fouten nagekeken.",
+      "2": "Een wedstrijd terugkijken betekent dat je de opname later bekijkt. Vergelijk dat met deze zin: Ze heeft me recht in de ogen aangekeken.",
+      "3": "Een wedstrijd terugkijken betekent dat je de opname later bekijkt. Vergelijk dat met deze zin: Mijn collega heeft op mijn scherm meegekeken."
     },
-    "hint": "Ze bekeken de opname van de wedstrijd nadat het voorbij was.",
+    "hint": "We gebruikten een opname van een eerdere uitzending.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "We hebben de wedstrijd na afloop ___."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "participle",
+      "examples": {
+        "nagekeken": "Ik heb de rekening op fouten *nagekeken*.",
+        "aangekeken": "Ze heeft me recht in de ogen *aangekeken*.",
+        "meegekeken": "Mijn collega heeft op mijn scherm *meegekeken*."
+      }
+    }
   },
   {
-    "sentence": "Gisteren heeft mijn collega ___ terwijl ik de presentatie opbouwde.",
+    "sentence": "Gisteren heeft mijn collega op mijn scherm ___ terwijl ik de presentatie maakte. Ze gaf me meteen tips.",
     "options": [
       "meegekeken",
       "nagekeken",
@@ -1208,39 +1379,63 @@
       "opgekeken"
     ],
     "correct": 0,
-    "explanation": "'Meekijken' = samen met iemand kijken terwijl die iets doet. De collega keek live mee.",
+    "explanation": "Meekijken betekent dat je samen met iemand kijkt naar wat die persoon doet.",
     "wrongExplanations": {
-      "1": "'Nakijken' = controleren achteraf. Tijdens de opbouw kijk je niet na.",
-      "2": "'Bekijken' = iets bestuderen. Bekijken past niet bij live meekijken.",
-      "3": "'Opkijken' = omhoog kijken of ergens van opkijken. Dat klopt niet in deze situatie."
+      "1": "Meekijken betekent dat je samen met iemand kijkt naar wat die persoon doet. Vergelijk dat met deze zin: De docent heeft de toetsen nagekeken.",
+      "2": "Meekijken betekent dat je samen met iemand kijkt naar wat die persoon doet. Vergelijk dat met deze zin: Ik heb de foto’s bekeken.",
+      "3": "Meekijken betekent dat je samen met iemand kijkt naar wat die persoon doet. Vergelijk dat met deze zin: Ik heb van dat nieuws opgekeken."
     },
-    "hint": "De collega keek live mee terwijl ik werkte.",
+    "hint": "Ze keek met mij naar hetzelfde scherm.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Gisteren heeft mijn collega ___ terwijl ik de presentatie opbouwde."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "nagekeken": "De docent heeft de toetsen *nagekeken*.",
+        "bekeken": "Ik heb de foto’s *bekeken*.",
+        "opgekeken": "Ik heb van dat nieuws *opgekeken*."
+      }
+    }
   },
   {
-    "sentence": "Omstanders hebben ___ terwijl de auto langzaam in de sloot gleed.",
+    "sentence": "De omstanders bleven op de kant staan. Ze hebben alleen ___ terwijl de auto in de sloot gleed. Niemand hielp.",
     "options": [
       "toegekeken",
       "nagekeken",
-      "meegekeken",
+      "afgekeken",
       "rondgekeken"
     ],
     "correct": 0,
-    "explanation": "'Toekijken' = passief kijken zonder in te grijpen. De omstanders stonden te kijken maar deden niets.",
+    "explanation": "Toekijken betekent dat je ziet wat er gebeurt zonder zelf iets te doen.",
     "wrongExplanations": {
-      "1": "'Nakijken' = corrigeren of achter iemand aankijken. Er wordt toegekeken, niet nagekeken.",
-      "2": "'Meekijken' = samen met iemand kijken. Omstanders kijken toe, ze kijken niet mee met de bestuurder.",
-      "3": "'Rondkijken' = door een ruimte kijken. Omstanders kijken toe, niet rond."
+      "1": "Toekijken betekent dat je ziet wat er gebeurt zonder zelf iets te doen. Vergelijk dat met deze zin: Ik heb de rekening op fouten nagekeken.",
+      "2": "Toekijken betekent dat je ziet wat er gebeurt zonder zelf iets te doen. Vergelijk dat met deze zin: Hij heeft tijdens de toets bij zijn buurman afgekeken.",
+      "3": "Toekijken betekent dat je ziet wat er gebeurt zonder zelf iets te doen. Vergelijk dat met deze zin: We hebben in de winkel rondgekeken."
     },
-    "hint": "De omstanders stonden te kijken maar grepen niet in.",
+    "hint": "Ze zagen het gebeuren zonder in te grijpen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Omstanders hebben ___ terwijl de auto langzaam in de sloot gleed."
+    ],
+    "lesson": {
+      "prefix": "toe",
+      "pattern": "participle",
+      "examples": {
+        "nagekeken": "Ik heb de rekening op fouten *nagekeken*.",
+        "afgekeken": "Hij heeft tijdens de toets bij zijn buurman *afgekeken*.",
+        "rondgekeken": "We hebben in de winkel *rondgekeken*."
+      }
+    }
   },
   {
-    "sentence": "Ze heeft een uur in de boekenwinkel ___ voordat ze een boek koos.",
+    "sentence": "Ze heeft een uur in de boekwinkel ___ voordat ze een boek koos.",
     "options": [
       "rondgekeken",
       "nagekeken",
@@ -1248,19 +1443,31 @@
       "afgekeken"
     ],
     "correct": 0,
-    "explanation": "'Rondkijken' = door een ruimte lopen en kijken wat er is. Ze heeft de boekenwinkel verkend.",
+    "explanation": "Rondkijken betekent dat je bekijkt wat er om je heen te zien is.",
     "wrongExplanations": {
-      "1": "'Nakijken' = corrigeren. In een winkel kijk je rond, je kijkt niet na.",
-      "2": "'Toekijken' = passief kijken. Je kijkt rond in een winkel, je kijkt niet toe.",
-      "3": "'Afkijken' = van iemand anders afkijken of een film afkijken. Je kijkt rond in een winkel, je kijkt niet af."
+      "1": "Rondkijken betekent dat je bekijkt wat er om je heen te zien is. Vergelijk dat met deze zin: Ik heb de rekening op fouten nagekeken.",
+      "2": "Rondkijken betekent dat je bekijkt wat er om je heen te zien is. Vergelijk dat met deze zin: De trainer heeft vanaf de zijlijn toegekeken.",
+      "3": "Rondkijken betekent dat je bekijkt wat er om je heen te zien is. Vergelijk dat met deze zin: Hij heeft tijdens de toets bij zijn buurman afgekeken."
     },
-    "hint": "Ze heeft de boekenwinkel verkend, van links naar rechts.",
+    "hint": "Ze bekeek op haar gemak wat er in de winkel lag.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft een uur in de boekenwinkel ___ voordat ze een boek koos."
+    ],
+    "lesson": {
+      "prefix": "rond",
+      "pattern": "participle",
+      "examples": {
+        "nagekeken": "Ik heb de rekening op fouten *nagekeken*.",
+        "toegekeken": "De trainer heeft vanaf de zijlijn *toegekeken*.",
+        "afgekeken": "Hij heeft tijdens de toets bij zijn buurman *afgekeken*."
+      }
+    }
   },
   {
-    "sentence": "Ze heeft hem verbaasd ___ toen hij ineens zijn hoed opzette.",
+    "sentence": "Ze heeft hem recht in de ogen ___ toen ze antwoord gaf.",
     "options": [
       "aangekeken",
       "nagekeken",
@@ -1268,19 +1475,37 @@
       "omgekeken"
     ],
     "correct": 0,
-    "explanation": "'Aankijken' = iemand direct aankijken. Ze keek hem aan met een verbaasde blik.",
+    "explanation": "Iemand aankijken betekent dat je naar het gezicht van die persoon kijkt.",
     "wrongExplanations": {
-      "1": "'Nakijken' = achter iemand aankijken of corrigeren. Ze keek hem aan, niet na.",
-      "2": "'Meekijken' = samen met iemand kijken. Ze keek hem aan, ze keek niet mee.",
-      "3": "'Omkijken' = achterom kijken. Ze keek hem aan, niet om."
+      "1": "Iemand aankijken betekent dat je naar het gezicht van die persoon kijkt. Vergelijk dat met deze zin: Ik heb de rekening op fouten nagekeken.",
+      "2": "Iemand aankijken betekent dat je naar het gezicht van die persoon kijkt. Vergelijk dat met deze zin: Mijn collega heeft op mijn scherm meegekeken.",
+      "3": "Iemand aankijken betekent dat je naar het gezicht van die persoon kijkt. Vergelijk dat met deze zin: Ik hoorde mijn naam en heb even omgekeken."
     },
-    "hint": "Ze keek hem recht aan met een verbaasde blik.",
+    "hint": "Haar blik was op zijn gezicht gericht.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft hem verbaasd ___ toen hij ineens zijn hoed opzette."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "in de ogen",
+          "at": 19
+        }
+      ],
+      "examples": {
+        "nagekeken": "Ik heb de rekening op fouten *nagekeken*.",
+        "meegekeken": "Mijn collega heeft op mijn scherm *meegekeken*.",
+        "omgekeken": "Ik hoorde mijn naam en heb even *omgekeken*."
+      }
+    }
   },
   {
-    "sentence": "Hij heeft nooit naar die ruzie ___; hij ging gewoon door met zijn werk.",
+    "sentence": "Sinds zijn vertrek heeft hij niet meer naar zijn kinderen ___. Hij belt ze nooit en helpt ze nergens mee.",
     "options": [
       "omgekeken",
       "nagekeken",
@@ -1288,16 +1513,34 @@
       "rondgekeken"
     ],
     "correct": 0,
-    "explanation": "'Omkijken' = terugkijken of aandacht besteden aan iets. Hij heeft geen aandacht besteed aan de ruzie.",
+    "explanation": "Naar iemand omkijken betekent dat je aandacht en zorg voor die persoon hebt.",
     "wrongExplanations": {
-      "1": "'Nakijken' = corrigeren. Hij heeft niet omgekeken, hij heeft niet nagekeken.",
-      "2": "'Toekijken' = passief kijken. Hij heeft de ruzie genegeerd, hij heeft er niet bij toegekeken.",
-      "3": "'Rondkijken' = door een ruimte kijken. Hij heeft niet omgekeken, hij heeft niet rondgekeken."
+      "1": "Naar iemand omkijken betekent dat je aandacht en zorg voor die persoon hebt. Vergelijk dat met deze zin: Ik heb de rekening op fouten nagekeken.",
+      "2": "Naar iemand omkijken betekent dat je aandacht en zorg voor die persoon hebt. Vergelijk dat met deze zin: De trainer heeft vanaf de zijlijn toegekeken.",
+      "3": "Naar iemand omkijken betekent dat je aandacht en zorg voor die persoon hebt. Vergelijk dat met deze zin: We hebben in de winkel rondgekeken."
     },
-    "hint": "Hij heeft geen aandacht besteed aan de ruzie en ging door met zijn werk.",
+    "hint": "Hij besteedt geen aandacht meer aan zijn kinderen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij heeft nooit naar die ruzie ___; hij ging gewoon door met zijn werk."
+    ],
+    "lesson": {
+      "prefix": "om",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "naar",
+          "at": 39
+        }
+      ],
+      "examples": {
+        "nagekeken": "Ik heb de rekening op fouten *nagekeken*.",
+        "toegekeken": "De trainer heeft vanaf de zijlijn *toegekeken*.",
+        "rondgekeken": "We hebben in de winkel *rondgekeken*."
+      }
+    }
   },
   {
     "sentence": "Als stagiair heeft hij veel van zijn ervaren collega ___.",
@@ -1308,16 +1551,31 @@
       "rondgekeken"
     ],
     "correct": 0,
-    "explanation": "'Afkijken' = iets leren door naar iemand te kijken en het over te nemen. Hij heeft de werkwijze van zijn collega gekopieerd.",
+    "explanation": "Iets van iemand afkijken betekent dat je door observatie leert hoe die persoon iets doet.",
     "wrongExplanations": {
-      "1": "'Nakijken' = corrigeren of controleren. Je kijkt af van een collega, je kijkt hem niet na.",
-      "2": "'Toekijken' = passief kijken zonder actie. Hij leerde door actief te kijken, niet passief toe te kijken.",
-      "3": "'Rondkijken' = door een ruimte kijken. Je kijkt af van een collega, je kijkt niet rond."
+      "1": "Iets van iemand afkijken betekent dat je door observatie leert hoe die persoon iets doet. Vergelijk dat met deze zin: Ik heb de rekening op fouten nagekeken.",
+      "2": "Iets van iemand afkijken betekent dat je door observatie leert hoe die persoon iets doet. Vergelijk dat met deze zin: De trainer heeft vanaf de zijlijn toegekeken.",
+      "3": "Iets van iemand afkijken betekent dat je door observatie leert hoe die persoon iets doet. Vergelijk dat met deze zin: We hebben in de winkel rondgekeken."
     },
-    "hint": "Hij heeft de werkwijze van zijn ervaren collega overgenomen door goed te kijken.",
+    "hint": "Hij leerde door goed te kijken hoe zijn collega werkte.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "van",
+          "at": 28
+        }
+      ],
+      "examples": {
+        "nagekeken": "Ik heb de rekening op fouten *nagekeken*.",
+        "toegekeken": "De trainer heeft vanaf de zijlijn *toegekeken*.",
+        "rondgekeken": "We hebben in de winkel *rondgekeken*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft altijd een beetje op haar jongere collega's ___ omdat ze meer ervaring had.",
@@ -1328,36 +1586,63 @@
       "toegekeken"
     ],
     "correct": 0,
-    "explanation": "'Neerkijken op' = iemand als minderwaardig beschouwen. Ze beschouwde haar jongere collega's als minder.",
+    "explanation": "Op iemand neerkijken betekent dat je die persoon minder waard vindt.",
     "wrongExplanations": {
-      "1": "'Omkijken' = achterom kijken of terugblikken. Je kijkt neer op mensen, je kijkt niet om op hen.",
-      "2": "'Rondkijken' = door een ruimte kijken. Je kijkt neer op mensen, je kijkt niet rond op hen.",
-      "3": "'Toekijken' = passief kijken. Je kijkt neer op mensen, je kijkt niet toe."
+      "1": "Op iemand neerkijken betekent dat je die persoon minder waard vindt. Vergelijk dat met deze zin: Ik hoorde mijn naam en heb even omgekeken.",
+      "2": "Op iemand neerkijken betekent dat je die persoon minder waard vindt. Vergelijk dat met deze zin: We hebben in de winkel rondgekeken.",
+      "3": "Op iemand neerkijken betekent dat je die persoon minder waard vindt. Vergelijk dat met deze zin: De trainer heeft vanaf de zijlijn toegekeken."
     },
-    "hint": "Ze beschouwde haar jongere collega's als minder vanwege haar meer ervaring.",
+    "hint": "Ze vond zichzelf beter dan haar jongere collega’s.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "neer",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "op",
+          "at": 27
+        }
+      ],
+      "examples": {
+        "omgekeken": "Ik hoorde mijn naam en heb even *omgekeken*.",
+        "rondgekeken": "We hebben in de winkel *rondgekeken*.",
+        "toegekeken": "De trainer heeft vanaf de zijlijn *toegekeken*."
+      }
+    }
   },
   {
-    "sentence": "Ze hebben alle sollicitatiebrieven snel ___ en drie kandidaten uitgenodigd.",
+    "sentence": "De commissie heeft de stapel brieven snel ___ om een eerste indruk te krijgen. Voor een grondige controle was geen tijd.",
     "options": [
       "doorgekeken",
-      "nagekeken",
-      "bekeken",
+      "omgekeken",
+      "aangekeken",
       "toegekeken"
     ],
     "correct": 0,
-    "explanation": "'Doorkijken' = snel lezen of bekijken. Ze hebben de brieven vluchtig doorgenomen.",
+    "explanation": "Brieven doorkijken betekent dat je ze kort bekijkt.",
     "wrongExplanations": {
-      "1": "'Nakijken' = grondig corrigeren. Doorkijken is snel doornemen; nakijken is grondiger.",
-      "2": "'Bekijken' = in detail bestuderen. Doorkijken is snel; bekijken is meer in detail.",
-      "3": "'Toekijken' = passief kijken. Ze hebben de brieven doorgekeken, niet toegekeken."
+      "1": "Brieven doorkijken betekent dat je ze kort bekijkt. Vergelijk dat met deze zin: Ik hoorde mijn naam en heb even omgekeken.",
+      "2": "Brieven doorkijken betekent dat je ze kort bekijkt. Vergelijk dat met deze zin: Ze heeft me recht in de ogen aangekeken.",
+      "3": "Brieven doorkijken betekent dat je ze kort bekijkt. Vergelijk dat met deze zin: De trainer heeft vanaf de zijlijn toegekeken."
     },
-    "hint": "Ze hebben de brieven snel doorgelezen.",
+    "hint": "De leden lazen niet elke zin aandachtig.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze hebben alle sollicitatiebrieven snel ___ en drie kandidaten uitgenodigd."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "omgekeken": "Ik hoorde mijn naam en heb even *omgekeken*.",
+        "aangekeken": "Ze heeft me recht in de ogen *aangekeken*.",
+        "toegekeken": "De trainer heeft vanaf de zijlijn *toegekeken*."
+      }
+    }
   },
   {
     "sentence": "De makelaar heeft het appartement grondig ___ op gebreken.",
@@ -1380,7 +1665,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Nu ze met pensioen is, kijkt ze met plezier op haar carrière ___.",
+    "sentence": "Tijdens haar afscheidsfeest heeft ze met plezier op haar carrière ___.",
     "options": [
       "teruggekeken",
       "nagekeken",
@@ -1388,56 +1673,98 @@
       "rondgekeken"
     ],
     "correct": 0,
-    "explanation": "'Terugkijken op' = terugblikken op een periode in je leven. Ze denkt met plezier terug aan haar carrière.",
+    "explanation": "Terugkijken op je carrière betekent dat je nadenkt over je vroegere werk.",
     "wrongExplanations": {
-      "1": "'Nakijken' = corrigeren. Je kijkt terug op je carrière, je kijkt die niet na.",
-      "2": "'Omkijken' = achterom kijken. Terugkijken op is een bewuste terugblik op een periode.",
-      "3": "'Rondkijken' = door een ruimte kijken. Je kijkt terug op een periode, je kijkt niet rond."
+      "1": "Terugkijken op je carrière betekent dat je nadenkt over je vroegere werk. Vergelijk dat met deze zin: Ik heb de rekening op fouten nagekeken.",
+      "2": "Terugkijken op je carrière betekent dat je nadenkt over je vroegere werk. Vergelijk dat met deze zin: Ik hoorde voetstappen achter me en heb even omgekeken.",
+      "3": "Terugkijken op je carrière betekent dat je nadenkt over je vroegere werk. Vergelijk dat met deze zin: We hebben in de winkel rondgekeken."
     },
-    "hint": "Ze denkt met plezier terug aan haar carrière.",
+    "hint": "Ze dacht met plezier aan haar werk van vroeger.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Nu ze met pensioen is, kijkt ze met plezier op haar carrière ___."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "op",
+          "at": 49
+        }
+      ],
+      "examples": {
+        "nagekeken": "Ik heb de rekening op fouten *nagekeken*.",
+        "omgekeken": "Ik hoorde voetstappen achter me en heb even *omgekeken*.",
+        "rondgekeken": "We hebben in de winkel *rondgekeken*."
+      }
+    }
   },
   {
-    "sentence": "De examinator heeft elk antwoord zorgvuldig ___.",
+    "sentence": "De examinator heeft elk antwoord aan de hand van het antwoordmodel ___ en een cijfer gegeven.",
     "options": [
       "nagekeken",
-      "bekeken",
+      "aangekeken",
       "toegekeken",
-      "doorgekeken"
+      "rondgekeken"
     ],
     "correct": 0,
-    "explanation": "'Nakijken' = corrigeren, beoordelen. De examinator heeft elk antwoord gecorrigeerd en beoordeeld.",
+    "explanation": "Antwoorden nakijken betekent dat je beoordeelt of ze juist zijn.",
     "wrongExplanations": {
-      "1": "'Bekijken' = bestuderen. Examens worden nagekeken door een examinator, niet alleen bekeken.",
-      "2": "'Toekijken' = passief kijken zonder in te grijpen. Examens worden nagekeken, niet toegekeken.",
-      "3": "'Doorkijken' = snel doornemen. Een examinator kijkt na (grondig), niet alleen door."
+      "1": "Antwoorden nakijken betekent dat je beoordeelt of ze juist zijn. Vergelijk dat met deze zin: Ze heeft me recht in de ogen aangekeken.",
+      "2": "Antwoorden nakijken betekent dat je beoordeelt of ze juist zijn. Vergelijk dat met deze zin: De trainer heeft vanaf de zijlijn toegekeken.",
+      "3": "Antwoorden nakijken betekent dat je beoordeelt of ze juist zijn. Vergelijk dat met deze zin: We hebben in de winkel rondgekeken."
     },
-    "hint": "De examinator heeft elk antwoord gecorrigeerd en een beoordeling gegeven.",
+    "hint": "De examinator controleerde wat goed en fout was.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De examinator heeft elk antwoord zorgvuldig ___."
+    ],
+    "lesson": {
+      "prefix": "na",
+      "pattern": "participle",
+      "examples": {
+        "aangekeken": "Ze heeft me recht in de ogen *aangekeken*.",
+        "toegekeken": "De trainer heeft vanaf de zijlijn *toegekeken*.",
+        "rondgekeken": "We hebben in de winkel *rondgekeken*."
+      }
+    }
   },
   {
-    "sentence": "Elk examen werd door twee verschillende docenten ___ om objectief te zijn.",
+    "sentence": "Elk examen werd door twee docenten onafhankelijk van elkaar ___. Beiden gaven een cijfer.",
     "options": [
       "nagekeken",
-      "bekeken",
+      "aangekeken",
       "toegekeken",
       "meegekeken"
     ],
     "correct": 0,
-    "explanation": "'Nakijken' = corrigeren, beoordelen. Elk examen is door twee docenten gecorrigeerd.",
+    "explanation": "Een examen nakijken betekent dat je het werk beoordeelt.",
     "wrongExplanations": {
-      "1": "'Bekijken' = bestuderen. Examens worden nagekeken, niet alleen bekeken.",
-      "2": "'Toekijken' = passief kijken. Examens worden nagekeken, niet toegekeken.",
-      "3": "'Meekijken' = samen kijken. Examens worden nagekeken, niet meegekeken."
+      "1": "Een examen nakijken betekent dat je het werk beoordeelt. Vergelijk dat met deze zin: Ze heeft me recht in de ogen aangekeken.",
+      "2": "Een examen nakijken betekent dat je het werk beoordeelt. Vergelijk dat met deze zin: De trainer heeft vanaf de zijlijn toegekeken.",
+      "3": "Een examen nakijken betekent dat je het werk beoordeelt. Vergelijk dat met deze zin: Mijn collega heeft op mijn scherm meegekeken."
     },
-    "hint": "Twee docenten hebben elk examen gecorrigeerd voor objectiviteit.",
+    "hint": "Beide docenten controleerden de antwoorden.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Elk examen werd door twee verschillende docenten ___ om objectief te zijn."
+    ],
+    "lesson": {
+      "prefix": "na",
+      "pattern": "participle",
+      "examples": {
+        "aangekeken": "Ze heeft me recht in de ogen *aangekeken*.",
+        "toegekeken": "De trainer heeft vanaf de zijlijn *toegekeken*.",
+        "meegekeken": "Mijn collega heeft op mijn scherm *meegekeken*."
+      }
+    }
   },
   {
     "sentence": "Niemand greep in — iedereen keek ___ terwijl het gevecht plaatsvond.",
@@ -1448,16 +1775,26 @@
       "rond"
     ],
     "correct": 0,
-    "explanation": "'Toekijken' = passief kijken zonder in te grijpen. Iedereen stond te kijken maar deed niets.",
+    "explanation": "Wie toekijkt, ziet wat er gebeurt zonder zelf mee te doen.",
     "wrongExplanations": {
-      "1": "'Meekijken' = samen met iemand kijken. Iedereen keek toe, ze keken niet mee met de vechtende mensen.",
-      "2": "'Omkijken' = achterom kijken. Iedereen keek toe, niet om.",
-      "3": "'Rondkijken' = door een ruimte kijken. Iedereen keek toe, niet rond."
+      "1": "Wie toekijkt, ziet wat er gebeurt zonder zelf mee te doen. Vergelijk dat met deze zin: Kijk je op mijn scherm mee?",
+      "2": "Wie toekijkt, ziet wat er gebeurt zonder zelf mee te doen. Vergelijk dat met deze zin: Bij het horen van haar naam kijkt ze om.",
+      "3": "Wie toekijkt, ziet wat er gebeurt zonder zelf mee te doen. Vergelijk dat met deze zin: Ze kijkt op haar gemak rond."
     },
-    "hint": "Niemand greep in — ze stonden allemaal toe te kijken.",
+    "hint": "De mensen zagen het gebeuren zonder iets te doen.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "keek",
+      "prefix": "toe",
+      "pattern": "split",
+      "examples": {
+        "mee": "Kijk je op mijn scherm *mee*?",
+        "om": "Bij het horen van haar naam kijkt ze *om*.",
+        "rond": "Ze kijkt op haar gemak *rond*."
+      }
+    }
   },
   {
     "sentence": "In die tijd werd er nog openlijk op bepaalde groepen ___.",
@@ -1468,16 +1805,31 @@
       "toegekeken"
     ],
     "correct": 0,
-    "explanation": "'Neerkijken op' = iemand als minderwaardig beschouwen. In die tijd beschouwden mensen bepaalde groepen als minderwaardig.",
+    "explanation": "Op een groep neerkijken betekent dat je die groep minder waard vindt.",
     "wrongExplanations": {
-      "1": "'Meekijken' = samen kijken. Er werd neergekeken, niet meegekeken.",
-      "2": "'Omkijken' = achterom kijken. Er werd neergekeken, niet omgekeken.",
-      "3": "'Toekijken' = passief kijken. Er werd neergekeken op groepen, niet toegekeken."
+      "1": "Op een groep neerkijken betekent dat je die groep minder waard vindt. Vergelijk dat met deze zin: Mijn collega heeft op mijn scherm meegekeken.",
+      "2": "Op een groep neerkijken betekent dat je die groep minder waard vindt. Vergelijk dat met deze zin: Ik hoorde mijn naam en heb even omgekeken.",
+      "3": "Op een groep neerkijken betekent dat je die groep minder waard vindt. Vergelijk dat met deze zin: De trainer heeft vanaf de zijlijn toegekeken."
     },
-    "hint": "In die tijd beschouwde men bepaalde groepen als minderwaardig.",
+    "hint": "Sommige groepen werden als minderwaardig behandeld.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "prefix": "neer",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "op",
+          "at": 33
+        }
+      ],
+      "examples": {
+        "meegekeken": "Mijn collega heeft op mijn scherm *meegekeken*.",
+        "omgekeken": "Ik hoorde mijn naam en heb even *omgekeken*.",
+        "toegekeken": "De trainer heeft vanaf de zijlijn *toegekeken*."
+      }
+    }
   },
   {
     "sentence": "Het voorstel werd door alle commissieleden zorgvuldig ___.",

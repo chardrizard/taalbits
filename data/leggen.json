@@ -20,7 +20,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het schip heeft vannacht in Rotterdam ______.",
+    "sentence": "Het schip heeft vannacht aan de kade in Rotterdam ___. Nu kunnen de passagiers van boord.",
     "options": [
       "aangelegd",
       "afgelegd",
@@ -28,16 +28,34 @@
       "vastgelegd"
     ],
     "correct": 0,
-    "explanation": "'Aangelegd' = gedokt of bij de kant gestopt. Bij een schip en een haven gebruik je 'aanleggen'.",
+    "explanation": "Een schip legt aan als het aan de kade gaat liggen.",
     "wrongExplanations": {
-      "1": "'Afgelegd' = een afstand gereden, gelopen of gereisd. Een schip legt afstand af, maar niet 'in Rotterdam'.",
-      "2": "'Opgelegd' = verplicht gemaakt of als straf gegeven. Dat past niet bij een schip.",
-      "3": "'Vastgelegd' = geregistreerd of officieel genoteerd. Hier gaat het om stoppen in de haven."
+      "1": "Een schip legt aan als het aan de kade gaat liggen. Vergelijk dat met deze zin: We hebben tien kilometer afgelegd.",
+      "2": "Een schip legt aan als het aan de kade gaat liggen. Vergelijk dat met deze zin: De school heeft de leerling een straf opgelegd.",
+      "3": "Een schip legt aan als het aan de kade gaat liggen. Vergelijk dat met deze zin: We hebben de afspraken schriftelijk vastgelegd."
     },
-    "hint": "Let op de combinatie: schip + haven/stad aan het water.",
+    "hint": "Het schip is aan de kant gekomen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het schip heeft vannacht in Rotterdam ______."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "aan de kade",
+          "at": 25
+        }
+      ],
+      "examples": {
+        "afgelegd": "We hebben tien kilometer *afgelegd*.",
+        "opgelegd": "De school heeft de leerling een straf *opgelegd*.",
+        "vastgelegd": "We hebben de afspraken schriftelijk *vastgelegd*."
+      }
+    }
   },
   {
     "sentence": "De gemeente wil naast het station een nieuw fietspad ______.",
@@ -68,16 +86,25 @@
       "bijgelegd"
     ],
     "correct": 0,
-    "explanation": "'Aangelegd' = gemaakt of gebouwd. Een park, tuin, weg of fietspad kun je aanleggen.",
+    "explanation": "Een park aanleggen betekent dat je de grond inricht met bijvoorbeeld paden en planten.",
     "wrongExplanations": {
-      "1": "'Omgelegd' = een route veranderd. Een park is geen route.",
-      "2": "'Neergelegd' = ergens op de grond of tafel gelegd. Een park wordt niet neergelegd.",
-      "3": "'Bijgelegd' = een ruzie opgelost. Dat past niet bij een park."
+      "1": "Een park aanleggen betekent dat je de grond inricht met bijvoorbeeld paden en planten. Vergelijk dat met deze zin: Het verkeer is tijdens de werkzaamheden omgelegd.",
+      "2": "Een park aanleggen betekent dat je de grond inricht met bijvoorbeeld paden en planten. Vergelijk dat met deze zin: Ik heb mijn sleutels op tafel neergelegd.",
+      "3": "Een park aanleggen betekent dat je de grond inricht met bijvoorbeeld paden en planten. Vergelijk dat met deze zin: De buren hebben hun ruzie bijgelegd."
     },
-    "hint": "Denk aan maken of bouwen, niet aan iets op tafel leggen.",
+    "hint": "Het park is op die plek gemaakt.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "omgelegd": "Het verkeer is tijdens de werkzaamheden *omgelegd*.",
+        "neergelegd": "Ik heb mijn sleutels op tafel *neergelegd*.",
+        "bijgelegd": "De buren hebben hun ruzie *bijgelegd*."
+      }
+    }
   },
   {
     "sentence": "Welke afstand ______ jij elke dag naar je werk?",
@@ -108,16 +135,25 @@
       "klaargelegd"
     ],
     "correct": 0,
-    "explanation": "'Afgelegd' = een afstand gereisd. Vijftig kilometer is de afstand die je hebt gedaan.",
+    "explanation": "Een afstand afleggen betekent dat je die afstand reist.",
     "wrongExplanations": {
-      "1": "'Uitgelegd' = iets duidelijk gemaakt. Je legt geen kilometers uit.",
-      "2": "'Opgelegd' = verplicht gemaakt of als straf gegeven. Dat past niet bij fietsen.",
-      "3": "'Klaargelegd' = voorbereid door iets klaar te leggen. Kilometers kun je niet klaarleggen."
+      "1": "Een afstand afleggen betekent dat je die afstand reist. Vergelijk dat met deze zin: De docent heeft de regel uitgelegd.",
+      "2": "Een afstand afleggen betekent dat je die afstand reist. Vergelijk dat met deze zin: De school heeft de leerling een straf opgelegd.",
+      "3": "Een afstand afleggen betekent dat je die afstand reist. Vergelijk dat met deze zin: Ik heb mijn kleren voor morgen klaargelegd."
     },
-    "hint": "Het getal in kilometers is de beslissende cue.",
+    "hint": "Het gaat om de afstand die we hebben gefietst.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "uitgelegd": "De docent heeft de regel *uitgelegd*.",
+        "opgelegd": "De school heeft de leerling een straf *opgelegd*.",
+        "klaargelegd": "Ik heb mijn kleren voor morgen *klaargelegd*."
+      }
+    }
   },
   {
     "sentence": "Hij heeft een deel van zijn spaargeld in aandelen ______.",
@@ -228,16 +264,25 @@
       "afgelegd"
     ],
     "correct": 0,
-    "explanation": "'Het bijleggen' = een ruzie of conflict oplossen en weer vrede maken. Het gesprek helpt om het conflict te stoppen.",
+    "explanation": "Een conflict bijleggen betekent dat je de ruzie beëindigt.",
     "wrongExplanations": {
-      "1": "'Neerleggen' = iets ergens op leggen of stoppen met protesteren. Een ruzie leg je meestal 'bij', niet neer.",
-      "2": "'Wegleggen' = iets opbergen. Dat gebruik je niet voor een conflict oplossen.",
-      "3": "'Afleggen' = een afstand reizen of iets verliezen tegen iemand. Dat past niet bij een ruzie oplossen."
+      "1": "Een conflict bijleggen betekent dat je de ruzie beëindigt. Vergelijk dat met deze zin: Ik heb mijn sleutels op tafel neergelegd.",
+      "2": "Een conflict bijleggen betekent dat je de ruzie beëindigt. Vergelijk dat met deze zin: Hij heeft zijn telefoon weggelegd.",
+      "3": "Een conflict bijleggen betekent dat je de ruzie beëindigt. Vergelijk dat met deze zin: We hebben tien kilometer afgelegd."
     },
-    "hint": "Na ruzie maak je het weer goed.",
+    "hint": "Na het gesprek waren we weer vrienden.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "examples": {
+        "neergelegd": "Ik heb mijn sleutels op tafel *neergelegd*.",
+        "weggelegd": "Hij heeft zijn telefoon *weggelegd*.",
+        "afgelegd": "We hebben tien kilometer *afgelegd*."
+      }
+    }
   },
   {
     "sentence": "Kun je de formulieren alvast op tafel ______ voor de cursisten?",
@@ -268,19 +313,28 @@
       "opgelegd"
     ],
     "correct": 0,
-    "explanation": "'Klaargelegd' = voorbereid en op een handige plek gelegd. De boeken liggen klaar bij de deur.",
+    "explanation": "Iets klaarleggen betekent dat je het alvast op een handige plek legt.",
     "wrongExplanations": {
-      "1": "'Voorgelegd' = aan iemand laten zien voor een reactie of besluit. Boeken bij de deur leg je klaar, niet voor.",
-      "2": "'Belegd' = geld geinvesteerd, brood met beleg gemaakt, of een vergadering georganiseerd. Dat past niet bij boeken.",
-      "3": "'Opgelegd' = verplicht gemaakt of als straf gegeven. Dat past niet bij boeken bij de deur."
+      "1": "Iets klaarleggen betekent dat je het alvast op een handige plek legt. Vergelijk dat met deze zin: We hebben de vraag aan de directeur voorgelegd.",
+      "2": "Iets klaarleggen betekent dat je het alvast op een handige plek legt. Vergelijk dat met deze zin: De voorzitter heeft een vergadering belegd.",
+      "3": "Iets klaarleggen betekent dat je het alvast op een handige plek legt. Vergelijk dat met deze zin: De school heeft de leerling een straf opgelegd."
     },
-    "hint": "De boeken liggen klaar zodat je ze makkelijk kunt meenemen.",
+    "hint": "De boeken liggen gereed om mee te nemen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "klaar",
+      "pattern": "participle",
+      "examples": {
+        "voorgelegd": "We hebben de vraag aan de directeur *voorgelegd*.",
+        "belegd": "De voorzitter heeft een vergadering *belegd*.",
+        "opgelegd": "De school heeft de leerling een straf *opgelegd*."
+      }
+    }
   },
   {
-    "sentence": "Leg je telefoon even ______; we beginnen met de oefening.",
+    "sentence": "Leg je telefoon even ___ op tafel. Je hebt beide handen nodig.",
     "options": [
       "neer",
       "uit",
@@ -288,36 +342,62 @@
       "bij"
     ],
     "correct": 0,
-    "explanation": "'Neerleggen' = iets ergens plaatsen of op tafel leggen. Je legt je telefoon neer voordat de oefening begint.",
+    "explanation": "Iets neerleggen betekent dat je het ergens laat liggen.",
     "wrongExplanations": {
-      "1": "'Uitleggen' = iets verklaren. 'Leg je telefoon uit' betekent hier niets logisch.",
-      "2": "'Voorleggen' = iets aan iemand presenteren. Je presenteert je telefoon niet.",
-      "3": "'Bijleggen' = een ruzie oplossen. Dat past niet bij een telefoon."
+      "1": "Iets neerleggen betekent dat je het ergens laat liggen. Vergelijk dat met deze zin: Ik leg de regels uit.",
+      "2": "Iets neerleggen betekent dat je het ergens laat liggen. Vergelijk dat met deze zin: Ik leg de vraag aan de groep voor.",
+      "3": "Iets neerleggen betekent dat je het ergens laat liggen. Vergelijk dat met deze zin: De buren leggen hun ruzie bij."
     },
-    "hint": "Je zet het object fysiek op tafel of aan de kant.",
+    "hint": "De telefoon moet uit je hand.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Leg je telefoon even ______; we beginnen met de oefening."
+    ],
+    "lesson": {
+      "fixed": "Leg",
+      "prefix": "neer",
+      "pattern": "split",
+      "examples": {
+        "uit": "Ik leg de regels *uit*.",
+        "voor": "Ik leg de vraag aan de groep *voor*.",
+        "bij": "De buren leggen hun ruzie *bij*."
+      }
+    }
   },
   {
-    "sentence": "De docent legde de papieren op het bureau ______.",
+    "sentence": "De docent pakte de papieren uit zijn tas en legde ze midden op het lege bureau ___.",
     "options": [
       "neer",
       "vast",
       "om",
-      "opzij"
+      "voor"
     ],
     "correct": 0,
-    "explanation": "'Neerleggen' = iets ergens leggen. De papieren komen op het bureau te liggen.",
+    "explanation": "Hij legde de papieren op het bureau neer.",
     "wrongExplanations": {
-      "1": "'Vastleggen' = noteren of officieel documenteren. Je kunt informatie vastleggen, maar niet papieren op een bureau in deze zin.",
-      "2": "'Omleggen' = een route veranderen. Dat past niet bij papieren.",
-      "3": "'Opzijleggen' = iets apart houden of geld sparen. Hier worden de papieren gewoon op het bureau gelegd."
+      "1": "Hij legde de papieren op het bureau neer. Vergelijk dat met deze zin: We leggen onze afspraken vast.",
+      "2": "Hij legde de papieren op het bureau neer. Vergelijk dat met deze zin: De politie legt het verkeer om.",
+      "3": "Hij legde de papieren op het bureau neer. Vergelijk dat met deze zin: Ik leg de vraag aan de groep voor."
     },
-    "hint": "Het gaat om de fysieke plek van de papieren.",
+    "hint": "Hij bracht de papieren van zijn tas naar het bureau.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De docent legde de papieren op het bureau ______."
+    ],
+    "lesson": {
+      "fixed": "legde",
+      "prefix": "neer",
+      "pattern": "split",
+      "examples": {
+        "vast": "We leggen onze afspraken *vast*.",
+        "om": "De politie legt het verkeer *om*.",
+        "voor": "Ik leg de vraag aan de groep *voor*."
+      }
+    }
   },
   {
     "sentence": "Ze was het niet eens met de uitslag, maar uiteindelijk moest ze zich erbij ______.",
@@ -408,39 +488,60 @@
       "weggelegd"
     ],
     "correct": 0,
-    "explanation": "'Opleggen' = een verplichting of straf geven. Een rechter kan een geldstraf opleggen.",
+    "explanation": "Een straf opleggen betekent dat je iemand verplicht die straf te ondergaan.",
     "wrongExplanations": {
-      "1": "'Afleggen' = een afstand reizen of een examen doen. Dat past niet bij een straf.",
-      "2": "'Bijleggen' = een ruzie oplossen. Een rechter legt geen ruzie bij in deze zin.",
-      "3": "'Wegleggen' = iets opbergen. Een straf wordt niet weggelegd."
+      "1": "Een straf opleggen betekent dat je iemand verplicht die straf te ondergaan. Vergelijk dat met deze zin: We hebben tien kilometer afgelegd.",
+      "2": "Een straf opleggen betekent dat je iemand verplicht die straf te ondergaan. Vergelijk dat met deze zin: De buren hebben hun ruzie bijgelegd.",
+      "3": "Een straf opleggen betekent dat je iemand verplicht die straf te ondergaan. Vergelijk dat met deze zin: Hij heeft zijn telefoon weggelegd."
     },
-    "hint": "Een straf krijg je officieel van een rechter.",
+    "hint": "De rechter bepaalde welke straf hij moest krijgen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "afgelegd": "We hebben tien kilometer *afgelegd*.",
+        "bijgelegd": "De buren hebben hun ruzie *bijgelegd*.",
+        "weggelegd": "Hij heeft zijn telefoon *weggelegd*."
+      }
+    }
   },
   {
-    "sentence": "De school heeft nieuwe regels voor telefoons in de klas ______.",
+    "sentence": "De school heeft alle leerlingen een verbod op telefoons in de klas ___. Niemand mag er nog een gebruiken.",
     "options": [
       "opgelegd",
-      "uitgelegd",
+      "afgelegd",
       "overlegd",
       "klaargelegd"
     ],
     "correct": 0,
-    "explanation": "'Opleggen' = regels of verplichtingen geven waaraan anderen zich moeten houden. De school maakt de regels verplicht.",
+    "explanation": "Een verbod opleggen betekent dat je iets officieel verbiedt.",
     "wrongExplanations": {
-      "1": "'Uitleggen' = duidelijk maken. Regels kunnen worden uitgelegd, maar hier gaat het om verplicht maken.",
-      "2": "'Overleggen' = samen bespreken. De zin zegt niet dat de school samen met anderen praat.",
-      "3": "'Klaarleggen' = iets voorbereiden door het klaar te leggen. Regels leg je niet klaar in deze betekenis."
+      "1": "Een verbod opleggen betekent dat je iets officieel verbiedt. Vergelijk dat met deze zin: We hebben tien kilometer afgelegd.",
+      "2": "Een verbod opleggen betekent dat je iets officieel verbiedt. Vergelijk dat met deze zin: Ik heb met de huisarts overlegd.",
+      "3": "Een verbod opleggen betekent dat je iets officieel verbiedt. Vergelijk dat met deze zin: Ik heb mijn kleren voor morgen klaargelegd."
     },
-    "hint": "De regels zijn verplicht voor anderen.",
+    "hint": "De school bepaalt dat iedereen zich eraan moet houden.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De school heeft nieuwe regels voor telefoons in de klas ______."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "afgelegd": "We hebben tien kilometer *afgelegd*.",
+        "overlegd": "Ik heb met de huisarts *overlegd*.",
+        "klaargelegd": "Ik heb mijn kleren voor morgen *klaargelegd*."
+      }
+    }
   },
   {
-    "sentence": "Door wegwerkzaamheden is de route naar het centrum tijdelijk ______.",
+    "sentence": "Door wegwerkzaamheden is het verkeer tijdelijk ___ via de ringweg.",
     "options": [
       "omgelegd",
       "aangelegd",
@@ -448,16 +549,28 @@
       "bijgelegd"
     ],
     "correct": 0,
-    "explanation": "'Omleggen' = een route via een andere weg laten lopen. Wegwerkzaamheden zorgen vaak voor een omleiding.",
+    "explanation": "Verkeer omleggen betekent dat je het langs een andere weg stuurt.",
     "wrongExplanations": {
-      "1": "'Aanleggen' = iets bouwen of een schip laten stoppen. De route wordt niet nieuw gebouwd.",
-      "2": "'Neerleggen' = iets ergens leggen. Dat past niet bij een route.",
-      "3": "'Bijleggen' = een ruzie oplossen. Dat past niet bij verkeer."
+      "1": "Verkeer omleggen betekent dat je het langs een andere weg stuurt. Vergelijk dat met deze zin: De gemeente heeft een fietspad aangelegd.",
+      "2": "Verkeer omleggen betekent dat je het langs een andere weg stuurt. Vergelijk dat met deze zin: Ik heb mijn sleutels op tafel neergelegd.",
+      "3": "Verkeer omleggen betekent dat je het langs een andere weg stuurt. Vergelijk dat met deze zin: De buren hebben hun ruzie bijgelegd."
     },
-    "hint": "Je moet via een andere weg rijden.",
+    "hint": "Het verkeer volgt een andere route.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Door wegwerkzaamheden is de route naar het centrum tijdelijk ______."
+    ],
+    "lesson": {
+      "prefix": "om",
+      "pattern": "participle",
+      "examples": {
+        "aangelegd": "De gemeente heeft een fietspad *aangelegd*.",
+        "neergelegd": "Ik heb mijn sleutels op tafel *neergelegd*.",
+        "bijgelegd": "De buren hebben hun ruzie *bijgelegd*."
+      }
+    }
   },
   {
     "sentence": "Zullen we dit punt morgen even met de docent ______?",
@@ -500,7 +613,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De fotograaf heeft het moment mooi ______.",
+    "sentence": "De fotograaf heeft het moment op een foto ___. Nu kunnen we het terugzien.",
     "options": [
       "vastgelegd",
       "opgelegd",
@@ -508,16 +621,28 @@
       "klaargelegd"
     ],
     "correct": 0,
-    "explanation": "'Vastleggen' = iets bewaren of registreren, bijvoorbeeld op foto of video. De fotograaf bewaart het moment in beeld.",
+    "explanation": "Iets op beeld vastleggen betekent dat je het fotografeert of filmt.",
     "wrongExplanations": {
-      "1": "'Opleggen' = verplicht maken of als straf geven. Een moment kun je niet opleggen.",
-      "2": "'Overleggen' = samen bespreken. Een fotograaf bespreekt het moment hier niet.",
-      "3": "'Klaarleggen' = iets voorbereiden door het klaar te leggen. Dat past niet bij een foto maken."
+      "1": "Iets op beeld vastleggen betekent dat je het fotografeert of filmt. Vergelijk dat met deze zin: De school heeft de leerling een straf opgelegd.",
+      "2": "Iets op beeld vastleggen betekent dat je het fotografeert of filmt. Vergelijk dat met deze zin: Ik heb met de huisarts overlegd.",
+      "3": "Iets op beeld vastleggen betekent dat je het fotografeert of filmt. Vergelijk dat met deze zin: Ik heb mijn kleren voor morgen klaargelegd."
     },
-    "hint": "Een foto bewaart een moment voor later.",
+    "hint": "Hij maakte een blijvende herinnering.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De fotograaf heeft het moment mooi ______."
+    ],
+    "lesson": {
+      "prefix": "vast",
+      "pattern": "participle",
+      "examples": {
+        "opgelegd": "De school heeft de leerling een straf *opgelegd*.",
+        "overlegd": "Ik heb met de huisarts *overlegd*.",
+        "klaargelegd": "Ik heb mijn kleren voor morgen *klaargelegd*."
+      }
+    }
   },
   {
     "sentence": "Dit voorstel moeten we eerst aan de directeur ______.",
@@ -540,27 +665,40 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Leg die schaar even ______, anders gaan de kinderen ermee spelen.",
+    "sentence": "Leg de schaar veilig ___ in de afgesloten la zodat de kinderen er niet bij kunnen.",
     "options": [
       "weg",
-      "neer",
+      "uit",
       "vast",
       "aan"
     ],
     "correct": 0,
-    "explanation": "'Wegleggen' = iets opbergen of buiten bereik leggen. De schaar moet weg omdat kinderen ermee kunnen spelen.",
+    "explanation": "Iets wegleggen betekent dat je het opbergt.",
     "wrongExplanations": {
-      "1": "'Neerleggen' = iets ergens leggen. Dat zegt niet dat de schaar veilig opgeborgen is.",
-      "2": "'Vastleggen' = noteren of documenteren. Dat past niet bij een schaar.",
-      "3": "'Aanleggen' = bouwen of met een schip stoppen. Dat past niet bij een schaar."
+      "1": "Iets wegleggen betekent dat je het opbergt. Vergelijk dat met deze zin: Ik leg de regels uit.",
+      "2": "Iets wegleggen betekent dat je het opbergt. Vergelijk dat met deze zin: We leggen onze afspraken vast.",
+      "3": "Iets wegleggen betekent dat je het opbergt. Vergelijk dat met deze zin: Het schip legt aan de kade aan."
     },
-    "hint": "Het object moet buiten bereik.",
+    "hint": "Berg de schaar op buiten hun bereik.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Leg die schaar even ______, anders gaan de kinderen ermee spelen."
+    ],
+    "lesson": {
+      "fixed": "Leg",
+      "prefix": "weg",
+      "pattern": "split",
+      "examples": {
+        "uit": "Ik leg de regels *uit*.",
+        "vast": "We leggen onze afspraken *vast*.",
+        "aan": "Het schip legt aan de kade *aan*."
+      }
+    }
   },
   {
-    "sentence": "Na het lezen legde ze het boek op haar nachtkastje ______.",
+    "sentence": "Na het lezen legde ze het boek ___ in de kast. Ze had het niet meer nodig.",
     "options": [
       "weg",
       "om",
@@ -568,16 +706,29 @@
       "bij"
     ],
     "correct": 0,
-    "explanation": "'Wegleggen' = iets wegzetten of aan de kant leggen als je klaar bent. Ze is klaar met lezen en legt het boek weg.",
+    "explanation": "Iets wegleggen betekent dat je het opbergt of aan de kant legt.",
     "wrongExplanations": {
-      "1": "'Omleggen' = een route veranderen of iets om iemands hals leggen. Dat past niet bij een boek op een nachtkastje.",
-      "2": "'Voorleggen' = iets aan iemand presenteren. Er is niemand die het boek moet beoordelen.",
-      "3": "'Bijleggen' = een ruzie oplossen. Dat past niet bij een boek."
+      "1": "Iets wegleggen betekent dat je het opbergt of aan de kant legt. Vergelijk dat met deze zin: De politie legt het verkeer om.",
+      "2": "Iets wegleggen betekent dat je het opbergt of aan de kant legt. Vergelijk dat met deze zin: Ik leg de vraag aan de groep voor.",
+      "3": "Iets wegleggen betekent dat je het opbergt of aan de kant legt. Vergelijk dat met deze zin: De buren leggen hun ruzie bij."
     },
-    "hint": "Ze stopt met lezen en legt het boek aan de kant.",
+    "hint": "Het boek mocht terug naar zijn plaats.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na het lezen legde ze het boek op haar nachtkastje ______."
+    ],
+    "lesson": {
+      "fixed": "legde",
+      "prefix": "weg",
+      "pattern": "split",
+      "examples": {
+        "om": "De politie legt het verkeer *om*.",
+        "voor": "Ik leg de vraag aan de groep *voor*.",
+        "bij": "De buren leggen hun ruzie *bij*."
+      }
+    }
   },
   {
     "sentence": "Voor de nieuwe woonwijk wordt eerst een weg ______.",
@@ -588,16 +739,25 @@
       "bijgelegd"
     ],
     "correct": 0,
-    "explanation": "'Aanleggen' = iets bouwen of maken, zoals een weg. Voor een nieuwe wijk moet er infrastructuur komen.",
+    "explanation": "Een weg aanleggen betekent een nieuwe weg maken.",
     "wrongExplanations": {
-      "1": "'Afleggen' = een afstand reizen. Een weg kun je gebruiken om afstand af te leggen, maar de weg zelf wordt aangelegd.",
-      "2": "'Uitleggen' = iets duidelijk maken. Een weg leg je niet uit in deze context.",
-      "3": "'Bijleggen' = een ruzie oplossen. Dat past niet bij bouwen."
+      "1": "Een weg aanleggen betekent een nieuwe weg maken. Vergelijk dat met deze zin: We hebben tien kilometer afgelegd.",
+      "2": "Een weg aanleggen betekent een nieuwe weg maken. Vergelijk dat met deze zin: De docent heeft de regel uitgelegd.",
+      "3": "Een weg aanleggen betekent een nieuwe weg maken. Vergelijk dat met deze zin: De buren hebben hun ruzie bijgelegd."
     },
-    "hint": "De weg bestaat nog niet en wordt gemaakt.",
+    "hint": "Ze maken een nieuwe verbinding voor het verkeer.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "afgelegd": "We hebben tien kilometer *afgelegd*.",
+        "uitgelegd": "De docent heeft de regel *uitgelegd*.",
+        "bijgelegd": "De buren hebben hun ruzie *bijgelegd*."
+      }
+    }
   },
   {
     "sentence": "In de vakantie hebben we met de auto meer dan duizend kilometer ______.",
@@ -608,16 +768,25 @@
       "vastgelegd"
     ],
     "correct": 0,
-    "explanation": "'Afleggen' = een afstand reizen of overbruggen. Duizend kilometer is de afstand die je hebt gereden.",
+    "explanation": "Kilometers afleggen betekent een bepaalde afstand reizen.",
     "wrongExplanations": {
-      "1": "'Aanleggen' = iets bouwen of met een boot stoppen. Dat past niet bij kilometers rijden.",
-      "2": "'Omleggen' = een route veranderen. Je kunt een route omleggen, maar je legt kilometers af.",
-      "3": "'Vastleggen' = noteren of documenteren. Je kunt de route vastleggen, maar de afstand zelf heb je afgelegd."
+      "1": "Kilometers afleggen betekent een bepaalde afstand reizen. Vergelijk dat met deze zin: De gemeente heeft een fietspad aangelegd.",
+      "2": "Kilometers afleggen betekent een bepaalde afstand reizen. Vergelijk dat met deze zin: Het verkeer is tijdens de werkzaamheden omgelegd.",
+      "3": "Kilometers afleggen betekent een bepaalde afstand reizen. Vergelijk dat met deze zin: We hebben de afspraken schriftelijk vastgelegd."
     },
-    "hint": "Kilometers reis je: die leg je ...",
+    "hint": "Het gaat om de afstand die we hebben gereden.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "aangelegd": "De gemeente heeft een fietspad *aangelegd*.",
+        "omgelegd": "Het verkeer is tijdens de werkzaamheden *omgelegd*.",
+        "vastgelegd": "We hebben de afspraken schriftelijk *vastgelegd*."
+      }
+    }
   },
   {
     "sentence": "Zij wil haar geld niet op een gewone spaarrekening laten staan, maar liever slim ______.",
@@ -680,7 +849,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na jaren stilte hebben de broers hun ruzie eindelijk ______.",
+    "sentence": "Na jaren ruzie hebben de broers vrede gesloten. Ze hebben hun conflict eindelijk ___.",
     "options": [
       "bijgelegd",
       "vastgelegd",
@@ -688,19 +857,31 @@
       "omgelegd"
     ],
     "correct": 0,
-    "explanation": "'Een ruzie bijleggen' = het weer goedmaken na een conflict. De broers stoppen met ruzie maken.",
+    "explanation": "Een conflict bijleggen betekent dat je er samen een einde aan maakt.",
     "wrongExplanations": {
-      "1": "'Vastleggen' = noteren of documenteren. Je kunt afspraken vastleggen, maar geen ruzie oplossen.",
-      "2": "'Opleggen' = verplicht maken of als straf geven. Dat past niet bij het goedmaken.",
-      "3": "'Omleggen' = een route veranderen. Dat past niet bij een ruzie."
+      "1": "Een conflict bijleggen betekent dat je er samen een einde aan maakt. Vergelijk dat met deze zin: We hebben de afspraken schriftelijk vastgelegd.",
+      "2": "Een conflict bijleggen betekent dat je er samen een einde aan maakt. Vergelijk dat met deze zin: De school heeft de leerling een straf opgelegd.",
+      "3": "Een conflict bijleggen betekent dat je er samen een einde aan maakt. Vergelijk dat met deze zin: Het verkeer is tijdens de werkzaamheden omgelegd."
     },
-    "hint": "Na een conflict maken mensen het weer goed.",
+    "hint": "Ze zijn weer vrienden.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na jaren stilte hebben de broers hun ruzie eindelijk ______."
+    ],
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "examples": {
+        "vastgelegd": "We hebben de afspraken schriftelijk *vastgelegd*.",
+        "opgelegd": "De school heeft de leerling een straf *opgelegd*.",
+        "omgelegd": "Het verkeer is tijdens de werkzaamheden *omgelegd*."
+      }
+    }
   },
   {
-    "sentence": "Voor het examen heb ik mijn paspoort en pen al in mijn tas ______.",
+    "sentence": "Voor het examen heb ik mijn paspoort en pen alvast op tafel ___ zodat ik ze morgen niet vergeet.",
     "options": [
       "klaargelegd",
       "uitgelegd",
@@ -708,16 +889,28 @@
       "belegd"
     ],
     "correct": 0,
-    "explanation": "'Klaarleggen' = spullen alvast voorbereiden. Paspoort en pen liggen klaar zodat je ze niet vergeet.",
+    "explanation": "Iets klaarleggen betekent dat je het alvast gereedlegt.",
     "wrongExplanations": {
-      "1": "'Uitleggen' = iets duidelijk maken. Je legt geen paspoort en pen uit.",
-      "2": "'Opleggen' = verplicht maken of als straf geven. Dat past niet bij spullen voor een examen.",
-      "3": "'Beleggen' = investeren, brood beleggen of een vergadering organiseren. Dat past niet bij spullen in een tas."
+      "1": "Iets klaarleggen betekent dat je het alvast gereedlegt. Vergelijk dat met deze zin: De docent heeft de regel uitgelegd.",
+      "2": "Iets klaarleggen betekent dat je het alvast gereedlegt. Vergelijk dat met deze zin: De school heeft de leerling een straf opgelegd.",
+      "3": "Iets klaarleggen betekent dat je het alvast gereedlegt. Vergelijk dat met deze zin: De voorzitter heeft een vergadering belegd."
     },
-    "hint": "Je bereidt je spullen alvast voor.",
+    "hint": "Mijn spullen liggen gereed voor morgen.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Voor het examen heb ik mijn paspoort en pen al in mijn tas ______."
+    ],
+    "lesson": {
+      "prefix": "klaar",
+      "pattern": "participle",
+      "examples": {
+        "uitgelegd": "De docent heeft de regel *uitgelegd*.",
+        "opgelegd": "De school heeft de leerling een straf *opgelegd*.",
+        "belegd": "De voorzitter heeft een vergadering *belegd*."
+      }
+    }
   },
   {
     "sentence": "Kun je de sleutels daar op de balie ______?",
@@ -768,16 +961,26 @@
       "op"
     ],
     "correct": 0,
-    "explanation": "'Uitleggen' = iets duidelijk maken. Stap voor stap past goed bij uitleg geven.",
+    "explanation": "Iets uitleggen betekent dat je duidelijk maakt hoe het zit.",
     "wrongExplanations": {
-      "1": "'Voorleggen' = iets presenteren voor een reactie of besluit. De verpleegkundige geeft hier uitleg.",
-      "2": "'Vastleggen' = noteren of documenteren. Dat past niet bij stap voor stap vertellen hoe iets moet.",
-      "3": "'Opleggen' = verplicht maken of als straf geven. Dat past niet bij medicijnen uitleggen."
+      "1": "Iets uitleggen betekent dat je duidelijk maakt hoe het zit. Vergelijk dat met deze zin: Ik leg de vraag aan de groep voor.",
+      "2": "Iets uitleggen betekent dat je duidelijk maakt hoe het zit. Vergelijk dat met deze zin: We leggen onze afspraken vast.",
+      "3": "Iets uitleggen betekent dat je duidelijk maakt hoe het zit. Vergelijk dat met deze zin: De rechter legt een boete op."
     },
-    "hint": "Iemand maakt de instructies duidelijk.",
+    "hint": "Ze vertelde me precies hoe het moest.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "fixed": "legde",
+      "prefix": "uit",
+      "pattern": "split",
+      "examples": {
+        "voor": "Ik leg de vraag aan de groep *voor*.",
+        "vast": "We leggen onze afspraken *vast*.",
+        "op": "De rechter legt een boete *op*."
+      }
+    }
   },
   {
     "sentence": "Door de verbouwing is de ingang van het gebouw tijdelijk ______.",
@@ -820,44 +1023,68 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De gemeente heeft bedrijven strengere milieuregels ______.",
+    "sentence": "De gemeente heeft bedrijven strengere milieuregels ___. Ze zijn verplicht zich eraan te houden.",
     "options": [
       "opgelegd",
       "overlegd",
-      "voorgelegd",
+      "afgelegd",
       "aangelegd"
     ],
     "correct": 0,
-    "explanation": "'Opleggen' = regels of verplichtingen geven. De bedrijven moeten zich aan de strengere regels houden.",
+    "explanation": "Regels opleggen betekent dat je bepaalt dat anderen zich eraan moeten houden.",
     "wrongExplanations": {
-      "1": "'Overleggen' = samen bespreken. De zin zegt niet dat de regels samen zijn besproken.",
-      "2": "'Voorleggen' = iets presenteren voor reactie of besluit. Hier zijn de regels al verplicht.",
-      "3": "'Aanleggen' = iets bouwen of met een schip stoppen. Dat past niet bij regels."
+      "1": "Regels opleggen betekent dat je bepaalt dat anderen zich eraan moeten houden. Vergelijk dat met deze zin: Ik heb met de huisarts overlegd.",
+      "2": "Regels opleggen betekent dat je bepaalt dat anderen zich eraan moeten houden. Vergelijk dat met deze zin: We hebben tien kilometer afgelegd.",
+      "3": "Regels opleggen betekent dat je bepaalt dat anderen zich eraan moeten houden. Vergelijk dat met deze zin: De gemeente heeft een fietspad aangelegd."
     },
-    "hint": "De regels worden verplicht gemaakt.",
+    "hint": "De regels zijn bindend.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De gemeente heeft bedrijven strengere milieuregels ______."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "overlegd": "Ik heb met de huisarts *overlegd*.",
+        "afgelegd": "We hebben tien kilometer *afgelegd*.",
+        "aangelegd": "De gemeente heeft een fietspad *aangelegd*."
+      }
+    }
   },
   {
-    "sentence": "Vanwege een ongeluk werd het verkeer via een andere straat ______.",
+    "sentence": "Vanwege een ongeluk werd het verkeer tijdelijk ___ via de parallelweg.",
     "options": [
       "omgelegd",
-      "verlegd",
+      "bijgelegd",
       "afgelegd",
       "uitgelegd"
     ],
     "correct": 0,
-    "explanation": "'Omleggen' = verkeer of een route via een andere weg laten lopen. Een ongeluk kan voor een omleiding zorgen.",
+    "explanation": "Verkeer omleggen betekent dat je het via een andere route laat rijden.",
     "wrongExplanations": {
-      "1": "'Verleggen' = iets naar een andere plek verplaatsen. Bij verkeer via een andere straat is 'omleggen' de vaste keuze.",
-      "2": "'Afleggen' = een afstand reizen. Het verkeer wordt niet afgelegd.",
-      "3": "'Uitleggen' = iets duidelijk maken. Dat past niet bij verkeer."
+      "1": "Verkeer omleggen betekent dat je het via een andere route laat rijden. Vergelijk dat met deze zin: De buren hebben hun ruzie bijgelegd.",
+      "2": "Verkeer omleggen betekent dat je het via een andere route laat rijden. Vergelijk dat met deze zin: We hebben tien kilometer afgelegd.",
+      "3": "Verkeer omleggen betekent dat je het via een andere route laat rijden. Vergelijk dat met deze zin: De docent heeft de regel uitgelegd."
     },
-    "hint": "Het verkeer krijgt een omleiding.",
+    "hint": "De auto’s moesten een andere route volgen.",
     "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Vanwege een ongeluk werd het verkeer via een andere straat ______."
+    ],
+    "lesson": {
+      "prefix": "om",
+      "pattern": "participle",
+      "examples": {
+        "bijgelegd": "De buren hebben hun ruzie *bijgelegd*.",
+        "afgelegd": "We hebben tien kilometer *afgelegd*.",
+        "uitgelegd": "De docent heeft de regel *uitgelegd*."
+      }
+    }
   },
   {
     "sentence": "We moeten eerst met de administratie ______ of deze kosten vergoed worden.",
@@ -940,24 +1167,43 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De adviseur legde drie opties aan de klant ______.",
+    "sentence": "De adviseur legde het voorstel ter goedkeuring aan de klant ___. De klant moest nog beslissen.",
     "options": [
       "voor",
-      "uit",
+      "vast",
       "neer",
       "weg"
     ],
     "correct": 0,
-    "explanation": "'Voorleggen' = iets presenteren zodat iemand kan kiezen of reageren. De klant krijgt drie opties te zien.",
+    "explanation": "Iets aan iemand voorleggen betekent dat je om een reactie of beslissing vraagt.",
     "wrongExplanations": {
-      "1": "'Uitleggen' = iets duidelijk maken. Dat kan met opties, maar 'aan de klant' plus keuzes past hier beter bij voorleggen.",
-      "2": "'Neerleggen' = iets fysiek ergens leggen. Opties aan een klant leg je voor.",
-      "3": "'Wegleggen' = iets opbergen. Dan ziet de klant de opties niet."
+      "1": "Iets aan iemand voorleggen betekent dat je om een reactie of beslissing vraagt. Vergelijk dat met deze zin: We leggen onze afspraken vast.",
+      "2": "Iets aan iemand voorleggen betekent dat je om een reactie of beslissing vraagt. Vergelijk dat met deze zin: Ik leg het boek op tafel neer.",
+      "3": "Iets aan iemand voorleggen betekent dat je om een reactie of beslissing vraagt. Vergelijk dat met deze zin: Ze legt haar telefoon weg."
     },
-    "hint": "De klant moet de opties beoordelen.",
+    "hint": "De adviseur vroeg de klant om een oordeel.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De adviseur legde drie opties aan de klant ______."
+    ],
+    "lesson": {
+      "fixed": "legde",
+      "prefix": "voor",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "aan de klant",
+          "at": 47
+        }
+      ],
+      "examples": {
+        "vast": "We leggen onze afspraken *vast*.",
+        "neer": "Ik leg het boek op tafel *neer*.",
+        "weg": "Ze legt haar telefoon *weg*."
+      }
+    }
   },
   {
     "sentence": "Kun je de laptop na de les weer in de kast ______?",
@@ -1000,78 +1246,163 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De leraar heeft de regel drie keer ___.",
-    "options": ["uitgelegd", "opgelegd", "vastgelegd", "bijgelegd"],
+    "sentence": "De leraar heeft drie keer ___ hoe de regel werkt. Daarna begreep iedereen het.",
+    "options": [
+      "uitgelegd",
+      "opgelegd",
+      "vastgelegd",
+      "bijgelegd"
+    ],
     "correct": 0,
-    "explanation": "'Uitleggen' = iets duidelijk maken, verklaren. De leraar heeft de regel uitgelegd.",
+    "explanation": "Uitleggen betekent duidelijk maken hoe iets werkt.",
     "wrongExplanations": {
-      "1": "'Opleggen' = iemand iets verplichten. De leraar legt de regel niet op — hij legt hem uit.",
-      "2": "'Vastleggen' = iets schriftelijk registreren. Regels leg je niet vast door te herhalen.",
-      "3": "'Bijleggen' = een conflict oplossen. Regels leg je niet bij."
+      "1": "Uitleggen betekent duidelijk maken hoe iets werkt. Vergelijk dat met deze zin: De school heeft de leerling een straf opgelegd.",
+      "2": "Uitleggen betekent duidelijk maken hoe iets werkt. Vergelijk dat met deze zin: We hebben de afspraken schriftelijk vastgelegd.",
+      "3": "Uitleggen betekent duidelijk maken hoe iets werkt. Vergelijk dat met deze zin: De buren hebben hun ruzie bijgelegd."
     },
-    "hint": "De leraar legde de regel uit zodat leerlingen het begrepen.",
+    "hint": "Hij maakte de regel begrijpelijk.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De leraar heeft de regel drie keer ___."
+    ],
+    "lesson": {
+      "prefix": "uit",
+      "pattern": "participle",
+      "examples": {
+        "opgelegd": "De school heeft de leerling een straf *opgelegd*.",
+        "vastgelegd": "We hebben de afspraken schriftelijk *vastgelegd*.",
+        "bijgelegd": "De buren hebben hun ruzie *bijgelegd*."
+      }
+    }
   },
   {
-    "sentence": "Gisteren hebben we alle afspraken schriftelijk ___.",
-    "options": ["vastgelegd", "bijgelegd", "uitgelegd", "opgelegd"],
+    "sentence": "Gisteren hebben we alle afspraken in een ondertekend contract ___.",
+    "options": [
+      "vastgelegd",
+      "bijgelegd",
+      "uitgelegd",
+      "omgelegd"
+    ],
     "correct": 0,
-    "explanation": "'Vastleggen' = iets officieel of schriftelijk registreren. De afspraken zijn op papier gezet.",
+    "explanation": "Afspraken vastleggen betekent dat je ze zo opschrijft dat je ze later kunt controleren.",
     "wrongExplanations": {
-      "1": "'Bijleggen' = een ruzie oplossen. Afspraken leg je niet bij.",
-      "2": "'Uitleggen' = verklaren. Je legt afspraken uit aan iemand, maar je legt ze schriftelijk vast.",
-      "3": "'Opleggen' = iets verplicht opleggen. Afspraken die je zelf maakt leg je vast, niet op."
+      "1": "Afspraken vastleggen betekent dat je ze zo opschrijft dat je ze later kunt controleren. Vergelijk dat met deze zin: De buren hebben hun ruzie bijgelegd.",
+      "2": "Afspraken vastleggen betekent dat je ze zo opschrijft dat je ze later kunt controleren. Vergelijk dat met deze zin: De docent heeft de regel uitgelegd.",
+      "3": "Afspraken vastleggen betekent dat je ze zo opschrijft dat je ze later kunt controleren. Vergelijk dat met deze zin: Het verkeer is tijdens de werkzaamheden omgelegd."
     },
-    "hint": "We noteerden de afspraken officieel op papier.",
+    "hint": "We hebben de afspraken officieel op papier gezet.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Gisteren hebben we alle afspraken schriftelijk ___."
+    ],
+    "lesson": {
+      "prefix": "vast",
+      "pattern": "participle",
+      "examples": {
+        "bijgelegd": "De buren hebben hun ruzie *bijgelegd*.",
+        "uitgelegd": "De docent heeft de regel *uitgelegd*.",
+        "omgelegd": "Het verkeer is tijdens de werkzaamheden *omgelegd*."
+      }
+    }
   },
   {
-    "sentence": "De rechter heeft de verdachte een taakstraf ___.",
-    "options": ["opgelegd", "uitgelegd", "vastgelegd", "bijgelegd"],
+    "sentence": "De rechter heeft de verdachte een taakstraf van veertig uur ___. Hij moet die straf nu uitvoeren.",
+    "options": [
+      "opgelegd",
+      "afgelegd",
+      "klaargelegd",
+      "bijgelegd"
+    ],
     "correct": 0,
-    "explanation": "'Opleggen' = iemand iets verplichten, een straf of maatregel geven. De rechter heeft de straf opgelegd.",
+    "explanation": "Een straf opleggen betekent dat je als rechter bepaalt welke straf iemand krijgt.",
     "wrongExplanations": {
-      "1": "'Uitleggen' = verklaren. De rechter legt misschien de straf uit, maar de taakstraf zelf wordt opgelegd.",
-      "2": "'Vastleggen' = schriftelijk registreren. Een straf leg je op, niet vast.",
-      "3": "'Bijleggen' = een conflict oplossen. De rechter lost geen conflict bij — hij legt een straf op."
+      "1": "Een straf opleggen betekent dat je als rechter bepaalt welke straf iemand krijgt. Vergelijk dat met deze zin: We hebben tien kilometer afgelegd.",
+      "2": "Een straf opleggen betekent dat je als rechter bepaalt welke straf iemand krijgt. Vergelijk dat met deze zin: Ik heb mijn kleren voor morgen klaargelegd.",
+      "3": "Een straf opleggen betekent dat je als rechter bepaalt welke straf iemand krijgt. Vergelijk dat met deze zin: De buren hebben hun ruzie bijgelegd."
     },
-    "hint": "De rechter gaf de verdachte een straf.",
+    "hint": "Wie bepaalde welke straf hij kreeg?",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De rechter heeft de verdachte een taakstraf ___."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "afgelegd": "We hebben tien kilometer *afgelegd*.",
+        "klaargelegd": "Ik heb mijn kleren voor morgen *klaargelegd*.",
+        "bijgelegd": "De buren hebben hun ruzie *bijgelegd*."
+      }
+    }
   },
   {
-    "sentence": "Na een lang gesprek hebben de vrienden hun ruzie eindelijk ___.",
-    "options": ["bijgelegd", "uitgelegd", "opgelegd", "vastgelegd"],
+    "sentence": "Na een lang gesprek waren de vrienden het weer eens. Ze hadden hun ruzie ___.",
+    "options": [
+      "bijgelegd",
+      "uitgelegd",
+      "opgelegd",
+      "vastgelegd"
+    ],
     "correct": 0,
-    "explanation": "'Bijleggen' = een conflict of ruzie oplossen. Na het gesprek zijn ze het weer eens.",
+    "explanation": "Een ruzie bijleggen betekent dat je weer vrede sluit.",
     "wrongExplanations": {
-      "1": "'Uitleggen' = verklaren. Je legt een ruzie niet uit — je legt hem bij.",
-      "2": "'Opleggen' = verplichten. De vrienden leggen de ruzie niet op aan iemand.",
-      "3": "'Vastleggen' = schriftelijk registreren. Ruzies leg je niet vast."
+      "1": "Een ruzie bijleggen betekent dat je weer vrede sluit. Vergelijk dat met deze zin: De docent heeft de regel uitgelegd.",
+      "2": "Een ruzie bijleggen betekent dat je weer vrede sluit. Vergelijk dat met deze zin: De school heeft de leerling een straf opgelegd.",
+      "3": "Een ruzie bijleggen betekent dat je weer vrede sluit. Vergelijk dat met deze zin: We hebben de afspraken schriftelijk vastgelegd."
     },
-    "hint": "Na het gesprek was de ruzie opgelost.",
+    "hint": "Het conflict was voorbij.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na een lang gesprek hebben de vrienden hun ruzie eindelijk ___."
+    ],
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "examples": {
+        "uitgelegd": "De docent heeft de regel *uitgelegd*.",
+        "opgelegd": "De school heeft de leerling een straf *opgelegd*.",
+        "vastgelegd": "We hebben de afspraken schriftelijk *vastgelegd*."
+      }
+    }
   },
   {
-    "sentence": "De stad liet weten dat er een nieuw fietspad was ___.",
-    "options": ["aangelegd", "bijgelegd", "vastgelegd", "opgelegd"],
+    "sentence": "Waar eerst alleen gras was, is een nieuw fietspad ___. Gisteren reden de eerste fietsers erover.",
+    "options": [
+      "aangelegd",
+      "bijgelegd",
+      "vastgelegd",
+      "opgelegd"
+    ],
     "correct": 0,
-    "explanation": "'Aanleggen' = iets bouwen of installeren (weg, fietspad, tuin). De gemeente heeft een fietspad aangelegd.",
+    "explanation": "Een fietspad aanleggen betekent dat je het bouwt.",
     "wrongExplanations": {
-      "1": "'Bijleggen' = een conflict oplossen of geld bijdragen. Een fietspad leg je aan, niet bij.",
-      "2": "'Vastleggen' = schriftelijk registreren. Een fietspad leg je niet vast.",
-      "3": "'Opleggen' = iets verplichten. Fietspaden legt men aan, niet op."
+      "1": "Een fietspad aanleggen betekent dat je het bouwt. Vergelijk dat met deze zin: De buren hebben hun ruzie bijgelegd.",
+      "2": "Een fietspad aanleggen betekent dat je het bouwt. Vergelijk dat met deze zin: We hebben de afspraken schriftelijk vastgelegd.",
+      "3": "Een fietspad aanleggen betekent dat je het bouwt. Vergelijk dat met deze zin: De school heeft de leerling een straf opgelegd."
     },
-    "hint": "Er is een nieuw fietspad gebouwd door de gemeente.",
+    "hint": "Er is een nieuw pad gemaakt.",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De stad liet weten dat er een nieuw fietspad was ___."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "bijgelegd": "De buren hebben hun ruzie *bijgelegd*.",
+        "vastgelegd": "We hebben de afspraken schriftelijk *vastgelegd*.",
+        "opgelegd": "De school heeft de leerling een straf *opgelegd*."
+      }
+    }
   }
 ]

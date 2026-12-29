@@ -120,7 +120,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het slechte weer heeft de hele week ___.",
+    "sentence": "Het slechte weer heeft de hele week ___. Het bleef maar regenen.",
     "options": [
       "aangehouden",
       "opgehouden",
@@ -128,19 +128,31 @@
       "tegengehouden"
     ],
     "correct": 0,
-    "explanation": "'Aanhouden' = voortduren, blijven bestaan. Als slecht weer aanhoudt, duurt het langer dan verwacht en stopt het niet.",
+    "explanation": "Aanhouden betekent hier blijven voortduren.",
     "wrongExplanations": {
-      "1": "'Ophouden' = stoppen. Als het slechte weer ophoudt, stopt het juist — dat is het tegenovergestelde.",
-      "2": "'Bijhouden' = iets registreren. Je houdt slecht weer niet 'bij'.",
-      "3": "'Tegenhouden' = blokkeren. Je houdt slecht weer niet 'tegen' in deze betekenis."
+      "1": "Aanhouden betekent hier blijven voortduren. Vergelijk dat met deze zin: Het is net opgehouden met regenen.",
+      "2": "Aanhouden betekent hier blijven voortduren. Vergelijk dat met deze zin: De fietser heeft het peloton goed bijgehouden.",
+      "3": "Aanhouden betekent hier blijven voortduren. Vergelijk dat met deze zin: De keeper heeft de bal tegengehouden."
     },
-    "hint": "Het slechte weer bleef de hele week duren. Welk prefix past bij 'blijven voortduren'?",
+    "hint": "Het weer veranderde niet.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het slechte weer heeft de hele week ___."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "opgehouden": "Het is net *opgehouden* met regenen.",
+        "bijgehouden": "De fietser heeft het peloton goed *bijgehouden*.",
+        "tegengehouden": "De keeper heeft de bal *tegengehouden*."
+      }
+    }
   },
   {
-    "sentence": "Gelukkig is de regen na een uur ___.",
+    "sentence": "Gelukkig is de regen na een uur ___. Daarna bleef het droog.",
     "options": [
       "opgehouden",
       "aangehouden",
@@ -148,16 +160,28 @@
       "volgehouden"
     ],
     "correct": 0,
-    "explanation": "'Ophouden' = stoppen. Als de regen ophoudt, stopt die met vallen. Dit is de vaste combinatie voor regen of een activiteit die eindigt.",
+    "explanation": "Ophouden betekent hier stoppen.",
     "wrongExplanations": {
-      "1": "'Aanhouden' = voortduren. Dan zou de regen zijn doorgegaan — dat is het tegenovergestelde.",
-      "2": "'Bijhouden' = iets registreren. Regen houdt niets 'bij'.",
-      "3": "'Volhouden' = doorzetten. 'De regen heeft volgehouden' is geen gebruikelijke combinatie."
+      "1": "Ophouden betekent hier stoppen. Vergelijk dat met deze zin: De regen heeft uren aangehouden.",
+      "2": "Ophouden betekent hier stoppen. Vergelijk dat met deze zin: De fietser heeft het peloton goed bijgehouden.",
+      "3": "Ophouden betekent hier stoppen. Vergelijk dat met deze zin: Ze heeft het tot het einde volgehouden."
     },
-    "hint": "Na een uur stopte de regen. Welk prefix past bij 'stoppen, eindigen'?",
+    "hint": "Het regende niet meer.",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Gelukkig is de regen na een uur ___."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "participle",
+      "examples": {
+        "aangehouden": "De regen heeft uren *aangehouden*.",
+        "bijgehouden": "De fietser heeft het peloton goed *bijgehouden*.",
+        "volgehouden": "Ze heeft het tot het einde *volgehouden*."
+      }
+    }
   },
   {
     "sentence": "De accountant heeft alle uitgaven nauwkeurig ___.",
@@ -168,39 +192,60 @@
       "tegengehouden"
     ],
     "correct": 0,
-    "explanation": "'Bijhouden' = nauwkeurig registreren of documenteren. Uitgaven 'bijhouden' is de vaste combinatie voor het documenteren van financiële gegevens.",
+    "explanation": "Uitgaven bijhouden betekent dat je steeds opschrijft wat je uitgeeft.",
     "wrongExplanations": {
-      "1": "'Aanhouden' = iemand arresteren of iets laten voortduren. Je houdt uitgaven niet 'aan'.",
-      "2": "'Inhouden' = bevatten of impliceren. Je houdt uitgaven niet 'in' in boekhoudkundige zin.",
-      "3": "'Tegenhouden' = blokkeren. Je houdt uitgaven niet 'tegen'."
+      "1": "Uitgaven bijhouden betekent dat je steeds opschrijft wat je uitgeeft. Vergelijk dat met deze zin: De regen heeft uren aangehouden.",
+      "2": "Uitgaven bijhouden betekent dat je steeds opschrijft wat je uitgeeft. Vergelijk dat met deze zin: Ik heb mijn adem ingehouden.",
+      "3": "Uitgaven bijhouden betekent dat je steeds opschrijft wat je uitgeeft. Vergelijk dat met deze zin: De keeper heeft de bal tegengehouden."
     },
-    "hint": "De accountant registreerde elke uitgave. Welk prefix past bij 'nauwkeurig registreren of documenteren'?",
+    "hint": "Hij noteerde elke betaling.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "examples": {
+        "aangehouden": "De regen heeft uren *aangehouden*.",
+        "ingehouden": "Ik heb mijn adem *ingehouden*.",
+        "tegengehouden": "De keeper heeft de bal *tegengehouden*."
+      }
+    }
   },
   {
-    "sentence": "De douane heeft de verdachte zending bij de grens ___.",
+    "sentence": "De keeper heeft de bal met één hand ___. Zo voorkwam ze een doelpunt.",
     "options": [
       "tegengehouden",
-      "aangehouden",
+      "bijgehouden",
       "opgehouden",
       "ingehouden"
     ],
     "correct": 0,
-    "explanation": "'Tegenhouden' = verhinderen dat iets doorkomt. De douane blokkeerde de zending en liet die niet passeren.",
+    "explanation": "Een bal tegenhouden betekent dat je ervoor zorgt dat hij niet verdergaat.",
     "wrongExplanations": {
-      "1": "'Aanhouden' = arresteren (een persoon) of voortduren. Voor het blokkeren van een zending bij de grens is 'tegenhouden' de vaste term.",
-      "2": "'Ophouden' = stoppen (intransitief). Als transitief werkwoord voor het blokkeren van een zending gebruik je 'tegenhouden'.",
-      "3": "'Inhouden' = bevatten of impliceren. Je houdt een zending niet 'in'."
+      "1": "Een bal tegenhouden betekent dat je ervoor zorgt dat hij niet verdergaat. Vergelijk dat met deze zin: De fietser heeft het peloton goed bijgehouden.",
+      "2": "Een bal tegenhouden betekent dat je ervoor zorgt dat hij niet verdergaat. Vergelijk dat met deze zin: Het is net opgehouden met regenen.",
+      "3": "Een bal tegenhouden betekent dat je ervoor zorgt dat hij niet verdergaat. Vergelijk dat met deze zin: Ik heb mijn adem ingehouden."
     },
-    "hint": "De douane liet de zending niet door. Welk prefix past bij 'verhinderen dat iets doorkomt'?",
+    "hint": "De bal mocht niet in het doel belanden.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De douane heeft de verdachte zending bij de grens ___."
+    ],
+    "lesson": {
+      "prefix": "tegen",
+      "pattern": "participle",
+      "examples": {
+        "bijgehouden": "De fietser heeft het peloton goed *bijgehouden*.",
+        "opgehouden": "Het is net *opgehouden* met regenen.",
+        "ingehouden": "Ik heb mijn adem *ingehouden*."
+      }
+    }
   },
   {
-    "sentence": "Ondanks alle kritiek heeft zij haar standpunt ___.",
+    "sentence": "De training was zwaar, maar zij heeft het tot het einde ___. Ze gaf niet op.",
     "options": [
       "volgehouden",
       "aangehouden",
@@ -208,19 +253,31 @@
       "tegengehouden"
     ],
     "correct": 0,
-    "explanation": "'Volhouden' = iets blijven beweren of handhaven. Een standpunt 'volhouden' betekent dat je erbij blijft, ook onder druk.",
+    "explanation": "Iets volhouden betekent dat je ermee doorgaat, ook als het moeilijk is.",
     "wrongExplanations": {
-      "1": "'Aanhouden' = iemand arresteren of iets laten voortduren. Je houdt een standpunt niet 'aan' in deze betekenis.",
-      "2": "'Bijhouden' = iets registreren of gelijke tred houden. Je houdt een standpunt niet 'bij'.",
-      "3": "'Tegenhouden' = blokkeren. Je houdt een standpunt niet 'tegen'."
+      "1": "Iets volhouden betekent dat je ermee doorgaat, ook als het moeilijk is. Vergelijk dat met deze zin: De regen heeft uren aangehouden.",
+      "2": "Iets volhouden betekent dat je ermee doorgaat, ook als het moeilijk is. Vergelijk dat met deze zin: De fietser heeft het peloton goed bijgehouden.",
+      "3": "Iets volhouden betekent dat je ermee doorgaat, ook als het moeilijk is. Vergelijk dat met deze zin: De keeper heeft de bal tegengehouden."
     },
-    "hint": "Ze bleef bij haar standpunt, ondanks alle kritiek. Welk prefix past bij 'een bewering of standpunt blijven handhaven'?",
+    "hint": "Ze bleef doorgaan ondanks de moeite.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ondanks alle kritiek heeft zij haar standpunt ___."
+    ],
+    "lesson": {
+      "prefix": "vol",
+      "pattern": "participle",
+      "examples": {
+        "aangehouden": "De regen heeft uren *aangehouden*.",
+        "bijgehouden": "De fietser heeft het peloton goed *bijgehouden*.",
+        "tegengehouden": "De keeper heeft de bal *tegengehouden*."
+      }
+    }
   },
   {
-    "sentence": "De werkgever liet weten dat hij een deel van het loon heeft ___ wegens het verzuim.",
+    "sentence": "De werkgever heeft een bedrag ___ op mijn loon. Daardoor kreeg ik deze maand minder uitbetaald.",
     "options": [
       "ingehouden",
       "aangehouden",
@@ -228,16 +285,34 @@
       "tegengehouden"
     ],
     "correct": 0,
-    "explanation": "'Inhouden' = een deel van het loon niet uitbetalen. 'Loon inhouden' is de juridisch-formele term voor het achterhouden van salaris.",
+    "explanation": "Een bedrag inhouden op het loon betekent dat je het vóór de betaling aftrekt.",
     "wrongExplanations": {
-      "1": "'Aanhouden' = iemand arresteren of iets laten voortduren. Je houdt loon niet 'aan'.",
-      "2": "'Bijhouden' = iets registreren. Je houdt loon niet 'bij' in deze betekenis.",
-      "3": "'Tegenhouden' = blokkeren. Je houdt loon niet 'tegen' — daarvoor gebruik je 'inhouden'."
+      "1": "Een bedrag inhouden op het loon betekent dat je het vóór de betaling aftrekt. Vergelijk dat met deze zin: De regen heeft uren aangehouden.",
+      "2": "Een bedrag inhouden op het loon betekent dat je het vóór de betaling aftrekt. Vergelijk dat met deze zin: De fietser heeft het peloton goed bijgehouden.",
+      "3": "Een bedrag inhouden op het loon betekent dat je het vóór de betaling aftrekt. Vergelijk dat met deze zin: De keeper heeft de bal tegengehouden."
     },
-    "hint": "De werkgever betaalde het salaris niet volledig uit. Welk prefix is de vaste term voor het achterhouden van loon?",
+    "hint": "Het bedrag is van mijn loon afgetrokken.",
     "tense": "perfectum",
     "wordOrder": "bijzin",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De werkgever liet weten dat hij een deel van het loon heeft ___ wegens het verzuim."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "op mijn loon",
+          "at": 34
+        }
+      ],
+      "examples": {
+        "aangehouden": "De regen heeft uren *aangehouden*.",
+        "bijgehouden": "De fietser heeft het peloton goed *bijgehouden*.",
+        "tegengehouden": "De keeper heeft de bal *tegengehouden*."
+      }
+    }
   },
   {
     "sentence": "Hij klaagde dat de hoofdpijn al drie dagen ___.",
@@ -420,24 +495,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De beveiligingsdeuren zijn bedoeld om ongewenste bezoekers ___.",
+    "sentence": "We sluiten de ramen om de kou ___. Binnen moet het warm blijven.",
     "options": [
       "buiten te houden",
       "vast te houden",
-      "tegen te houden",
+      "op te houden",
       "bij te houden"
     ],
     "correct": 0,
-    "explanation": "'Buitenhouden' = niet naar binnen laten. De deuren zijn er om ongewenste bezoekers te weren.",
+    "explanation": "Iets buitenhouden betekent dat je zorgt dat het niet binnenkomt.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = vasthouden of arresteren. Deuren houden mensen buiten, ze houden ze niet vast.",
-      "2": "'Tegenhouden' = stoppen. Buitenhouden is het weren; tegenhouden is het stoppen.",
-      "3": "'Bijhouden' = bijhouden (administratie). Deuren houden mensen buiten, ze houden ze niet bij."
+      "1": "Iets buitenhouden betekent dat je zorgt dat het niet binnenkomt. Vergelijk dat met deze zin: Hij vraagt me zijn tas even vast te houden.",
+      "2": "Iets buitenhouden betekent dat je zorgt dat het niet binnenkomt. Vergelijk dat met deze zin: Ze vraagt hem om met dat lawaai op te houden.",
+      "3": "Iets buitenhouden betekent dat je zorgt dat het niet binnenkomt. Vergelijk dat met deze zin: Ik probeer mijn administratie bij te houden."
     },
-    "hint": "De deuren moeten ongewenste bezoekers weren.",
+    "hint": "De kou mag het huis niet in.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De beveiligingsdeuren zijn bedoeld om ongewenste bezoekers ___."
+    ],
+    "lesson": {
+      "prefix": "buiten",
+      "pattern": "te",
+      "examples": {
+        "vast te houden": "Hij vraagt me zijn tas even *vast te houden*.",
+        "op te houden": "Ze vraagt hem om met dat lawaai *op te houden*.",
+        "bij te houden": "Ik probeer mijn administratie *bij te houden*."
+      }
+    }
   },
   {
     "sentence": "Ze doet haar best om werk en privé strikt ___.",
@@ -463,47 +550,77 @@
     ]
   },
   {
-    "sentence": "Hij lijkt informatie over de deal ___ — we weten niets.",
+    "sentence": "Hij lijkt bewust informatie over de deal ___. Hij weet meer dan hij vertelt.",
     "options": [
       "achter te houden",
       "vast te houden",
-      "bij te houden",
+      "op te houden",
       "buiten te houden"
     ],
     "correct": 0,
-    "explanation": "'Achterhouden' = informatie niet delen, verborgen houden. Hij deelt de informatie niet.",
+    "explanation": "Informatie achterhouden betekent dat je die niet met anderen deelt.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Hij houdt informatie achter, hij houdt ze niet vast.",
-      "2": "'Bijhouden' = bijhouden (administratie). Hij houdt informatie achter, hij houdt ze niet bij.",
-      "3": "'Buitenhouden' = niet binnenlaten. Hij houdt informatie achter, hij houdt ze niet buiten."
+      "1": "Informatie achterhouden betekent dat je die niet met anderen deelt. Vergelijk dat met deze zin: Hij vraagt me zijn tas even vast te houden.",
+      "2": "Informatie achterhouden betekent dat je die niet met anderen deelt. Vergelijk dat met deze zin: Ze vraagt hem om met dat lawaai op te houden.",
+      "3": "Informatie achterhouden betekent dat je die niet met anderen deelt. Vergelijk dat met deze zin: Ik sluit de deur om de kou buiten te houden."
     },
-    "hint": "Hij deelt de informatie over de deal niet.",
+    "hint": "Hij verzwijgt een deel van wat hij weet.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij lijkt informatie over de deal ___ — we weten niets."
+    ],
+    "lesson": {
+      "prefix": "achter",
+      "pattern": "te",
+      "examples": {
+        "vast te houden": "Hij vraagt me zijn tas even *vast te houden*.",
+        "op te houden": "Ze vraagt hem om met dat lawaai *op te houden*.",
+        "buiten te houden": "Ik sluit de deur om de kou *buiten te houden*."
+      }
+    }
   },
   {
-    "sentence": "Het is onethisch om bewijs van de rechtbank ___.",
+    "sentence": "De advocaat vroeg hem geen bewijs ___ voor de rechter. Alle documenten moesten op tafel komen.",
     "options": [
       "achter te houden",
       "vast te houden",
       "tegen te houden",
-      "bij te houden"
+      "op te houden"
     ],
     "correct": 0,
-    "explanation": "'Achterhouden' = verborgen houden, niet vrijgeven. Bewijs niet vrijgeven aan de rechtbank is onethisch.",
+    "explanation": "Bewijs achterhouden betekent dat je het bewust niet laat zien.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Bewijs houd je achter, je houdt het niet vast.",
-      "2": "'Tegenhouden' = stoppen. Je houdt bewijs achter (verborgen), je houdt het niet tegen.",
-      "3": "'Bijhouden' = bijhouden (administratie). Je houdt bewijs achter, je houdt het niet bij."
+      "1": "Bewijs achterhouden betekent dat je het bewust niet laat zien. Vergelijk dat met deze zin: Hij vraagt me zijn tas even vast te houden.",
+      "2": "Bewijs achterhouden betekent dat je het bewust niet laat zien. Vergelijk dat met deze zin: De keeper probeert de bal tegen te houden.",
+      "3": "Bewijs achterhouden betekent dat je het bewust niet laat zien. Vergelijk dat met deze zin: Ze vraagt hem om met dat lawaai op te houden."
     },
-    "hint": "Bewijs voor de rechtbank verborgen houden is onethisch.",
+    "hint": "De rechter moet alle informatie krijgen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Het is onethisch om bewijs van de rechtbank ___."
+    ],
+    "lesson": {
+      "prefix": "achter",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "voor de rechter",
+          "at": 38
+        }
+      ],
+      "examples": {
+        "vast te houden": "Hij vraagt me zijn tas even *vast te houden*.",
+        "tegen te houden": "De keeper probeert de bal *tegen te houden*.",
+        "op te houden": "Ze vraagt hem om met dat lawaai *op te houden*."
+      }
+    }
   },
   {
-    "sentence": "Ze heeft haar agenda goed ___ — er is nog plek op donderdag.",
+    "sentence": "Ze heeft donderdagmiddag ___ voor het gesprek. Daarom heeft ze toen geen andere afspraken gepland.",
     "options": [
       "vrijgehouden",
       "vastgehouden",
@@ -511,16 +628,28 @@
       "achtergehouden"
     ],
     "correct": 0,
-    "explanation": "'Vrijhouden' = ervoor zorgen dat iets beschikbaar blijft. Ze heeft donderdag vrij gehouden in haar agenda.",
+    "explanation": "Tijd vrijhouden betekent dat je dan niets anders plant.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Ze heeft de agenda vrijgehouden, ze heeft hem niet vastgehouden.",
-      "2": "'Bijhouden' = bijhouden. Ze heeft de plek vrijgehouden, ze heeft ze niet bijgehouden.",
-      "3": "'Achterhouden' = verborgen houden. Ze heeft de plek vrijgehouden, ze heeft niets achtergehouden."
+      "1": "Tijd vrijhouden betekent dat je dan niets anders plant. Vergelijk dat met deze zin: Ik heb haar hand vastgehouden.",
+      "2": "Tijd vrijhouden betekent dat je dan niets anders plant. Vergelijk dat met deze zin: Ik heb mijn uitgaven bijgehouden.",
+      "3": "Tijd vrijhouden betekent dat je dan niets anders plant. Vergelijk dat met deze zin: Hij heeft belangrijke informatie achtergehouden."
     },
-    "hint": "Ze heeft ervoor gezorgd dat donderdag beschikbaar blijft.",
+    "hint": "Ze wilde op dat moment beschikbaar zijn.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft haar agenda goed ___ — er is nog plek op donderdag."
+    ],
+    "lesson": {
+      "prefix": "vrij",
+      "pattern": "participle",
+      "examples": {
+        "vastgehouden": "Ik heb haar hand *vastgehouden*.",
+        "bijgehouden": "Ik heb mijn uitgaven *bijgehouden*.",
+        "achtergehouden": "Hij heeft belangrijke informatie *achtergehouden*."
+      }
+    }
   },
   {
     "sentence": "Zou je die plek op de parkeerplaats voor me kunnen ___?",
@@ -583,7 +712,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na de kosten heeft ze weinig geld ___.",
+    "sentence": "Na betaling van alle rekeningen heeft ze maar tien euro ___. De rest van haar loon is op.",
     "options": [
       "overgehouden",
       "vastgehouden",
@@ -591,19 +720,31 @@
       "achtergehouden"
     ],
     "correct": 0,
-    "explanation": "'Overhouden' = na aftrek van kosten nog iets hebben. Na alle kosten heeft ze weinig geld over.",
+    "explanation": "Geld overhouden betekent dat je na je uitgaven nog geld hebt.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Ze houdt geld over, ze houdt het niet vast.",
-      "2": "'Bijhouden' = bijhouden. Ze houdt geld over, ze houdt het niet bij.",
-      "3": "'Achterhouden' = verborgen houden. Ze houdt geld over, ze houdt het niet achter."
+      "1": "Geld overhouden betekent dat je na je uitgaven nog geld hebt. Vergelijk dat met deze zin: Ik heb haar hand vastgehouden.",
+      "2": "Geld overhouden betekent dat je na je uitgaven nog geld hebt. Vergelijk dat met deze zin: Ik heb mijn uitgaven bijgehouden.",
+      "3": "Geld overhouden betekent dat je na je uitgaven nog geld hebt. Vergelijk dat met deze zin: Hij heeft belangrijke informatie achtergehouden."
     },
-    "hint": "Na alle kosten heeft ze weinig geld over.",
+    "hint": "Welk bedrag bleef er nog over?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na de kosten heeft ze weinig geld ___."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "vastgehouden": "Ik heb haar hand *vastgehouden*.",
+        "bijgehouden": "Ik heb mijn uitgaven *bijgehouden*.",
+        "achtergehouden": "Hij heeft belangrijke informatie *achtergehouden*."
+      }
+    }
   },
   {
-    "sentence": "Van drie weken vakantie houdt ze altijd een week ___.",
+    "sentence": "Ze heeft drie weken vakantie en gebruikt er twee. Ze houdt dus nog één week ___.",
     "options": [
       "over",
       "vast",
@@ -611,16 +752,29 @@
       "achter"
     ],
     "correct": 0,
-    "explanation": "'Overhouden' = nog iets over hebben. Van haar drie weken vakantie houdt ze altijd één week over.",
+    "explanation": "Je houdt over wat je nog niet hebt gebruikt.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Ze houdt vakantie over, ze houdt haar niet vast.",
-      "2": "'Bijhouden' = bijhouden. Ze houdt vakantie over, ze houdt ze niet bij.",
-      "3": "'Achterhouden' = verborgen houden. Ze houdt vakantie over, ze houdt ze niet achter."
+      "1": "Je houdt over wat je nog niet hebt gebruikt. Vergelijk dat met deze zin: Ik houd de ladder vast.",
+      "2": "Je houdt over wat je nog niet hebt gebruikt. Vergelijk dat met deze zin: Ik houd de score bij.",
+      "3": "Je houdt over wat je nog niet hebt gebruikt. Vergelijk dat met deze zin: Hij houdt de cijfers bewust achter."
     },
-    "hint": "Van haar drie weken vakantie heeft ze altijd één week niet gebruikt.",
+    "hint": "Bereken hoeveel vakantietijd er nog is.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Van drie weken vakantie houdt ze altijd een week ___."
+    ],
+    "lesson": {
+      "fixed": "houdt",
+      "prefix": "over",
+      "pattern": "split",
+      "examples": {
+        "vast": "Ik houd de ladder *vast*.",
+        "bij": "Ik houd de score *bij*.",
+        "achter": "Hij houdt de cijfers bewust *achter*."
+      }
+    }
   },
   {
     "sentence": "De gemeente is verplicht de wegen en fietspaden goed te ___.",
@@ -703,27 +857,45 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze besloot haar bijdrage aan het gesprek ___.",
+    "sentence": "Onder water probeerde hij zo lang mogelijk zijn adem ___.",
     "options": [
       "in te houden",
-      "vast te houden",
+      "buiten te houden",
       "bij te houden",
       "op te houden"
     ],
     "correct": 0,
-    "explanation": "'Inhouden' = terugdringen, niet uiten. Ze besloot haar mening voor zichzelf te houden.",
+    "explanation": "Je adem inhouden betekent dat je even stopt met ademen.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Ze houdt haar bijdrage in, ze houdt haar niet vast.",
-      "2": "'Bijhouden' = bijhouden (administratie). Ze houdt haar bijdrage in, ze houdt haar niet bij.",
-      "3": "'Ophouden' = stoppen. Ze houdt haar bijdrage in, ze houdt er niet mee op."
+      "1": "Je adem inhouden betekent dat je even stopt met ademen. Vergelijk dat met deze zin: Ik sluit de deur om de kou buiten te houden.",
+      "2": "Je adem inhouden betekent dat je even stopt met ademen. Vergelijk dat met deze zin: Ik probeer mijn administratie bij te houden.",
+      "3": "Je adem inhouden betekent dat je even stopt met ademen. Vergelijk dat met deze zin: Ze vraagt hem om met dat lawaai op te houden."
     },
-    "hint": "Ze besloot haar mening niet te uiten.",
+    "hint": "Hij ademde even niet.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze besloot haar bijdrage aan het gesprek ___."
+    ],
+    "lesson": {
+      "prefix": "in",
+      "pattern": "te",
+      "anchors": [
+        {
+          "text": "adem",
+          "at": 48
+        }
+      ],
+      "examples": {
+        "buiten te houden": "Ik sluit de deur om de kou *buiten te houden*.",
+        "bij te houden": "Ik probeer mijn administratie *bij te houden*.",
+        "op te houden": "Ze vraagt hem om met dat lawaai *op te houden*."
+      }
+    }
   },
   {
-    "sentence": "Hoe lang ben je van plan dit ___ zonder hulp te vragen?",
+    "sentence": "Je werkt nu al weken zonder vrije dag. Hoe lang denk je dit nog ___ zonder uitgeput te raken?",
     "options": [
       "vol te houden",
       "vast te houden",
@@ -731,16 +903,28 @@
       "op te houden"
     ],
     "correct": 0,
-    "explanation": "'Volhouden' = doorzetten, niet opgeven. Ze vraagt hoe lang hij doorzet zonder hulp.",
+    "explanation": "Iets volhouden betekent ermee doorgaan ondanks de moeite.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Je houdt vol (doorzet), je houdt niet vast.",
-      "2": "'Bijhouden' = bijhouden. Je houdt vol, je houdt niet bij.",
-      "3": "'Ophouden' = stoppen. Volhouden = doorzetten; ophouden = stoppen."
+      "1": "Iets volhouden betekent ermee doorgaan ondanks de moeite. Vergelijk dat met deze zin: Hij vraagt me zijn tas even vast te houden.",
+      "2": "Iets volhouden betekent ermee doorgaan ondanks de moeite. Vergelijk dat met deze zin: Ik probeer mijn administratie bij te houden.",
+      "3": "Iets volhouden betekent ermee doorgaan ondanks de moeite. Vergelijk dat met deze zin: Ze vraagt hem om met dat lawaai op te houden."
     },
-    "hint": "Ze vraagt hoe lang hij blijft doorzetten zonder hulp te vragen.",
+    "hint": "Hoe lang kun je zo doorgaan?",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hoe lang ben je van plan dit ___ zonder hulp te vragen?"
+    ],
+    "lesson": {
+      "prefix": "vol",
+      "pattern": "te",
+      "examples": {
+        "vast te houden": "Hij vraagt me zijn tas even *vast te houden*.",
+        "bij te houden": "Ik probeer mijn administratie *bij te houden*.",
+        "op te houden": "Ze vraagt hem om met dat lawaai *op te houden*."
+      }
+    }
   },
   {
     "sentence": "Het hoge tempo van de vergadering was moeilijk te ___.",
@@ -763,24 +947,42 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na de aanhouding heeft de politie de verdachte drie dagen ___.",
+    "sentence": "De politie heeft de verdachte op heterdaad ___ en naar het bureau gebracht voor verhoor.",
     "options": [
       "aangehouden",
-      "vastgehouden",
-      "tegengehouden",
+      "volgehouden",
+      "ingehouden",
       "bijgehouden"
     ],
     "correct": 0,
-    "explanation": "'Aanhouden' = arresteren en in hechtenis houden. De politie heeft de verdachte drie dagen vastgehouden na de aanhouding.",
+    "explanation": "Iemand aanhouden betekent hier dat de politie die persoon arresteert.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Aanhouden = arresteren; vasthouden = niet loslaten na aanhouding. Beide zijn hier mogelijk, maar 'aanhouden' is de vaste term voor arretsteren.",
-      "2": "'Tegenhouden' = stoppen. De verdachte is aangehouden, niet tegengehouden.",
-      "3": "'Bijhouden' = bijhouden. De verdachte is aangehouden, niet bijgehouden."
+      "1": "Iemand aanhouden betekent hier dat de politie die persoon arresteert. Vergelijk dat met deze zin: Ze heeft het tot het einde volgehouden.",
+      "2": "Iemand aanhouden betekent hier dat de politie die persoon arresteert. Vergelijk dat met deze zin: Ik heb mijn adem ingehouden.",
+      "3": "Iemand aanhouden betekent hier dat de politie die persoon arresteert. Vergelijk dat met deze zin: De trainer heeft de uitslagen bijgehouden."
     },
-    "hint": "De politie heeft de verdachte drie dagen in hechtenis gehouden na de aanhouding.",
+    "hint": "De agenten arresteerden hem.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Na de aanhouding heeft de politie de verdachte drie dagen ___."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "op heterdaad",
+          "at": 30
+        }
+      ],
+      "examples": {
+        "volgehouden": "Ze heeft het tot het einde *volgehouden*.",
+        "ingehouden": "Ik heb mijn adem *ingehouden*.",
+        "bijgehouden": "De trainer heeft de uitslagen *bijgehouden*."
+      }
+    }
   },
   {
     "sentence": "Kun je je lachen ___ als hij die grap vertelt?",
@@ -823,7 +1025,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze heeft haar idee ___ ondanks alle kritiek.",
+    "sentence": "Ze heeft ondanks alle kritiek ___ aan haar oorspronkelijke plan. Ze veranderde er niets aan.",
     "options": [
       "vastgehouden",
       "bijgehouden",
@@ -831,59 +1033,101 @@
       "aangehouden"
     ],
     "correct": 0,
-    "explanation": "'Vasthouden aan' = trouw blijven aan, niet loslaten. Ze heeft haar idee niet losgelaten ondanks de kritiek.",
+    "explanation": "Vasthouden aan een plan betekent dat je het niet loslaat.",
     "wrongExplanations": {
-      "1": "'Bijgehouden' = bijgehouden (administratie). Ze heeft haar idee vastgehouden, niet bijgehouden.",
-      "2": "'Tegengehouden' = gestopt. Ze heeft haar idee vastgehouden (gekoesterd), ze heeft niets tegengehouden.",
-      "3": "'Aangehouden' = doorgegaan of gearresteerd. Ze heeft haar idee vastgehouden, niet aangehouden."
+      "1": "Vasthouden aan een plan betekent dat je het niet loslaat. Vergelijk dat met deze zin: De trainer heeft de uitslagen bijgehouden.",
+      "2": "Vasthouden aan een plan betekent dat je het niet loslaat. Vergelijk dat met deze zin: De keeper heeft de bal tegengehouden.",
+      "3": "Vasthouden aan een plan betekent dat je het niet loslaat. Vergelijk dat met deze zin: De regen heeft uren aangehouden."
     },
-    "hint": "Ze heeft haar idee trouw gehouden ondanks alle kritiek.",
+    "hint": "Ze bleef trouw aan haar plan.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft haar idee ___ ondanks alle kritiek."
+    ],
+    "lesson": {
+      "prefix": "vast",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 34
+        }
+      ],
+      "examples": {
+        "bijgehouden": "De trainer heeft de uitslagen *bijgehouden*.",
+        "tegengehouden": "De keeper heeft de bal *tegengehouden*.",
+        "aangehouden": "De regen heeft uren *aangehouden*."
+      }
+    }
   },
   {
-    "sentence": "De grensbeveiliging heeft de smokkelaars ___.",
+    "sentence": "De hoge dijk heeft het water ___. Het dorp bleef droog.",
     "options": [
       "tegengehouden",
-      "vastgehouden",
+      "opgehouden",
       "bijgehouden",
-      "aangehouden"
+      "ingehouden"
     ],
     "correct": 0,
-    "explanation": "'Tegenhouden' = stoppen, beletten door te gaan. De grensbeveiliging heeft de smokkelaars gestopt.",
+    "explanation": "Water tegenhouden betekent dat je het niet verder laat stromen.",
     "wrongExplanations": {
-      "1": "'Vastgehouden' = niet losgelaten. Ze zijn tegengehouden (gestopt), niet vastgehouden.",
-      "2": "'Bijgehouden' = bijgehouden. Ze zijn tegengehouden, niet bijgehouden.",
-      "3": "'Aangehouden' = gearresteerd. Tegengehouden = gestopt aan de grens; aangehouden = gearresteerd."
+      "1": "Water tegenhouden betekent dat je het niet verder laat stromen. Vergelijk dat met deze zin: Het is net opgehouden met regenen.",
+      "2": "Water tegenhouden betekent dat je het niet verder laat stromen. Vergelijk dat met deze zin: De trainer heeft de uitslagen bijgehouden.",
+      "3": "Water tegenhouden betekent dat je het niet verder laat stromen. Vergelijk dat met deze zin: Ik heb mijn adem ingehouden."
     },
-    "hint": "De grensbeveiliging heeft de smokkelaars gestopt.",
+    "hint": "De dijk voorkwam dat het water het dorp bereikte.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De grensbeveiliging heeft de smokkelaars ___."
+    ],
+    "lesson": {
+      "prefix": "tegen",
+      "pattern": "participle",
+      "examples": {
+        "opgehouden": "Het is net *opgehouden* met regenen.",
+        "bijgehouden": "De trainer heeft de uitslagen *bijgehouden*.",
+        "ingehouden": "Ik heb mijn adem *ingehouden*."
+      }
+    }
   },
   {
-    "sentence": "De organisatie heeft informatie over de financiën ___.",
+    "sentence": "De organisatie heeft bewust informatie over de schulden ___. De leden kregen die cijfers niet te zien.",
     "options": [
       "achtergehouden",
       "vastgehouden",
-      "bijgehouden",
+      "opgehouden",
       "vrijgehouden"
     ],
     "correct": 0,
-    "explanation": "'Achterhouden' = verborgen houden, niet vrijgeven. De organisatie heeft de financiële informatie niet gedeeld.",
+    "explanation": "Informatie achterhouden betekent dat je die bewust niet doorgeeft.",
     "wrongExplanations": {
-      "1": "'Vastgehouden' = niet losgelaten. Informatie wordt achtergehouden, niet vastgehouden.",
-      "2": "'Bijgehouden' = bijgehouden. Informatie wordt achtergehouden, niet bijgehouden.",
-      "3": "'Vrijgehouden' = beschikbaar gehouden. Achterhouden is het tegenovergestelde van vrijhouden."
+      "1": "Informatie achterhouden betekent dat je die bewust niet doorgeeft. Vergelijk dat met deze zin: Ik heb haar hand vastgehouden.",
+      "2": "Informatie achterhouden betekent dat je die bewust niet doorgeeft. Vergelijk dat met deze zin: Het is net opgehouden met regenen.",
+      "3": "Informatie achterhouden betekent dat je die bewust niet doorgeeft. Vergelijk dat met deze zin: Ik heb vrijdag voor je vrijgehouden."
     },
-    "hint": "De organisatie heeft de financiële informatie niet gedeeld.",
+    "hint": "De cijfers werden verzwegen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De organisatie heeft informatie over de financiën ___."
+    ],
+    "lesson": {
+      "prefix": "achter",
+      "pattern": "participle",
+      "examples": {
+        "vastgehouden": "Ik heb haar hand *vastgehouden*.",
+        "opgehouden": "Het is net *opgehouden* met regenen.",
+        "vrijgehouden": "Ik heb vrijdag voor je *vrijgehouden*."
+      }
+    }
   },
   {
-    "sentence": "Ze heeft de hele dag vrijdag ___ voor het sollicitatiegesprek.",
+    "sentence": "Ze heeft de hele vrijdag ___ voor haar sollicitatiegesprek. Ze maakte geen andere afspraken.",
     "options": [
       "vrijgehouden",
       "vastgehouden",
@@ -891,16 +1135,28 @@
       "achtergehouden"
     ],
     "correct": 0,
-    "explanation": "'Vrijhouden' = beschikbaar houden. Ze heeft ervoor gezorgd dat vrijdag beschikbaar bleef.",
+    "explanation": "Een dag vrijhouden betekent dat je die dag niets anders plant.",
     "wrongExplanations": {
-      "1": "'Vastgehouden' = niet losgelaten. Ze heeft vrijdag vrijgehouden, niet vastgehouden.",
-      "2": "'Bijgehouden' = bijgehouden. Ze heeft vrijdag vrijgehouden, niet bijgehouden.",
-      "3": "'Achtergehouden' = verborgen gehouden. Ze heeft vrijdag vrijgehouden, niet achtergehouden."
+      "1": "Een dag vrijhouden betekent dat je die dag niets anders plant. Vergelijk dat met deze zin: Ik heb haar hand vastgehouden.",
+      "2": "Een dag vrijhouden betekent dat je die dag niets anders plant. Vergelijk dat met deze zin: De trainer heeft de uitslagen bijgehouden.",
+      "3": "Een dag vrijhouden betekent dat je die dag niets anders plant. Vergelijk dat met deze zin: Hij heeft belangrijke informatie achtergehouden."
     },
-    "hint": "Ze heeft ervoor gezorgd dat vrijdag vrij bleef voor het gesprek.",
+    "hint": "Haar agenda bleef die dag leeg.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft de hele dag vrijdag ___ voor het sollicitatiegesprek."
+    ],
+    "lesson": {
+      "prefix": "vrij",
+      "pattern": "participle",
+      "examples": {
+        "vastgehouden": "Ik heb haar hand *vastgehouden*.",
+        "bijgehouden": "De trainer heeft de uitslagen *bijgehouden*.",
+        "achtergehouden": "Hij heeft belangrijke informatie *achtergehouden*."
+      }
+    }
   },
   {
     "sentence": "Haar schaamte heeft haar lang ___ om hulp te vragen.",
@@ -923,24 +1179,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na alle uitgaven heeft hij dit jaar niets ___.",
+    "sentence": "Na alle uitgaven heeft hij dit jaar niets ___. Zijn hele inkomen is op.",
     "options": [
       "overgehouden",
       "vastgehouden",
       "bijgehouden",
-      "achtergehouden"
+      "aangehouden"
     ],
     "correct": 0,
-    "explanation": "'Overhouden' = na aftrek nog iets hebben. Na alle uitgaven heeft hij niets overgehouden.",
+    "explanation": "Niets overhouden betekent dat alles is opgebruikt.",
     "wrongExplanations": {
-      "1": "'Vastgehouden' = niet losgelaten. Hij heeft niets overgehouden, niet vastgehouden.",
-      "2": "'Bijgehouden' = bijgehouden. Hij heeft niets overgehouden, niet bijgehouden.",
-      "3": "'Achtergehouden' = verborgen gehouden. Hij heeft niets overgehouden, niet achtergehouden."
+      "1": "Niets overhouden betekent dat alles is opgebruikt. Vergelijk dat met deze zin: Ik heb haar hand vastgehouden.",
+      "2": "Niets overhouden betekent dat alles is opgebruikt. Vergelijk dat met deze zin: De trainer heeft de uitslagen bijgehouden.",
+      "3": "Niets overhouden betekent dat alles is opgebruikt. Vergelijk dat met deze zin: De regen heeft uren aangehouden."
     },
-    "hint": "Na alle uitgaven heeft hij niets meer over.",
+    "hint": "Wat bleef er na de betalingen nog over?",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na alle uitgaven heeft hij dit jaar niets ___."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "examples": {
+        "vastgehouden": "Ik heb haar hand *vastgehouden*.",
+        "bijgehouden": "De trainer heeft de uitslagen *bijgehouden*.",
+        "aangehouden": "De regen heeft uren *aangehouden*."
+      }
+    }
   },
   {
     "sentence": "De eigenaar heeft het pand jarenlang slecht ___.",
@@ -983,7 +1251,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze hadden de hele avond een toon ___ die niemand durfde te doorbreken.",
+    "sentence": "De mist heeft de hele ochtend ___. Pas na de middag werd het zicht beter.",
     "options": [
       "aangehouden",
       "vastgehouden",
@@ -991,16 +1259,28 @@
       "tegengehouden"
     ],
     "correct": 0,
-    "explanation": "'Aanhouden' = volhouden, blijven hanteren. Ze handhaafden de hele avond dezelfde toon.",
+    "explanation": "Aanhouden betekent hier dat iets lange tijd blijft duren.",
     "wrongExplanations": {
-      "1": "'Vastgehouden' = niet losgelaten. Ze hebben een toon aangehouden, niet vastgehouden.",
-      "2": "'Bijgehouden' = bijgehouden. Ze hebben een toon aangehouden, niet bijgehouden.",
-      "3": "'Tegengehouden' = gestopt. Ze hebben een toon aangehouden, niet tegengehouden."
+      "1": "Aanhouden betekent hier dat iets lange tijd blijft duren. Vergelijk dat met deze zin: Ik heb haar hand vastgehouden.",
+      "2": "Aanhouden betekent hier dat iets lange tijd blijft duren. Vergelijk dat met deze zin: De trainer heeft de uitslagen bijgehouden.",
+      "3": "Aanhouden betekent hier dat iets lange tijd blijft duren. Vergelijk dat met deze zin: De keeper heeft de bal tegengehouden."
     },
-    "hint": "Ze handhaafden de hele avond dezelfde toon.",
+    "hint": "De mist bleef uren hangen.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze hadden de hele avond een toon ___ die niemand durfde te doorbreken."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "vastgehouden": "Ik heb haar hand *vastgehouden*.",
+        "bijgehouden": "De trainer heeft de uitslagen *bijgehouden*.",
+        "tegengehouden": "De keeper heeft de bal *tegengehouden*."
+      }
+    }
   },
   {
     "sentence": "Zelfs toen iedereen van mening veranderde, ___ zij ___ aan haar standpunt.",
@@ -1069,7 +1349,7 @@
     ]
   },
   {
-    "sentence": "Hou ___ even! Ik moet je iets vertellen.",
+    "sentence": "Hou even ___ met dat getik! Ik kan me niet concentreren.",
     "options": [
       "op",
       "bij",
@@ -1077,15 +1357,34 @@
       "tegen"
     ],
     "correct": 0,
-    "explanation": "'Hou op' = stop even / pauzeer. Spreektaaluitdrukking. 'Ophouden' = stoppen.",
+    "explanation": "Ophouden met iets betekent dat je ermee stopt.",
     "wrongExplanations": {
-      "1": "'Hou bij' is geen losse spreektaaluitdrukking in deze context.",
-      "2": "'Hou vast' = hou iets vast. Past niet bij de betekenis 'wacht even'.",
-      "3": "'Hou tegen' = tegenhouden. Past niet."
+      "1": "Ophouden met iets betekent dat je ermee stopt. Vergelijk dat met deze zin: Ik houd de score bij.",
+      "2": "Ophouden met iets betekent dat je ermee stopt. Vergelijk dat met deze zin: Ik houd de ladder vast.",
+      "3": "Ophouden met iets betekent dat je ermee stopt. Vergelijk dat met deze zin: De keeper houdt de bal tegen."
     },
-    "hint": "Spreektaal: 'Wacht even / stop even!' — welk deelwoord?",
+    "hint": "Ik wil dat het geluid stopt.",
     "tense": "present",
     "wordOrder": "standard",
-    "register": "spreektaal"
+    "register": "spreektaal",
+    "previousSentences": [
+      "Hou ___ even! Ik moet je iets vertellen."
+    ],
+    "lesson": {
+      "fixed": "Hou",
+      "prefix": "op",
+      "pattern": "split",
+      "anchors": [
+        {
+          "text": "met",
+          "at": 13
+        }
+      ],
+      "examples": {
+        "bij": "Ik houd de score *bij*.",
+        "vast": "Ik houd de ladder *vast*.",
+        "tegen": "De keeper houdt de bal *tegen*."
+      }
+    }
   }
 ]
