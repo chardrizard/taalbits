@@ -3769,16 +3769,24 @@
       "uitkomen"
     ],
     "correct": 0,
-    "explanation": "Voorkómen betekent zorgen dat iets niet gebeurt. Het werkwoord blijft bij elkaar: de manager voorkomt problemen.",
+    "explanation": "Voorkómen betekent zorgen dat iets niet gebeurt: de manager voorkomt problemen. Vóórkomen betekent gebeuren: zulke problemen komen soms voor.",
     "wrongExplanations": {
-      "1": "Een periode doorkomen betekent dat je die doorstaat. De manager wil de problemen juist vermijden.",
-      "2": "Problemen tegenkomen betekent dat je ermee te maken krijgt. Dat wil de manager vermijden.",
-      "3": "Een verwachting kan uitkomen. Je kunt geen problemen uitkomen om ze te vermijden."
+      "1": "Iets doorkomen betekent een moeilijke tijd doorstaan. De manager wil zorgen dat de problemen niet ontstaan.",
+      "2": "Problemen tegenkomen betekent ermee te maken krijgen. De procedures moeten zorgen dat ze niet ontstaan.",
+      "3": "Een voorspelling kan uitkomen. Hier gaat het om problemen die juist niet mogen ontstaan."
     },
     "hint": "De procedures moeten ervoor zorgen dat de problemen niet ontstaan.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "lesson": {
+      "pattern": "static",
+      "examples": {
+        "doorkomen": "Met wat extra hulp kan ze deze moeilijke week *doorkomen*.",
+        "tegenkomen": "Bij het testen kun je onverwachte problemen *tegenkomen*.",
+        "uitkomen": "Die voorspelling kan nog *uitkomen*."
+      }
+    }
   },
   {
     "sentence": "Dat ___ nou typisch iets voor hem: altijd te laat komen!",

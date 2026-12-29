@@ -548,24 +548,36 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze is zo gefocust dat ze volledig in haar werk dreigt te ___.",
+    "sentence": "Ze werkt zo geconcentreerd dat ze helemaal in haar werk lijkt ___. Soms merkt ze pas laat dat het al avond is.",
     "options": [
-      "opgaan",
-      "meegaan",
-      "doorgaan",
-      "weggaan"
+      "op te gaan",
+      "mee te gaan",
+      "door te gaan",
+      "weg te gaan"
     ],
     "correct": 0,
-    "explanation": "'Opgaan in' = volledig geabsorbeerd zijn door iets. Ze gaat volledig op in haar werk en verliest het tijdsbesef.",
+    "explanation": "In je werk opgaan betekent dat je werk al je aandacht krijgt. Daardoor merk je bijvoorbeeld niet hoe laat het is.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen of lang meegaan. Je gaat op in je werk, je gaat niet mee.",
-      "2": "'Doorgaan' = verdergaan. Ze gaat op in haar werk, ze gaat niet alleen maar door.",
-      "3": "'Weggaan' = vertrekken. Ze gaat op in haar werk, ze gaat niet weg."
+      "1": "Meegaan betekent bijvoorbeeld iemand vergezellen. Hier verliest ze door haar werk het besef van tijd.",
+      "2": "Doorgaan betekent verdergaan. De zin benadrukt dat haar werk al haar aandacht vraagt.",
+      "3": "Weggaan betekent vertrekken. De zin gaat over haar volle aandacht voor het werk."
     },
-    "hint": "Ze is zo gefocust dat ze volledig geabsorbeerd raakt door haar werk.",
+    "hint": "Haar aandacht zit zo bij haar werk dat ze de tijd vergeet.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze is zo gefocust dat ze volledig in haar werk dreigt te ___."
+    ],
+    "lesson": {
+      "prefix": "op",
+      "pattern": "te",
+      "examples": {
+        "mee te gaan": "Hij vraagt me om naar het station *mee te gaan*.",
+        "door te gaan": "Ze besluit na de pauze met haar werk *door te gaan*.",
+        "weg te gaan": "Hij belooft na de vergadering meteen *weg te gaan*."
+      }
+    }
   },
   {
     "sentence": "Die uitzondering lijkt niet voor iedereen te ___.",
@@ -1116,24 +1128,36 @@
     }
   },
   {
-    "sentence": "Stijl en comfort hoeven niet altijd goed te ___.",
+    "sentence": "Stijl en comfort hoeven niet altijd goed ___.",
     "options": [
-      "samengaan",
-      "meegaan",
-      "doorgaan",
-      "opgaan"
+      "samen te gaan",
+      "mee te gaan",
+      "door te gaan",
+      "op te gaan"
     ],
     "correct": 0,
-    "explanation": "'Samengaan' = compatibel zijn. Stijl en comfort zijn niet altijd verenigbaar.",
+    "explanation": "Samengaan betekent hier goed bij elkaar passen. Een stoel kan mooi én comfortabel zijn.",
     "wrongExplanations": {
-      "1": "'Meegaan' = meekomen of lang meegaan. Ze gaan samen (zijn compatibel), ze gaan niet mee.",
-      "2": "'Doorgaan' = verdergaan. Ze gaan samen, ze gaan niet door.",
-      "3": "'Opgaan' = van toepassing zijn. Ze gaan samen, ze gaan niet op."
+      "1": "Meegaan betekent bijvoorbeeld dat iets lang bruikbaar blijft. Hier gaat het om de combinatie van twee eigenschappen.",
+      "2": "Doorgaan betekent verdergaan of plaatsvinden. Stijl en comfort zijn eigenschappen die wel of niet bij elkaar passen.",
+      "3": "Een regel die opgaat, is van toepassing. Hier gaat het erom of stijl en comfort bij elkaar passen."
     },
-    "hint": "Stijl en comfort zijn niet altijd verenigbaar.",
+    "hint": "De vraag is of die twee eigenschappen goed bij elkaar passen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Stijl en comfort hoeven niet altijd goed te ___."
+    ],
+    "lesson": {
+      "prefix": "samen",
+      "pattern": "te",
+      "examples": {
+        "mee te gaan": "Deze schoenen lijken nog jaren *mee te gaan*.",
+        "door te gaan": "Het team hoopt na de pauze *door te gaan*.",
+        "op te gaan": "Die regel lijkt hier niet *op te gaan*."
+      }
+    }
   },
   {
     "sentence": "Je mag pas ___ als je een geldig ticket hebt.",

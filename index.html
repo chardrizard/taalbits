@@ -390,15 +390,20 @@ function prepare(t,raw,i){
  for(const s of [raw.sentence,...(raw.previousSentences||[])])lookup.set(historyId(t.id,s),q);
  const l=raw.lesson;
  if(!l)return q;
+ q.lesson=l;
+ featured.push(q);
+ if(l.pattern==='static'){
+  q.label=l.label||key;
+  return q
+ }
  const pre=l.prefix,base=t.id;
- q.label=l.pattern==='static'?'ingenomen met':pre+base;
- q.pre=pre;q.base=base;q.lesson=l;
+ q.label=pre+base;q.pre=pre;q.base=base;
  q.form='P'+pre;
  if(l.pattern==='joined')q.form+='|S'+base;
  if(l.pattern==='participle')q.form+='|Ige|S'+key.slice(pre.length+2);
  if(l.pattern==='te'&&!l.fixed)q.form+='|I te |S'+base;
- q.motion=l.pattern!=='static';
- featured.push(q);return q
+ q.motion=true;
+ return q
 }
 async function fetchJSON(url){
  const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status);return r.json()
@@ -572,6 +577,17 @@ function submit(value){
  if(!ok(q,value))saveWrongToHistory({themeId:q.themeId,sentence:q.raw.sentence,correct:q.key,selected:value,explanation:q.note,acceptedAnswers:q.raw.acceptedAnswers||null,ts:Date.now()});
  active.hint=false;active.input='';quizHeader();showAnswer(q,value,false,true);
 }
+function lessonExample(q,choice){
+ const {examples,previousExamples,pattern}=q.lesson;
+ if(Object.hasOwn(examples,choice))return examples[choice];
+ if(previousExamples&&Object.hasOwn(previousExamples,choice))return previousExamples[choice];
+ // Saved mistakes can still carry the joined spelling from before a te repair.
+ if(pattern==='te'){
+  const updated=Object.keys(examples).find(form=>form.replace(' te ','')===choice);
+  if(updated)return examples[updated];
+ }
+ return '';
+}
 function showAnswer(q,a,review,animate){
  stopEffects();view=review?'detail':'done';const right=ok(q,a);main.scrollTop=0;
  let old,ex='',msg=q.note;
@@ -588,7 +604,7 @@ function showAnswer(q,a,review,animate){
  $('article').classList.add('done');
  const examples=q.lesson?.examples;
  if(examples){
-  ex=right?(review?Object.values(examples)[0]:''):(Object.hasOwn(examples,a)?examples[a]:'');
+  ex=right?(review?Object.values(examples)[0]:''):lessonExample(q,a);
  }
  const long=!right&&a.length>17;
  $('.feedback').innerHTML=(long?'<p class="was">Jij koos ‘'+safe(a)+'’</p>':'')+(review&&right&&q.typed&&normalize(a)!==normalize(q.key)?'<p class="note">Ook goed: '+safe(a)+'</p>':'')+(ex?'<p class="'+(examples?'pair':'note')+'">'+safe(ex).replace(/\*([^*]+)\*/g,'<em>$1</em>')+'</p>':'')+'<p class="note">'+safe(msg)+'</p>';

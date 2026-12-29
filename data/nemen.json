@@ -526,24 +526,36 @@
     }
   },
   {
-    "sentence": "Hij heeft bij zijn arts gevraagd of het mogelijk is om zelf bloed te ______ voor een bloedtest.",
+    "sentence": "Hij heeft aan zijn arts gevraagd of het mogelijk is om voor de test zelf bloed ___.",
     "options": [
-      "afnemen",
-      "opnemen",
-      "meenemen",
-      "innemen"
+      "af te nemen",
+      "op te nemen",
+      "mee te nemen",
+      "in te nemen"
     ],
     "correct": 0,
-    "explanation": "'Bloed afnemen' = bloed wegnemen uit het lichaam voor onderzoek. Dit is de standaard medische term voor bloedprikken.",
+    "explanation": "Bloed afnemen betekent dat je bloed uit het lichaam haalt voor onderzoek. Met te komt af vóór te: af te nemen.",
     "wrongExplanations": {
-      "1": "'Opnemen' = toelaten in het ziekenhuis of vastleggen — bloed wordt niet opgenomen; het wordt afgenomen.",
-      "2": "'Meenemen' = meenemen naar een andere plek — bloed neem je niet mee; het wordt afgenomen.",
-      "3": "'Innemen' = medicijnen slikken — bloed slik je niet; het wordt afgenomen voor onderzoek."
+      "1": "Bij opnemen leg je iets vast of laat je iemand toe. Hier gaat het om een bloedmonster.",
+      "2": "Bij meenemen vervoer je iets naar een andere plek. Hier moet hij eerst een bloedmonster krijgen.",
+      "3": "Bij innemen slik je bijvoorbeeld een medicijn. Voor deze test moet er juist bloed uit zijn lichaam."
     },
-    "hint": "De arts neemt iets uit je lichaam voor een test. Welk prefix past bij 'wegnemen uit het lichaam voor onderzoek'?",
+    "hint": "Hij wil een bloedmonster uit zijn eigen lichaam halen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij heeft bij zijn arts gevraagd of het mogelijk is om zelf bloed te ______ voor een bloedtest."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "te",
+      "examples": {
+        "op te nemen": "De journalist vraagt toestemming om het gesprek *op te nemen*.",
+        "mee te nemen": "De arts vraagt hem zijn identiteitsbewijs *mee te nemen*.",
+        "in te nemen": "Ze vergeet haar tablet soms *in te nemen*."
+      }
+    }
   },
   {
     "sentence": "Die grote vergadertafel neemt veel ruimte ______ in ons kleine kantoor; misschien moeten we hem vervangen.",
@@ -1365,7 +1377,8 @@
         "opgenomen": "Ze heeft het gesprek *opgenomen* met haar telefoon.",
         "aangenomen": "Ik heb het aanbod *aangenomen*.",
         "afgenomen": "De wind is *afgenomen*."
-      }
+      },
+      "label": "ingenomen met"
     }
   },
   {

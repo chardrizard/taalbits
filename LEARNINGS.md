@@ -59,3 +59,7 @@ Entry format:
 ## 2026-12-29 — Joined infinitives and punctuation
 - A short joined answer such as “inhalen” inherited the long gap’s minimum width. That left a visible space before the full stop even though the text and motion tests passed.
 - Let the hidden answer reserve its natural width for joined forms. Inspect punctuation after the reveal and check the gap position before and after the animation.
+
+## 2026-12-29 — Feedback for a whole-word answer
+- The first feedback check caught an example that highlighted *door te komen* for the choice *doorkomen* on komen:134.
+- Use the exact current choice in the highlighted contrast for this batch. Check older spellings separately in saved review.

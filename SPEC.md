@@ -199,3 +199,11 @@ Confirmed 29-12-2026. Extend Los en vast and Van twee kanten to the 157 audited 
 Use Anthropic Sonnet 5.5 through first-party Claude Code for draft Dutch edits and 471 contrasts. Supply only the selected public question IDs, sentences, options, keys and editorial rubric in small batches. Disable tools and repository access. Review every draft locally for meaning, separability, natural Dutch, one defensible answer, hints and explanations. Preserve earlier sentences for saved replay.
 
 Test all 628 selections, all contrasts, scoring, review, retry, saved replay, motion and reduced motion, narrow screens and offline use. Publish only tested changes to GitHub Pages and verify the live release.
+
+## Remaining bank · te, fragments and stress · 21 questions
+
+Approved for local implementation. Move *te* into all four answers on the 17 audited separable-verb prompts. Use the existing *te* animation. Correct the wording, options, hints and feedback flagged in the audit so each prompt has one defensible answer.
+
+Complete the three fragments in halen:46, halen:54 and halen:76. Reveal each answer with the joined animation. Mark halen:54 as a present-tense finite verb. Give komen:134 a whole-word reveal without animation and explain the stress contrast between *voorkómen* and *vóórkomen*.
+
+Preserve the exact earlier prompt text for saved replay. Keep the saved choice visible in review and provide fitting feedback when its form or option has changed. Local Chrome checks passed for all 84 selections and 63 current wrong-choice examples, plus review, retries, saved replay, motion replay, reduced motion, narrow screens and offline use. Publish the verified batch to GitHub Pages as approved.

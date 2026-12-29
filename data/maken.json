@@ -474,44 +474,68 @@
     }
   },
   {
-    "sentence": "Het bedrijf heeft beloofd de schade aan de omwonenden te ___.",
+    "sentence": "Het bedrijf heeft beloofd de fout ___ door de schade van de omwonenden te vergoeden.",
     "options": [
-      "goedmaken",
-      "uitmaken",
-      "afmaken",
-      "klaarmaken"
+      "goed te maken",
+      "uit te maken",
+      "af te maken",
+      "klaar te maken"
     ],
     "correct": 0,
-    "explanation": "'Goedmaken' = compenseren. Het bedrijf wil de geleden schade vergoeden.",
+    "explanation": "Een fout goedmaken betekent proberen de gevolgen te herstellen. Het bedrijf biedt daarvoor een vergoeding.",
     "wrongExplanations": {
-      "1": "'Uitmaken' = beëindigen of van belang zijn. Schade maak je goed, je maakt haar niet uit.",
-      "2": "'Afmaken' = voltooien. Schade maak je goed, je maakt haar niet af.",
-      "3": "'Klaarmaken' = voorbereiden. Schade maak je goed, je maakt haar niet klaar."
+      "1": "Iets uitmaken kan betekenen dat het verschil maakt. Het bedrijf neemt hier verantwoordelijkheid voor een fout.",
+      "2": "Iets afmaken betekent dat je het voltooit. De fout is al gemaakt. Het bedrijf wil de gevolgen herstellen.",
+      "3": "Iets klaarmaken betekent het voorbereiden. De vergoeding is bedoeld om de gevolgen van een fout te herstellen."
     },
-    "hint": "Het bedrijf wil de geleden schade vergoeden.",
+    "hint": "Het bedrijf wil iets doen om de gevolgen van zijn fout te herstellen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Het bedrijf heeft beloofd de schade aan de omwonenden te ___."
+    ],
+    "lesson": {
+      "prefix": "goed",
+      "pattern": "te",
+      "examples": {
+        "uit te maken": "Dat lijkt voor de prijs weinig *uit te maken*.",
+        "af te maken": "Ze blijft langer om het werk *af te maken*.",
+        "klaar te maken": "Hij gaat naar de keuken om het eten *klaar te maken*."
+      }
+    }
   },
   {
-    "sentence": "Ze hoopt het verloren vertrouwen ooit te ___.",
+    "sentence": "Ze had haar zus laten zitten en hoopte dat ___ door alsnog te helpen.",
     "options": [
-      "goedmaken",
-      "opmaken",
-      "afmaken",
-      "uitmaken"
+      "goed te maken",
+      "op te maken",
+      "af te maken",
+      "uit te maken"
     ],
     "correct": 0,
-    "explanation": "'Goedmaken' = herstellen wat verloren ging. Ze hoopt het vertrouwen te herstellen.",
+    "explanation": "Iets goedmaken betekent proberen de schade van een fout te herstellen. Ze biedt haar zus alsnog hulp aan.",
     "wrongExplanations": {
-      "1": "'Opmaken' = opmaken (geld, make-up). Vertrouwen maak je goed, je maakt het niet op.",
-      "2": "'Afmaken' = voltooien. Vertrouwen maak je goed, je maakt het niet af.",
-      "3": "'Uitmaken' = beëindigen of van belang zijn. Vertrouwen maak je goed, je maakt het niet uit."
+      "1": "Iets opmaken kan betekenen dat je het helemaal gebruikt. Ze wil juist iets doen voor haar zus na haar fout.",
+      "2": "Iets afmaken betekent het voltooien. Hier wil ze haar zus alsnog helpen om haar fout te herstellen.",
+      "3": "Het uitmaken betekent bijvoorbeeld een relatie beëindigen. Ze wil haar zus juist alsnog helpen."
     },
-    "hint": "Ze hoopt het verloren vertrouwen te herstellen.",
+    "hint": "Ze wil iets herstellen nadat ze haar zus heeft teleurgesteld.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze hoopt het verloren vertrouwen ooit te ___."
+    ],
+    "lesson": {
+      "prefix": "goed",
+      "pattern": "te",
+      "examples": {
+        "op te maken": "Hij probeert zijn tegoed vóór vrijdag *op te maken*.",
+        "af te maken": "Ze gaat zitten om haar verslag *af te maken*.",
+        "uit te maken": "Hij heeft besloten het met zijn vriend *uit te maken*."
+      }
+    }
   },
   {
     "sentence": "Ze wil zich met lippenstift en oogschaduw ______ voordat het feest begint.",
@@ -954,24 +978,36 @@
     }
   },
   {
-    "sentence": "Hij was zo boos dat hij zijn telefoon dreigde te ___.",
+    "sentence": "Hij was zo boos dat hij zijn telefoon dreigde ___.",
     "options": [
-      "kapotmaken",
-      "afmaken",
-      "goedmaken",
-      "losmaken"
+      "kapot te maken",
+      "af te maken",
+      "goed te maken",
+      "los te maken"
     ],
     "correct": 0,
-    "explanation": "'Kapotmaken' = iets beschadigen of stukgooien. Hij dreigde zijn telefoon stuk te gooien van woede.",
+    "explanation": "Iets kapotmaken betekent het zo beschadigen dat het stukgaat. Met te zeg je kapot te maken.",
     "wrongExplanations": {
-      "1": "'Afmaken' = voltooien. Een telefoon maak je kapot, je maakt hem niet af.",
-      "2": "'Goedmaken' = compenseren. Een telefoon maak je kapot, je maakt hem niet goed.",
-      "3": "'Losmaken' = iets losmaken. Een telefoon maak je kapot, je maakt hem niet los."
+      "1": "Iets afmaken betekent het voltooien. Het gaat hier om vernieling.",
+      "2": "Iets goedmaken betekent de gevolgen van een fout proberen te herstellen. Hij dreigt zijn telefoon te beschadigen.",
+      "3": "Iets losmaken betekent dat je iets wat vastzit loshaalt. De dreiging gaat over schade aan de telefoon."
     },
-    "hint": "Hij dreigde zijn telefoon stuk te gooien van woede.",
+    "hint": "Hij dreigt de telefoon zo hard op de grond te gooien dat die stukgaat.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij was zo boos dat hij zijn telefoon dreigde te ___."
+    ],
+    "lesson": {
+      "prefix": "kapot",
+      "pattern": "te",
+      "examples": {
+        "af te maken": "Ze blijft langer om het werk *af te maken*.",
+        "goed te maken": "Ze biedt haar excuses aan om haar fout *goed te maken*.",
+        "los te maken": "Hij pakt een tang om de moer *los te maken*."
+      }
+    }
   },
   {
     "sentence": "Kinderen kunnen snel speelgoed ___ als ze er ruw mee omgaan.",
@@ -1065,24 +1101,36 @@
     }
   },
   {
-    "sentence": "Ze hoopt als kind zoveel mogelijk mooie herinneringen te ___.",
+    "sentence": "Ze heeft haar kijkbril klaarliggen. Ze hoopt morgen voor het eerst van dichtbij een zonsverduistering ___.",
     "options": [
-      "meemaken",
-      "doormaken",
-      "goedmaken",
-      "afmaken"
+      "mee te maken",
+      "door te maken",
+      "goed te maken",
+      "af te maken"
     ],
     "correct": 0,
-    "explanation": "'Meemaken' = beleven, ervaren. Ze hoopt veel mooie dingen te beleven als kind.",
+    "explanation": "Iets meemaken betekent dat je het zelf beleeft. Ze hoopt de zonsverduistering met eigen ogen te zien.",
     "wrongExplanations": {
-      "1": "'Doormaken' = doorstaan (moeilijkheden). Herinneringen maak je mee, je maakt ze niet door.",
-      "2": "'Goedmaken' = compenseren. Herinneringen maak je mee, je maakt ze niet goed.",
-      "3": "'Afmaken' = voltooien. Herinneringen maak je mee, je maakt ze niet af."
+      "1": "Iets doormaken betekent door een periode of proces heen gaan. Ze wil de gebeurtenis zelf zien.",
+      "2": "Iets goedmaken betekent de gevolgen van een fout proberen te herstellen. Een zonsverduistering is iets wat ze wil beleven.",
+      "3": "Iets afmaken betekent het voltooien. Zij hoeft de zonsverduistering alleen te zien."
     },
-    "hint": "Ze hoopt veel mooie dingen te beleven als kind.",
+    "hint": "Met haar kijkbril wil ze de gebeurtenis zelf beleven.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze hoopt als kind zoveel mogelijk mooie herinneringen te ___."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "te",
+      "examples": {
+        "door te maken": "Hij is bang om weer zo’n moeilijke periode *door te maken*.",
+        "goed te maken": "Ze biedt haar excuses aan om haar fout *goed te maken*.",
+        "af te maken": "Ze blijft langer om het werk *af te maken*."
+      }
+    }
   },
   {
     "sentence": "Gisteren stond ik voor het eerst oog in oog met een walvis. Zoiets bijzonders had ik nog nooit ___.",

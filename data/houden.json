@@ -1077,24 +1077,40 @@
     }
   },
   {
-    "sentence": "Het hoge tempo van de vergadering was moeilijk te ___.",
+    "sentence": "De nieuwe deelnemers snapten de uitleg wel, maar de vergadering ging zo snel dat ze moeite hadden het tempo ___.",
     "options": [
-      "bijhouden",
-      "vasthouden",
-      "tegenhouden",
-      "aanhouden"
+      "bij te houden",
+      "achter te houden",
+      "tegen te houden",
+      "in te houden"
     ],
     "correct": 0,
-    "explanation": "'Bijhouden' = in gelijke tred blijven. Het tempo was zo hoog dat het moeilijk was om bij te houden.",
+    "explanation": "Een tempo bijhouden betekent dat je snel genoeg blijft om mee te komen. Voor de nieuwe deelnemers ging de vergadering te snel.",
     "wrongExplanations": {
-      "1": "'Vasthouden' = niet loslaten. Het tempo was moeilijk bij te houden, niet vast te houden.",
-      "2": "'Tegenhouden' = stoppen. Het tempo was moeilijk bij te houden, niet tegen te houden.",
-      "3": "'Aanhouden' = doorgaan. Het tempo was moeilijk bij te houden, niet aan te houden."
+      "1": "Achterhouden betekent iets bewust verborgen houden. De deelnemers willen de vergadering blijven volgen.",
+      "2": "Tegenhouden betekent iets of iemand stoppen. De deelnemers willen het tempo blijven volgen.",
+      "3": "Inhouden kan betekenen dat je iets onderdrukt, zoals je adem. Hier gaat het om meekomen met de anderen."
     },
-    "hint": "Het tempo van de vergadering was zo hoog dat het moeilijk was om mee te komen.",
+    "hint": "Ze willen de vergadering kunnen blijven volgen terwijl die snel doorgaat.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het hoge tempo van de vergadering was moeilijk te ___."
+    ],
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "te",
+      "examples": {
+        "achter te houden": "Hij besluit de informatie voorlopig *achter te houden*.",
+        "tegen te houden": "De keeper probeert de bal *tegen te houden*.",
+        "in te houden": "De duiker probeert zijn adem lang *in te houden*."
+      },
+      "previousExamples": {
+        "vasthouden": "De hardloper probeert na de bocht zijn tempo *vast te houden*.",
+        "aanhouden": "De voorzitter probeert tijdens de vergadering hetzelfde tempo *aan te houden*."
+      }
+    }
   },
   {
     "sentence": "De politie heeft de verdachte op heterdaad ___ en naar het bureau gebracht voor verhoor.",

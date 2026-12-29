@@ -1,23 +1,35 @@
 [
   {
-    "sentence": "Dat plan begint me steeds meer te ______.",
+    "sentence": "Dat plan begint me steeds meer ___.",
     "options": [
-      "aanstaan",
-      "opstaan",
-      "afstaan",
-      "bijstaan"
+      "aan te staan",
+      "op te staan",
+      "af te staan",
+      "bij te staan"
     ],
     "correct": 0,
-    "explanation": "'Aanstaan' = prettig lijken of bevallen. Het plan voelt steeds aantrekkelijker voor de spreker.",
+    "explanation": "Als een plan je aanstaat, bevalt het je. Met te zeg je aan te staan.",
     "wrongExplanations": {
-      "1": "'Opstaan' = overeind komen of uit bed komen. Een plan kan je niet 'opstaan'.",
-      "2": "'Afstaan' = iets weggeven of overdragen. De spreker geeft het plan niet weg.",
-      "3": "'Bijstaan' = iemand helpen of steunen. Het plan helpt de spreker niet; het bevalt hem."
+      "1": "Opstaan betekent uit bed komen of overeind komen. Hier wordt een plan aantrekkelijker.",
+      "2": "Iets afstaan betekent het weggeven of overdragen. Hier beoordeelt iemand een plan.",
+      "3": "Iemand bijstaan betekent iemand helpen. Hier gaat het om hoe aantrekkelijk het plan voelt."
     },
-    "hint": "Het plan voelt steeds beter voor hem. Welk werkwoord past bij 'bevallen'?",
+    "hint": "De spreker gaat het plan steeds aantrekkelijker vinden.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Dat plan begint me steeds meer te ______."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "te",
+      "examples": {
+        "op te staan": "Ik probeer elke dag om zeven uur *op te staan*.",
+        "af te staan": "Ze besluit een deel van haar grond *af te staan*.",
+        "bij te staan": "De advocaat belooft zijn cliënt *bij te staan*."
+      }
+    }
   },
   {
     "sentence": "De verwarming staat nog ___. De radiatoren zijn heet en het lokaal wordt steeds warmer.",

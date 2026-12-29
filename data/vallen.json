@@ -125,24 +125,36 @@
     }
   },
   {
-    "sentence": "Ze was erg zenuwachtig voor de tandarts, maar het bleek te ______.",
+    "sentence": "Ze was erg zenuwachtig voor de behandeling bij de tandarts, maar die bleek ___. Het deed veel minder pijn dan ze had verwacht.",
     "options": [
-      "meevallen",
-      "tegenvallen",
-      "opvallen",
-      "uitvallen"
+      "mee te vallen",
+      "tegen te vallen",
+      "op te vallen",
+      "uit te vallen"
     ],
     "correct": 0,
-    "explanation": "'Meevallen' = beter of minder erg zijn dan gevreesd. Als iets meevalt, is het aangenamer dan je had verwacht.",
+    "explanation": "Iets valt mee als het minder erg is dan je dacht. De behandeling deed minder pijn dan verwacht.",
     "wrongExplanations": {
-      "1": "'Tegenvallen' = slechter zijn dan verwacht. Hier is het juist minder erg dan gevreesd — dus het tegenovergestelde.",
-      "2": "'Opvallen' = de aandacht trekken. Dat past niet bij een verwachtingsoordeel over een bezoek.",
-      "3": "'Uitvallen' = uitvallen zoals een machine. Dat past niet bij een tandartservaring."
+      "1": "Tegenvallen betekent slechter zijn dan verwacht. De behandeling deed juist minder pijn.",
+      "2": "Wat opvalt, trekt de aandacht. Hier vergelijkt ze de pijn met wat ze had verwacht.",
+      "3": "Een afspraak die uitvalt, gaat niet door. De behandeling ging door en deed weinig pijn."
     },
-    "hint": "Ze was zenuwachtig, maar het was eigenlijk niet zo erg als ze dacht. Welk prefix past bij 'beter of minder erg zijn dan verwacht'?",
+    "hint": "Vergelijk de pijn met wat ze vooraf verwachtte.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze was erg zenuwachtig voor de tandarts, maar het bleek te ______."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "te",
+      "examples": {
+        "tegen te vallen": "We verwachtten veel van de film, maar hij bleek *tegen te vallen*.",
+        "op te vallen": "Dat felle jack lijkt iedereen meteen *op te vallen*.",
+        "uit te vallen": "De laatste trein dreigt *uit te vallen*."
+      }
+    }
   },
   {
     "sentence": "We hadden een hoge rekening verwacht, maar het hotel was veel goedkoper. De kosten zijn dus ___.",
@@ -557,24 +569,39 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze begon de tegenpartij persoonlijk te ___, in plaats van de argumenten te weerleggen.",
+    "sentence": "Ze begon de tegenpartij persoonlijk ___, in plaats van de argumenten te weerleggen.",
     "options": [
-      "aanvallen",
-      "opvallen",
-      "afvallen",
-      "tegenvallen"
+      "aan te vallen",
+      "op te vallen",
+      "uit te vallen",
+      "tegen te vallen"
     ],
     "correct": 0,
-    "explanation": "'Aanvallen' = iemand fel bekritiseren of aanvallen. Ze richtte haar kritiek op de persoon, niet de argumenten.",
+    "explanation": "Iemand aanvallen betekent hier iemand fel en persoonlijk bekritiseren. Haar kritiek gaat over de persoon.",
     "wrongExplanations": {
-      "1": "'Opvallen' = de aandacht trekken. Ze valt aan, ze valt niet op.",
-      "2": "'Afvallen' = gewicht verliezen of iemand in de steek laten. Ze valt aan, ze valt niet af.",
-      "3": "'Tegenvallen' = minder goed zijn dan verwacht. Ze valt aan, ze valt niet tegen."
+      "1": "Opvallen betekent de aandacht trekken. Ze richt haar kritiek bewust op haar tegenstander.",
+      "2": "Je kunt tegen iemand uitvallen. In deze zin staat de tegenpartij direct als doelwit van de kritiek.",
+      "3": "Tegenvallen betekent slechter zijn dan verwacht. Hier staat wat ze de tegenpartij aandoet."
     },
-    "hint": "Ze richt haar kritiek op de persoon, niet op de argumenten.",
+    "hint": "Ze richt haar kritiek op haar tegenstander als persoon.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Ze begon de tegenpartij persoonlijk te ___, in plaats van de argumenten te weerleggen."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "te",
+      "examples": {
+        "op te vallen": "Zijn rustige manier van praten begint me *op te vallen*.",
+        "uit te vallen": "Hij probeert rustig te blijven en niet tegen zijn collega *uit te vallen*.",
+        "tegen te vallen": "De kwaliteit van het werk begint ons *tegen te vallen*."
+      },
+      "previousExamples": {
+        "afvallen": "Je kunt iemand ook *afvallen* door je steun openlijk in te trekken."
+      }
+    }
   },
   {
     "sentence": "Bij een auto-immuunziekte begint het lichaam de eigen cellen te ___.",
