@@ -228,19 +228,34 @@
       "bijgekomen"
     ],
     "correct": 3,
-    "explanation": "'Bijkomen van' = herstellen van een schrik, emotie of lichamelijke klap. Gebruik: bijkomen van de schrik, bijkomen van een val.",
+    "explanation": "Bijkomen van de schrik betekent dat je weer rustig wordt.",
     "wrongExplanations": {
-      "0": "'Aankomen' = arriveren of zwaarder worden; van een schrik arriveert of word je niet zwaarder.",
-      "1": "'Terechtkomen' = ergens belanden; je belandt nergens door schrik — je herstelt ervan.",
-      "2": "'Opkomen' = verschijnen of opstaan voor iets; je staat niet op van een schrik — je herstelt ervan."
+      "0": "Aankomen betekent hier je bestemming bereiken. Bijkomen van de schrik betekent dat je weer rustig wordt.",
+      "1": "Terechtkomen beschrijft waar je belandt. Bijkomen van de schrik betekent dat je weer rustig wordt.",
+      "2": "De zon komt op als die boven de horizon verschijnt. Bijkomen van de schrik betekent dat je weer rustig wordt."
     },
-    "hint": "Ze was geschrokken en is nu weer zichzelf. Welk werkwoord gebruik je voor herstel na een emotie?",
+    "hint": "Hoe voelt ze zich nu de schrik voorbij is?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "van",
+          "at": 22
+        }
+      ],
+      "examples": {
+        "aangekomen": "De trein is op tijd *aangekomen*.",
+        "terechtgekomen": "Ik ben per ongeluk in de verkeerde trein *terechtgekomen*.",
+        "opgekomen": "De zon is net *opgekomen*."
+      }
+    }
   },
   {
-    "sentence": "Er zijn door de nieuwe wet nog extra kosten ______.",
+    "sentence": "Er zijn door de nieuwe wet extra kosten ___. We betalen nu ook voor de controle.",
     "options": [
       "afgekomen",
       "terechtgekomen",
@@ -248,16 +263,28 @@
       "meegekomen"
     ],
     "correct": 2,
-    "explanation": "'Bijkomen' = er extra bij komen, toegevoegd worden. Gebruik: kosten komen erbij, punten komen erbij, werk komt erbij.",
+    "explanation": "Eerst betaalden we alleen het oude bedrag. De kosten van de controle zijn erbij gekomen.",
     "wrongExplanations": {
-      "0": "'Afkomen' = naar beneden komen; kosten dalen hier niet — ze worden juist toegevoegd.",
-      "1": "'Terechtkomen' = toevallig ergens belanden; kosten belanden nergens — ze worden opgelegd.",
-      "3": "'Meekomen' = samen bewegen; kosten reizen nergens naartoe."
+      "0": "Mensen komen op iets af als het hen aantrekt. Eerst betaalden we alleen het oude bedrag. De kosten van de controle zijn erbij gekomen.",
+      "1": "Terechtkomen geeft aan waar iets belandt. Eerst betaalden we alleen het oude bedrag. De kosten van de controle zijn erbij gekomen.",
+      "3": "Een bijlage kan samen met een bericht meekomen. Eerst betaalden we alleen het oude bedrag. De kosten van de controle zijn erbij gekomen."
     },
-    "hint": "De kosten worden toegevoegd aan iets wat er al was. Welk prefix past bij 'erbij'?",
+    "hint": "Wat komt er boven op het oude bedrag?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Er zijn door de nieuwe wet nog extra kosten ______."
+    ],
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "examples": {
+        "afgekomen": "Veel bezoekers zijn op de gratis lunch *afgekomen*.",
+        "terechtgekomen": "Mijn brief is bij de buren *terechtgekomen*.",
+        "meegekomen": "De bijlage is niet met de mail *meegekomen*."
+      }
+    }
   },
   {
     "sentence": "Wil je vanavond ook ______ naar het concert?",
@@ -572,7 +599,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Zijn presentatie is niet goed ______ bij de directie.",
+    "sentence": "Zijn presentatie is verkeerd ___ bij de directie. Hij wilde grappig zijn, maar de directeur vond hem onbeleefd.",
     "options": [
       "overgekomen",
       "uitgekomen",
@@ -580,16 +607,34 @@
       "afgekomen"
     ],
     "correct": 0,
-    "explanation": "'Overkomen' = de indruk wekken op anderen. De presentatie maakte een slechte indruk op de directie.",
+    "explanation": "Hoe iets overkomt, is de indruk die het maakt. Zijn grap viel verkeerd.",
     "wrongExplanations": {
-      "1": "'Uitkomen' = openbaar worden of kloppen; een presentatie wordt niet 'onthuld' — ze maakt een indruk.",
-      "2": "'Bijkomen' = herstellen; een presentatie herstelt niet.",
-      "3": "'Afkomen' = naar beneden komen; een presentatie daalt niet."
+      "1": "Uitkomen kan betekenen dat iets bekend wordt. Hoe iets overkomt, is de indruk die het maakt. Zijn grap viel verkeerd.",
+      "2": "Bijkomen kan betekenen dat je herstelt van een schok. Hoe iets overkomt, is de indruk die het maakt. Zijn grap viel verkeerd.",
+      "3": "Afkomen kan betekenen dat je van een hogere plek naar beneden gaat. Hoe iets overkomt, is de indruk die het maakt. Zijn grap viel verkeerd."
     },
-    "hint": "De presentatie maakte een slechte indruk op de luisteraars. Welk prefix past bij een indruk die op iemand overkomt?",
+    "hint": "Welke indruk maakte hij op zijn publiek?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Zijn presentatie is niet goed ______ bij de directie."
+    ],
+    "lesson": {
+      "prefix": "over",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "bij",
+          "at": 33
+        }
+      ],
+      "examples": {
+        "uitgekomen": "Het geheim is uiteindelijk *uitgekomen*.",
+        "bijgekomen": "Ik ben inmiddels van de schrik *bijgekomen*.",
+        "afgekomen": "De kat is voorzichtig van het dak *afgekomen*."
+      }
+    }
   },
   {
     "sentence": "Hoe komt jouw boodschap ______ bij de klanten?",
@@ -632,7 +677,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ze is voorzichtig van de trap ______.",
+    "sentence": "De lift was kapot. Ze is voorzichtig achteruit de steile trap ___, van de derde verdieping naar de tweede.",
     "options": [
       "opgekomen",
       "bijgekomen",
@@ -640,19 +685,31 @@
       "terechtgekomen"
     ],
     "correct": 2,
-    "explanation": "'Afkomen' = naar beneden komen, van een hoogte aflopen. Gebruik: van de trap afkomen, van het podium afkomen.",
+    "explanation": "Ze ging naar beneden. Ze is de trap afgekomen.",
     "wrongExplanations": {
-      "0": "'Opkomen' = omhoog komen; ze gaat juist naar benéden van de trap.",
-      "1": "'Bijkomen' = herstellen; ze beweegt — ze herstelt niet.",
-      "3": "'Terechtkomen' = ergens belanden; ze loopt van de trap af — ze belandt niet toevallig ergens."
+      "0": "Het podium opkomen betekent dat je het podium op gaat. Ze ging naar beneden. Ze is de trap afgekomen.",
+      "1": "Een patiënt die bijkomt, raakt weer bij bewustzijn. Ze ging naar beneden. Ze is de trap afgekomen.",
+      "3": "Terechtkomen beschrijft waar je belandt. Ze ging naar beneden. Ze is de trap afgekomen."
     },
-    "hint": "Ze staat boven en beweegt naar beneden. Welk prefix past bij een neerwaartse beweging?",
+    "hint": "Op welke verdieping begon ze en waar eindigde ze?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze is voorzichtig van de trap ______."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "opgekomen": "De artiest is onder luid applaus het podium *opgekomen*.",
+        "bijgekomen": "De patiënt is na de operatie weer *bijgekomen*.",
+        "terechtgekomen": "Ik ben per ongeluk in de verkeerde trein *terechtgekomen*."
+      }
+    }
   },
   {
-    "sentence": "De spreker is het podium ______ na zijn lezing.",
+    "sentence": "Na afloop is de spreker de trap van het podium ___ om beneden met de bezoekers te praten.",
     "options": [
       "meegekomen",
       "binnengekomen",
@@ -660,19 +717,31 @@
       "afgekomen"
     ],
     "correct": 3,
-    "explanation": "'Afkomen' = naar beneden komen of een plek verlaten. Tegenovergestelde: opkomen = het podium opgaan.",
+    "explanation": "Hij liep naar beneden. Hij is de trap afgekomen.",
     "wrongExplanations": {
-      "0": "'Meekomen' = samen met iemand anders gaan; de spreker vertrekt zelf.",
-      "1": "'Binnenkomen' = naar binnen gaan; de spreker verlaat het podium — hij gaat niet naar binnen.",
-      "2": "'Opkomen' = het podium opgaan; dat is het tegenovergestelde van wat hier beschreven wordt."
+      "0": "Meekomen betekent hier dat je samen met iemand ergens naartoe gaat. Hij liep naar beneden. Hij is de trap afgekomen.",
+      "1": "Binnenkomen betekent dat je van buiten naar binnen gaat. Hij liep naar beneden. Hij is de trap afgekomen.",
+      "2": "Het podium opkomen betekent dat je het podium op gaat. Hij liep naar beneden. Hij is de trap afgekomen."
     },
-    "hint": "De spreker staat op het podium en verlaat het. Welk prefix past bij een neerwaartse beweging?",
+    "hint": "Hij stond eerst boven en liep naar beneden.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De spreker is het podium ______ na zijn lezing."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "meegekomen": "Mijn broer is met mij *meegekomen*.",
+        "binnengekomen": "De gasten zijn net *binnengekomen*.",
+        "opgekomen": "De artiest is onder luid applaus het podium *opgekomen*."
+      }
+    }
   },
   {
-    "sentence": "Hoe ben je bij dit bedrijf ______?",
+    "sentence": "Je wilde vroeger arts worden. Hoe ben je uiteindelijk als ontwerper bij dit bedrijf ___?",
     "options": [
       "terechtgekomen",
       "aangekomen",
@@ -680,19 +749,31 @@
       "meegekomen"
     ],
     "correct": 0,
-    "explanation": "'Terechtkomen' = ergens belanden, via een weg of toeval ergens uitkomen. Gebruik: bij een bedrijf terechtkomen, in een moeilijke situatie terechtkomen.",
+    "explanation": "Je vraagt hoe iemand ergens is beland. Daarvoor gebruik je terechtkomen.",
     "wrongExplanations": {
-      "1": "'Aankomen' = arriveren op een bestemming; je vraagt niet hoe iemand fysiek arriveerde — je vraagt naar het verhaal erachter.",
-      "2": "'Opkomen' = verschijnen of opstaan voor iets; je komt niet op bij een bedrijf — je belandt er.",
-      "3": "'Meekomen' = samen gaan; je bent er zelf beland, niet met iemand mee."
+      "1": "Bij aankomen gaat het om het moment waarop je je bestemming bereikt. Je vraagt hoe iemand ergens is beland. Daarvoor gebruik je terechtkomen.",
+      "2": "Een vraag kan opkomen als iemand er plotseling aan denkt. Je vraagt hoe iemand ergens is beland. Daarvoor gebruik je terechtkomen.",
+      "3": "Meekomen betekent hier dat je samen met iemand ergens naartoe gaat. Je vraagt hoe iemand ergens is beland. Daarvoor gebruik je terechtkomen."
     },
-    "hint": "Je vraagt naar iemands carrièrepad. Welk werkwoord past bij 'ergens belanden'?",
+    "hint": "Je vraagt hoe iemands loopbaan een andere richting kreeg.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hoe ben je bij dit bedrijf ______?"
+    ],
+    "lesson": {
+      "prefix": "terecht",
+      "pattern": "participle",
+      "examples": {
+        "aangekomen": "We zijn om acht uur bij het kantoor *aangekomen*.",
+        "opgekomen": "Die vraag is tijdens de vergadering *opgekomen*.",
+        "meegekomen": "Mijn broer is met mij *meegekomen*."
+      }
+    }
   },
   {
-    "sentence": "Waar zijn mijn sleutels ______, want ik kan ze nergens vinden?",
+    "sentence": "Ik had mijn sleutels net nog in mijn hand. Waar zijn ze nu weer ___?",
     "options": [
       "aangekomen",
       "bijgekomen",
@@ -700,16 +781,28 @@
       "terechtgekomen"
     ],
     "correct": 3,
-    "explanation": "'Terechtkomen' = ergens belanden, na zoeken of verliezen. Gebruik: sleutels terechtkomen, post terechtkomen.",
+    "explanation": "Je weet niet waar de sleutels zijn beland. Je vraagt waar ze terechtgekomen zijn.",
     "wrongExplanations": {
-      "0": "'Aankomen' = arriveren op een bekende bestemming; sleutels arriveren niet bewust ergens.",
-      "1": "'Bijkomen' = herstellen; sleutels herstellen nergens van.",
-      "2": "'Meekomen' = samen bewegen; sleutels reizen niet bewust mee."
+      "0": "Aankomen betekent hier je bestemming bereiken. Je weet niet waar de sleutels zijn beland. Je vraagt waar ze terechtgekomen zijn.",
+      "1": "Er komt iets bij als het aantal groter wordt. Je weet niet waar de sleutels zijn beland. Je vraagt waar ze terechtgekomen zijn.",
+      "2": "Meekomen betekent hier dat je samen met iemand ergens naartoe gaat. Je weet niet waar de sleutels zijn beland. Je vraagt waar ze terechtgekomen zijn."
     },
-    "hint": "Je bent je sleutels kwijt en vraagt waar ze beland zijn. Welk werkwoord past bij 'ergens belanden'?",
+    "hint": "Je zoekt de plek waar je sleutels nu liggen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Waar zijn mijn sleutels ______, want ik kan ze nergens vinden?"
+    ],
+    "lesson": {
+      "prefix": "terecht",
+      "pattern": "participle",
+      "examples": {
+        "aangekomen": "De trein is op tijd *aangekomen*.",
+        "bijgekomen": "Er zijn twee nieuwe leden *bijgekomen*.",
+        "meegekomen": "Mijn broer is met mij *meegekomen*."
+      }
+    }
   },
   {
     "sentence": "Ken je een plek waar ik vanavond ______ kan, want ik heb geen hotel gereserveerd?",
@@ -772,7 +865,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De aannemer is gisteren even ______ om de schade te bekijken.",
+    "sentence": "De aannemer woont vlakbij. Hij is gisteren in zijn eentje even bij ons ___ om de schade te bekijken.",
     "options": [
       "meegekomen",
       "terechtgekomen",
@@ -780,16 +873,34 @@
       "langsgekomen"
     ],
     "correct": 3,
-    "explanation": "'Langskomen' = op bezoek komen, even aanlopen. Gebruik: langskomen voor koffie, langskomen om iets te bekijken.",
+    "explanation": "Langskomen betekent dat je iemand kort bezoekt.",
     "wrongExplanations": {
-      "0": "'Meekomen' = samen met iemand anders gaan; de aannemer komt zelf — hij gaat niet mee.",
-      "1": "'Terechtkomen' = ergens belanden; de aannemer belandde niet toevallig bij jou — hij bezoekt je bewust.",
-      "2": "'Opkomen' = verschijnen of opstaan voor iets; de aannemer verschijnt niet als de zon."
+      "0": "Meekomen betekent hier dat je samen met iemand ergens naartoe gaat. Langskomen betekent dat je iemand kort bezoekt.",
+      "1": "Terechtkomen beschrijft waar je belandt. Langskomen betekent dat je iemand kort bezoekt.",
+      "2": "De zon komt op als die boven de horizon verschijnt. Langskomen betekent dat je iemand kort bezoekt."
     },
-    "hint": "De aannemer bezoekt je even voor een specifiek doel. Welk prefix past bij 'even op bezoek komen'?",
+    "hint": "Hij bracht ons een kort bezoek.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De aannemer is gisteren even ______ om de schade te bekijken."
+    ],
+    "lesson": {
+      "prefix": "langs",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "bij ons",
+          "at": 63
+        }
+      ],
+      "examples": {
+        "meegekomen": "Mijn broer is met mij *meegekomen*.",
+        "terechtgekomen": "Ik ben per ongeluk in de verkeerde trein *terechtgekomen*.",
+        "opgekomen": "De zon is net *opgekomen*."
+      }
+    }
   },
   {
     "sentence": "Ik kom volgende week even ______ om de documenten te tekenen.",
@@ -820,16 +931,25 @@
       "tegengekomen"
     ],
     "correct": 3,
-    "explanation": "'Tegenkomen' = toevallig ontmoeten. Gebruik: iemand tegenkomen in de stad, een vriend tegenkomen.",
+    "explanation": "Je zag Lisa toevallig in de stad. Je bent haar tegengekomen.",
     "wrongExplanations": {
-      "0": "'Aankomen' = arriveren; je arriveert niet bij Lisa — je komt haar toevallig tegen.",
-      "1": "'Voorkomen' = plaatsvinden of voor jezelf lijken; je ontmoet haar toevallig — dat is niet 'plaatsvinden'.",
-      "2": "'Bijkomen' = herstellen; je herstelt niet van Lisa."
+      "0": "Aankomen betekent hier je bestemming bereiken. Je zag Lisa toevallig in de stad. Je bent haar tegengekomen.",
+      "1": "Voorkomen betekent in dit voorbeeld dat iets gebeurt. Je zag Lisa toevallig in de stad. Je bent haar tegengekomen.",
+      "2": "Bijkomen kan betekenen dat je herstelt van een schok. Je zag Lisa toevallig in de stad. Je bent haar tegengekomen."
     },
-    "hint": "Je liep door de stad en zag Lisa toevallig. Welk prefix past bij 'per ongeluk ontmoeten'?",
+    "hint": "Was de ontmoeting afgesproken?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "tegen",
+      "pattern": "participle",
+      "examples": {
+        "aangekomen": "De trein is op tijd *aangekomen*.",
+        "voorgekomen": "Dit probleem is al vaker *voorgekomen*.",
+        "bijgekomen": "Ik ben inmiddels van de schrik *bijgekomen*."
+      }
+    }
   },
   {
     "sentence": "Welke problemen kom je ______ in jouw werk als UX-designer?",
@@ -852,7 +972,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Veel mensen zijn bij het vuurwerkongeval ______.",
+    "sentence": "Bij het vuurwerkongeval zijn twee mensen ___. Bij de herdenking werden de namen van de twee doden voorgelezen.",
     "options": [
       "aangekomen",
       "omgekomen",
@@ -860,19 +980,31 @@
       "uitgekomen"
     ],
     "correct": 1,
-    "explanation": "'Omkomen' = sterven bij een ongeluk of ramp. Altijd bij een ongeluk of ramp — niet op natuurlijke wijze.",
+    "explanation": "Omkomen betekent dat iemand sterft door een ongeluk, een ramp of geweld.",
     "wrongExplanations": {
-      "0": "'Aankomen' = arriveren; mensen arriveren niet bij een ongeluk in deze tragische betekenis.",
-      "2": "'Terechtkomen' = ergens belanden; dit is een definitief, onomkeerbaar gevolg — dat is 'omkomen'.",
-      "3": "'Uitkomen' = openbaar worden; een ongeluk wordt niet 'onthuld'."
+      "0": "Aankomen betekent hier je bestemming bereiken. Omkomen betekent dat iemand sterft door een ongeluk, een ramp of geweld.",
+      "2": "Terechtkomen beschrijft waar je belandt. Omkomen betekent dat iemand sterft door een ongeluk, een ramp of geweld.",
+      "3": "Uitkomen kan betekenen dat iets bekend wordt. Omkomen betekent dat iemand sterft door een ongeluk, een ramp of geweld."
     },
-    "hint": "Dit is een onomkeerbaar gevolg van een ongeluk. Welk prefix geeft dit aan?",
+    "hint": "Waarom worden deze twee mensen herdacht?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Veel mensen zijn bij het vuurwerkongeval ______."
+    ],
+    "lesson": {
+      "prefix": "om",
+      "pattern": "participle",
+      "examples": {
+        "aangekomen": "De trein is op tijd *aangekomen*.",
+        "terechtgekomen": "Ik ben per ongeluk in de verkeerde trein *terechtgekomen*.",
+        "uitgekomen": "Het geheim is uiteindelijk *uitgekomen*."
+      }
+    }
   },
   {
-    "sentence": "Er is een klacht van een klant ______.",
+    "sentence": "De voordeur zat op slot. De inbreker is via het open keukenraam ___. De politie vond zijn voetafdrukken op de keukenvloer.",
     "options": [
       "aangekomen",
       "binnengekomen",
@@ -880,16 +1012,28 @@
       "voorgekomen"
     ],
     "correct": 1,
-    "explanation": "'Binnenkomen' = ontvangen worden, van buiten naar binnen gaan. Standaard voor e-mails, klachten, berichten en sollicitaties.",
+    "explanation": "Hij ging van buiten naar binnen via het raam. Zo is hij het huis binnengekomen.",
     "wrongExplanations": {
-      "0": "'Aankomen' = arriveren; past beter bij een pakket — een klacht 'komt binnen' bij de klantenservice.",
-      "2": "'Opkomen' = omhoog verschijnen; een klacht verschijnt niet als de zon.",
-      "3": "'Voorkomen' = plaatsvinden of voor jezelf lijken; een klacht vindt niet 'plaats' — ze wordt ontvangen."
+      "0": "Bij aankomen ligt de nadruk op het bereiken van een bestemming. Hij ging van buiten naar binnen via het raam. Zo is hij het huis binnengekomen.",
+      "2": "Een vraag kan opkomen als iemand er plotseling aan denkt. Hij ging van buiten naar binnen via het raam. Zo is hij het huis binnengekomen.",
+      "3": "Voorkomen betekent in dit voorbeeld dat iets gebeurt. Hij ging van buiten naar binnen via het raam. Zo is hij het huis binnengekomen."
     },
-    "hint": "De klacht is bij het bedrijf ontvangen. Welk prefix past bij iets dat van buiten naar binnen gaat?",
+    "hint": "Hoe kwam de inbreker het huis in?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Er is een klacht van een klant ______."
+    ],
+    "lesson": {
+      "prefix": "binnen",
+      "pattern": "participle",
+      "examples": {
+        "aangekomen": "Het pakket is op het juiste adres *aangekomen*.",
+        "opgekomen": "Die vraag is tijdens de vergadering *opgekomen*.",
+        "voorgekomen": "Dit probleem is al vaker *voorgekomen*."
+      }
+    }
   },
   {
     "sentence": "Er zijn al twintig reacties op de vacature ______.",
@@ -900,16 +1044,31 @@
       "uitgekomen"
     ],
     "correct": 2,
-    "explanation": "'Binnenkomen' = ontvangen worden. Standaard voor reacties, sollicitaties, berichten en klachten.",
+    "explanation": "De werkgever heeft twintig reacties ontvangen. Die reacties zijn binnengekomen.",
     "wrongExplanations": {
-      "0": "'Terechtkomen' = ergens belanden; reacties belanden niet — ze worden ontvangen.",
-      "1": "'Overkomen' = een indruk maken op anderen; reacties maken geen indruk — ze komen binnen.",
-      "3": "'Uitkomen' = openbaar worden; reacties worden niet onthuld — ze worden ontvangen."
+      "0": "Terechtkomen geeft aan waar iets belandt. De werkgever heeft twintig reacties ontvangen. Die reacties zijn binnengekomen.",
+      "1": "Hoe iets overkomt, is de indruk die het maakt. De werkgever heeft twintig reacties ontvangen. Die reacties zijn binnengekomen.",
+      "3": "Een voorspelling komt uit als het ook echt zo gaat. De werkgever heeft twintig reacties ontvangen. Die reacties zijn binnengekomen."
     },
-    "hint": "De sollicitaties zijn bij het bedrijf ontvangen. Welk prefix past bij 'ontvangen worden'?",
+    "hint": "De werkgever telt de reacties die hij tot nu toe heeft ontvangen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "binnen",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "op de vacature",
+          "at": 28
+        }
+      ],
+      "examples": {
+        "terechtgekomen": "Mijn brief is bij de buren *terechtgekomen*.",
+        "overgekomen": "Mijn opmerking is verkeerd *overgekomen*.",
+        "uitgekomen": "Mijn voorspelling is *uitgekomen*."
+      }
+    }
   },
   {
     "sentence": "Ik kom hier in de volgende vergadering op ______.",
@@ -972,7 +1131,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Het bedrijf is zijn leveringsverplichtingen niet ______.",
+    "sentence": "Het bedrijf beloofde op tijd te leveren, maar de levering bleef uit. Het bedrijf is zijn verplichtingen dus niet ___.",
     "options": [
       "bijgekomen",
       "meegekomen",
@@ -980,16 +1139,28 @@
       "uitgekomen"
     ],
     "correct": 2,
-    "explanation": "'Nakomen' = naleven, voldoen aan verplichtingen of afspraken. Gebruik: verplichtingen nakomen, contracten nakomen.",
+    "explanation": "Een verplichting nakomen betekent dat je doet wat je hebt afgesproken.",
     "wrongExplanations": {
-      "0": "'Bijkomen' = herstellen; je herstelt niet van verplichtingen.",
-      "1": "'Meekomen' = samen gaan; verplichtingen reizen niet mee.",
-      "3": "'Uitkomen' = openbaar worden; verplichtingen worden niet onthuld — ze worden nageleefd of niet."
+      "0": "Bijkomen kan betekenen dat je herstelt van een schok. Een verplichting nakomen betekent dat je doet wat je hebt afgesproken.",
+      "1": "Meekomen betekent hier dat je samen met iemand ergens naartoe gaat. Een verplichting nakomen betekent dat je doet wat je hebt afgesproken.",
+      "3": "Uitkomen kan betekenen dat iets bekend wordt. Een verplichting nakomen betekent dat je doet wat je hebt afgesproken."
     },
-    "hint": "Het bedrijf heeft zijn beloften niet nagekomen. Welk prefix past bij 'naleven'?",
+    "hint": "Vergelijk de afspraak met wat het bedrijf deed.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Het bedrijf is zijn leveringsverplichtingen niet ______."
+    ],
+    "lesson": {
+      "prefix": "na",
+      "pattern": "participle",
+      "examples": {
+        "bijgekomen": "Ik ben inmiddels van de schrik *bijgekomen*.",
+        "meegekomen": "Mijn broer is met mij *meegekomen*.",
+        "uitgekomen": "Het geheim is uiteindelijk *uitgekomen*."
+      }
+    }
   },
   {
     "sentence": "We zijn ______ dat de deadline met twee weken wordt verlengd.",
@@ -1000,16 +1171,25 @@
       "overeengekomen"
     ],
     "correct": 3,
-    "explanation": "'Overeenkomen' = het eens worden, afspreken. Gebruik: overeenkomen dat iets gebeurt, overeenkomen over de prijs.",
+    "explanation": "Jullie hebben samen een afspraak gemaakt. Jullie zijn het eens geworden over de nieuwe deadline.",
     "wrongExplanations": {
-      "0": "'Uitkomen' = openbaar worden of kloppen; de deadline wordt niet onthuld — jullie spreken hem samen af.",
-      "1": "'Aankomen' = arriveren; je arriveert niet bij een afspraak — je maakt hem.",
-      "2": "'Terechtkomen' = ergens belanden; je belandt niet bij een beslissing — je neemt hem samen."
+      "0": "Een voorspelling komt uit als het ook echt zo gaat. Jullie hebben samen een afspraak gemaakt. Jullie zijn het eens geworden over de nieuwe deadline.",
+      "1": "Aankomen betekent hier je bestemming bereiken. Jullie hebben samen een afspraak gemaakt. Jullie zijn het eens geworden over de nieuwe deadline.",
+      "2": "Terechtkomen geeft aan waar iets belandt. Jullie hebben samen een afspraak gemaakt. Jullie zijn het eens geworden over de nieuwe deadline."
     },
-    "hint": "Jullie hebben samen besloten. Welk prefix past bij 'het eens worden'?",
+    "hint": "Hebben beide partijen met de nieuwe datum ingestemd?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "overeen",
+      "pattern": "participle",
+      "examples": {
+        "uitgekomen": "Mijn voorspelling is *uitgekomen*.",
+        "aangekomen": "De trein is op tijd *aangekomen*.",
+        "terechtgekomen": "Mijn brief is bij de buren *terechtgekomen*."
+      }
+    }
   },
   {
     "sentence": "Dat voorstel komt me vreemd ______.",
@@ -1092,7 +1272,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Hoe ben je door die moeilijke periode van de reorganisatie ______?",
+    "sentence": "Je baan stond een jaar lang op het spel. Hoe ben je die moeilijke periode ___?",
     "options": [
       "bijgekomen",
       "opgekomen",
@@ -1100,16 +1280,28 @@
       "meegekomen"
     ],
     "correct": 2,
-    "explanation": "'Doorkomen' = een moeilijke tijd overleven, er doorheen komen. Verschil: 'bijkomen' = herstellen nádát het voorbij is; 'doorkomen' = overleven terwijl het nog gaande is.",
+    "explanation": "Een moeilijke periode doorkomen betekent dat je je erdoorheen slaat.",
     "wrongExplanations": {
-      "0": "'Bijkomen' = herstellen nádát het voorbij is; 'doorkomen' is het overleven tijdens de moeilijke periode zelf.",
-      "1": "'Opkomen' = verschijnen of opstaan voor iets; je staat niet op voor een moeilijke periode.",
-      "3": "'Meekomen' = samen gaan of bijhouden; je gaat nergens mee naartoe."
+      "0": "Bijkomen kan betekenen dat je herstelt van een schok. Een moeilijke periode doorkomen betekent dat je je erdoorheen slaat.",
+      "1": "Een vraag kan opkomen als iemand er plotseling aan denkt. Een moeilijke periode doorkomen betekent dat je je erdoorheen slaat.",
+      "3": "Meekomen met de klas betekent dat je het tempo kunt bijhouden. Een moeilijke periode doorkomen betekent dat je je erdoorheen slaat."
     },
-    "hint": "Je vraagt hoe iemand een moeilijke tijd heeft overleefd. Welk prefix past bij 'er doorheen komen'?",
+    "hint": "Je vraagt hoe iemand het al die tijd heeft volgehouden.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hoe ben je door die moeilijke periode van de reorganisatie ______?"
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "bijgekomen": "Ik ben inmiddels van de schrik *bijgekomen*.",
+        "opgekomen": "Die vraag is tijdens de vergadering *opgekomen*.",
+        "meegekomen": "Hij is dit jaar goed *meegekomen* met de rest van de klas."
+      }
+    }
   },
   {
     "sentence": "Het komt ______ op samenwerking — niet op individuele prestaties.",
@@ -1276,7 +1468,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De sollicitaties moeten vóór vrijdag ______ zijn.",
+    "sentence": "We zagen eerst niemand in de hal. Toen de deuren opengingen, zijn alle sollicitanten één voor één de hal ___.",
     "options": [
       "binnengekomen",
       "aangekomen",
@@ -1284,16 +1476,28 @@
       "meegekomen"
     ],
     "correct": 0,
-    "explanation": "'Binnenkomen' = ontvangen worden bij een organisatie. Standaard voor sollicitaties, klachten en bestellingen die bij een bedrijf ontvangen worden.",
+    "explanation": "Ze liepen de hal in. Je zegt dat ze de hal zijn binnengekomen.",
     "wrongExplanations": {
-      "1": "'Aankomen' = arriveren op een bestemming; 'binnenkomen' is de standaarduitdrukking voor documenten die bij een organisatie ontvangen worden.",
-      "2": "'Terechtkomen' = toevallig ergens belanden; sollicitaties worden bewust ingediend — ze belanden niet toevallig ergens.",
-      "3": "'Meekomen' = samen gaan; sollicitaties reizen niet mee."
+      "1": "Bij aankomen ligt de nadruk op het bereiken van een bestemming. Ze liepen de hal in. Je zegt dat ze de hal zijn binnengekomen.",
+      "2": "Terechtkomen geeft aan waar iets belandt. Ze liepen de hal in. Je zegt dat ze de hal zijn binnengekomen.",
+      "3": "Een bijlage kan samen met een bericht meekomen. Ze liepen de hal in. Je zegt dat ze de hal zijn binnengekomen."
     },
-    "hint": "De sollicitaties moeten vóór een deadline ontvangen zijn bij het bedrijf. Welk prefix past bij 'ontvangen worden'?",
+    "hint": "De kandidaten liepen van buiten de hal in.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De sollicitaties moeten vóór vrijdag ______ zijn."
+    ],
+    "lesson": {
+      "prefix": "binnen",
+      "pattern": "participle",
+      "examples": {
+        "aangekomen": "Het pakket is op het juiste adres *aangekomen*.",
+        "terechtgekomen": "Mijn brief is bij de buren *terechtgekomen*.",
+        "meegekomen": "De bijlage is niet met de mail *meegekomen*."
+      }
+    }
   },
   {
     "sentence": "Als ik aan mijn opa denk, ______ de tranen vanzelf.",
@@ -1520,7 +1724,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Slechts drie kandidaten zijn ______ naar de tweede ronde van de selectie.",
+    "sentence": "De eerste selectieronde was zwaar. Slechts drie kandidaten zijn die ronde goed ___. Zij mogen verder naar de tweede ronde.",
     "options": [
       "meegekomen",
       "bijgekomen",
@@ -1528,16 +1732,28 @@
       "terechtgekomen"
     ],
     "correct": 2,
-    "explanation": "'Doorkomen' = de selectie halen, naar de volgende fase gaan. Gebruik: doorkomen naar de volgende ronde, doorkomen in een wedstrijd.",
+    "explanation": "Een selectieronde goed doorkomen betekent dat je verder mag naar de volgende ronde.",
     "wrongExplanations": {
-      "0": "'Meekomen' = samen gaan of bijhouden; ze gaan niet mee met iemand — ze halen de selectie.",
-      "1": "'Bijkomen' = herstellen of erbij komen; ze komen er niet bij — ze gaan door naar de volgende fase.",
-      "3": "'Terechtkomen' = ergens belanden; ze belanden er niet toevallig — ze halen actief de selectie."
+      "0": "Meekomen met de klas betekent dat je het tempo kunt bijhouden. Een selectieronde goed doorkomen betekent dat je verder mag naar de volgende ronde.",
+      "1": "Er komt iets bij als het aantal groter wordt. Een selectieronde goed doorkomen betekent dat je verder mag naar de volgende ronde.",
+      "3": "Terechtkomen beschrijft waar je belandt. Een selectieronde goed doorkomen betekent dat je verder mag naar de volgende ronde."
     },
-    "hint": "Ze halen de selectie en gaan naar de volgende ronde. Welk prefix past bij 'een fase halen'?",
+    "hint": "Wie mag er na de eerste selectie verder?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Slechts drie kandidaten zijn ______ naar de tweede ronde van de selectie."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "meegekomen": "Hij is dit jaar goed *meegekomen* met de rest van de klas.",
+        "bijgekomen": "Er zijn twee nieuwe leden *bijgekomen*.",
+        "terechtgekomen": "Ik ben per ongeluk in de verkeerde trein *terechtgekomen*."
+      }
+    }
   },
   {
     "sentence": "Het komt er eigenlijk op ______ dat we meer personeel nodig hebben.",
@@ -1620,7 +1836,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De vermiste kat is uiteindelijk ______ in de schuur van de buren.",
+    "sentence": "De kat sprong door een open raam en is zo per ongeluk in de schuur van de buren ___.",
     "options": [
       "terechtgekomen",
       "aangekomen",
@@ -1628,16 +1844,28 @@
       "opgekomen"
     ],
     "correct": 0,
-    "explanation": "'Terechtkomen' = teruggevonden worden na kwijtraken, of ergens belanden. Gebruik: de kat is terechtgekomen, de brief is terechtgekomen.",
+    "explanation": "Terechtkomen geeft aan waar de kat na de sprong belandde.",
     "wrongExplanations": {
-      "1": "'Aankomen' = arriveren op een bestemming; de kat was vermist — ze werd teruggevonden, niet ze arriveerde.",
-      "2": "'Meekomen' = samen gaan; de kat ging niet ergens mee naartoe.",
-      "3": "'Opkomen' = verschijnen (zon) of een idee krijgen; de kat is geen idee."
+      "1": "Bij aankomen gaat het om het moment waarop je je bestemming bereikt. Terechtkomen geeft aan waar de kat na de sprong belandde.",
+      "2": "Meekomen betekent hier dat je samen met iemand ergens naartoe gaat. Terechtkomen geeft aan waar de kat na de sprong belandde.",
+      "3": "De zon komt op als die boven de horizon verschijnt. Terechtkomen geeft aan waar de kat na de sprong belandde."
     },
-    "hint": "De kat was kwijt en is nu teruggevonden op een specifieke plek. Welk werkwoord past bij 'ergens belanden na kwijtraken'?",
+    "hint": "De kat belandde daar toevallig.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De vermiste kat is uiteindelijk ______ in de schuur van de buren."
+    ],
+    "lesson": {
+      "prefix": "terecht",
+      "pattern": "participle",
+      "examples": {
+        "aangekomen": "We zijn om acht uur bij het kantoor *aangekomen*.",
+        "meegekomen": "Mijn broer is met mij *meegekomen*.",
+        "opgekomen": "De zon is net *opgekomen*."
+      }
+    }
   },
   {
     "sentence": "We moeten ______ voor de rechten van werknemers die thuiswerken.",
@@ -1824,16 +2052,25 @@
       "terechtgekomen"
     ],
     "correct": 1,
-    "explanation": "'Bijkomen' = herstellen na narcose, bewusteloosheid of schrik. Let op: dit is een andere betekenis dan 'bijkomen' (= erbij komen, extra). De context maakt het duidelijk.",
+    "explanation": "Bijkomen betekent hier dat je weer bij bewustzijn komt.",
     "wrongExplanations": {
-      "0": "'Meekomen' = samen gaan; de patiënt gaat nergens mee naartoe.",
-      "2": "'Uitkomen' = openbaar worden of kloppen; een patiënt wordt niet 'onthuld' — hij herstelt.",
-      "3": "'Terechtkomen' = ergens belanden; de patiënt belandde nergens — hij werd wakker na narcose."
+      "0": "Meekomen betekent hier dat je samen met iemand ergens naartoe gaat. Bijkomen betekent hier dat je weer bij bewustzijn komt.",
+      "2": "Uitkomen kan betekenen dat iets bekend wordt. Bijkomen betekent hier dat je weer bij bewustzijn komt.",
+      "3": "Terechtkomen beschrijft waar je belandt. Bijkomen betekent hier dat je weer bij bewustzijn komt."
     },
-    "hint": "Na narcose word je weer wakker en herstel je. Welk prefix past bij 'weer bij bewustzijn komen'?",
+    "hint": "De patiënt wordt wakker na de operatie.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "examples": {
+        "meegekomen": "Mijn broer is met mij *meegekomen*.",
+        "uitgekomen": "Het geheim is uiteindelijk *uitgekomen*.",
+        "terechtgekomen": "Ik ben per ongeluk in de verkeerde trein *terechtgekomen*."
+      }
+    }
   },
   {
     "sentence": "Ze is erin geslaagd ______ van haar negatieve gedachten over het werk.",
@@ -2002,7 +2239,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Na maanden onderhandelen zijn de vakbonden en het bedrijf ______ over de nieuwe cao.",
+    "sentence": "Na maanden onderhandelen zijn de vakbonden en het bedrijf een loonsverhoging van drie procent ___.",
     "options": [
       "overgekomen",
       "meegekomen",
@@ -2010,16 +2247,28 @@
       "binnengekomen"
     ],
     "correct": 2,
-    "explanation": "'Overeenkomen' = het eens worden, een akkoord bereiken. Gebruik: overeenkomen over de prijs, overeenkomen over de arbeidsvoorwaarden.",
+    "explanation": "Iets overeenkomen betekent dat je samen een afspraak maakt. Beide partijen gingen akkoord met drie procent.",
     "wrongExplanations": {
-      "0": "'Overkomen' = een indruk maken of iemand overkomen; dit gaat over een akkoord — niet een indruk.",
-      "1": "'Meekomen' = samen gaan; de partijen gaan niet mee — ze sluiten een akkoord.",
-      "3": "'Binnenkomen' = ontvangen worden; een akkoord wordt niet ontvangen — het wordt bereikt."
+      "0": "Hoe iets overkomt, is de indruk die het maakt. Iets overeenkomen betekent dat je samen een afspraak maakt. Beide partijen gingen akkoord met drie procent.",
+      "1": "Meekomen betekent hier dat je samen met iemand ergens naartoe gaat. Iets overeenkomen betekent dat je samen een afspraak maakt. Beide partijen gingen akkoord met drie procent.",
+      "3": "Een voorstel dat binnenkomt, wordt ontvangen. Iets overeenkomen betekent dat je samen een afspraak maakt. Beide partijen gingen akkoord met drie procent."
     },
-    "hint": "Na onderhandelingen zijn ze het eens geworden. Welk prefix past bij 'een akkoord bereiken'?",
+    "hint": "Beide partijen gingen akkoord met hetzelfde percentage.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na maanden onderhandelen zijn de vakbonden en het bedrijf ______ over de nieuwe cao."
+    ],
+    "lesson": {
+      "prefix": "overeen",
+      "pattern": "participle",
+      "examples": {
+        "overgekomen": "Mijn opmerking is verkeerd *overgekomen*.",
+        "meegekomen": "Mijn broer is met mij *meegekomen*.",
+        "binnengekomen": "Er is een nieuw voorstel *binnengekomen*."
+      }
+    }
   },
   {
     "sentence": "Ze voelt zich zelfverzekerd, maar op haar publiek ______ ze juist onzeker ______.",
@@ -2131,7 +2380,7 @@
     ]
   },
   {
-    "sentence": "Er is een interessante vacature ______ bij een groot techbedrijf.",
+    "sentence": "Onze collega heeft ontslag genomen. Daardoor is er een plek op onze afdeling ___.",
     "options": [
       "voorgekomen",
       "vrijgekomen",
@@ -2139,16 +2388,28 @@
       "overgekomen"
     ],
     "correct": 1,
-    "explanation": "'Vrijkomen' = beschikbaar worden. Een vacature 'komt vrij' als die gepubliceerd wordt of onbezet raakt.",
+    "explanation": "Een plek komt vrij zodra niemand die meer bezet.",
     "wrongExplanations": {
-      "0": "'Voorkomen' = plaatsvinden; een vacature 'vindt niet plaats' — ze wordt beschikbaar.",
-      "2": "'Meekomen' = samen gaan; een vacature reist niet mee.",
-      "3": "'Overkomen' = een indruk maken; een vacature maakt geen indruk — ze komt beschikbaar."
+      "0": "Voorkomen betekent in dit voorbeeld dat iets gebeurt. Een plek komt vrij zodra niemand die meer bezet.",
+      "2": "Meekomen betekent hier dat je samen met iemand ergens naartoe gaat. Een plek komt vrij zodra niemand die meer bezet.",
+      "3": "Hoe iets overkomt, is de indruk die het maakt. Een plek komt vrij zodra niemand die meer bezet."
     },
-    "hint": "De vacature is beschikbaar geworden. Welk prefix past bij 'beschikbaar worden'?",
+    "hint": "Iemand anders kan de plek nu innemen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Er is een interessante vacature ______ bij een groot techbedrijf."
+    ],
+    "lesson": {
+      "prefix": "vrij",
+      "pattern": "participle",
+      "examples": {
+        "voorgekomen": "Dit probleem is al vaker *voorgekomen*.",
+        "meegekomen": "Mijn broer is met mij *meegekomen*.",
+        "overgekomen": "Mijn opmerking is verkeerd *overgekomen*."
+      }
+    }
   },
   {
     "sentence": "Het nieuwe kantoorgebouw is nog in aanbouw. Wanneer ______ het voor het eerst ______?",
@@ -2579,7 +2840,7 @@
     }
   },
   {
-    "sentence": "Na een uur is ze eindelijk ___.",
+    "sentence": "Ze viel flauw en reageerde nergens op. Na een paar minuten was ze weer ___ en kon ze antwoord geven.",
     "options": [
       "bijgekomen",
       "aangekomen",
@@ -2587,16 +2848,28 @@
       "opgekomen"
     ],
     "correct": 0,
-    "explanation": "'Bijkomen' = herstellen van flauwvallen of verdoving. Ze was bewusteloos en is weer bij bewustzijn.",
+    "explanation": "Ze was even buiten bewustzijn. Toen ze bijkwam, kon ze weer reageren.",
     "wrongExplanations": {
-      "1": "'Aankomen' = arriveren. Ze was al aanwezig — ze was flauwgevallen.",
-      "2": "'Uitkomen' = openbaar worden. Dat past niet bij iemand die herstelt.",
-      "3": "'Opkomen' = rijzen of bedenken. Dat klopt niet in deze medische context."
+      "1": "Aankomen betekent hier je bestemming bereiken. Ze was even buiten bewustzijn. Toen ze bijkwam, kon ze weer reageren.",
+      "2": "Uitkomen kan betekenen dat iets bekend wordt. Ze was even buiten bewustzijn. Toen ze bijkwam, kon ze weer reageren.",
+      "3": "De zon komt op als die boven de horizon verschijnt. Ze was even buiten bewustzijn. Toen ze bijkwam, kon ze weer reageren."
     },
-    "hint": "Ze was bewusteloos en herstelde na een uur.",
+    "hint": "Wat veranderde er toen ze weer antwoord kon geven?",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na een uur is ze eindelijk ___."
+    ],
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "examples": {
+        "aangekomen": "De trein is op tijd *aangekomen*.",
+        "uitgekomen": "Het geheim is uiteindelijk *uitgekomen*.",
+        "opgekomen": "De zon is net *opgekomen*."
+      }
+    }
   },
   {
     "sentence": "Tijdens de wandeling is er een goed idee bij hem ___.",
@@ -2657,7 +2930,7 @@
     }
   },
   {
-    "sentence": "Hij heeft zijn belofte om te bellen ___.",
+    "sentence": "Hij had beloofd om te bellen en heeft dat ook gedaan. Hij is zijn belofte ___.",
     "options": [
       "nagekomen",
       "overgekomen",
@@ -2665,16 +2938,28 @@
       "uitgekomen"
     ],
     "correct": 0,
-    "explanation": "'Nakomen' = een afspraak of belofte vervullen. Hij heeft gedaan wat hij had beloofd.",
+    "explanation": "Je komt een belofte na als je doet wat je hebt beloofd.",
     "wrongExplanations": {
-      "1": "'Overkomen' = van de ene kant naar de andere komen, of iets overkomt je. Een belofte kom je na, niet over.",
-      "2": "'Bijkomen' = herstellen na een schok of toevoeging. Een belofte kom je na, niet bij.",
-      "3": "'Uitkomen' = openbaar worden of op een plek uitkomen. Een belofte kom je na, niet uit."
+      "1": "Hoe iets overkomt, is de indruk die het maakt. Je komt een belofte na als je doet wat je hebt beloofd.",
+      "2": "Bijkomen kan betekenen dat je herstelt van een schok. Je komt een belofte na als je doet wat je hebt beloofd.",
+      "3": "Een voorspelling komt uit als het ook echt zo gaat. Je komt een belofte na als je doet wat je hebt beloofd."
     },
-    "hint": "Hij heeft gedaan wat hij had beloofd.",
+    "hint": "Vergelijk wat hij beloofde met wat hij deed.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij heeft zijn belofte om te bellen ___."
+    ],
+    "lesson": {
+      "prefix": "na",
+      "pattern": "participle",
+      "examples": {
+        "overgekomen": "Mijn opmerking is verkeerd *overgekomen*.",
+        "bijgekomen": "Ik ben inmiddels van de schrik *bijgekomen*.",
+        "uitgekomen": "Mijn voorspelling is *uitgekomen*."
+      }
+    }
   },
   {
     "sentence": "Na vijf jaar cel is hij vorig jaar eindelijk ___.",
@@ -2685,16 +2970,25 @@
       "bijgekomen"
     ],
     "correct": 0,
-    "explanation": "'Vrijkomen' = de gevangenis verlaten of vrij worden. Na vijf jaar heeft hij de gevangenis verlaten.",
+    "explanation": "Hij mocht de gevangenis verlaten. Hij kwam vrij.",
     "wrongExplanations": {
-      "1": "'Samenkomen' = bijeenkomen. Hij is niet samengekomen.",
-      "2": "'Nakomen' = een afspraak vervullen. Hij is vrijgekomen, niet nagekomen.",
-      "3": "'Bijkomen' = herstellen. Hij is vrijgekomen, niet bijgekomen."
+      "1": "Samenkomen betekent dat mensen zich op één plek verzamelen. Hij mocht de gevangenis verlaten. Hij kwam vrij.",
+      "2": "Je komt een afspraak na als je doet wat je hebt beloofd. Hij mocht de gevangenis verlaten. Hij kwam vrij.",
+      "3": "Een patiënt die bijkomt, raakt weer bij bewustzijn. Hij mocht de gevangenis verlaten. Hij kwam vrij."
     },
-    "hint": "Na vijf jaar mocht hij de gevangenis verlaten.",
+    "hint": "Wat gebeurt er aan het einde van een gevangenisstraf?",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "vrij",
+      "pattern": "participle",
+      "examples": {
+        "samengekomen": "De buren zijn gisteren *samengekomen* om te overleggen.",
+        "nagekomen": "De aannemer is zijn afspraken *nagekomen*.",
+        "bijgekomen": "De patiënt is na de operatie weer *bijgekomen*."
+      }
+    }
   },
   {
     "sentence": "Ze is er tijdens de vakantie ___ dat haar portemonnee was gestolen.",
@@ -2725,16 +3019,25 @@
       "terechtgekomen"
     ],
     "correct": 0,
-    "explanation": "'Samenkomen' = bijeenkomen, elkaar ergens ontmoeten. De buurtbewoners hebben een bijeenkomst gehad.",
+    "explanation": "Samenkomen betekent dat mensen op dezelfde plek bijeenkomen.",
     "wrongExplanations": {
-      "1": "'Bijkomen' = herstellen of erbij komen. Buren kwamen samen, niet bij (in deze context).",
-      "2": "'Nakomen' = een afspraak vervullen. Buren zijn samengekomen, niet nagekomen.",
-      "3": "'Terechtkomen' = ergens belanden. Buren zijn samengekomen, niet terechtgekomen."
+      "1": "Er komt iets bij als het aantal groter wordt. Samenkomen betekent dat mensen op dezelfde plek bijeenkomen.",
+      "2": "Je komt een afspraak na als je doet wat je hebt beloofd. Samenkomen betekent dat mensen op dezelfde plek bijeenkomen.",
+      "3": "Terechtkomen beschrijft waar je belandt. Samenkomen betekent dat mensen op dezelfde plek bijeenkomen."
     },
-    "hint": "De buurtbewoners hebben een bijeenkomst gehad om de plannen te bespreken.",
+    "hint": "De bewoners kwamen op één plek bijeen voor overleg.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "samen",
+      "pattern": "participle",
+      "examples": {
+        "bijgekomen": "Er zijn twee nieuwe leden *bijgekomen*.",
+        "nagekomen": "De aannemer is zijn afspraken *nagekomen*.",
+        "terechtgekomen": "Ik ben per ongeluk in de verkeerde trein *terechtgekomen*."
+      }
+    }
   },
   {
     "sentence": "Gelukkig is er een bemiddelaar ___ voordat de situatie verder escaleerde.",
@@ -2757,7 +3060,7 @@
     "register": "formeel"
   },
   {
-    "sentence": "Bij de ernstige brand in het appartementencomplex zijn drie mensen ___.",
+    "sentence": "Bij de brand zijn drie bewoners ___. De burgemeester heeft hun families gecondoleerd.",
     "options": [
       "omgekomen",
       "bijgekomen",
@@ -2765,19 +3068,31 @@
       "terechtgekomen"
     ],
     "correct": 0,
-    "explanation": "'Omkomen' = sterven door een ongeluk of ramp. Drie mensen zijn bij de brand gestorven.",
+    "explanation": "De drie bewoners zijn bij de brand gestorven. Je zegt dat ze zijn omgekomen.",
     "wrongExplanations": {
-      "1": "'Bijkomen' = herstellen na bewusteloosheid. Drie mensen zijn omgekomen, niet bijgekomen.",
-      "2": "'Vrijkomen' = de gevangenis verlaten of vrij worden. Ze zijn omgekomen, niet vrijgekomen.",
-      "3": "'Terechtkomen' = ergens belanden. Ze zijn omgekomen, niet ergens terechtgekomen."
+      "1": "Een patiënt die bijkomt, raakt weer bij bewustzijn. De drie bewoners zijn bij de brand gestorven. Je zegt dat ze zijn omgekomen.",
+      "2": "Een plek komt vrij als die beschikbaar wordt. De drie bewoners zijn bij de brand gestorven. Je zegt dat ze zijn omgekomen.",
+      "3": "Terechtkomen beschrijft waar je belandt. De drie bewoners zijn bij de brand gestorven. Je zegt dat ze zijn omgekomen."
     },
-    "hint": "Drie mensen zijn bij de brand gestorven.",
+    "hint": "Waarom betuigt de burgemeester zijn medeleven?",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Bij de ernstige brand in het appartementencomplex zijn drie mensen ___."
+    ],
+    "lesson": {
+      "prefix": "om",
+      "pattern": "participle",
+      "examples": {
+        "bijgekomen": "De patiënt is na de operatie weer *bijgekomen*.",
+        "vrijgekomen": "Er is een plek in de cursus *vrijgekomen*.",
+        "terechtgekomen": "Ik ben per ongeluk in de verkeerde trein *terechtgekomen*."
+      }
+    }
   },
   {
-    "sentence": "Na de narcose is hij langzaam op de intensive care ___.",
+    "sentence": "Na de narcose is hij op de intensive care langzaam ___. Eerst opende hij zijn ogen, daarna zei hij iets.",
     "options": [
       "bijgekomen",
       "nagekomen",
@@ -2785,19 +3100,31 @@
       "terechtgekomen"
     ],
     "correct": 0,
-    "explanation": "'Bijkomen' = herstellen van bewusteloosheid, narcose of een schok. Hij is na de operatie weer bij bewustzijn gekomen.",
+    "explanation": "Hij werd langzaam wakker na de narcose. Hij kwam weer bij.",
     "wrongExplanations": {
-      "1": "'Nakomen' = een afspraak vervullen. Je komt bij na een operatie, niet na.",
-      "2": "'Samenkomen' = bijeenkomen. Je komt bij na een operatie, niet samen.",
-      "3": "'Terechtkomen' = ergens belanden. Je komt bij, niet terecht."
+      "1": "Je komt een afspraak na als je doet wat je hebt beloofd. Hij werd langzaam wakker na de narcose. Hij kwam weer bij.",
+      "2": "Samenkomen betekent dat mensen zich op één plek verzamelen. Hij werd langzaam wakker na de narcose. Hij kwam weer bij.",
+      "3": "Terechtkomen beschrijft waar je belandt. Hij werd langzaam wakker na de narcose. Hij kwam weer bij."
     },
-    "hint": "Hij is na de narcose weer bij bewustzijn gekomen.",
+    "hint": "Wat laten die eerste reacties zien?",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Na de narcose is hij langzaam op de intensive care ___."
+    ],
+    "lesson": {
+      "prefix": "bij",
+      "pattern": "participle",
+      "examples": {
+        "nagekomen": "De aannemer is zijn afspraken *nagekomen*.",
+        "samengekomen": "De buren zijn gisteren *samengekomen* om te overleggen.",
+        "terechtgekomen": "Ik ben per ongeluk in de verkeerde trein *terechtgekomen*."
+      }
+    }
   },
   {
-    "sentence": "Na heel hard studeren is ze eindelijk ___ voor haar rijexamen.",
+    "sentence": "Mijn telefoon had geen bereik in de tunnel. Pas buiten is je bericht ___.",
     "options": [
       "doorgekomen",
       "bijgekomen",
@@ -2805,16 +3132,28 @@
       "vrijgekomen"
     ],
     "correct": 0,
-    "explanation": "'Doorkomen' = slagen voor een examen of test. Ze is geslaagd voor haar rijexamen.",
+    "explanation": "Een bericht komt door als het de ontvanger bereikt. In de tunnel lukte dat nog niet.",
     "wrongExplanations": {
-      "1": "'Bijkomen' = herstellen. Je komt door voor een examen, niet bij.",
-      "2": "'Nakomen' = een afspraak vervullen. Je komt door voor een examen, niet na.",
-      "3": "'Vrijkomen' = vrij worden. Je komt door voor een examen, niet vrij."
+      "1": "Bijkomen kan betekenen dat je herstelt van een schok. Een bericht komt door als het de ontvanger bereikt. In de tunnel lukte dat nog niet.",
+      "2": "Je komt een afspraak na als je doet wat je hebt beloofd. Een bericht komt door als het de ontvanger bereikt. In de tunnel lukte dat nog niet.",
+      "3": "Een plek komt vrij als die beschikbaar wordt. Een bericht komt door als het de ontvanger bereikt. In de tunnel lukte dat nog niet."
     },
-    "hint": "Ze heeft haar rijexamen gehaald.",
+    "hint": "Wanneer kon ik je bericht ontvangen?",
     "tense": "perfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Na heel hard studeren is ze eindelijk ___ voor haar rijexamen."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "bijgekomen": "Ik ben inmiddels van de schrik *bijgekomen*.",
+        "nagekomen": "De aannemer is zijn afspraken *nagekomen*.",
+        "vrijgekomen": "Er is een plek in de cursus *vrijgekomen*."
+      }
+    }
   },
   {
     "sentence": "Zijn geheim is uiteindelijk ___ nadat een vriend het had doorverteld.",
@@ -2875,7 +3214,7 @@
     }
   },
   {
-    "sentence": "Na een jaar voorarrest werd hij eindelijk ___.",
+    "sentence": "Na een jaar voorarrest is hij eindelijk ___. Hij mocht dezelfde dag nog naar huis.",
     "options": [
       "vrijgekomen",
       "bijgekomen",
@@ -2883,19 +3222,31 @@
       "uitgekomen"
     ],
     "correct": 0,
-    "explanation": "'Vrijkomen' = de gevangenis verlaten of vrijgelaten worden. Hij heeft de gevangenis verlaten.",
+    "explanation": "Hij mocht de gevangenis verlaten. Bij vrijkomen gebruik je hier ‘is’.",
     "wrongExplanations": {
-      "1": "'Bijkomen' = herstellen. Je komt vrij, niet bij.",
-      "2": "'Nakomen' = een afspraak vervullen. Je komt vrij, niet na.",
-      "3": "'Uitkomen' = openbaar worden. Je komt vrij, niet uit."
+      "1": "Een patiënt die bijkomt, raakt weer bij bewustzijn. Hij mocht de gevangenis verlaten. Bij vrijkomen gebruik je hier ‘is’.",
+      "2": "Je komt een afspraak na als je doet wat je hebt beloofd. Hij mocht de gevangenis verlaten. Bij vrijkomen gebruik je hier ‘is’.",
+      "3": "Uitkomen kan betekenen dat iets bekend wordt. Hij mocht de gevangenis verlaten. Bij vrijkomen gebruik je hier ‘is’."
     },
-    "hint": "Hij mocht de gevangenis verlaten na een jaar voorarrest.",
+    "hint": "Hij hoefde niet langer vast te blijven zitten.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Na een jaar voorarrest werd hij eindelijk ___."
+    ],
+    "lesson": {
+      "prefix": "vrij",
+      "pattern": "participle",
+      "examples": {
+        "bijgekomen": "De patiënt is na de operatie weer *bijgekomen*.",
+        "nagekomen": "De aannemer is zijn afspraken *nagekomen*.",
+        "uitgekomen": "Het geheim is uiteindelijk *uitgekomen*."
+      }
+    }
   },
   {
-    "sentence": "Toen de staking begon, waren duizenden werknemers al ___ voor het bedrijf.",
+    "sentence": "Toen de staking begon, waren duizenden werknemers al op het plein voor de fabriek ___. Ze stonden er samen met hun spandoeken.",
     "options": [
       "samengekomen",
       "bijgekomen",
@@ -2903,19 +3254,31 @@
       "nagekomen"
     ],
     "correct": 0,
-    "explanation": "'Samenkomen' = bijeenkomen. De werknemers hadden zich al verzameld voor het bedrijf.",
+    "explanation": "De werknemers kwamen bij elkaar op het plein. Ze waren daar samengekomen.",
     "wrongExplanations": {
-      "1": "'Bijkomen' = herstellen. Werknemers kwamen samen, niet bij.",
-      "2": "'Vrijkomen' = vrij worden. Werknemers kwamen samen, niet vrij.",
-      "3": "'Nakomen' = een afspraak vervullen. Werknemers kwamen samen, niet na."
+      "1": "Er komt iets bij als het aantal groter wordt. De werknemers kwamen bij elkaar op het plein. Ze waren daar samengekomen.",
+      "2": "Een plek komt vrij als die beschikbaar wordt. De werknemers kwamen bij elkaar op het plein. Ze waren daar samengekomen.",
+      "3": "Je komt een afspraak na als je doet wat je hebt beloofd. De werknemers kwamen bij elkaar op het plein. Ze waren daar samengekomen."
     },
-    "hint": "De werknemers hadden zich al verzameld voor het bedrijf.",
+    "hint": "De werknemers verzamelden zich op één plek.",
     "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Toen de staking begon, waren duizenden werknemers al ___ voor het bedrijf."
+    ],
+    "lesson": {
+      "prefix": "samen",
+      "pattern": "participle",
+      "examples": {
+        "bijgekomen": "Er zijn twee nieuwe leden *bijgekomen*.",
+        "vrijgekomen": "Er is een plek in de cursus *vrijgekomen*.",
+        "nagekomen": "De aannemer is zijn afspraken *nagekomen*."
+      }
+    }
   },
   {
-    "sentence": "In de berichten stond dat er bij de overstroming tientallen mensen ___ waren.",
+    "sentence": "In de berichten stond dat er bij de overstroming tientallen mensen ___ waren. De stad hield een minuut stilte voor de doden.",
     "options": [
       "omgekomen",
       "bijgekomen",
@@ -2923,16 +3286,28 @@
       "doorgekomen"
     ],
     "correct": 0,
-    "explanation": "'Omkomen' = sterven door een ramp of ongeluk. Tientallen mensen zijn gestorven bij de overstroming.",
+    "explanation": "De mensen zijn door de overstroming gestorven. Daarom staat er ‘omgekomen’.",
     "wrongExplanations": {
-      "1": "'Bijkomen' = herstellen. Ze zijn omgekomen, niet bijgekomen.",
-      "2": "'Vrijkomen' = vrij worden. Ze zijn omgekomen, niet vrijgekomen.",
-      "3": "'Doorkomen' = slagen of erdoorheen komen. Ze zijn omgekomen, niet doorgekomen."
+      "1": "Een patiënt die bijkomt, raakt weer bij bewustzijn. De mensen zijn door de overstroming gestorven. Daarom staat er ‘omgekomen’.",
+      "2": "Een plek komt vrij als die beschikbaar wordt. De mensen zijn door de overstroming gestorven. Daarom staat er ‘omgekomen’.",
+      "3": "Een moeilijke nacht doorkomen betekent dat je die doorstaat. De mensen zijn door de overstroming gestorven. Daarom staat er ‘omgekomen’."
     },
-    "hint": "Tientallen mensen zijn bij de overstroming gestorven.",
+    "hint": "Voor wie hield de stad een minuut stilte?",
     "tense": "imperfectum",
     "wordOrder": "bijzin",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "In de berichten stond dat er bij de overstroming tientallen mensen ___ waren."
+    ],
+    "lesson": {
+      "prefix": "om",
+      "pattern": "participle",
+      "examples": {
+        "bijgekomen": "De patiënt is na de operatie weer *bijgekomen*.",
+        "vrijgekomen": "Er is een plek in de cursus *vrijgekomen*.",
+        "doorgekomen": "Alle wandelaars zijn de koude nacht goed *doorgekomen*."
+      }
+    }
   },
   {
     "sentence": "Ze wist niet hoe het nieuws zo snel ___ was.",
@@ -2972,16 +3347,25 @@
       "nagekomen"
     ],
     "correct": 0,
-    "explanation": "'Terechtkomen' = ergens belanden, in een situatie geraken. Hij vroeg zich af hoe hij in die situatie was beland.",
+    "explanation": "Terechtkomen kan ook over een situatie gaan. Hij begrijpt niet hoe hij erin beland is.",
     "wrongExplanations": {
-      "1": "'Bijkomen' = herstellen. Je belandt ergens terecht, je komt niet bij.",
-      "2": "'Vrijkomen' = vrij worden. Je belandt ergens terecht, je komt niet vrij.",
-      "3": "'Nakomen' = een afspraak nakomen. Je belandt ergens terecht, je komt niet na."
+      "1": "Bijkomen kan betekenen dat je herstelt van een schok. Terechtkomen kan ook over een situatie gaan. Hij begrijpt niet hoe hij erin beland is.",
+      "2": "Een plek komt vrij als die beschikbaar wordt. Terechtkomen kan ook over een situatie gaan. Hij begrijpt niet hoe hij erin beland is.",
+      "3": "Je komt een afspraak na als je doet wat je hebt beloofd. Terechtkomen kan ook over een situatie gaan. Hij begrijpt niet hoe hij erin beland is."
     },
-    "hint": "Hij vroeg zich af hoe hij in die moeilijke situatie was beland.",
+    "hint": "Hij vraagt zich af hoe hij in die situatie is beland.",
     "tense": "imperfectum",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "terecht",
+      "pattern": "participle",
+      "examples": {
+        "bijgekomen": "Ik ben inmiddels van de schrik *bijgekomen*.",
+        "vrijgekomen": "Er is een plek in de cursus *vrijgekomen*.",
+        "nagekomen": "De aannemer is zijn afspraken *nagekomen*."
+      }
+    }
   },
   {
     "sentence": "Dit soort fouten ___ regelmatig ___ in rapporten van dit type.",

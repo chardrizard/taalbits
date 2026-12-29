@@ -160,7 +160,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Voor de kou deed ze een dikke sjaal ______.",
+    "sentence": "Het was ijskoud. Om haar nek warm te houden deed ze een dikke sjaal ___.",
     "options": [
       "om",
       "op",
@@ -168,19 +168,32 @@
       "over"
     ],
     "correct": 0,
-    "explanation": "'Omdoen' = iets om je nek, pols of lichaam doen. Een sjaal doe je om.",
+    "explanation": "Een sjaal doe je om je nek. Je kunt ook zeggen dat je een sjaal omdoet.",
     "wrongExplanations": {
-      "1": "'Opdoen' = iets op je hoofd zetten, zoals een pet. Een sjaal gaat om je nek.",
-      "2": "'Afdoen' = iets verwijderen. Ze wil de sjaal juist dragen.",
-      "3": "'Overdoen' = iets opnieuw doen. Dat past niet bij een sjaal dragen."
+      "1": "Een pet doe je op je hoofd. Een sjaal doe je om je nek. Je kunt ook zeggen dat je een sjaal omdoet.",
+      "2": "Je doet iets af als je het niet langer draagt. Een sjaal doe je om je nek. Je kunt ook zeggen dat je een sjaal omdoet.",
+      "3": "Een oefening overdoen betekent dat je die opnieuw doet. Een sjaal doe je om je nek. Je kunt ook zeggen dat je een sjaal omdoet."
     },
-    "hint": "Een sjaal gaat om je nek.",
+    "hint": "Waar draag je een sjaal?",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Voor de kou deed ze een dikke sjaal ______."
+    ],
+    "lesson": {
+      "fixed": "deed",
+      "prefix": "om",
+      "pattern": "split",
+      "examples": {
+        "op": "Ze doet haar pet *op*.",
+        "af": "Ik doe mijn horloge *af*.",
+        "over": "Ik doe de oefening *over*."
+      }
+    }
   },
   {
-    "sentence": "Voor het gala had hij een nette stropdas ______.",
+    "sentence": "Voor het gala had hij een stropdas ___. De knoop zat netjes onder zijn kin.",
     "options": [
       "omgedaan",
       "opgedaan",
@@ -188,19 +201,31 @@
       "overgedaan"
     ],
     "correct": 0,
-    "explanation": "'Omdoen' = iets om je nek of lichaam doen. Een stropdas doe je om.",
+    "explanation": "Een stropdas draag je om je nek. Daarom zeg je dat je hem hebt omgedaan.",
     "wrongExplanations": {
-      "1": "'Opdoen' = iets op je hoofd zetten, zoals een pet. Een stropdas gaat niet op je hoofd.",
-      "2": "'Uitdoen' = kleding uittrekken. Voor een gala doe je de stropdas juist om.",
-      "3": "'Overdoen' = opnieuw doen. Dat past hier niet."
+      "1": "Een zonnebril opdoen betekent dat je hem gaat dragen. Een stropdas draag je om je nek. Daarom zeg je dat je hem hebt omgedaan.",
+      "2": "Een jas uitdoen betekent dat je die uittrekt. Een stropdas draag je om je nek. Daarom zeg je dat je hem hebt omgedaan.",
+      "3": "Iets overdoen betekent dat je het opnieuw doet. Een stropdas draag je om je nek. Daarom zeg je dat je hem hebt omgedaan."
     },
-    "hint": "Een stropdas draag je om je nek.",
+    "hint": "Waar zit de stropdas als je hem draagt?",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Voor het gala had hij een nette stropdas ______."
+    ],
+    "lesson": {
+      "prefix": "om",
+      "pattern": "participle",
+      "examples": {
+        "opgedaan": "Ze heeft haar zonnebril *opgedaan*.",
+        "uitgedaan": "Ze heeft haar jas *uitgedaan*.",
+        "overgedaan": "Ik heb de oefening *overgedaan*."
+      }
+    }
   },
   {
-    "sentence": "Doe je riem goed ______ voordat je gaat fietsen.",
+    "sentence": "Je broek zakt af. Doe een riem ___ en trek hem goed aan.",
     "options": [
       "om",
       "af",
@@ -208,19 +233,32 @@
       "uit"
     ],
     "correct": 0,
-    "explanation": "'Omdoen' = iets rond je lichaam vastmaken. Een riem doe je om je middel.",
+    "explanation": "Een riem draag je om je middel. Je doet hem om.",
     "wrongExplanations": {
-      "1": "'Afdoen' = iets verwijderen. Hier moet de riem juist vast.",
-      "2": "'Opdoen' = iets op je hoofd zetten. Een riem gaat niet op je hoofd.",
-      "3": "'Uitdoen' = kleding uittrekken. Bij een riem zeg je eerder 'afdoen' als je hem verwijdert."
+      "1": "Je doet iets af als je het niet langer draagt. Een riem draag je om je middel. Je doet hem om.",
+      "2": "Een pet doe je op je hoofd. Een riem draag je om je middel. Je doet hem om.",
+      "3": "Een jas uitdoen betekent dat je die uittrekt. Een riem draag je om je middel. Je doet hem om."
     },
-    "hint": "Een riem gaat rond je middel.",
+    "hint": "Waar draag je een riem?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Doe je riem goed ______ voordat je gaat fietsen."
+    ],
+    "lesson": {
+      "fixed": "Doe",
+      "prefix": "om",
+      "pattern": "split",
+      "examples": {
+        "af": "Ik doe mijn horloge *af*.",
+        "op": "Ze doet haar pet *op*.",
+        "uit": "Ik doe mijn jas *uit*."
+      }
+    }
   },
   {
-    "sentence": "Voor het douchen doe ik mijn horloge even ______.",
+    "sentence": "Mijn horloge kan niet tegen water. Voor het douchen doe ik het ___ en leg ik het op de plank.",
     "options": [
       "af",
       "om",
@@ -228,19 +266,32 @@
       "aan"
     ],
     "correct": 0,
-    "explanation": "'Afdoen' = iets verwijderen dat je draagt, zoals een horloge, bril of pet. Voor het douchen doe je je horloge af.",
+    "explanation": "Je haalt het horloge van je pols. Je doet het af.",
     "wrongExplanations": {
-      "1": "'Omdoen' = iets om je pols of nek doen. Het horloge zit al om je pols.",
-      "2": "'Opdoen' = iets op je hoofd zetten. Een horloge doe je niet op.",
-      "3": "'Aandoen' = kleding aantrekken of een lamp aanzetten. Een horloge doe je meestal om, niet aan."
+      "1": "Je doet een horloge om als je het gaat dragen. Je haalt het horloge van je pols. Je doet het af.",
+      "2": "Een pet doe je op je hoofd. Je haalt het horloge van je pols. Je doet het af.",
+      "3": "Een lamp aandoen betekent dat je die aanzet. Je haalt het horloge van je pols. Je doet het af."
     },
-    "hint": "Je verwijdert iets dat je draagt.",
+    "hint": "Ik wil mijn horloge droog houden.",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Voor het douchen doe ik mijn horloge even ______."
+    ],
+    "lesson": {
+      "fixed": "doe",
+      "prefix": "af",
+      "pattern": "split",
+      "examples": {
+        "om": "Ik doe mijn horloge *om* voordat ik vertrek.",
+        "op": "Ze doet haar pet *op*.",
+        "aan": "Ik doe de lamp *aan*."
+      }
+    }
   },
   {
-    "sentence": "In het formele gebouw deed iedereen zijn hoed ______.",
+    "sentence": "Bij binnenkomst deed hij zijn hoed ___ en hield die daarna in zijn hand.",
     "options": [
       "af",
       "op",
@@ -248,19 +299,32 @@
       "over"
     ],
     "correct": 0,
-    "explanation": "'Afdoen' = iets van je lichaam verwijderen. Uit beleefdheid doe je je hoed af.",
+    "explanation": "Hij haalde de hoed van zijn hoofd. Hij deed zijn hoed af.",
     "wrongExplanations": {
-      "1": "'Opdoen' = iets op je hoofd zetten. De hoed zit al op je hoofd en moet juist weg.",
-      "2": "'Omdoen' = iets om je nek of lichaam doen. Een hoed doe je niet om.",
-      "3": "'Overdoen' = opnieuw doen. Dat past niet bij beleefdheid in een gebouw."
+      "1": "Een pet doe je op je hoofd. Hij haalde de hoed van zijn hoofd. Hij deed zijn hoed af.",
+      "2": "Een sjaal doe je om je nek. Hij haalde de hoed van zijn hoofd. Hij deed zijn hoed af.",
+      "3": "Een oefening overdoen betekent dat je die opnieuw doet. Hij haalde de hoed van zijn hoofd. Hij deed zijn hoed af."
     },
-    "hint": "Je haalt de hoed van je hoofd.",
+    "hint": "Waar was de hoed na binnenkomst?",
     "tense": "infinitive",
     "wordOrder": "inversion",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "In het formele gebouw deed iedereen zijn hoed ______."
+    ],
+    "lesson": {
+      "fixed": "deed",
+      "prefix": "af",
+      "pattern": "split",
+      "examples": {
+        "op": "Ze doet haar pet *op*.",
+        "om": "Ik doe mijn sjaal *om*.",
+        "over": "Ik doe de oefening *over*."
+      }
+    }
   },
   {
-    "sentence": "Omdat hij ging zwemmen, had hij zijn zonnebril veilig ______.",
+    "sentence": "Voordat hij het zwembad in sprong, had hij zijn zonnebril ___ en in het hoesje gelegd.",
     "options": [
       "afgedaan",
       "opgedaan",
@@ -268,16 +332,28 @@
       "meegedaan"
     ],
     "correct": 0,
-    "explanation": "'Afdoen' = iets verwijderen dat je draagt. Voor zwemmen doe je een zonnebril af.",
+    "explanation": "Je doet een bril af als je hem van je gezicht haalt. Daarna kun je hem opbergen.",
     "wrongExplanations": {
-      "1": "'Opdoen' = iets opzetten, zoals een pet of bril. Hij wil de bril juist niet dragen tijdens het zwemmen.",
-      "2": "'Aandoen' = kleding aantrekken of een lamp aanzetten. Een zonnebril doe je meestal op of af.",
-      "3": "'Meedoen' = deelnemen. Een zonnebril doet niet mee."
+      "1": "Een zonnebril opdoen betekent dat je hem gaat dragen. Je doet een bril af als je hem van je gezicht haalt. Daarna kun je hem opbergen.",
+      "2": "Een jas aandoen betekent dat je die aantrekt. Je doet een bril af als je hem van je gezicht haalt. Daarna kun je hem opbergen.",
+      "3": "Meedoen betekent dat je aan een activiteit deelneemt. Je doet een bril af als je hem van je gezicht haalt. Daarna kun je hem opbergen."
     },
-    "hint": "Hij haalt iets af voordat hij het water in gaat.",
+    "hint": "Hij droeg de bril eerst en legde hem toen weg.",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Omdat hij ging zwemmen, had hij zijn zonnebril veilig ______."
+    ],
+    "lesson": {
+      "prefix": "af",
+      "pattern": "participle",
+      "examples": {
+        "opgedaan": "Ze heeft haar zonnebril *opgedaan*.",
+        "aangedaan": "Ze heeft haar winterjas *aangedaan*.",
+        "meegedaan": "We hebben aan de wedstrijd *meegedaan*."
+      }
+    }
   },
   {
     "sentence": "Je mag je jas aanhouden, maar je pet moet je ______.",
@@ -300,7 +376,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Doe je pet ______, want de zon schijnt fel.",
+    "sentence": "Doe je pet ___ om je hoofd tegen de felle zon te beschermen.",
     "options": [
       "op",
       "af",
@@ -308,16 +384,29 @@
       "mee"
     ],
     "correct": 0,
-    "explanation": "'Opdoen' = iets op je hoofd zetten. Bij felle zon doe je een pet op.",
+    "explanation": "Een pet draag je op je hoofd. Je doet hem op.",
     "wrongExplanations": {
-      "1": "'Afdoen' = iets van je hoofd of lichaam verwijderen. Bij felle zon wil je de pet juist dragen.",
-      "2": "'Uitdoen' = kleding uittrekken of een lamp uitzetten. Een pet doe je meestal op of af.",
-      "3": "'Meedoen' = deelnemen. Een pet doet niet mee."
+      "1": "Een pet afdoen betekent dat je hem van je hoofd haalt. Een pet draag je op je hoofd. Je doet hem op.",
+      "2": "Een jas uitdoen betekent dat je die uittrekt. Een pet draag je op je hoofd. Je doet hem op.",
+      "3": "Meedoen betekent dat je samen met anderen aan een activiteit deelneemt. Een pet draag je op je hoofd. Je doet hem op."
     },
-    "hint": "Een pet gaat op je hoofd.",
+    "hint": "Waar moet de pet zitten om je te beschermen?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Doe je pet ______, want de zon schijnt fel."
+    ],
+    "lesson": {
+      "fixed": "Doe",
+      "prefix": "op",
+      "pattern": "split",
+      "examples": {
+        "af": "Ik doe mijn pet *af* zodra ik binnen ben.",
+        "uit": "Ik doe mijn jas *uit*.",
+        "mee": "De hele klas doet *mee*."
+      }
+    }
   },
   {
     "sentence": "In de keuken moet je een haarnetje ______.",
@@ -961,7 +1050,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De harde woorden hebben haar veel pijn ______.",
+    "sentence": "Met zijn leugens heeft hij haar veel verdriet ___. Ze moest er vaak om huilen.",
     "options": [
       "aangedaan",
       "opgedaan",
@@ -969,16 +1058,34 @@
       "meegedaan"
     ],
     "correct": 0,
-    "explanation": "'Iemand pijn aandoen' = iemand pijn of verdriet geven. De woorden hebben haar gekwetst.",
+    "explanation": "Iemand verdriet aandoen betekent dat je die persoon verdrietig maakt.",
     "wrongExplanations": {
-      "1": "'Opdoen' = ervaring krijgen of iets op je hoofd zetten. Pijn wordt iemand aangedaan.",
-      "2": "'Afdoen' = iets verwijderen of kort behandelen. Dat past niet bij kwetsen.",
-      "3": "'Meedoen' = deelnemen. Woorden nemen niet deel."
+      "1": "Ervaring opdoen betekent dat je iets leert door het te doen. Iemand verdriet aandoen betekent dat je die persoon verdrietig maakt.",
+      "2": "Je doet je horloge af als je het van je pols haalt. Iemand verdriet aandoen betekent dat je die persoon verdrietig maakt.",
+      "3": "Meedoen betekent dat je aan een activiteit deelneemt. Iemand verdriet aandoen betekent dat je die persoon verdrietig maakt."
     },
-    "hint": "Iemand wordt gekwetst door wat er gezegd is.",
+    "hint": "Wat hebben zijn leugens met haar gedaan?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De harde woorden hebben haar veel pijn ______."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "verdriet",
+          "at": 37
+        }
+      ],
+      "examples": {
+        "opgedaan": "Ik heb tijdens mijn stage veel ervaring *opgedaan*.",
+        "afgedaan": "Hij heeft zijn horloge *afgedaan*.",
+        "meegedaan": "We hebben aan de wedstrijd *meegedaan*."
+      }
+    }
   },
   {
     "sentence": "Wat kunnen we ______ aan dit probleem?",
@@ -1161,7 +1268,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Als je naar buiten gaat, doe dan je muts ______.",
+    "sentence": "Het vriest. Doe je muts ___ zodat je oren warm blijven.",
     "options": [
       "op",
       "af",
@@ -1169,19 +1276,32 @@
       "over"
     ],
     "correct": 0,
-    "explanation": "'Opdoen' = iets op je hoofd zetten. Een muts doe je op als het koud is.",
+    "explanation": "Een muts draag je op je hoofd. Je doet hem op.",
     "wrongExplanations": {
-      "1": "'Afdoen' = iets van je hoofd of lichaam verwijderen. Buiten wil je de muts juist dragen.",
-      "2": "'Uitdoen' = kleding uittrekken. Bij een muts zeg je meestal opdoen of afdoen.",
-      "3": "'Overdoen' = opnieuw doen. Dat past niet bij een muts dragen."
+      "1": "Een pet afdoen betekent dat je hem van je hoofd haalt. Een muts draag je op je hoofd. Je doet hem op.",
+      "2": "Een jas uitdoen betekent dat je die uittrekt. Een muts draag je op je hoofd. Je doet hem op.",
+      "3": "Een oefening overdoen betekent dat je die opnieuw doet. Een muts draag je op je hoofd. Je doet hem op."
     },
-    "hint": "Een muts gaat op je hoofd.",
+    "hint": "Hoe bescherm je je oren tegen de kou?",
     "tense": "infinitive",
     "wordOrder": "bijzin",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Als je naar buiten gaat, doe dan je muts ______."
+    ],
+    "lesson": {
+      "fixed": "Doe",
+      "prefix": "op",
+      "pattern": "split",
+      "examples": {
+        "af": "Ik doe mijn pet *af* zodra ik binnen ben.",
+        "uit": "Ik doe mijn jas *uit*.",
+        "over": "Ik doe de oefening *over*."
+      }
+    }
   },
   {
-    "sentence": "Ze deed haar ketting ______ voordat ze naar het feest ging.",
+    "sentence": "Ze pakte de ketting uit het doosje en deed hem ___ voordat ze naar het feest ging. Hij hing mooi om haar hals.",
     "options": [
       "om",
       "op",
@@ -1189,16 +1309,29 @@
       "mee"
     ],
     "correct": 0,
-    "explanation": "'Omdoen' = iets om je nek, pols of lichaam doen. Een ketting doe je om.",
+    "explanation": "Een ketting draag je om je hals. Je doet hem om.",
     "wrongExplanations": {
-      "1": "'Opdoen' = iets op je hoofd zetten. Een ketting gaat om je nek.",
-      "2": "'Uitdoen' = kleding uittrekken of iets uitzetten. Hier gaat de ketting juist aan.",
-      "3": "'Meedoen' = deelnemen. Een ketting doet niet mee."
+      "1": "Een pet doe je op je hoofd. Een ketting draag je om je hals. Je doet hem om.",
+      "2": "Een jas uitdoen betekent dat je die uittrekt. Een ketting draag je om je hals. Je doet hem om.",
+      "3": "Meedoen betekent dat je samen met anderen aan een activiteit deelneemt. Een ketting draag je om je hals. Je doet hem om."
     },
-    "hint": "Een ketting draag je om je nek.",
+    "hint": "Waar hangt de ketting als ze hem draagt?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze deed haar ketting ______ voordat ze naar het feest ging."
+    ],
+    "lesson": {
+      "fixed": "deed",
+      "prefix": "om",
+      "pattern": "split",
+      "examples": {
+        "op": "Ze doet haar pet *op*.",
+        "uit": "Ik doe mijn jas *uit*.",
+        "mee": "De hele klas doet *mee*."
+      }
+    }
   },
   {
     "sentence": "Zijn gedrag doet me denken ______ mijn oude buurman.",
@@ -1433,7 +1566,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Drie scholen hebben aan het gemeentelijk leesprogramma ___.",
+    "sentence": "Drie scholen hebben dit jaar aan het leesprogramma van de gemeente ___.",
     "options": [
       "meegedaan",
       "nagedaan",
@@ -1441,16 +1574,34 @@
       "aangedaan"
     ],
     "correct": 0,
-    "explanation": "'Meedoen' = deelnemen, participeren. Drie scholen hebben meegedaan aan het leesprogramma.",
+    "explanation": "De scholen namen deel aan het programma. Je zegt ‘meedoen aan een programma’.",
     "wrongExplanations": {
-      "1": "'Nadoen' = imiteren. Scholen doen mee, ze doen niet na.",
-      "2": "'Uitdoen' = uitzetten. Scholen doen mee, ze doen niet uit.",
-      "3": "'Aandoen' = aanzetten of pijn doen. Scholen doen mee, ze doen niet aan."
+      "1": "Nadoen betekent dat je iemand imiteert. De scholen namen deel aan het programma. Je zegt ‘meedoen aan een programma’.",
+      "2": "Een jas uitdoen betekent dat je die uittrekt. De scholen namen deel aan het programma. Je zegt ‘meedoen aan een programma’.",
+      "3": "Een jas aandoen betekent dat je die aantrekt. De scholen namen deel aan het programma. Je zegt ‘meedoen aan een programma’."
     },
-    "hint": "Drie scholen hebben meegedaan aan het leesprogramma.",
+    "hint": "De leerlingen van de drie scholen namen deel aan de activiteiten.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Drie scholen hebben aan het gemeentelijk leesprogramma ___."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "aan",
+          "at": 29
+        }
+      ],
+      "examples": {
+        "nagedaan": "De kinderen hebben de docent *nagedaan*.",
+        "uitgedaan": "Ze heeft haar jas *uitgedaan*.",
+        "aangedaan": "Ze heeft haar winterjas *aangedaan*."
+      }
+    }
   },
   {
     "sentence": "Ze heeft tijdens haar stage veel werkervaring ___.",
@@ -1505,7 +1656,7 @@
     }
   },
   {
-    "sentence": "Ze heeft al haar oude kleding na de verhuizing ___.",
+    "sentence": "Na de verhuizing heeft ze haar oude kleding ___. Ze heeft alles aan de kringloopwinkel gegeven.",
     "options": [
       "weggedaan",
       "aangedaan",
@@ -1513,16 +1664,28 @@
       "uitgedaan"
     ],
     "correct": 0,
-    "explanation": "'Wegdoen' = iets weggooien of weggeven. Ze heeft haar oude kleding weggegooid of weggegeven.",
+    "explanation": "Kleding wegdoen betekent dat je die niet houdt. Hier heeft ze de kleding weggegeven.",
     "wrongExplanations": {
-      "1": "'Aandoen' = aanzetten of pijn doen. Kleding doe je weg, niet aan (in deze context).",
-      "2": "'Opdoen' = ervaring verwerven. Kleding doe je weg, niet op.",
-      "3": "'Uitdoen' = uittrekken of uitzetten. Ze heeft het weggedaan, niet uitgedaan."
+      "1": "Een jas aandoen betekent dat je die aantrekt. Kleding wegdoen betekent dat je die niet houdt. Hier heeft ze de kleding weggegeven.",
+      "2": "Ervaring opdoen betekent dat je iets leert door het te doen. Kleding wegdoen betekent dat je die niet houdt. Hier heeft ze de kleding weggegeven.",
+      "3": "Een jas uitdoen betekent dat je die uittrekt. Kleding wegdoen betekent dat je die niet houdt. Hier heeft ze de kleding weggegeven."
     },
-    "hint": "Ze heeft haar oude kleding weggegeven of weggegooid na de verhuizing.",
+    "hint": "Ze wilde de kleding niet meer bewaren.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft al haar oude kleding na de verhuizing ___."
+    ],
+    "lesson": {
+      "prefix": "weg",
+      "pattern": "participle",
+      "examples": {
+        "aangedaan": "Ze heeft haar winterjas *aangedaan*.",
+        "opgedaan": "Ik heb tijdens mijn stage veel ervaring *opgedaan*.",
+        "uitgedaan": "Ze heeft haar jas *uitgedaan*."
+      }
+    }
   },
   {
     "sentence": "De kinderen hebben de grappige dansbewegingen van de acteur ___.",
@@ -1585,7 +1748,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "De baby sliep eindelijk — ze heeft voorzichtig het nachtlampje ___.",
+    "sentence": "De kamer was helemaal donker. Ze heeft het nachtlampje ___ zodat ze de baby kon zien.",
     "options": [
       "aangedaan",
       "uitgedaan",
@@ -1593,16 +1756,28 @@
       "meegedaan"
     ],
     "correct": 0,
-    "explanation": "'Aandoen' = iets aanzetten (licht, apparaat). Ze heeft het lampje aangezet.",
+    "explanation": "Als je een lamp aandoet, gaat die branden.",
     "wrongExplanations": {
-      "1": "'Uitdoen' = uitzetten. Dat is het tegenovergestelde.",
-      "2": "'Overdoen' = opnieuw doen. Een lamp doe je aan of uit, niet over.",
-      "3": "'Meedoen' = deelnemen. Een lamp doe je aan, niet mee."
+      "1": "Een lamp uitdoen betekent dat het licht uitgaat. Als je een lamp aandoet, gaat die branden.",
+      "2": "Iets overdoen betekent dat je het opnieuw doet. Als je een lamp aandoet, gaat die branden.",
+      "3": "Meedoen betekent dat je aan een activiteit deelneemt. Als je een lamp aandoet, gaat die branden."
     },
-    "hint": "Ze heeft het nachtlampje aangezet terwijl de baby sliep.",
+    "hint": "Na haar handeling was er licht.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De baby sliep eindelijk — ze heeft voorzichtig het nachtlampje ___."
+    ],
+    "lesson": {
+      "prefix": "aan",
+      "pattern": "participle",
+      "examples": {
+        "uitgedaan": "Hij heeft de lamp *uitgedaan*.",
+        "overgedaan": "Ik heb de oefening *overgedaan*.",
+        "meegedaan": "We hebben aan de wedstrijd *meegedaan*."
+      }
+    }
   },
   {
     "sentence": "Door heel het land werd aan de klimaatmars ___.",
@@ -1662,16 +1837,25 @@
       "meegedaan"
     ],
     "correct": 0,
-    "explanation": "'Wegdoen' = weggooien of weggeven. Zijn schoolboeken werden weggegeven of weggegooid.",
+    "explanation": "De boeken werden niet bewaard. Ze zijn bijvoorbeeld weggegeven of weggegooid.",
     "wrongExplanations": {
-      "1": "'Opdoen' = verwerven. Boeken worden weggedaan, niet opgedaan.",
-      "2": "'Nadoen' = imiteren. Boeken worden weggedaan, niet nagedaan.",
-      "3": "'Meedoen' = deelnemen. Boeken worden weggedaan, niet meegedaan."
+      "1": "Ervaring opdoen betekent dat je iets leert door het te doen. De boeken werden niet bewaard. Ze zijn bijvoorbeeld weggegeven of weggegooid.",
+      "2": "Nadoen betekent dat je iemand imiteert. De boeken werden niet bewaard. Ze zijn bijvoorbeeld weggegeven of weggegooid.",
+      "3": "Meedoen betekent dat je aan een activiteit deelneemt. De boeken werden niet bewaard. Ze zijn bijvoorbeeld weggegeven of weggegooid."
     },
-    "hint": "Zijn oude schoolboeken werden weggegeven of weggegooid.",
+    "hint": "Na het opruimen waren de boeken voorgoed uit huis.",
     "tense": "imperfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "weg",
+      "pattern": "participle",
+      "examples": {
+        "opgedaan": "Ik heb tijdens mijn stage veel ervaring *opgedaan*.",
+        "nagedaan": "De kinderen hebben de docent *nagedaan*.",
+        "meegedaan": "We hebben aan de wedstrijd *meegedaan*."
+      }
+    }
   },
   {
     "sentence": "Zijn karakteristieke zwaai werd door alle collega's ___.",

@@ -914,7 +914,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "We hebben de agenda voor de vergadering van morgen al ______; alles staat vast.",
+    "sentence": "We hebben de agenda voor morgen punt voor punt ___ om te kijken of er iets ontbrak.",
     "options": [
       "doorgenomen",
       "afgenomen",
@@ -922,16 +922,28 @@
       "overgenomen"
     ],
     "correct": 0,
-    "explanation": "'Doornemen' = samen iets bespreken of bekijken, punt voor punt. De context 'agenda' en 'alles staat vast' wijst op een gezamenlijke bespreking.",
+    "explanation": "Een agenda doornemen betekent dat je de punten een voor een bekijkt of bespreekt.",
     "wrongExplanations": {
-      "1": "'Afnemen' = verminderen of wegnemen — een agenda wordt niet afgenomen; je zegt bijv. 'een toets afnemen'.",
-      "2": "'Aannemen' = goedkeuren of accepteren — een agenda neem je niet aan; in een parlementaire context neem je een motie aan.",
-      "3": "'Overnemen' = van iemand anders overnemen — de agenda wordt niet van iemand anders overgenomen; jullie hebben hem samen bekeken."
+      "1": "Een examen afnemen betekent dat je de kandidaat toetst. Een agenda doornemen betekent dat je de punten een voor een bekijkt of bespreekt.",
+      "2": "Een voorstel aannemen betekent dat je het goedkeurt. Een agenda doornemen betekent dat je de punten een voor een bekijkt of bespreekt.",
+      "3": "Tekst overnemen betekent hier dat je de woorden kopieert. Een agenda doornemen betekent dat je de punten een voor een bekijkt of bespreekt."
     },
-    "hint": "Jullie hebben de agenda samen bekeken en besproken. Welk prefix past bij 'samen punt voor punt bespreken'?",
+    "hint": "We controleerden elk punt op de lijst.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "We hebben de agenda voor de vergadering van morgen al ______; alles staat vast."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De docent heeft een mondeling examen *afgenomen*.",
+        "aangenomen": "De raad heeft het voorstel *aangenomen*.",
+        "overgenomen": "Ik heb die zin letterlijk uit het verslag *overgenomen*."
+      }
+    }
   },
   {
     "sentence": "Het tabletje zit nog in de verpakking. Ik heb mijn medicijn vandaag dus nog niet ___.",
@@ -1181,7 +1193,7 @@
     }
   },
   {
-    "sentence": "De vergadering heeft lang geduurd: ze hebben de jaarresultaten uitgebreid ______.",
+    "sentence": "Tijdens de vergadering hebben we de jaarresultaten samen stap voor stap ___. We bespraken elk bedrag afzonderlijk.",
     "options": [
       "afgenomen",
       "aangenomen",
@@ -1189,16 +1201,28 @@
       "doorgenomen"
     ],
     "correct": 3,
-    "explanation": "'Doornemen' = iets samen bespreken en bekijken, punt voor punt. De context 'jaarresultaten' en 'uitgebreid' beschrijft een grondige gezamenlijke bespreking.",
+    "explanation": "Je neemt de resultaten door als je alle cijfers zorgvuldig bekijkt en bespreekt.",
     "wrongExplanations": {
-      "0": "'Afnemen' = verminderen of een toets leiden — jaarresultaten worden niet afgenomen; ze worden besproken.",
-      "1": "'Aannemen' = goedkeuren — jaarresultaten worden niet aangenomen; ze worden doorgenomen.",
-      "2": "'Opnemen' = vastleggen — jaarresultaten worden niet opgenomen op video; ze worden besproken."
+      "0": "Een examen afnemen betekent dat je de kandidaat toetst. Je neemt de resultaten door als je alle cijfers zorgvuldig bekijkt en bespreekt.",
+      "1": "Een voorstel aannemen betekent dat je het goedkeurt. Je neemt de resultaten door als je alle cijfers zorgvuldig bekijkt en bespreekt.",
+      "2": "Iets in een verslag opnemen betekent dat je het erin zet. Je neemt de resultaten door als je alle cijfers zorgvuldig bekijkt en bespreekt."
     },
-    "hint": "Ze hebben de jaarresultaten punt voor punt besproken. Welk prefix past bij 'samen grondig bespreken'?",
+    "hint": "Wat deden jullie met elk bedrag?",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De vergadering heeft lang geduurd: ze hebben de jaarresultaten uitgebreid ______."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De docent heeft een mondeling examen *afgenomen*.",
+        "aangenomen": "De raad heeft het voorstel *aangenomen*.",
+        "opgenomen": "De secretaris heeft de afspraak in het verslag *opgenomen*."
+      }
+    }
   },
   {
     "sentence": "Ze is erg ______ met de reacties op haar presentatie; iedereen was enthousiast.",
@@ -1305,7 +1329,7 @@
     }
   },
   {
-    "sentence": "De winkel heeft het defecte koffiezetapparaat zonder problemen ______, en het geld is al teruggestort.",
+    "sentence": "Eerst noemde hij mij een leugenaar. Later heeft hij die woorden ___ en zijn excuses aangeboden.",
     "options": [
       "afgenomen",
       "aangenomen",
@@ -1313,16 +1337,28 @@
       "opgenomen"
     ],
     "correct": 2,
-    "explanation": "'Terugnemen' = een product accepteren dat een klant terugbrengt. De context 'defect', 'zonder problemen' en 'geld teruggestort' wijst op een retourprocedure.",
+    "explanation": "Je woorden terugnemen betekent dat je zegt dat je ze niet meende of dat je ongelijk had.",
     "wrongExplanations": {
-      "0": "'Afnemen' = wegnemen of een toets afnemen — de winkel neemt het product niet af van de klant; de klant brengt het terug.",
-      "1": "'Aannemen' = accepteren in het algemeen — voor retourproducten is 'terugnemen' de specifieke term, niet 'aannemen'.",
-      "3": "'Opnemen' = vastleggen of toelaten — een product wordt niet opgenomen; je zegt bijv. 'de patiënt is opgenomen'."
+      "0": "Iemand iets afnemen betekent dat je het bij die persoon weghaalt. Je woorden terugnemen betekent dat je zegt dat je ze niet meende of dat je ongelijk had.",
+      "1": "Je neemt een pakket aan als iemand het aan je geeft. Je woorden terugnemen betekent dat je zegt dat je ze niet meende of dat je ongelijk had.",
+      "3": "Een product in het assortiment opnemen betekent dat je het gaat verkopen. Je woorden terugnemen betekent dat je zegt dat je ze niet meende of dat je ongelijk had."
     },
-    "hint": "De klant brengt een kapot product terug en de winkel accepteert het. Welk prefix past bij 'een retour accepteren'?",
+    "hint": "Hij wilde de belediging ongedaan maken.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "De winkel heeft het defecte koffiezetapparaat zonder problemen ______, en het geld is al teruggestort."
+    ],
+    "lesson": {
+      "prefix": "terug",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De agent heeft hem zijn mes *afgenomen*.",
+        "aangenomen": "Mijn buurman heeft het pakket *aangenomen*.",
+        "opgenomen": "De winkel heeft dit model in het assortiment *opgenomen*."
+      }
+    }
   },
   {
     "sentence": "Vijf jaar geleden werkten 40 mensen in ons bedrijf vanuit huis. Nu zijn het er 120. Het aantal thuiswerkers is dus ___.",
@@ -1723,16 +1759,31 @@
       "meegenomen"
     ],
     "correct": 2,
-    "explanation": "'Zich voornemen' = beslissen om iets te gaan doen, een voornemen maken voor jezelf. De context 'want ik beweeg te weinig' geeft een motivatie voor een persoonlijk besluit.",
+    "explanation": "Je iets voornemen betekent dat je besluit iets te gaan doen. Het gaat hier om je eigen plan.",
     "wrongExplanations": {
-      "0": "'Aannemen' = accepteren of veronderstellen — je accepteert jezelf niet; je maakt een plan voor de toekomst.",
-      "1": "'Opnemen' = vastleggen of toelaten — je wordt niet opgenomen; je maakt een voornemen.",
-      "3": "'Meenemen' = iets meenemen naar een plek — een voornemen neem je niet mee; je neemt het je voor."
+      "0": "Een aanbod aannemen betekent dat je ermee akkoord gaat. Je iets voornemen betekent dat je besluit iets te gaan doen. Het gaat hier om je eigen plan.",
+      "1": "Een gesprek opnemen betekent dat je het geluid vastlegt. Je iets voornemen betekent dat je besluit iets te gaan doen. Het gaat hier om je eigen plan.",
+      "3": "Iets meenemen betekent dat je het bij je hebt als je ergens naartoe gaat. Je iets voornemen betekent dat je besluit iets te gaan doen. Het gaat hier om je eigen plan."
     },
-    "hint": "Je hebt een persoonlijk plan gemaakt voor de toekomst. Welk prefix past bij 'een besluit nemen voor jezelf'?",
+    "hint": "Je hebt voor jezelf een doel gesteld.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "me",
+          "at": 7
+        }
+      ],
+      "examples": {
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "opgenomen": "De journalist heeft het gesprek *opgenomen*.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis."
+      }
+    }
   },
   {
     "sentence": "Kun jij volgende week mijn taken ______ terwijl ik op cursus ben? Ik ben dan drie dagen weg.",
@@ -1864,16 +1915,25 @@
       "opgenomen"
     ],
     "correct": 2,
-    "explanation": "'Doornemen' = iets stap voor stap bespreken en analyseren. De context 'elke fase' en 'samen' beschrijft een grondige gezamenlijke analyse.",
+    "explanation": "Ze bekeken en bespraken elke fase. Ze hebben de wedstrijd samen doorgenomen.",
     "wrongExplanations": {
-      "0": "'Afnemen' = verminderen of een toets leiden — een wedstrijd wordt niet afgenomen; ze wordt geanalyseerd.",
-      "1": "'Aannemen' = accepteren — een wedstrijd wordt niet aangenomen; ze wordt besproken.",
-      "3": "'Opnemen' = vastleggen op video — de wedstrijd was al gespeeld; hier gaat het om de nabespreking."
+      "0": "Een examen afnemen betekent dat je de kandidaat toetst. Ze bekeken en bespraken elke fase. Ze hebben de wedstrijd samen doorgenomen.",
+      "1": "Een aanbod aannemen betekent dat je ermee akkoord gaat. Ze bekeken en bespraken elke fase. Ze hebben de wedstrijd samen doorgenomen.",
+      "3": "Een gesprek opnemen betekent dat je het geluid vastlegt. Ze bekeken en bespraken elke fase. Ze hebben de wedstrijd samen doorgenomen."
     },
-    "hint": "De trainer analyseert de wedstrijd fase voor fase met zijn spelers. Welk prefix past bij 'samen stap voor stap bespreken'?",
+    "hint": "De spelers bekijken met de trainer wat er tijdens de wedstrijd gebeurde.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De docent heeft een mondeling examen *afgenomen*.",
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "opgenomen": "De journalist heeft het gesprek *opgenomen*."
+      }
+    }
   },
   {
     "sentence": "De verpleegkundige vroeg of de patiënt zijn antibiotica al had ___. Hij zei dat hij de tabletten net had doorgeslikt.",
@@ -1908,7 +1968,7 @@
     }
   },
   {
-    "sentence": "Ze heeft haar collega ______ zodat hij ook bij het gesprek met de klant aanwezig kon zijn.",
+    "sentence": "Mijn collega had geen vervoer. Ik heb haar in mijn auto ___ naar de klant.",
     "options": [
       "aangenomen",
       "opgenomen",
@@ -1916,16 +1976,28 @@
       "overgenomen"
     ],
     "correct": 2,
-    "explanation": "'Meenemen' = iemand met je meenemen naar een plek of afspraak. De context 'aanwezig bij het gesprek' beschrijft dat de collega wordt meegenomen naar een afspraak.",
+    "explanation": "Ik reed zelf naar de klant en mijn collega ging met mij mee. Ik heb haar meegenomen.",
     "wrongExplanations": {
-      "0": "'Aannemen' = in dienst nemen — de collega wordt niet aangenomen; hij wordt meegenomen naar de afspraak.",
-      "1": "'Opnemen' = vastleggen of toelaten — de collega wordt niet opgenomen; hij gaat mee.",
-      "3": "'Overnemen' = van iemand anders overnemen — de collega neemt niets over; hij gaat mee."
+      "0": "Iemand aannemen betekent dat je die persoon in dienst neemt. Ik reed zelf naar de klant en mijn collega ging met mij mee. Ik heb haar meegenomen.",
+      "1": "Een patiënt wordt opgenomen om in het ziekenhuis te blijven voor behandeling. Ik reed zelf naar de klant en mijn collega ging met mij mee. Ik heb haar meegenomen.",
+      "3": "Een dienst overnemen betekent dat je in plaats van iemand anders werkt. Ik reed zelf naar de klant en mijn collega ging met mij mee. Ik heb haar meegenomen."
     },
-    "hint": "Ze neemt haar collega mee zodat hij erbij kan zijn. Welk prefix past bij 'iemand met je meenemen'?",
+    "hint": "Ze reed samen met mij naar de afspraak.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft haar collega ______ zodat hij ook bij het gesprek met de klant aanwezig kon zijn."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Het bedrijf heeft een nieuwe collega *aangenomen*.",
+        "opgenomen": "De patiënt is in het ziekenhuis *opgenomen*.",
+        "overgenomen": "Mijn collega heeft mijn dienst *overgenomen*."
+      }
+    }
   },
   {
     "sentence": "Het team heeft een nieuw project ______ op verzoek van de internationale afdeling.",
@@ -2077,16 +2149,31 @@
       "voorgenomen"
     ],
     "correct": 3,
-    "explanation": "'Zich voornemen' = een persoonlijk plan of besluit maken voor de toekomst. De context 'dit jaar elke maand een boek lezen' beschrijft een concreet persoonlijk doel.",
+    "explanation": "Ze heeft voor zichzelf besloten om elke maand een boek te lezen. Dat heeft ze zich voorgenomen.",
     "wrongExplanations": {
-      "0": "'Aannemen' = accepteren of in dienst nemen — je accepteert jezelf niet; je maakt een persoonlijk plan.",
-      "1": "'Opnemen' = vastleggen — je wordt niet opgenomen; je neemt je iets voor.",
-      "2": "'Meenemen' = meenemen naar een plek — een voornemen neem je niet mee; je neemt het je voor."
+      "0": "Een aanbod aannemen betekent dat je ermee akkoord gaat. Ze heeft voor zichzelf besloten om elke maand een boek te lezen. Dat heeft ze zich voorgenomen.",
+      "1": "Een gesprek opnemen betekent dat je het geluid vastlegt. Ze heeft voor zichzelf besloten om elke maand een boek te lezen. Dat heeft ze zich voorgenomen.",
+      "2": "Iets meenemen betekent dat je het bij je hebt als je ergens naartoe gaat. Ze heeft voor zichzelf besloten om elke maand een boek te lezen. Dat heeft ze zich voorgenomen."
     },
-    "hint": "Ze heeft een persoonlijk doel gesteld voor dit jaar. Welk prefix past bij 'een besluit nemen voor jezelf'?",
+    "hint": "Ze stelt zichzelf een leesdoel.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "zich",
+          "at": 9
+        }
+      ],
+      "examples": {
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "opgenomen": "De journalist heeft het gesprek *opgenomen*.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis."
+      }
+    }
   },
   {
     "sentence": "De manager belt met de leverancier. Kun jij intussen de vergadering ______?",
@@ -2209,7 +2296,7 @@
     }
   },
   {
-    "sentence": "Ze heeft het kind meegenomen naar de markt en onderweg een boodschappenlijstje ______.",
+    "sentence": "Op weg naar de markt heeft ze het boodschappenlijstje met haar zoon ___. Bij elk product bespraken ze hoeveel ze nodig hadden.",
     "options": [
       "afgenomen",
       "opgenomen",
@@ -2217,16 +2304,28 @@
       "doorgenomen"
     ],
     "correct": 3,
-    "explanation": "'Doornemen' = iets snel bekijken of bespreken onderweg. De context 'onderweg' en 'boodschappenlijstje' beschrijft het kort bekijken van een lijst.",
+    "explanation": "Ze hebben samen alle punten op de lijst besproken. Ze hebben de lijst doorgenomen.",
     "wrongExplanations": {
-      "0": "'Afnemen' = verminderen of wegnemen — een boodschappenlijstje wordt niet afgenomen; je neemt het door.",
-      "1": "'Opnemen' = vastleggen op video — een boodschappenlijstje wordt niet gefilmd; je bekijkt het snel.",
-      "2": "'Aannemen' = accepteren of in dienst nemen — een boodschappenlijstje neem je niet aan; je neemt het door."
+      "0": "Iemand iets afnemen betekent dat je het bij die persoon weghaalt. Ze hebben samen alle punten op de lijst besproken. Ze hebben de lijst doorgenomen.",
+      "1": "Iets in een verslag opnemen betekent dat je het erin zet. Ze hebben samen alle punten op de lijst besproken. Ze hebben de lijst doorgenomen.",
+      "2": "Je neemt een pakket aan als iemand het aan je geeft. Ze hebben samen alle punten op de lijst besproken. Ze hebben de lijst doorgenomen."
     },
-    "hint": "Ze bekijkt snel de boodschappenlijst terwijl ze loopt. Welk prefix past bij 'iets snel bekijken'?",
+    "hint": "Ze bekeken de lijst product voor product.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze heeft het kind meegenomen naar de markt en onderweg een boodschappenlijstje ______."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De agent heeft hem zijn mes *afgenomen*.",
+        "opgenomen": "De secretaris heeft de afspraak in het verslag *opgenomen*.",
+        "aangenomen": "Mijn buurman heeft het pakket *aangenomen*."
+      }
+    }
   },
   {
     "sentence": "Met haar open houding en goede vragen wist ze het publiek volledig voor zich ______ te nemen.",
@@ -2448,7 +2547,7 @@
     "register": "neutraal"
   },
   {
-    "sentence": "Ik heb me goed ______ om dit jaar geen overuren meer te maken.",
+    "sentence": "Ik heb me vast ___ om dit jaar geen overuren meer te maken.",
     "options": [
       "aangenomen",
       "voorgenomen",
@@ -2456,19 +2555,37 @@
       "meegenomen"
     ],
     "correct": 1,
-    "explanation": "'Zich voornemen' = een persoonlijk besluit nemen voor de toekomst. De context 'geen overuren meer maken' beschrijft een concreet persoonlijk voornemen.",
+    "explanation": "Je hebt besloten om geen overuren meer te maken. Dat is je voornemen.",
     "wrongExplanations": {
-      "0": "'Aannemen' = accepteren of in dienst nemen — je accepteert jezelf niet; je neemt je iets voor.",
-      "2": "'Opnemen' = vastleggen of toelaten — je wordt niet opgenomen; je maakt een persoonlijk besluit.",
-      "3": "'Meenemen' = meenemen naar een plek — een voornemen neem je niet mee; je neemt het je voor."
+      "0": "Een aanbod aannemen betekent dat je ermee akkoord gaat. Je hebt besloten om geen overuren meer te maken. Dat is je voornemen.",
+      "2": "Een gesprek opnemen betekent dat je het geluid vastlegt. Je hebt besloten om geen overuren meer te maken. Dat is je voornemen.",
+      "3": "Iets meenemen betekent dat je het bij je hebt als je ergens naartoe gaat. Je hebt besloten om geen overuren meer te maken. Dat is je voornemen."
     },
-    "hint": "Je hebt een persoonlijk besluit genomen over je werkgewoonten. Welk prefix past bij 'een besluit nemen voor jezelf'?",
+    "hint": "Je hebt voor jezelf een duidelijk besluit genomen.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ik heb me goed ______ om dit jaar geen overuren meer te maken."
+    ],
+    "lesson": {
+      "prefix": "voor",
+      "pattern": "participle",
+      "anchors": [
+        {
+          "text": "me",
+          "at": 7
+        }
+      ],
+      "examples": {
+        "aangenomen": "Ik heb het aanbod *aangenomen*.",
+        "opgenomen": "De journalist heeft het gesprek *opgenomen*.",
+        "meegenomen": "Ik heb mijn laptop *meegenomen* naar huis."
+      }
+    }
   },
   {
-    "sentence": "Hij heeft de rol van projectleider ______ omdat zijn manager plotseling ziek werd.",
+    "sentence": "De directeur was ziek. Zijn plaatsvervanger heeft zijn functie twee weken lang ___ tot de directeur terugkwam.",
     "options": [
       "afgenomen",
       "opgenomen",
@@ -2476,16 +2593,28 @@
       "aangenomen"
     ],
     "correct": 2,
-    "explanation": "'Waarnemen' = tijdelijk iemands rol of functie invullen. De context 'omdat zijn manager plotseling ziek werd' signaleert een onverwachte, tijdelijke situatie.",
+    "explanation": "Een functie waarnemen betekent dat je tijdelijk het werk van iemand anders doet.",
     "wrongExplanations": {
-      "0": "'Afnemen' = wegnemen of verminderen — de rol wordt niet afgepakt; hij vult hem tijdelijk in.",
-      "1": "'Opnemen' = vastleggen of toelaten — de rol wordt niet opgenomen; hij waarneemt hem tijdelijk.",
-      "3": "'Aannemen' = permanent accepteren of in dienst nemen — de manager komt terug na ziekte, dus het is tijdelijk; 'aannemen' suggereert een permanente overname."
+      "0": "Iemand iets afnemen betekent dat je het bij die persoon weghaalt. Een functie waarnemen betekent dat je tijdelijk het werk van iemand anders doet.",
+      "1": "Een patiënt wordt opgenomen om in het ziekenhuis te blijven voor behandeling. Een functie waarnemen betekent dat je tijdelijk het werk van iemand anders doet.",
+      "3": "Een baan aannemen betekent dat je ermee instemt die baan te gaan doen. Een functie waarnemen betekent dat je tijdelijk het werk van iemand anders doet."
     },
-    "hint": "De manager is ziek en hij vult de rol tijdelijk in. Is de situatie tijdelijk of permanent? Welk prefix past bij 'tijdelijk vervangen'?",
+    "hint": "De vervanger deed het werk tijdelijk.",
     "tense": "infinitive",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Hij heeft de rol van projectleider ______ omdat zijn manager plotseling ziek werd."
+    ],
+    "lesson": {
+      "prefix": "waar",
+      "pattern": "participle",
+      "examples": {
+        "afgenomen": "De agent heeft hem zijn mes *afgenomen*.",
+        "opgenomen": "De patiënt is in het ziekenhuis *opgenomen*.",
+        "aangenomen": "Hij heeft een vaste baan *aangenomen*."
+      }
+    }
   },
   {
     "sentence": "Het bedrijf heeft drie nieuwe medewerkers ___.",
@@ -2615,16 +2744,25 @@
       "afgenomen"
     ],
     "correct": 0,
-    "explanation": "'Meenemen' = iets bij je nemen als je ergens naartoe gaat. Hij nam zijn laptop mee naar de vergadering.",
+    "explanation": "Hij ging naar de vergadering en bracht zijn laptop mee. Hij heeft zijn laptop meegenomen.",
     "wrongExplanations": {
-      "1": "'Aannemen' = accepteren of in dienst nemen. Een laptop neem je mee, niet aan.",
-      "2": "'Opnemen' = vastleggen. Een laptop neem je mee, niet op.",
-      "3": "'Afnemen' = dalen of iets afpakken. Een laptop neem je niet af."
+      "1": "Je neemt een pakket aan als iemand het aan je geeft. Hij ging naar de vergadering en bracht zijn laptop mee. Hij heeft zijn laptop meegenomen.",
+      "2": "Een product in het assortiment opnemen betekent dat je het gaat verkopen. Hij ging naar de vergadering en bracht zijn laptop mee. Hij heeft zijn laptop meegenomen.",
+      "3": "Iemand iets afnemen betekent dat je het bij die persoon weghaalt. Hij ging naar de vergadering en bracht zijn laptop mee. Hij heeft zijn laptop meegenomen."
     },
-    "hint": "Hij nam zijn laptop mee als hij naar de vergadering ging.",
+    "hint": "Hij had zijn laptop bij zich toen hij de vergaderzaal binnenkwam.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Mijn buurman heeft het pakket *aangenomen*.",
+        "opgenomen": "De winkel heeft dit model in het assortiment *opgenomen*.",
+        "afgenomen": "De agent heeft hem zijn mes *afgenomen*."
+      }
+    }
   },
   {
     "sentence": "De raad heeft het bezuinigingsvoorstel na lang debat toch ___.",
@@ -2758,7 +2896,7 @@
     }
   },
   {
-    "sentence": "Ze vergat haar oplader — gelukkig heeft haar vriend zijn oplader ___.",
+    "sentence": "Ze was haar oplader vergeten. Gelukkig had haar vriend zijn eigen oplader van huis ___ en kon ze die lenen.",
     "options": [
       "meegenomen",
       "aangenomen",
@@ -2766,16 +2904,28 @@
       "overgenomen"
     ],
     "correct": 0,
-    "explanation": "'Meenemen' = iets bij je nemen als je ergens naartoe gaat. De vriend had zijn oplader bij zich.",
+    "explanation": "Haar vriend had zijn oplader van huis bij zich. Hij had hem meegenomen.",
     "wrongExplanations": {
-      "1": "'Aannemen' = accepteren. Een oplader neem je mee, niet aan.",
-      "2": "'Opnemen' = vastleggen. Een oplader neem je mee, niet op.",
-      "3": "'Overnemen' = van iemand anders kopiëren. Een oplader wordt niet overgenomen."
+      "1": "Je neemt een pakket aan als iemand het aan je geeft. Haar vriend had zijn oplader van huis bij zich. Hij had hem meegenomen.",
+      "2": "Een product in het assortiment opnemen betekent dat je het gaat verkopen. Haar vriend had zijn oplader van huis bij zich. Hij had hem meegenomen.",
+      "3": "Je kunt iets van iemand overnemen door het te kopen. Haar vriend had zijn oplader van huis bij zich. Hij had hem meegenomen."
     },
-    "hint": "De vriend had zijn oplader bij zich.",
+    "hint": "Waar kwam de oplader vandaan?",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "neutraal"
+    "register": "neutraal",
+    "previousSentences": [
+      "Ze vergat haar oplader — gelukkig heeft haar vriend zijn oplader ___."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Mijn buurman heeft het pakket *aangenomen*.",
+        "opgenomen": "De winkel heeft dit model in het assortiment *opgenomen*.",
+        "overgenomen": "Ik heb de fiets van mijn buurman *overgenomen*."
+      }
+    }
   },
   {
     "sentence": "Omdat ze ziek was, heeft een collega haar dienst ___.",
@@ -2847,7 +2997,7 @@
     "register": "formeel"
   },
   {
-    "sentence": "De advocaat heeft het contract zorgvuldig met zijn cliënt ___.",
+    "sentence": "De advocaat heeft het contract artikel voor artikel met zijn cliënt ___. Bij elk artikel gaf hij uitleg.",
     "options": [
       "doorgenomen",
       "opgenomen",
@@ -2855,16 +3005,28 @@
       "meegenomen"
     ],
     "correct": 0,
-    "explanation": "'Doornemen' = iets punt voor punt bespreken of bekijken. De advocaat heeft elk onderdeel van het contract besproken.",
+    "explanation": "Een contract doornemen betekent dat je het aandachtig leest of bespreekt.",
     "wrongExplanations": {
-      "1": "'Opnemen' = vastleggen. Een contract wordt doorgenomen, niet opgenomen.",
-      "2": "'Overnemen' = kopiëren of van iemand anders kopiëren. Een contract wordt doorgenomen, niet overgenomen.",
-      "3": "'Meenemen' = meepakken. Een contract wordt doorgenomen, niet meegenomen."
+      "1": "Iets in een verslag opnemen betekent dat je het erin zet. Een contract doornemen betekent dat je het aandachtig leest of bespreekt.",
+      "2": "Tekst overnemen betekent hier dat je de woorden kopieert. Een contract doornemen betekent dat je het aandachtig leest of bespreekt.",
+      "3": "Een contract meenemen betekent dat je het naar een andere plek brengt. Een contract doornemen betekent dat je het aandachtig leest of bespreekt."
     },
-    "hint": "De advocaat heeft elk onderdeel van het contract besproken.",
+    "hint": "De advocaat en zijn cliënt bespraken elk onderdeel.",
     "tense": "perfectum",
     "wordOrder": "standard",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "De advocaat heeft het contract zorgvuldig met zijn cliënt ___."
+    ],
+    "lesson": {
+      "prefix": "door",
+      "pattern": "participle",
+      "examples": {
+        "opgenomen": "De secretaris heeft de afspraak in het verslag *opgenomen*.",
+        "overgenomen": "Ik heb die zin letterlijk uit het verslag *overgenomen*.",
+        "meegenomen": "De advocaat heeft het contract *meegenomen* naar huis."
+      }
+    }
   },
   {
     "sentence": "Na lang overleg heeft de partij voor het eerst een eigen standpunt ___ over de woningcrisis.",
@@ -2995,7 +3157,7 @@
     }
   },
   {
-    "sentence": "Bij de huiszoeking werd al het bewijsmateriaal door de politie ___.",
+    "sentence": "Na de huiszoeking heeft de politie alle bewijsstukken in dozen ___ naar het bureau.",
     "options": [
       "meegenomen",
       "aangenomen",
@@ -3003,16 +3165,28 @@
       "afgenomen"
     ],
     "correct": 0,
-    "explanation": "'Meenemen' = iets pakken en meenemen naar een andere locatie. De politie nam het bewijs mee naar het bureau.",
+    "explanation": "De agenten gingen naar het bureau en hadden de bewijsstukken bij zich. Ze hebben die meegenomen.",
     "wrongExplanations": {
-      "1": "'Aannemen' = accepteren. Bewijsmateriaal wordt meegenomen, niet aangenomen.",
-      "2": "'Opnemen' = vastleggen. Bewijsmateriaal wordt meegenomen, niet opgenomen.",
-      "3": "'Afnemen' = een examen afnemen of dalen. Bewijsmateriaal wordt niet afgenomen."
+      "1": "Je neemt een pakket aan als iemand het aan je geeft. De agenten gingen naar het bureau en hadden de bewijsstukken bij zich. Ze hebben die meegenomen.",
+      "2": "Een verklaring opnemen betekent dat je vastlegt wat iemand zegt. De agenten gingen naar het bureau en hadden de bewijsstukken bij zich. Ze hebben die meegenomen.",
+      "3": "Iemand iets afnemen betekent dat je het bij die persoon weghaalt. De agenten gingen naar het bureau en hadden de bewijsstukken bij zich. Ze hebben die meegenomen."
     },
-    "hint": "De politie nam het bewijs mee naar het bureau.",
+    "hint": "De agenten vertrokken met de dozen.",
     "tense": "imperfectum",
     "wordOrder": "inversion",
-    "register": "formeel"
+    "register": "formeel",
+    "previousSentences": [
+      "Bij de huiszoeking werd al het bewijsmateriaal door de politie ___."
+    ],
+    "lesson": {
+      "prefix": "mee",
+      "pattern": "participle",
+      "examples": {
+        "aangenomen": "Mijn buurman heeft het pakket *aangenomen*.",
+        "opgenomen": "De agent heeft de verklaring *opgenomen*.",
+        "afgenomen": "De agent heeft hem zijn mes *afgenomen*."
+      }
+    }
   },
   {
     "sentence": "Na een lang beleg werd de stad door de troepen ___.",
