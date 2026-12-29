@@ -46,3 +46,12 @@ Entry format:
 - **Why:** Two causes. (1) `interactive-widget=resizes-content` is Chromium-only; iOS Safari instead scrolls the *document* to reveal the focused input, which carries the `position:fixed` `.quiz` off the top of the visual viewport, and nothing ever reset `window.scrollY`. (2) Even when positioning was right, `.quiz-body` kept its full 32px padding and 26px `.q-text` size, so on a ~330px visual viewport the sentence had no room.
 - **Rule going forward:** Any fixed full-height screen with a text input needs both halves: pin the document (`window.scrollTo(0,0)` while `kb-open`) *and* a `.kb-open` compression pass that gives back padding and type size. Testing by shrinking the viewport in a desktop browser only exercises the Chromium path and will not reproduce the iOS failure.
 - **Promoted to memory:** No
+
+## 2026-12-28 — Multiple blanks, duplicate choices and saved review
+- The original renderer replaced only the first blank. Four questions also allowed the same answer text to score both ways because the quiz checks the selected index.
+- Check every option against the number of blanks and require four distinct labels with feedback for each wrong index. Use the same sentence renderer for quiz and review.
+- Saved mistakes use sentence text as their lookup key. When editing a prompt, retain its earlier text in previousSentences so old entries can resolve to the current question.
+
+## 2026-12-28 — Repeated words in motion prompts
+- Matching companion words by text alone picked up extra occurrences of “voor” and “op” in komen:17 and komen:50.
+- Store and verify the character position with the word. Recheck the position whenever a sentence changes.

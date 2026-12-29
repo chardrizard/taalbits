@@ -147,3 +147,47 @@ Two required changes, confirmed:
 ## Not doing
 
 Install prompt, onboarding, settings, fuzzy or typo-tolerant answer matching. Forgiving typos is a content decision for `QUESTION_FRAMEWORK.md`, not a UI one.
+
+## Phase 1 · Question integrity · 28-12-2026
+
+Confirmed 28-12-2026. Scope limited to the current quiz and its question data. Preserve the existing visual design and leave the separate prototype alone.
+
+- Resolve all 32 distinct rendering and scoring flags from the audit. Render every blank in the quiz, review and saved history. Align each answer segment with its blank, including shuffled choices.
+- Correct the flagged Dutch wording, keys, explanations and hints. Keep four distinct, unambiguous options. Leave unrelated questions and the proposed motion metadata migration out of scope.
+- Keep prior saved mistakes replayable after sentence corrections. Use current answers and explanations for corrected questions. Preserve unrelated history and practice data.
+- Validate the full bank and test scoring, wrong feedback, review, immediate replay and saved replay in an isolated browser. Include mixed typed questions, old history and mobile widths.
+
+## Phase 2 · Editorial corrections · 28-12-2026
+
+Confirmed 28-12-2026. Change only the 36 Edit and 38 Repair questions from the phase 2 review. Keep the existing app, design, prototype and other questions unchanged.
+
+- Give each question one defensible answer from four choices. Put the deciding clue in the prompt. Correct grammar and word order, align hints and explanations with the final choices, and preserve the intended verb.
+- Retain earlier sentences for saved replay. Verify all 296 selections after shuffling, the 222 wrong choices and their feedback, review, immediate replay, saved history and mixed rounds. Check the full bank for structural regressions.
+
+## Phase 3 · Los en vast and Van twee kanten in the live app
+
+Confirmed 28-12-2026. Bring the full prototype design into the existing app at its current address. Preserve mixed and themed practice, typed answers, the practice log, saved mistakes, old sentence matches, review, retries and offline support. Keep the standalone studies and local notes out of the release.
+
+- Use the exact 167 reviewed references across 20 verbs. Check the corrected sentences and keys. Animate 125 participles, 36 split verbs and five te constructions after selection. Keep the adjective in nemen:44 still. Mark fixed words and keep the sentence stationary. Support reduced motion and replay.
+- Give all 501 wrong selections a checked Dutch contrast in feedback and review. Reuse short examples by meaning. Write missing examples and keep existing explanations. Use standard feedback outside this set.
+- Test shuffled scoring, motion destinations, all contrasts, saved and immediate replay, mixed rounds, keyboard input, mobile widths and cache updates. Only push the reviewed app files and question changes to main after checks pass. Verify the Pages release.
+
+## PWA branding · 28-12-2026
+
+Confirmed 28-12-2026. Carry the Taalbits two-bar mark into the installed app, browser tabs and shared links. Use the existing lime bars on the app’s charcoal background. Use the Los en vast typography and lilac accent on the sharing image.
+
+- Create an editable vector master, small browser favicons, an opaque Apple touch icon, standard and maskable Android icons, and a 1200 × 630 sharing image.
+- Align both manifests, browser metadata, launch colors and offline cache URLs. Preserve the app identity, scope, start URL, saved data, quiz interface and question bank.
+- Inspect small sizes and circular and rounded crops. Verify file dimensions, manifest references and offline loading. Publish only with Richard’s approval and check the public files afterwards.
+
+## Remaining bank · proposed first batch · 29-12-2026
+
+Confirmed 29-12-2026. Start with 97 questions whose motion fits the live renderer and whose three alternatives all match examples from the pilot. Review 18 questions with a single candidate per choice first. Select or rewrite the examples for the other 79 by meaning. Check every answer, hint, fixed word and contrast in context. Keep an item out of the round if its correct answer remains ambiguous.
+
+Test all 388 selections, review, retries, history, reduced motion and small screens locally. Preserve existing lessons and typed practice. Keep the 27 two-blank prompts, typed contrasts and other remaining questions for separate work. Publish after testing as approved.
+
+## Remaining bank · second batch · 29-12-2026
+
+Confirmed 29-12-2026. Extend Los en vast and Van twee kanten to the 346 outstanding motion drafts across 16 themes. The audit found 214 participles, 108 split forms and 24 te forms. Recheck the construction in each sentence. Correct Dutch, replace ambiguous choices or prompts, and keep earlier sentences available for saved replay. Match all 1,038 wrong choices to natural examples by meaning. Check hints, explanations and the exact positions of fixed words.
+
+Test all 1,384 shuffled selections, feedback, review, retries, motion replay, history, reduced motion, narrow screens and offline use. Preserve existing lessons, typed practice and unrelated questions. Publish the tested changes to GitHub Pages and verify the release on the public site.
